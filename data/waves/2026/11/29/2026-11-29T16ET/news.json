@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-11-29T21:04:32+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories November 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-29T21:04:32+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Briefing Nov. 29, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-29-2026/4141754",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Here's a ... - 8 people killed in Peruvian military helicopter crash Eight people were killed when a Peruvian military helicopter crashed during a mission above the Apurimac, Ene and Mantaro River Valleys (VRAEM), one of the country's largest coca-growing regions, according to reports. The BBC said Peru's Defense Ministry said the crash occurred. Rescue teams located the helicopter and all nine military personnel on board. The pilot, whose identity has not been disclosed, was the only survivor of the crash. He was evacuated for medical treatment. The cause of the accident remains unknown. In a statement, the VRAEM Special Command said the crash took place in the rural area of Sanabamba, in the Ayacucho region of southern Peru."
+   },
+   {
+    "title": "World news today, 29 Nov: Houthis claim Jeddah port attack",
+    "url": "https://africa.dailynewsegypt.com/world-news-today-jeddah-port/",
+    "source": "africa.dailynewsegypt.com",
+    "published": "",
+    "excerpt": "World news today in brief - The Houthis said they hit Jeddah port, two gas plants in eastern Saudi Arabia, a National Guard unit in Riyadh and a radar at Khamis Mushait; none of it was independently verified. ... Polls closed on the mainland at 20:00 local time (19:00 GMT) after turnout reached a record 67.7% at 18:00, France 24 reported. A Sigma Dos survey of 19,500 people for RTVE, the public broadcaster, projected 129-134 seats for Alberto Nunez Feijoo’s People’s Party (PP) and 44-48 for Vox, against 119-124 for Prime Minister Pedro Sanchez’s Socialists. A majority needs 176 of 350 seats."
+   },
+   {
+    "title": "Xinhua world news summary at 1530 GMT, Nov. 29-Xinhua",
+    "url": "https://english.news.cn/20261129/b68f0a133f7646a588d4243341f6ceb6/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "MADRID -- Voting began at 9 a.m. local time (0800 GMT) on Sunday in Spain's early general election, with more than 38.6 million people eligible to elect all 350 members of ... Deputies and 209 senators. Prime Minister Pedro Sanchez called the election"
+   },
+   {
+    "title": "Reuters World News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4013605-reuters-world-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Afghanistan school blast kills 7 students, injures up to 99 An explosion near a school in Afghanistan's northeastern Kunar province killed seven students and injured up to 99 others on Saturday, a spokesperson for the Taliban Interior Ministry said. Preliminary reports indicated the explosion originated at a depot storing explosives belonging to mining companies near the school, spokesperson Abdul Mateen Qani said in a statement. Kunar province, which borders Pakistan, is home to a number of mining operations."
+   },
+   {
+    "title": "Iran's currency hits another record low, and other Mideast news",
+    "url": "https://apnews.com/article/west-bank-gaza-israel-november-29-2026-3c8ad3d80773d80de6ed5968ae912c75",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Netanyahu sat down with Eisenkot after offering to let Eisenkot serve first as prime minister if the two formed a unity government. Eisenkot has less than a week to form a government, though he ... the two leaders said that both sides sought to “bridge"
+   },
+   {
+    "title": "Daily World Briefing, Nov. 29-Xinhua",
+    "url": "https://english.news.cn/20261129/0f53060c4b8e40c797948eae09af7025/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "school in eastern Afghanistan's Kunar province on Saturday, the Ministry of Interior Affairs announced. According to the ministry, preliminary findings showed the blast occurred at an explosives storage site belonging to mining companies near the school"
+   },
+   {
+    "title": "Spain Votes; Israeli Unity Talks Stall: world news, November 29, 2026 | One Turn",
+    "url": "https://oneturn.news/day/2026-11-29/",
+    "source": "oneturn.news",
+    "published": "",
+    "excerpt": "Polls showed the People's Party first, with Vox possibly joining a government for the first time since 1975. Turnout at 2 p.m. was 45.7%, above the 40.84% at that hour in ... , per the interior ministry. Prime Minister Pedro Sánchez urged a voter surge,"
+   },
+   {
+    "title": "Morning Briefing, Nov. 29: Gaza Warning, Spain Votes | TBR",
+    "url": "https://thebostonreport.com/2026/11/29/morning-briefing-november-29-2026/",
+    "source": "thebostonreport.com",
+    "published": "",
+    "excerpt": "final polls showing the PP and Vox above the ... ’s local elections while the KMT held Taipei, and a nuclear power ... . - EU. Leaders left a Brussels summit with no deal on the 2028-2034 budget or a €45 billion Ukraine loan. They meet again Dec. 17"
+   },
+   {
+    "title": "AP Top Stories November 29 | AP News",
+    "url": "https://apnews.com/video/ap-top-stories-november-29-ae3b31af90a842dd89952323d9dd7645",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "‘closed’, Airbus aircraft need software update and British playwright Tom ... death toll surpasses 70,000; Donald Trump Venezuelan airspace considered ‘closed’, Airbus aircraft need software update and British playwright Tom Stoppard has died at age"
+   },
+   {
+    "title": "AP News Summary at 12:39 p.m. EST | National | guardonline.com",
+    "url": "https://www.guardonline.com/news/national/ap-news-summary-at-11-51-a-m-est/article_711c6d03-de2f-53d6-8ce9-637d21beb1f3.html",
+    "source": "guardonline.com",
+    "published": "",
+    "excerpt": "— Spaniards are voting in a national election dominated by concerns around affordable housing and ... The election is widely seen as a referendum on Prime Minister Pedro Sánchez. He has faced criticism over"
+   }
+  ],
+  "text": "[1] Morning Briefing Nov. 29, 2026 (aa.com.tr)\nHere's a ... - 8 people killed in Peruvian military helicopter crash Eight people were killed when a Peruvian military helicopter crashed during a mission above the Apurimac, Ene and Mantaro River Valleys (VRAEM), one of the country's largest coca-growing regions, according to reports. The BBC said Peru's Defense Ministry said the crash occurred. Rescue teams located the helicopter and all nine military personnel on board. The pilot, whose identity has not been disclosed, was the only survivor of the crash. He was evacuated for medical treatment. The cause of the accident remains unknown. In …\n\n[2] World news today, 29 Nov: Houthis claim Jeddah port attack (africa.dailynewsegypt.com)\nWorld news today in brief - The Houthis said they hit Jeddah port, two gas plants in eastern Saudi Arabia, a National Guard unit in Riyadh and a radar at Khamis Mushait; none of it was independently verified. ... Polls closed on the mainland at 20:00 local time (19:00 GMT) after turnout reached a record 67.7% at 18:00, France 24 reported. A Sigma Dos survey of 19,500 people for RTVE, the public broadcaster, projected 129-134 seats for Alberto Nunez Feijoo’s People’s Party (PP) and 44-48 for Vox, against 119-124 for Prime Minister Pedro Sanchez’s Socialists. A majority needs 176 of 350 seats.\n\n[3] Xinhua world news summary at 1530 GMT, Nov. 29-Xinhua (english.news.cn)\nMADRID -- Voting began at 9 a.m. local time (0800 GMT) on Sunday in Spain's early general election, with more than 38.6 million people eligible to elect all 350 members of ... Deputies and 209 senators. Prime Minister Pedro Sanchez called the election\n\n[4] Reuters World News Summary | International (devdiscourse.com)\nAfghanistan school blast kills 7 students, injures up to 99 An explosion near a school in Afghanistan's northeastern Kunar province killed seven students and injured up to 99 others on Saturday, a spokesperson for the Taliban Interior Ministry said. Preliminary reports indicated the explosion originated at a depot storing explosives belonging to mining companies near the school, spokesperson Abdul Mateen Qani said in a statement. Kunar province, which borders Pakistan, is home to a number of mining operations.\n\n[5] Iran's currency hits another record low, and other Mideast news (apnews.com)\nNetanyahu sat down with Eisenkot after offering to let Eisenkot serve first as prime minister if the two formed a unity government. Eisenkot has less than a week to form a government, though he ... the two leaders said that both sides sought to “bridge\n\n[6] Daily World Briefing, Nov. 29-Xinhua (english.news.cn)\nschool in eastern Afghanistan's Kunar province on Saturday, the Ministry of Interior Affairs announced. According to the ministry, preliminary findings showed the blast occurred at an explosives storage site belonging to mining companies near the school\n\n[7] Spain Votes; Israeli Unity Talks Stall: world news, November 29, 2026 | One Turn (oneturn.news)\nPolls showed the People's Party first, with Vox possibly joining a government for the first time since 1975. Turnout at 2 p.m. was 45.7%, above the 40.84% at that hour in ... , per the interior ministry. Prime Minister Pedro Sánchez urged a voter surge,\n\n[8] Morning Briefing, Nov. 29: Gaza Warning, Spain Votes | TBR (thebostonreport.com)\nfinal polls showing the PP and Vox above the ... ’s local elections while the KMT held Taipei, and a nuclear power ... . - EU. Leaders left a Brussels summit with no deal on the 2028-2034 budget or a €45 billion Ukraine loan. They meet again Dec. 17\n\n[9] AP Top Stories November 29 | AP News (apnews.com)\n‘closed’, Airbus aircraft need software update and British playwright Tom ... death toll surpasses 70,000; Donald Trump Venezuelan airspace considered ‘closed’, Airbus aircraft need software update and British playwright Tom Stoppard has died at age\n\n[10] AP News Summary at 12:39 p.m. EST | National | guardonline.com (guardonline.com)\n— Spaniards are voting in a national election dominated by concerns around affordable housing and ... The election is widely seen as a referendum on Prime Minister Pedro Sánchez. He has faced criticism over",
+  "hash": "02832fc2c575d811bbb8c877a72beb8a593ceffd4b5e7369d66bcb2bc025adcb",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news November 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-29T21:04:47+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "US Fed enters quiet period as policymakers see inflation broadening | The National",
+    "url": "https://www.thenationalnews.com/business/economy/2026/11/29/us-fed-enters-quiet-period-as-policymakers-see-inflation-broadening/",
+    "source": "thenationalnews.com",
+    "published": "",
+    "excerpt": "November 29, 2026 - The Federal Reserve has entered its two-week blackout period, prohibiting policymakers from making public remarks ahead of its December 8-9 meeting. ... The Fed's refers to the two-week period in which policymakers at the central bank are prohibited from making public remarks on policy. The current blackout period runs from November 28 through December 10. Traders widely anticipate the Fed will raise its benchmark target range by 25 basis points at the conclusion of its December 8-9 meeting, according to CME Group data. Recent government figures point to signs of persistent inflation. The Fed's preferred inflation gauge picked up at a 3.8 per cent annual pace in October, well above the 2 per cent target. Core inflation, which strips the volatile food and energy indices, increased 3.3 per cent. “I’m very, very concerned about inflation. It’s kind of headed in the wrong direction, and it’s spreading out. It's not just concentrated in a few categories,” Fed Governor Christopher Waller told CNBC on November 20. The Fed's monthly survey also showed broadening price pressures. The beige book, which compiles anecdotal evidence across the Fed's 12 districts, said prices “increased moderately overall” in November. Sustained cost pressures were reported from energy, transportation, healthcare, insurance and tariffs. Respondents said they expected expenses and prices to “continue rising in the coming months”. The beige book was released before President Donald Trump proposed a new round of tariffs of up to 20 per cent on major US trading partners including China and the European Union. ... Another inflation driver: AI. Companies are pouring hundreds of billions of dollars into the data centre buildout, while the power needed to run them is contributing to rising electricity prices."
+   },
+   {
+    "title": "US inflation rises - Business Recorder",
+    "url": "https://www.brecorder.com/news/40451172",
+    "source": "brecorder.com",
+    "published": "",
+    "excerpt": "WASHINGTON: US inflation increased further in October, reinforcing expectations that the Federal Reserve could continue raising interest rates into early ... by Reuters had forecast PCE inflation climbing 0.3 percent. In the 12 months through October,"
+   },
+   {
+    "title": "US economy roars ahead in third quarter, inflation remains high in October By Reuters",
+    "url": "https://www.investing.com/news/economy-news/us-inflation-rises-further-in-october-5050840",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Nov 25 (Reuters) - The US economy grew much faster than initially estimated in the third quarter, while inflation increased further in October, reinforcing expectations that the Federal Reserve will raise interest rates next month and again in early 2027. The sharp upward revision to gross domestic product last quarter, reported by the Commerce Department on Wednesday, marked the quickest economic growth pace in three years. It reflected upgrades to consumer spending and business investment, mostly related to artificial intelligence. Robust domestic demand is fueling inflation, with a measure of underlying price pressures in October posting its biggest year-over-year increase since late 2023. The economy has powered ahead despite the ongoing US-Israeli war with Iran. ... GDP increased at a 4.3% annualized rate last quarter, the Commerce Department’s Bureau of Economic Analysis said in its second estimate of third-quarter GDP. It was the fastest pace since the third quarter of 2023. The economy was previously estimated to have grown at a 3.4% pace. Economists polled by Reuters had expected GDP growth to be revised up to a 3.5% pace. The economy grew at a 2.2% rate in the April-June quarter. Growth in consumer spending, which accounts for more than two-thirds of the economy, was revised up to a 4.2% rate. That was the strongest pace since the fourth quarter of 2024 and was an upgrade from the previously reported 3.8% pace. Spending is being driven mostly by higher-income households, whose wealth was boosted by the stock market before the ongoing AI-led selloff. Economists expect consumer spending to slow to a still-healthy pace in the fourth quarter, though declining gasoline prices should ease some of the financial pressure on middle- and lower-income households. ... The Personal Consumption Expenditures Price Index increased 0.3% in October after gaining 0.5% in September, the BEA said. PCE inflation was lifted by higher prices for goods, including food and household furnishings, as well as services such as recreation, dining out and hotel stays. In the 12 months through October, PCE inflation increased 3.8% after advancing 3.6% in September. Excluding the volatile food and energy components, the PCE Price Index increased 0.3% for the third straight month. So-called core PCE inflation increased 3.3% on a year-over-year basis in October, the largest advance since November 2023, after climbing 3.1% in September. The Fed tracks the PCE price measures for its 2% inflation target. Financial markets have priced in a quarter-percentage-point rate hike at the US central bank’s December 8-9 meeting from the current 3.75%-4.00% range, and are expecting another increase in January, CME Group’s FedWatch tool showed."
+   },
+   {
+    "title": "PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8%",
+    "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": ". That was 0.1 percentage point above the forecast. While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends. ... to about 1-in-3, compared to 50-50 on Tuesday"
+   },
+   {
+    "title": "Trump's GDP Boost, China's Power Surge, Peter Schiff's Crisis Warnings and More: This Week in Economics",
+    "url": "https://www.benzinga.com/markets/economic-data/26/11/63689919/weekly-market-recap-gdp-growth-energy-shortages-housing-crash-financial-risks",
+    "source": "benzinga.com",
+    "published": "",
+    "excerpt": "November 29, 2026, 6:00 AM ETNov 29, ... the week balancing stronger economic data against warnings about energy shortages, financial instability and another potential housing collapse. Here’s a quick recap of the major market stories that stood out over"
+   },
+   {
+    "title": "US inflation hits highest since May after prices climb 3.8% over the last year | US economy | The Guardian",
+    "url": "https://www.theguardian.com/business/2026/nov/25/consumer-prices-september-october-energy-inflation",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "amid soaring energy prices, according to the personal consumption expenditure ... Energy prices, including gas prices at the pump, have cooled, going from a high of $4.41 a gallon in early October to $3.61 a gallon by mid-November, according to AAA."
+   },
+   {
+    "title": "Inflation remains uncomfortably high despite a retreat in gas prices as challenges mount for the Fed",
+    "url": "https://www.inquirer.com/business/consumer-spending-prices-inflation-tariffs-20261125.html",
+    "source": "inquirer.com",
+    "published": "",
+    "excerpt": "their spending. Gas prices rose just 0.8% last month, according to the department, after surging 9.2% in September. Food prices, however, jumped 0.4% from September to October, the biggest monthly increase since April. Excluding the volatile food"
+   },
+   {
+    "title": "Personal Income and Outlays, October 2026 | U.S. Bureau of Economic Analysis (BEA)",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+    "source": "bea.gov",
+    "published": "",
+    "excerpt": "EST, Wednesday, November 25, 2026 ... Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays—the sum of PCE, personal interest payments, and personal current transfer payments—increased $69.3 billion in October. Personal saving was $1.00 trillion, and the personal saving ... The $63.8 billion increase in current-dollar PCE in October reflected increases of $11.8 billion in spending on goods and $52.1 billion in spending on services. Real PCE decreased $5.8 billion (less than 0.1 percent at a monthly rate) in October. From the preceding month, the PCE price index for October increased 0.3 percent. Excluding food and energy, the PCE price index also increased 0.3 percent. From the same month one year ago, the PCE price index for October increased 3.8 percent. Excluding food and energy, the PCE price index increased 3.3 percent from one year ago."
+   },
+   {
+    "title": "US GDP Revised Up to 4.3%, Core PCE Hits 3.3% Three-Year High, Cementing December Rate Hike Expectations | The Wiregazette",
+    "url": "https://wiregazette.com/articles/us-gdp-revised-up-to-43-core-pce-hits-33-three-year-high-cementing-december-rate-hike-expec-w6dm",
+    "source": "wiregazette.com",
+    "published": "",
+    "excerpt": "s latest “Beige Book,” also released Wednesday, showed U.S. consumers grappling with high prices have become “increasingly selective” in discretionary purchases ... energy prices, while high lending rates dragged on the housing market. Employment levels"
+   },
+   {
+    "title": "Inflation rises and income is stout as U.S. imposes new tariffs",
+    "url": "https://realeconomy.rsmus.com/inflation-rises-and-income-is-stout-as-u-s-imposes-new-tariffs/",
+    "source": "realeconomy.rsmus.com",
+    "published": "",
+    "excerpt": "held steady at 2.9%, and nondurable inflation jumped to ... remain sticky service sector prices, tariffs and energy. Even with the recent decline in energy prices, the conflict in the Middle East and the new round of tariffs announced on Wednesday"
+   }
+  ],
+  "text": "[1] US Fed enters quiet period as policymakers see inflation broadening | The National (thenationalnews.com)\nNovember 29, 2026 - The Federal Reserve has entered its two-week blackout period, prohibiting policymakers from making public remarks ahead of its December 8-9 meeting. ... The Fed's refers to the two-week period in which policymakers at the central bank are prohibited from making public remarks on policy. The current blackout period runs from November 28 through December 10. Traders widely anticipate the Fed will raise its benchmark target range by 25 basis points at the conclusion of its December 8-9 meeting, according to CME Group data. Recent government figures point to signs of …\n\n[2] US inflation rises - Business Recorder (brecorder.com)\nWASHINGTON: US inflation increased further in October, reinforcing expectations that the Federal Reserve could continue raising interest rates into early ... by Reuters had forecast PCE inflation climbing 0.3 percent. In the 12 months through October,\n\n[3] US economy roars ahead in third quarter, inflation remains high in October By Reuters (investing.com)\nWASHINGTON, Nov 25 (Reuters) - The US economy grew much faster than initially estimated in the third quarter, while inflation increased further in October, reinforcing expectations that the Federal Reserve will raise interest rates next month and again in early 2027. The sharp upward revision to gross domestic product last quarter, reported by the Commerce Department on Wednesday, marked the quickest economic growth pace in three years. It reflected upgrades to consumer spending and business investment, mostly related to artificial intelligence. Robust domestic demand is fueling inflation, …\n\n[4] PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8% (cnbc.com)\n. That was 0.1 percentage point above the forecast. While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends. ... to about 1-in-3, compared to 50-50 on Tuesday\n\n[5] Trump's GDP Boost, China's Power Surge, Peter Schiff's Crisis Warnings and More: This Week in Economics (benzinga.com)\nNovember 29, 2026, 6:00 AM ETNov 29, ... the week balancing stronger economic data against warnings about energy shortages, financial instability and another potential housing collapse. Here’s a quick recap of the major market stories that stood out over\n\n[6] US inflation hits highest since May after prices climb 3.8% over the last year | US economy | The Guardian (theguardian.com)\namid soaring energy prices, according to the personal consumption expenditure ... Energy prices, including gas prices at the pump, have cooled, going from a high of $4.41 a gallon in early October to $3.61 a gallon by mid-November, according to AAA.\n\n[7] Inflation remains uncomfortably high despite a retreat in gas prices as challenges mount for the Fed (inquirer.com)\ntheir spending. Gas prices rose just 0.8% last month, according to the department, after surging 9.2% in September. Food prices, however, jumped 0.4% from September to October, the biggest monthly increase since April. Excluding the volatile food\n\n[8] Personal Income and Outlays, October 2026 | U.S. Bureau of Economic Analysis (BEA) (bea.gov)\nEST, Wednesday, November 25, 2026 ... Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays—the sum of PCE, personal interest payments, and personal current transfer payments—increased $69.3 billion in October. Personal saving was $1.00 trillion, and the personal …\n\n[9] US GDP Revised Up to 4.3%, Core PCE Hits 3.3% Three-Year High, Cementing December Rate Hike Expectations | The Wiregazette (wiregazette.com)\ns latest “Beige Book,” also released Wednesday, showed U.S. consumers grappling with high prices have become “increasingly selective” in discretionary purchases ... energy prices, while high lending rates dragged on the housing market. Employment levels\n\n[10] Inflation rises and income is stout as U.S. imposes new tariffs (realeconomy.rsmus.com)\nheld steady at 2.9%, and nondurable inflation jumped to ... remain sticky service sector prices, tariffs and energy. Even with the recent decline in energy prices, the conflict in the Middle East and the new round of tariffs announced on Wednesday",
+  "hash": "d649ba226318956166fada8fac852d2632fc11d94eb9d372e25d385ec62904f3",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news November 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-29T21:05:06+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics chat: Is a new era of bipartisanship dawning in Congress? : NPR",
+    "url": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "LIASSON: Well, one thing that we're watching for in this new relationship between Congress and the White House, now that we have divided government, is whether Republicans are willing to push back against Trump. Up until now, almost all of them - at least the ones that are staying in Congress - have been very unwilling to criticize him in public or vote against him. But that could change if Republicans feel that their survival depends on voting for things that the majority of Americans want. For instance, a majority of Americans think tariffs cause prices to go up. You might see a handful of Republicans vote with Democrats to make it harder for Trump to raise tariffs. You might see them pushing back on Jensen Huang's return to Nvidia or on President Trump's tilt toward Russia in the Ukraine war. And, you know, right now, Republicans are trying to figure out how to dig themselves out of a very, very deep hole, while the Democrats are trying to figure out how can they convince voters - how can they strike the right balance that convince voters they are delivering on their campaign promises. ... LIASSON: Well, the big question for Democrats is, will they find the right balance between accountability, investigations and affordability, passing bills that would bring prices down? We know that a majority of voters cited ... 1 issue."
+   },
+   {
+    "title": "Meet the Press – November 29, 2026",
+    "url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "Jensen Huang, the chief executive of Nvidia — which dominates the market for advanced Artificial Intelligence chips — is set to face questions from Congress behind closed doors on Tuesday. Huang was reinstated after President Trump personally intervened"
+   },
+   {
+    "title": "Shutdown fight, Democratic leadership race and Nvidia hearings await Congress – WTOP News",
+    "url": "https://wtop.com/us-politics/2026/11/fw-post-holiday-push-for-congress-to-wrap-up-lame-duck-session/",
+    "source": "wtop.com",
+    "published": "",
+    "excerpt": "Congress returns to session on Monday, and lawmakers will need to quickly ramp up and deal with a wide range of issues: the Senate Democratic leadership vote, testimony from recently reinstated Nvidia CEO Jensen Huang and a looming deadline to avoid a government shutdown. Republicans will remain in control for only about four more weeks during the lame duck session, before Democrats take over the House and Senate on Jan. 3, for the 120th Congress. Senate Majority Leader John Thune wants to approve as many judicial nominees as possible in the coming weeks. Lawmakers will need to agree on a new federal spending plan before a Dec. 11 deadline for a government shutdown. After extensive shutdowns last year and earlier this year, both party leaders have indicated they hope a short-term continuing resolution can be approved to avoid more political drama. But some Democrats have said they won’t approve more funding for the war with Iran, and that could complicate matters, as appropriators try to reach a spending agreement that can carry into 2027. Defense Secretary Pete Hegseth has been pressing GOP lawmakers to approve a budget reconciliation bill including $350 billion for the Pentagon, but some Republicans are not on board. Lawmakers also need to approve the National Defense Authorization Act (NDAA), which is the rare legislation that has been passed annually for more than six decades. #### Senate Democrats consider new leadership Senate Democrats plan to vote Tuesday on who will lead their party after a midterm election in which they flipped nine seats, to gain a 56-44 majority next year. Despite the huge gains, some within the party believe it is time to replace Senate Minority Leader Chuck Schumer, 76. Maryland U.S. Sen. Chris Van Hollen is challenging Schumer, arguing he would better represent the change that voters indicated they are seeking after the midterms. He has said that Democrats need to earn the trust that voters put in them with the election results. “My view is that you can’t earn that trust with old leadership,” Van Hollen said. “You need to move on with new leadership.” Van Hollen supports a wide range of reforms for the Senate and believes that ultimately the 60-vote filibuster has to be eliminated. But he has said if he became the party’s leader, that would need to be a discussion within the Democratic caucus. Incoming Senators-elect have said they will not support Schumer as the party leader. But Schumer has maintained that he has more than enough votes to be reelected. Schumer remains the favorite to be reelected as Democratic leader, and many longtime lawmakers still support him. In the House, Democrats have already chosen Hakeem Jeffries as their leader. He is poised to become House Speaker when the new Congress convenes next year."
+   },
+   {
+    "title": "Haley: Republicans need to ‘self-correct’ after midterm losses, rules out 2028 run - POLITICO",
+    "url": "https://www.politico.com/news/2026/11/29/nikki-haley-republicans-self-correct-midterms-01184679",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "to “self-correct” after their bruising midterm losses, saying voters punished the party for brushing off cost-of-living concerns. The former U.N. ambassador also ruled out a 2028 presidential bid. “I think Americans made a total power move voting against"
+   },
+   {
+    "title": "The Democratic wave is set to change abortion laws in several states",
+    "url": "https://www.washingtonpost.com/politics/2026/11/29/democratic-wave-will-likely-change-abortion-laws-several-states/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Less than a week after the midterm elections, a Texas Democrat filed a bill in the state House to repeal the near-complete** **abortion ban there, one of the nation’s most restrictive. While voters were not nearly as motivated by abortion as they were the economy this year, Democrats are seizing on the election results as their most sweeping opportunity to reshape abortion law since the Supreme Court overturned *Roe v. Wade* in 2022. Efforts like the one in Texas, where abortion rights proponents are still staring down a Republican-held Senate, remain uphill battles. ... But even months ago, a Democratic House"
+   },
+   {
+    "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026 - CBS News",
+    "url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-11-29-2026/",
+    "source": "cbsnews.com",
+    "published": "",
+    "excerpt": "– could be - - these are questions to be asked – of ... Trump said this week that there was a thorough investigation and that Jensen Huang was exonerated. The attorney general ... first of all, the president is known for saying lots of untrue things."
+   },
+   {
+    "title": "Live updates: Donald Trump returns to DC amid lame-duck legislative push; Israeli coalition talks heat up",
+    "url": "https://thehill.com/homenews/administration/6246380-live-updates-trump-returns-to-dc-amid-lame-duck-legislative-push-israeli-coalition-talks-heat-up/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "American Affordability and Jobs Act (BAAJA), judicial appointments and ... Van Hollen (D-Md.) appeared on CBS News’s “ ... and the 33 remaining senators remain uncommitted, at least publicly"
+   },
+   {
+    "title": "Elon Musk must answer for Iran’s Starlink use, key House Democrat says - The Washington Post",
+    "url": "https://www.washingtonpost.com/politics/2026/11/29/elon-musk-must-answer-irans-starlink-use-key-house-democrat-says/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Musk and his team discovered in March that Iran had used Starlink, part of Musk’ ... that senior SpaceX officials meet with him and explain the Ukraine service disruptions. He said Sunday that the committee wants answers on"
+   },
+   {
+    "title": "Vance joins Trump for a rare round of golf in Florida ahead of a week focused on Nvidia - The Washington Post",
+    "url": "https://www.washingtonpost.com/politics/2026/11/29/trump-vance-golf-2028-congress-nvidia/ceb97e94-ec25-11f1-9a60-dca748881cec_story.html",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "WEST PALM BEACH, Fla. — President Donald Trump and Vice President JD Vance played a round of golf together on Sunday morning, the White House said — a rare pairing as the White House prepares for congressional scrutiny over their intervention in chipmaker"
+   },
+   {
+    "title": "Site Map - November 29, 2026 - The Washington Post",
+    "url": "https://www.washingtonpost.com/sitemap/2026/11/29/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "- OPEC+ to set oil production targets for 2027 amid internal divisions ... - The Democratic wave is set to change abortion laws in several states - GOP House member criticizes Trump intervention for Huang’s Nvidia reinstatement -"
+   }
+  ],
+  "text": "[1] Politics chat: Is a new era of bipartisanship dawning in Congress? : NPR (npr.org)\nLIASSON: Well, one thing that we're watching for in this new relationship between Congress and the White House, now that we have divided government, is whether Republicans are willing to push back against Trump. Up until now, almost all of them - at least the ones that are staying in Congress - have been very unwilling to criticize him in public or vote against him. But that could change if Republicans feel that their survival depends on voting for things that the majority of Americans want. For instance, a majority of Americans think tariffs cause prices to go up. You might see a handful of …\n\n[2] Meet the Press – November 29, 2026 (nbcnews.com)\nJensen Huang, the chief executive of Nvidia — which dominates the market for advanced Artificial Intelligence chips — is set to face questions from Congress behind closed doors on Tuesday. Huang was reinstated after President Trump personally intervened\n\n[3] Shutdown fight, Democratic leadership race and Nvidia hearings await Congress – WTOP News (wtop.com)\nCongress returns to session on Monday, and lawmakers will need to quickly ramp up and deal with a wide range of issues: the Senate Democratic leadership vote, testimony from recently reinstated Nvidia CEO Jensen Huang and a looming deadline to avoid a government shutdown. Republicans will remain in control for only about four more weeks during the lame duck session, before Democrats take over the House and Senate on Jan. 3, for the 120th Congress. Senate Majority Leader John Thune wants to approve as many judicial nominees as possible in the coming weeks. Lawmakers will need to agree on a new …\n\n[4] Haley: Republicans need to ‘self-correct’ after midterm losses, rules out 2028 run - POLITICO (politico.com)\nto “self-correct” after their bruising midterm losses, saying voters punished the party for brushing off cost-of-living concerns. The former U.N. ambassador also ruled out a 2028 presidential bid. “I think Americans made a total power move voting against\n\n[5] The Democratic wave is set to change abortion laws in several states (washingtonpost.com)\nLess than a week after the midterm elections, a Texas Democrat filed a bill in the state House to repeal the near-complete** **abortion ban there, one of the nation’s most restrictive. While voters were not nearly as motivated by abortion as they were the economy this year, Democrats are seizing on the election results as their most sweeping opportunity to reshape abortion law since the Supreme Court overturned *Roe v. Wade* in 2022. Efforts like the one in Texas, where abortion rights proponents are still staring down a Republican-held Senate, remain uphill battles. ... But even months ago, …\n\n[6] Full transcript of \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026 - CBS News (cbsnews.com)\n– could be - - these are questions to be asked – of ... Trump said this week that there was a thorough investigation and that Jensen Huang was exonerated. The attorney general ... first of all, the president is known for saying lots of untrue things.\n\n[7] Live updates: Donald Trump returns to DC amid lame-duck legislative push; Israeli coalition talks heat up (thehill.com)\nAmerican Affordability and Jobs Act (BAAJA), judicial appointments and ... Van Hollen (D-Md.) appeared on CBS News’s “ ... and the 33 remaining senators remain uncommitted, at least publicly\n\n[8] Elon Musk must answer for Iran’s Starlink use, key House Democrat says - The Washington Post (washingtonpost.com)\nMusk and his team discovered in March that Iran had used Starlink, part of Musk’ ... that senior SpaceX officials meet with him and explain the Ukraine service disruptions. He said Sunday that the committee wants answers on\n\n[9] Vance joins Trump for a rare round of golf in Florida ahead of a week focused on Nvidia - The Washington Post (washingtonpost.com)\nWEST PALM BEACH, Fla. — President Donald Trump and Vice President JD Vance played a round of golf together on Sunday morning, the White House said — a rare pairing as the White House prepares for congressional scrutiny over their intervention in chipmaker\n\n[10] Site Map - November 29, 2026 - The Washington Post (washingtonpost.com)\n- OPEC+ to set oil production targets for 2027 amid internal divisions ... - The Democratic wave is set to change abortion laws in several states - GOP House member criticizes Trump intervention for Huang’s Nvidia reinstatement -",
+  "hash": "3abdbb08374eab3445088310923f5ae117746663eca890349cf9d0e1e5c38644",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities November 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-29T21:05:19+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Celebrity Photos Updated Daily: Rihanna, Al Roker, Savannah Guthrie and More",
+    "url": "https://people.com/star-tracks-sunday-november-29-2026-new-celebrity-photos-updated-daily-12285223",
+    "source": "people.com",
+    "published": "",
+    "excerpt": "29, 2026 06:00AM EST Celebrities have been everywhere this week. ... Rihanna returns to Barbados for a special memorial ceremony. Meanwhile, in New York ... Roker, Savannah Guthrie and Hoda Kotb present together at the Macy’s Thanksgiving Parade."
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 2:49 p.m. EST | Features | rutlandherald.com",
+    "url": "https://www.rutlandherald.com/features/ap-entertainment/ap-entertainment-summarybrief-at-1-26-p-m-est/article_c8e4368e-5aa3-59af-81ec-bb3017c5db8e.html",
+    "source": "rutlandherald.com",
+    "published": "",
+    "excerpt": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns NEW YORK (AP) — Macy's 100th Thanksgiving Day Parade took place a few days later than the holiday after being postponed due to bad weather. The parade began Saturday and featured the same balloons, floats, and most of the celebrities originally planned for Thursday. And there were new additions: LL Cool J and Gloria Gaynor. This marks the first time the parade has been postponed. Some marching bands had to extend their stays in New York, facing significant costs. NBC broadcast the event, which offered dry and less windy weather. Organizers faced challenges in deflating and preparing the balloons again for the rescheduled parade. ‘The Hunger Games’ dominates Thanksgiving box office while Disney's ‘Hexed’ starts slow Studio estimates on Sunday say “The Hunger Games: Sunrise on the Reaping” is leading the box office for a second weekend, earning $56.8 million. Its total now stands at $419.2 million. “Focker In-Law” debuts in second place with $26.4 million. “Hexed,” Disney Animation's first original feature in three years, lands in third with $20 million. “The Further Mis-Adventures of Cliff Booth” earns $2.7 million debuting in a relatively few 252 locations. Overall, Thanksgiving box office numbers are down 23% from last year, but the annual domestic box office is up 18.7%. Box office analysts predict that earnings will surpass $10 billion for the first time since the pandemic. Peter Gabriel on his full moon albums, the future of AI and the end of Genesis LONDON (AP) — Peter Gabriel released the inventive art rock album “o\\i” on Friday. It is a companion piece to 2023's “i/o,” transforming the collection into 25 tracks. Gabriel shared his thoughts in a London-based interview with The Associated Press' Hilary Fox. He discussed the symbolism of full moons, artificial intelligence's impact and the role of activism in music. He believes AI can democratize creativity but acknowledges it could lead to job losses. Gabriel also touched on the importance of speaking out for causes and reflected on his time with Genesis. He attended their final show in London, finding it an emotional and significant moment. Princess Kate takes to the mountains to face mortality in film about cancer recovery LONDON (AP) — Princess Catherine shares her journey of cancer diagnosis and recovery in a new documentary called \"Heal.\" The film follows her as she takes on the Three Peaks Challenge, climbing the tallest mountains in England, Scotland, and Wales. She reflects on the importance of having someone by her side during her darkest times. The documentary highlights her gratitude for medical treatment and the realization that life is short. Proceeds from the film will support the Royal Marsden hospital. Catherine emphasizes holistic healing, balancing effort and acceptance, and the power of vulnerability in connecting with others."
+   },
+   {
+    "title": "Beach Boys co-founder Mike Love dies : NPR",
+    "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "Mike Love, the Beach Boys singer and co-founder who helped write some of the group's greatest hits, died Saturday night. He was 85. \"Mike Love died this evening, surrounded by family. An American cultural icon, he will be remembered for his singular talent and inspiration to generations of musicians,\" his publicist Katie Altman told NPR in an emailed statement. No cause of death was given. Love co-wrote some of the Beach Boys biggest hits — songs that helped to define the myth of sun-kissed California living — including \"Fun Fun Fun,\" \"I Get Around,\" \"Good Vibrations,\" and \"California Girls,\" on which he also sang lead vocals."
+   },
+   {
+    "title": "November 29, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/11/29/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### Crew of ‘Live 2 Die’ film say they’re still unpaid months after aborted shoot November 29, 2026 | 3:29pm Cast and crew members on the troubled thriller say they’re still fighting to get paid after production ground to a halt in August."
+   },
+   {
+    "title": "What To Watch On TV And Streaming Sunday, November 29, 2026",
+    "url": "https://www.tvline.com/2326639/what-to-watch-november-29-2026-tv-shows-movies-streaming/",
+    "source": "tvline.com",
+    "published": "",
+    "excerpt": "Prime Video At his wife's urging, Pilate refuses to hear the case against Jesus, passing the buck to Herod instead. But when Herod passes it back, Pilate folds under pressure and gives the crowd what they want — and what the disciples fear most."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4013604-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Kate, Britain's Princess of ⁠Wales, discusses the struggles and fears she endured while being ... throne Prince William, is seen crying as ⁠she listens ⁠to messages from her three children during a charity challenge to scale"
+   },
+   {
+    "title": "Music News Today — November 29, 2026 — MusicNewsletter.com",
+    "url": "https://musicnewsletter.com/news/daily-signal-20261129",
+    "source": "musicnewsletter.com",
+    "published": "",
+    "excerpt": "Reza Rahadian's Gambar Gerak is set to unveil several new ventures, including the sophomore ... Hunger Games: Sunrise on the Reaping\" continues to dominate with a recent $22.5 million haul, while ... Focker-In-Law\" made $10.5 million on Friday."
+   },
+   {
+    "title": "Top Entertainment stories of the week: Andy Lau reflects on late fatherhood; Sora Ma quits livestreaming gig after 5 days; Joey Wong drops wedding photos | The Star",
+    "url": "https://www.thestar.com.my/lifestyle/entertainment/2026/11/29/top-entertainment-stories-of-the-week-andy-lau-reflects-on-late-fatherhood-sora-ma-quits-livestreaming-gig-after-5-days-joey-wong-drops-wedding-photos",
+    "source": "thestar.com.my",
+    "published": "",
+    "excerpt": "Lau reflects on late fatherhood; Sora Ma quits livestreaming gig after ... TEAM Sunday, 29 Nov 2026 | 10:10 AM MYT ... Top Entertainment stories of the week (Nov 23 – Nov 29) 5. 'The Glory' stars Lim Ji-yeon, Lee Do-hyun split after three years"
+   },
+   {
+    "title": "November 2026 – Deadline",
+    "url": "https://deadline.com/2026/11/",
+    "source": "deadline.com",
+    "published": "",
+    "excerpt": "### ‘Sunrise On The Reaping’ Glows $420M WW Cume; ‘Focker In-Law’ $61M WW Start, ‘Hexed’ Loses Powers With $57M WW – Global Box Office Unlike the ... Hunger Games: Sunrise on the Reaping reigned supreme with a $138M global second weekend, meaning"
+   },
+   {
+    "title": "TXT's 'Angel Bite' wins on Music Bank and Music Core, ENHYPEN to play Mad Cool next year: November 29 news briefing — 노놀 매거진",
+    "url": "https://mag.nonol.co.kr/en/article/20261129-a83e9f",
+    "source": "mag.nonol.co.kr",
+    "published": "",
+    "excerpt": "### 1. TXT's 'Angel Bite' wins on Music Bank and Music Core TXT won first place on KBS's Music Bank on the 27th with 'Angel Bite', scoring 9,898 points against 4,049 for fellow nominee NAYEON's 'BABY ANGEL'. It's the song's second music show win, after Show Champion on the 25th. On the 28th, MBC posted a Show! Music Core 'No. 1 fancam' of TXT on its official channel. ### 2. ENHYPEN at Mad Cool next July, JIHYO at Chile's Viña del Mar BELIFT LAB said on the 28th that ENHYPEN will headline Mad Cool 2027, held July 7 to 10 next year in Madrid. The group plays on day three, July 9, and is the only K-pop act on the lineup. TWICE's JIHYO will perform at Chile's 2027 Viña del Mar Festival on February 26, her agency Imithouse announced. Sources: Yonhap · iMBC Entertainment · Sports Kyunghyang (JIHYO) ### 3. ATEEZ heads to seven European cities next spring ATEEZ revealed the European leg of its 2027 world tour on the evening of the 27th. It opens in London on March 31 and runs through Lyon, Berlin, Kraków, Amsterdam and Cologne before closing in Antwerp, Belgium, on April 17: seven cities in six countries. Ticketing dates haven't been announced yet. Sources: Ilgan Sports · CBC News ... Big Ocean revisits god's '촛불하나' Big Ocean released the digital single 'Make a wish' at 6 p.m. KST on the 28th, a new version of god's 2000 song '촛불하나'. The music video went up on the group's official channel at the same time."
+   }
+  ],
+  "text": "[1] Celebrity Photos Updated Daily: Rihanna, Al Roker, Savannah Guthrie and More (people.com)\n29, 2026 06:00AM EST Celebrities have been everywhere this week. ... Rihanna returns to Barbados for a special memorial ceremony. Meanwhile, in New York ... Roker, Savannah Guthrie and Hoda Kotb present together at the Macy’s Thanksgiving Parade.\n\n[2] AP Entertainment SummaryBrief at 2:49 p.m. EST | Features | rutlandherald.com (rutlandherald.com)\nPostponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns NEW YORK (AP) — Macy's 100th Thanksgiving Day Parade took place a few days later than the holiday after being postponed due to bad weather. The parade began Saturday and featured the same balloons, floats, and most of the celebrities originally planned for Thursday. And there were new additions: LL Cool J and Gloria Gaynor. This marks the first time the parade has been postponed. Some marching bands had to extend their stays in New York, facing significant costs. NBC broadcast the event, which …\n\n[3] Beach Boys co-founder Mike Love dies : NPR (npr.org)\nMike Love, the Beach Boys singer and co-founder who helped write some of the group's greatest hits, died Saturday night. He was 85. \"Mike Love died this evening, surrounded by family. An American cultural icon, he will be remembered for his singular talent and inspiration to generations of musicians,\" his publicist Katie Altman told NPR in an emailed statement. No cause of death was given. Love co-wrote some of the Beach Boys biggest hits — songs that helped to define the myth of sun-kissed California living — including \"Fun Fun Fun,\" \"I Get Around,\" \"Good Vibrations,\" and \"California Girls,\" …\n\n[4] November 29, 2026 | News Headlines | Page Six (pagesix.com)\n### Crew of ‘Live 2 Die’ film say they’re still unpaid months after aborted shoot November 29, 2026 | 3:29pm Cast and crew members on the troubled thriller say they’re still fighting to get paid after production ground to a halt in August.\n\n[5] What To Watch On TV And Streaming Sunday, November 29, 2026 (tvline.com)\nPrime Video At his wife's urging, Pilate refuses to hear the case against Jesus, passing the buck to Herod instead. But when Herod passes it back, Pilate folds under pressure and gives the crowd what they want — and what the disciples fear most.\n\n[6] Reuters Entertainment News Summary | International (devdiscourse.com)\nKate, Britain's Princess of ⁠Wales, discusses the struggles and fears she endured while being ... throne Prince William, is seen crying as ⁠she listens ⁠to messages from her three children during a charity challenge to scale\n\n[7] Music News Today — November 29, 2026 — MusicNewsletter.com (musicnewsletter.com)\nReza Rahadian's Gambar Gerak is set to unveil several new ventures, including the sophomore ... Hunger Games: Sunrise on the Reaping\" continues to dominate with a recent $22.5 million haul, while ... Focker-In-Law\" made $10.5 million on Friday.\n\n[8] Top Entertainment stories of the week: Andy Lau reflects on late fatherhood; Sora Ma quits livestreaming gig after 5 days; Joey Wong drops wedding photos | The Star (thestar.com.my)\nLau reflects on late fatherhood; Sora Ma quits livestreaming gig after ... TEAM Sunday, 29 Nov 2026 | 10:10 AM MYT ... Top Entertainment stories of the week (Nov 23 – Nov 29) 5. 'The Glory' stars Lim Ji-yeon, Lee Do-hyun split after three years\n\n[9] November 2026 – Deadline (deadline.com)\n### ‘Sunrise On The Reaping’ Glows $420M WW Cume; ‘Focker In-Law’ $61M WW Start, ‘Hexed’ Loses Powers With $57M WW – Global Box Office Unlike the ... Hunger Games: Sunrise on the Reaping reigned supreme with a $138M global second weekend, meaning\n\n[10] TXT's 'Angel Bite' wins on Music Bank and Music Core, ENHYPEN to play Mad Cool next year: November 29 news briefing — 노놀 매거진 (mag.nonol.co.kr)\n### 1. TXT's 'Angel Bite' wins on Music Bank and Music Core TXT won first place on KBS's Music Bank on the 27th with 'Angel Bite', scoring 9,898 points against 4,049 for fellow nominee NAYEON's 'BABY ANGEL'. It's the song's second music show win, after Show Champion on the 25th. On the 28th, MBC posted a Show! Music Core 'No. 1 fancam' of TXT on its official channel. ### 2. ENHYPEN at Mad Cool next July, JIHYO at Chile's Viña del Mar BELIFT LAB said on the 28th that ENHYPEN will headline Mad Cool 2027, held July 7 to 10 next year in Madrid. The group plays on day three, July 9, and is the …",
+  "hash": "4d134b1dc727dc35a68d903f20cd4655703fd12ab8c48720193b7950b58d6388",
+  "notes": []
+ }
+}
