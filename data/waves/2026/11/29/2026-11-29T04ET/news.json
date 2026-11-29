@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-11-29T09:04:14+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories November 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-29T09:04:14+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Briefing Nov. 29, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-29-2026/4141754",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Here's a rundown of all the news you need to know for Sunday, including UN rapporteur Francesca Albanese arriving in Mexico after Costa Rica denied her entry; the Saudi-led coalition intercepting three Houthi ballistic missiles and vowing a response; and eight people killed in a Peruvian military helicopter crash, with the pilot the only survivor. Francesca Albanese, the UN special rapporteur on the Israeli-occupied Palestinian territories, arrived in Mexico City after Costa Rica denied her entry. ... - Saudi-led coalition says it intercepted 3 Houthi missiles, vows response The Saudi-led coalition in Yemen said air defenses intercepted and destroyed three ballistic missiles fired by Yemen’s Houthis toward Saudi Arabia’s Eastern Province and the capital, Riyadh. Spokesperson Turki al-Maliki said debris fell following the interception of the two missiles fired toward the Eastern Province, but no civilians were injured. Al-Maliki vowed to respond to attempts to target civilians and civilian infrastructure. In a separate statement, the coalition said it destroyed a ballistic missile launcher in Yemen’s northern Saada province that the Houthis used to attack Saudi Arabia’s Jazan. The coalition said that it intercepted and destroyed five missiles fired by the Houthis toward Saudi Arabia, while the kingdom’s Civil Defense issued eight emergency alerts across the country. - 8 people killed in Peruvian military helicopter crash Eight people were killed when a Peruvian military helicopter crashed during a mission above the Apurimac, Ene and Mantaro River Valleys (VRAEM), one of the country's largest coca-growing regions, according to reports. The BBC said Peru's Defense Ministry said the crash occurred. Rescue teams located the helicopter and all nine military personnel on board. The pilot, whose identity has not been disclosed, was the only survivor of the crash. He was evacuated for medical treatment. The cause of the accident remains unknown. In a statement, the VRAEM Special Command said the crash took place in the rural area of Sanabamba, in the Ayacucho region of southern Peru. ... - A magnitude 5.0 earthquake struck Southern California, sending tremors along the coastline, according to the US Geological Survey. - Yashar party leader Gadi Eisenkot invited Israeli caretaker Prime Minister Benjamin Netanyahu to coalition talks, hours ... - UN humanitarian chief Tom Fletcher expressed outrage at the killing of two Doctors Without Borders workers in an Israeli strike on one of the group's clinics in Gaza. - Taiwan's Kuomintang party won 11 of 22 mayoral and magistrate races, while the Democratic Progressive Party secured 10, according to unofficial results."
+   },
+   {
+    "title": "The Hindu Morning Digest: November 29, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-november-29-2026/article71755583.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "s Starlink satellite internet services in attacks ​on U.S. forces after the United States and ‌Israel launched strikes against Iran, the Washington ​Post said in a report ⁠on Saturday (November 28, 2026), citing sources. SpaceX CEO Elon Musk became"
+   },
+   {
+    "title": "Spain votes; Netanyahu offers rotation: world news, November 29, 2026 | One Turn",
+    "url": "https://oneturn.news/day/2026-11-29/",
+    "source": "oneturn.news",
+    "published": "",
+    "excerpt": "Spaniards voted Sunday in a snap general election for 350 lower-house seats and 209 senators. Polls in the final week put the conservative Popular Party first, ahead of Prime Minister Pedro Sánchez's Socialists. The Popular Party would probably need the far-right Vox party to govern. That would be the first far-right role in a Spanish government since the Franco dictatorship. Polls close at 8 p.m. local time, and first results follow soon after."
+   },
+   {
+    "title": "Daily World Briefing, Nov. 29-Xinhua",
+    "url": "https://english.news.cn/20261129/0f53060c4b8e40c797948eae09af7025/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "10 people were killed and more than 110 others injured in an explosion near a school in eastern Afghanistan's Kunar province on ... , the Ministry of Interior Affairs announced. According to the ministry, preliminary findings showed the blast occurred at"
+   },
+   {
+    "title": "Latest India & World News Today LIVE updates: Kharge to meet DMK chief over Delimitation Bill, Iran used Starlink during war with US",
+    "url": "https://www.wionews.com/world/live-blog-latest-india-world-news-today-live-updates-november-29-us-iran-war-starlink-musk-los-angeles-earthquake-india-delimitation-bill-partliament-bjp-1795930002371",
+    "source": "wionews.com",
+    "published": "",
+    "excerpt": "Published: Nov 29, 2026, 11:04 IST | Updated: Nov 29, ... An earthquake of magnitude 5.0 triggered chaos and panic across Los Angeles on ... Los Angeles. The earthquake struck at around 9:30 am Pacific Time"
+   },
+   {
+    "title": "World News on November 29, 2026 | Daily Summary Of",
+    "url": "https://dailysummaryof.com/world/2026-11-29",
+    "source": "dailysummaryof.com",
+    "published": "",
+    "excerpt": "residential areas in Shan, Rakhine and Magway, wounding more than ... , will become the first Asian leader to go on trial at the International Criminal Court on Monday. He faces crimes against humanity charges over his"
+   },
+   {
+    "title": "World in 24 Hours: Netanyahu Offers Rotating Premiership, Russian Drone Attacks Kill 10 in Ukraine | Globe TV",
+    "url": "https://globetv.app/news/world-news-24-hours-november-29-2026",
+    "source": "globetv.app",
+    "published": "",
+    "excerpt": "Defense Ministry reported that its air defences brought down 1,246 Ukrainian drones overnight, a near-record figure for the war. ... coast from Ecuador into northern Peru on Saturday, forcing water rescues, evacuations and road closures. In Piura, Peru,"
+   },
+   {
+    "title": "Xinhua world news summary at 0030 GMT, Nov. 29 -Xinhua",
+    "url": "https://english.news.cn/20261129/5765d544f83d4f2e924f9629ce997dc4/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "TIRANA -- At least 35 people were injured during an anti-government protest in Albania ... after consuming \"non-standard\" alcoholic drinks in several Iranian provinces since Oct. 31, the country's health ministry announced on Saturday. In a"
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Nov 29, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-nov-29-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "on Nov 28 that a cyber incident that took some services offline had been a deliberate attack. A spokesperson for the department said it had experienced “an attempt to gain unauthorised access to our systems” in the incident which was detected late on Nov"
+   },
+   {
+    "title": "India News Today's Live Updates, 29 November 2026: Latest Breaking News From India, Delhi, Mumbai & Around the World | India News - The Indian Express",
+    "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-29-november-2026-jharkhand-ramgarh-road-accident-pm-modi-ex-gratia-rahul-gandhi-sheikh-hasina-10983026/",
+    "source": "indianexpress.com",
+    "published": "",
+    "excerpt": "India into ‘dictatorship’: Rahul Gandhi Leader of Opposition Rahul Gandhi launched a sharp attack on the BJP ahead of Parliament’s special session on delimitation, alleging that the ruling ... ’s proposal to expand the Lok Sabha to 850 seats is a"
+   }
+  ],
+  "text": "[1] Morning Briefing Nov. 29, 2026 (aa.com.tr)\nHere's a rundown of all the news you need to know for Sunday, including UN rapporteur Francesca Albanese arriving in Mexico after Costa Rica denied her entry; the Saudi-led coalition intercepting three Houthi ballistic missiles and vowing a response; and eight people killed in a Peruvian military helicopter crash, with the pilot the only survivor. Francesca Albanese, the UN special rapporteur on the Israeli-occupied Palestinian territories, arrived in Mexico City after Costa Rica denied her entry. ... - Saudi-led coalition says it intercepted 3 Houthi missiles, vows response The Saudi-led …\n\n[2] The Hindu Morning Digest: November 29, 2026 - The Hindu (thehindu.com)\ns Starlink satellite internet services in attacks ​on U.S. forces after the United States and ‌Israel launched strikes against Iran, the Washington ​Post said in a report ⁠on Saturday (November 28, 2026), citing sources. SpaceX CEO Elon Musk became\n\n[3] Spain votes; Netanyahu offers rotation: world news, November 29, 2026 | One Turn (oneturn.news)\nSpaniards voted Sunday in a snap general election for 350 lower-house seats and 209 senators. Polls in the final week put the conservative Popular Party first, ahead of Prime Minister Pedro Sánchez's Socialists. The Popular Party would probably need the far-right Vox party to govern. That would be the first far-right role in a Spanish government since the Franco dictatorship. Polls close at 8 p.m. local time, and first results follow soon after.\n\n[4] Daily World Briefing, Nov. 29-Xinhua (english.news.cn)\n10 people were killed and more than 110 others injured in an explosion near a school in eastern Afghanistan's Kunar province on ... , the Ministry of Interior Affairs announced. According to the ministry, preliminary findings showed the blast occurred at\n\n[5] Latest India & World News Today LIVE updates: Kharge to meet DMK chief over Delimitation Bill, Iran used Starlink during war with US (wionews.com)\nPublished: Nov 29, 2026, 11:04 IST | Updated: Nov 29, ... An earthquake of magnitude 5.0 triggered chaos and panic across Los Angeles on ... Los Angeles. The earthquake struck at around 9:30 am Pacific Time\n\n[6] World News on November 29, 2026 | Daily Summary Of (dailysummaryof.com)\nresidential areas in Shan, Rakhine and Magway, wounding more than ... , will become the first Asian leader to go on trial at the International Criminal Court on Monday. He faces crimes against humanity charges over his\n\n[7] World in 24 Hours: Netanyahu Offers Rotating Premiership, Russian Drone Attacks Kill 10 in Ukraine | Globe TV (globetv.app)\nDefense Ministry reported that its air defences brought down 1,246 Ukrainian drones overnight, a near-record figure for the war. ... coast from Ecuador into northern Peru on Saturday, forcing water rescues, evacuations and road closures. In Piura, Peru,\n\n[8] Xinhua world news summary at 0030 GMT, Nov. 29 -Xinhua (english.news.cn)\nTIRANA -- At least 35 people were injured during an anti-government protest in Albania ... after consuming \"non-standard\" alcoholic drinks in several Iranian provinces since Oct. 31, the country's health ministry announced on Saturday. In a\n\n[9] While You Were Sleeping: 5 stories you might have missed, Nov 29, 2026 | The Straits Times (straitstimes.com)\non Nov 28 that a cyber incident that took some services offline had been a deliberate attack. A spokesperson for the department said it had experienced “an attempt to gain unauthorised access to our systems” in the incident which was detected late on Nov\n\n[10] India News Today's Live Updates, 29 November 2026: Latest Breaking News From India, Delhi, Mumbai & Around the World | India News - The Indian Express (indianexpress.com)\nIndia into ‘dictatorship’: Rahul Gandhi Leader of Opposition Rahul Gandhi launched a sharp attack on the BJP ahead of Parliament’s special session on delimitation, alleging that the ruling ... ’s proposal to expand the Lok Sabha to 850 seats is a",
+  "hash": "401e06fbaadf8304d46baa83c68154a87905d7728be6a8cebf4908c46540f0b0",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news November 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-29T09:04:33+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "US economy roars ahead in third quarter, inflation remains high in October By Reuters",
+    "url": "https://www.investing.com/news/economy-news/us-inflation-rises-further-in-october-5050840",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Nov 25 (Reuters) - The US economy grew much faster than initially estimated in the third quarter, while inflation increased further in October, reinforcing expectations that the Federal Reserve will raise interest rates next month and again in early 2027. The sharp upward revision to gross domestic product last quarter, reported by the Commerce Department on Wednesday, marked the quickest economic growth pace in three years. It reflected upgrades to consumer spending and business investment, mostly related to artificial intelligence. ... The Personal Consumption Expenditures Price Index increased 0.3% in October after gaining 0.5% in September, the BEA said. ... So-called core PCE"
+   },
+   {
+    "title": "US inflation rises - Business Recorder",
+    "url": "https://www.brecorder.com/news/40451172",
+    "source": "brecorder.com",
+    "published": "",
+    "excerpt": "continue raising interest rates into early 2027. The Personal Consumption Expenditures Price Index rose ... 0.5 percent gain in September, the Commerce Department’s ... 3.6 percent in September. Excluding the volatile food and energy components"
+   },
+   {
+    "title": "GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026 | U.S. Bureau of Economic Analysis (BEA)",
+    "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+    "source": "bea.gov",
+    "published": "",
+    "excerpt": "EMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, November 25, 2026 # GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026 Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the second estimate released today by the U.S. Bureau of Economic Analysis (BEA). In the second quarter, real GDP increased 2.2 percent. The contributors to the increase in real GDP in the third quarter were increases in investment, consumer spending, and government spending that were partly offset by a decrease in exports. Imports, which are a subtraction in the calculation of GDP, increased. Real GDP was revised up 0.9 percentage point from the advance estimate, primarily reflecting upward revisions to investment and consumer spending. For more information, refer to the \" Technical Notes\" below. Compared to the second quarter, the acceleration in real GDP in the third quarter primarily reflected an acceleration in investment and an upturn in government spending that were partly offset by a downturn in exports. Imports increased more in the third quarter than in the second quarter. Real final sales to private domestic purchasers, the sum of consumer spending and gross private fixed investment, increased 5.8 percent in the third quarter, revised up 0.9 percentage point from the previous estimate. The price index for gross domestic purchases increased 2.7 percent in the third quarter, revised down 0.3 percentage point from the previous estimate. The personal consumption expenditures (PCE) price index increased 2.1 percent, and the PCE price index, excluding food and energy increased 2.5 percent, both the same as previously estimated. Real gross domestic income (GDI) increased 4.4 percent in the third quarter, compared with an increase of 2.3 percent (revised) in the second quarter. The average of real GDP and real GDI also increased 4.4 percent, compared with an increase of 2.2 percent (revised). Profits from current production (corporate profits with inventory valuation and capital consumption adjustments) increased $206.0 billion in the third quarter, compared with an increase of $384.0 billion in the second quarter."
+   },
+   {
+    "title": "Fed survey shows continued economic growth, sticky inflation in recent weeks By Reuters",
+    "url": "https://www.investing.com/news/economy-news/fed-survey-shows-continued-growth-and-sticky-inflation-in-recent-weeks-5051371",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "Nov 25 (Reuters) - Economic growth persisted at a \"slight to moderate\" pace across most of the US in recent weeks, while inflation remained sticky and employment levels rose, a Federal Reserve survey showed on Wednesday, two weeks before central bank policymakers decide whether to raise interest rates. \"Prices increased moderately overall, as in the prior reporting period,\" the Fed said in its latest \"Beige Book\" report, a compendium of survey-based data and commentary from businesses compiled by its 12 regional banks to provide a read on economic conditions. \"Contacts across a range of sectors reported sustained cost pressure from energy, transportation, health care, insurance, and tariff-related expenses.\" Still, input costs were outpacing selling price increases, suggesting growing pressure on corporate margins, the report said. \"(C)ompetitive pressures and customer price sensitivity limited firms’ ability to fully pass through higher costs. Contacts expected both expenses and prices to continue rising in the coming months.\""
+   },
+   {
+    "title": "PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8%",
+    "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Jones consensus estimate and nearly twice the central bank's goal. ... .1 percentage point above the forecast. While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends."
+   },
+   {
+    "title": "US inflation hits highest since May after prices climb 3.8% over the last year | US economy | The Guardian",
+    "url": "https://www.theguardian.com/business/2026/nov/25/consumer-prices-september-october-energy-inflation",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Energy prices, including gas prices at the pump, have cooled, going from a high of $4.41 a gallon in early October to $3.61 a gallon by mid-November, according to AAA. ... or necessitating a larger and more disruptive tightening later,” the minutes"
+   },
+   {
+    "title": "Fed's Preferred Inflation Gauge Hits 3.8% as Expected: Q3 GDP Growth Revised Up to 4.3% (UPDATED)",
+    "url": "https://www.benzinga.com/markets/economic-data/26/11/63619838/pce-inflation-october-gdp-second-estimate",
+    "source": "benzinga.com",
+    "published": "",
+    "excerpt": "0.7%, down from a 5.4% jump the ... before. Gasoline and other energy goods rose 0.8%, after surging 9.2% in September. Grocery bills rose faster ... food and beverages bought for home consumption increased 0.4%, the biggest monthly gain since April."
+   },
+   {
+    "title": "US consumer prices rise briskly for third straight month | Reuters",
+    "url": "https://www.reuters.com/5f374b32b07b/world/us/us-consumer-prices-rise-above-expectations-october-2026-11-10/",
+    "source": "reuters.com",
+    "published": "",
+    "excerpt": "climb 0.3% over the month. The BLS did not publish year-over-year inflation readings because last year's federal government ⁠shutdown prevented the collection of consumer ... data in October 2025, leaving no comparison base."
+   },
+   {
+    "title": "US GDP Revised Up to 4.3%, Core PCE Hits 3.3% Three-Year High, Cementing December Rate Hike Expectations | The Wiregazette",
+    "url": "https://wiregazette.com/articles/us-gdp-revised-up-to-43-core-pce-hits-33-three-year-high-cementing-december-rate-hike-expec-w6dm",
+    "source": "wiregazette.com",
+    "published": "",
+    "excerpt": ", showed U.S. consumers grappling with high prices have become “increasingly selective ... Auto sales weakened, attributed to higher energy prices, while high lending rates dragged on the housing market"
+   },
+   {
+    "title": "CPI inflation report: October 2026",
+    "url": "https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "1% for snacks, 0.9% for beef and 0.5% for meats, poultry, fish and eggs. Transportation services jumped 0.8%. New vehicle prices increased 0.2% but used cars and trucks fell 1.2%. Shelter costs were higher by 0.3%, which the BLS said accounted for more"
+   }
+  ],
+  "text": "[1] US economy roars ahead in third quarter, inflation remains high in October By Reuters (investing.com)\nWASHINGTON, Nov 25 (Reuters) - The US economy grew much faster than initially estimated in the third quarter, while inflation increased further in October, reinforcing expectations that the Federal Reserve will raise interest rates next month and again in early 2027. The sharp upward revision to gross domestic product last quarter, reported by the Commerce Department on Wednesday, marked the quickest economic growth pace in three years. It reflected upgrades to consumer spending and business investment, mostly related to artificial intelligence. ... The Personal Consumption Expenditures Price …\n\n[2] US inflation rises - Business Recorder (brecorder.com)\ncontinue raising interest rates into early 2027. The Personal Consumption Expenditures Price Index rose ... 0.5 percent gain in September, the Commerce Department’s ... 3.6 percent in September. Excluding the volatile food and energy components\n\n[3] GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026 | U.S. Bureau of Economic Analysis (BEA) (bea.gov)\nEMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, November 25, 2026 # GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026 Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the second estimate released today by the U.S. Bureau of Economic Analysis (BEA). In the second quarter, real GDP increased 2.2 percent. The contributors to the increase in real GDP in the third quarter were increases in investment, consumer spending, and government spending that were partly offset by a decrease …\n\n[4] Fed survey shows continued economic growth, sticky inflation in recent weeks By Reuters (investing.com)\nNov 25 (Reuters) - Economic growth persisted at a \"slight to moderate\" pace across most of the US in recent weeks, while inflation remained sticky and employment levels rose, a Federal Reserve survey showed on Wednesday, two weeks before central bank policymakers decide whether to raise interest rates. \"Prices increased moderately overall, as in the prior reporting period,\" the Fed said in its latest \"Beige Book\" report, a compendium of survey-based data and commentary from businesses compiled by its 12 regional banks to provide a read on economic conditions. \"Contacts across a range of …\n\n[5] PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8% (cnbc.com)\nJones consensus estimate and nearly twice the central bank's goal. ... .1 percentage point above the forecast. While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends.\n\n[6] US inflation hits highest since May after prices climb 3.8% over the last year | US economy | The Guardian (theguardian.com)\nEnergy prices, including gas prices at the pump, have cooled, going from a high of $4.41 a gallon in early October to $3.61 a gallon by mid-November, according to AAA. ... or necessitating a larger and more disruptive tightening later,” the minutes\n\n[7] Fed's Preferred Inflation Gauge Hits 3.8% as Expected: Q3 GDP Growth Revised Up to 4.3% (UPDATED) (benzinga.com)\n0.7%, down from a 5.4% jump the ... before. Gasoline and other energy goods rose 0.8%, after surging 9.2% in September. Grocery bills rose faster ... food and beverages bought for home consumption increased 0.4%, the biggest monthly gain since April.\n\n[8] US consumer prices rise briskly for third straight month | Reuters (reuters.com)\nclimb 0.3% over the month. The BLS did not publish year-over-year inflation readings because last year's federal government ⁠shutdown prevented the collection of consumer ... data in October 2025, leaving no comparison base.\n\n[9] US GDP Revised Up to 4.3%, Core PCE Hits 3.3% Three-Year High, Cementing December Rate Hike Expectations | The Wiregazette (wiregazette.com)\n, showed U.S. consumers grappling with high prices have become “increasingly selective ... Auto sales weakened, attributed to higher energy prices, while high lending rates dragged on the housing market\n\n[10] CPI inflation report: October 2026 (cnbc.com)\n1% for snacks, 0.9% for beef and 0.5% for meats, poultry, fish and eggs. Transportation services jumped 0.8%. New vehicle prices increased 0.2% but used cars and trucks fell 1.2%. Shelter costs were higher by 0.3%, which the BLS said accounted for more",
+  "hash": "d6b8827f0cc923b4d7b52a23407302cd99eb20c981369d78f90e55b5a11fbf0e",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news November 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-29T09:04:54+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Briefing Nov. 29, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-29-2026/4141754",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Liberties Union has filed a class action lawsuit against the Trump ... alleging that federal authorities are using secretive grand jury subpoenas to identify and investigate those who anonymously criticize US immigration enforcement policies online."
+   },
+   {
+    "title": "Politics News on November 29, 2026 | Daily Summary Of",
+    "url": "https://dailysummaryof.com/politics/2026-11-29",
+    "source": "dailysummaryof.com",
+    "published": "",
+    "excerpt": "## Trump says act of God flooded DC golf course, presses judge President Trump intensified pressure on Saturday against U.S. District Judge Ana C. Reyes, who has blocked his attempts to close a federally owned park in the nation's capital to build a championship-level golf course. In a Truth Social post the morning the judge's two-week pause was initially set, he said an act of God had flooded the DC golf course. The dispute concerns a federally owned park in the nation's capital."
+   },
+   {
+    "title": "Bluenami – Republican rout in midterm election - The Hindu",
+    "url": "https://www.thehindu.com/news/international/us-elections/bluenami-republican-rout-in-midterm-election/article71697862.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "Carolina, Iowa, Kansas, Ohio, and Maine, besides holding onto in ... , and retaining control of key swing states, such as Georgia, Michigan and ... away from Republican candidates, including the economy and cost of living, immigration enforcement, and"
+   },
+   {
+    "title": "Trump orders Justice Department to investigate Democrats over impeachment threats - [İLKHA] Ilke News Agency",
+    "url": "https://ilkha.com/english/world/trump-orders-justice-department-to-investigate-democrats-over-impeachment-threats-574472",
+    "source": "ilkha.com",
+    "published": "",
+    "excerpt": "US President Donald Trump on Saturday directed the Justice Department to investigate Democrats, accusing them of threatening individuals with impeachment and other forms of punishment, without providing evidence to support his allegations. In a social media post, Trump described the Democrats' actions as a potential \"criminal act,\" accusing them of sending \"threatening letters to many people, all innocent.\""
+   },
+   {
+    "title": "AP Top U.S. News at 3:15 a.m. EST - AccessNorthGA",
+    "url": "https://accessnorthga.com/ap_article/ap-top-u-s-news-at-1213-a-m-est-5",
+    "source": "accessnorthga.com",
+    "published": "",
+    "excerpt": "12:00 am on November 29, 2026 AP Top U.S. News at 3:15 a.m. ... The Supreme Court will decide whether assault weapons bans violate the Second Amendment Voters delivered a rebuke. But Trump is sticking to his agenda United Fidelity Bank seized"
+   },
+   {
+    "title": "House Republicans Face Funding Revolt Ahead of Government Shutdown Deadline - WashingTone",
+    "url": "https://washingtone.com/ntrmvn-house-republicans-face-funding-revolt-ahead-of-government-shutdown-deadline",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "Funding Revolt Ahead of Government Shutdown Deadline Republican House leaders are struggling to secure votes for a temporary spending measure as conservative lawmakers demand additional border enforcement provisions ahead of the federal funding deadline."
+   },
+   {
+    "title": "GMT EIGHT - Latest - Today's Trump Top Stories",
+    "url": "https://gmteight.com/flash/detail/1561069",
+    "source": "gmteight.com",
+    "published": "",
+    "excerpt": "an executive order: Trump exempted multiple Russia-related sanctions, restrictive measures, and tariffs under the \"2026 Lindsey Graham Sanctions on Russia and Iran Act,\" suspending the implementation of relevant provisions, but did not repeal the act."
+   },
+   {
+    "title": "2AM ET 11/29/2026 Newscast - Fox News Hourly Update | Wave AI Podcast Notes",
+    "url": "https://pod.wave.co/podcast/fox-news-hourly-update/2am-et-11292026-newscast",
+    "source": "pod.wave.co",
+    "published": "",
+    "excerpt": "governor threat — 02:17–02:40 - Valentine reports that a Lakeville, Minnesota, man admitted to planning to kill Governor Tim Walz. - According to the report, law enforcement learned of the plan after the man survived a self-inflicted gunshot wound to the"
+   },
+   {
+    "title": "Senate Appropriations Panel Releases Twelve Spending Bills Including Over One Trillion Dollars for Pentagon Ahead of Shutdown Deadline - CNNBC",
+    "url": "https://cnnbc.com/senate-appropriations-panel-releases-twelve-spending-bills-including-over-one-trillion-dollars-for-pentagon-ahead",
+    "source": "cnnbc.com",
+    "published": "",
+    "excerpt": "# Senate Appropriations Panel Releases Twelve ... The United States Senate released all twelve annual appropriations bills, including a defense spending measure topping one trillion United States dollars in line with President Donald Trump’s budget request, as lawmakers race against a year-end government shutdown deadline. Senate Appropriations Committee ranking member Patty Murray criticized the package for prioritizing defense increases over domestic affordability programs, underscoring that Senate Republicans need at least seven Democratic votes to pass funding bills or a stopgap extension before the new Congress convenes."
+   },
+   {
+    "title": "After losing Congress, Republicans have one last shot to pass their agenda",
+    "url": "https://www.washingtonpost.com/politics/2026/11/09/republicans-have-one-last-shot-pass-their-agenda-after-losing-congress/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Lawmakers returned to Washington on** **Monday for the first time since Democrats reclaimed the House and the Senate in the midterm elections, kicking off a legislative sprint before the transfer of power on Jan. 3. Some Republicans are pushing to do as much as they can before they lose control. Congress is scheduled to be in session for five more weeks before the end of the year — but some Republicans in both chambers are urging their colleagues to work weekends and holidays to confirm as many of President Donald Trump’s nominees and pass as much legislation as they can in"
+   }
+  ],
+  "text": "[1] Morning Briefing Nov. 29, 2026 (aa.com.tr)\nLiberties Union has filed a class action lawsuit against the Trump ... alleging that federal authorities are using secretive grand jury subpoenas to identify and investigate those who anonymously criticize US immigration enforcement policies online.\n\n[2] Politics News on November 29, 2026 | Daily Summary Of (dailysummaryof.com)\n## Trump says act of God flooded DC golf course, presses judge President Trump intensified pressure on Saturday against U.S. District Judge Ana C. Reyes, who has blocked his attempts to close a federally owned park in the nation's capital to build a championship-level golf course. In a Truth Social post the morning the judge's two-week pause was initially set, he said an act of God had flooded the DC golf course. The dispute concerns a federally owned park in the nation's capital.\n\n[3] Bluenami – Republican rout in midterm election - The Hindu (thehindu.com)\nCarolina, Iowa, Kansas, Ohio, and Maine, besides holding onto in ... , and retaining control of key swing states, such as Georgia, Michigan and ... away from Republican candidates, including the economy and cost of living, immigration enforcement, and\n\n[4] Trump orders Justice Department to investigate Democrats over impeachment threats - [İLKHA] Ilke News Agency (ilkha.com)\nUS President Donald Trump on Saturday directed the Justice Department to investigate Democrats, accusing them of threatening individuals with impeachment and other forms of punishment, without providing evidence to support his allegations. In a social media post, Trump described the Democrats' actions as a potential \"criminal act,\" accusing them of sending \"threatening letters to many people, all innocent.\"\n\n[5] AP Top U.S. News at 3:15 a.m. EST - AccessNorthGA (accessnorthga.com)\n12:00 am on November 29, 2026 AP Top U.S. News at 3:15 a.m. ... The Supreme Court will decide whether assault weapons bans violate the Second Amendment Voters delivered a rebuke. But Trump is sticking to his agenda United Fidelity Bank seized\n\n[6] House Republicans Face Funding Revolt Ahead of Government Shutdown Deadline - WashingTone (washingtone.com)\nFunding Revolt Ahead of Government Shutdown Deadline Republican House leaders are struggling to secure votes for a temporary spending measure as conservative lawmakers demand additional border enforcement provisions ahead of the federal funding deadline.\n\n[7] GMT EIGHT - Latest - Today's Trump Top Stories (gmteight.com)\nan executive order: Trump exempted multiple Russia-related sanctions, restrictive measures, and tariffs under the \"2026 Lindsey Graham Sanctions on Russia and Iran Act,\" suspending the implementation of relevant provisions, but did not repeal the act.\n\n[8] 2AM ET 11/29/2026 Newscast - Fox News Hourly Update | Wave AI Podcast Notes (pod.wave.co)\ngovernor threat — 02:17–02:40 - Valentine reports that a Lakeville, Minnesota, man admitted to planning to kill Governor Tim Walz. - According to the report, law enforcement learned of the plan after the man survived a self-inflicted gunshot wound to the\n\n[9] Senate Appropriations Panel Releases Twelve Spending Bills Including Over One Trillion Dollars for Pentagon Ahead of Shutdown Deadline - CNNBC (cnnbc.com)\n# Senate Appropriations Panel Releases Twelve ... The United States Senate released all twelve annual appropriations bills, including a defense spending measure topping one trillion United States dollars in line with President Donald Trump’s budget request, as lawmakers race against a year-end government shutdown deadline. Senate Appropriations Committee ranking member Patty Murray criticized the package for prioritizing defense increases over domestic affordability programs, underscoring that Senate Republicans need at least seven Democratic votes to pass funding bills or a stopgap extension …\n\n[10] After losing Congress, Republicans have one last shot to pass their agenda (washingtonpost.com)\nLawmakers returned to Washington on** **Monday for the first time since Democrats reclaimed the House and the Senate in the midterm elections, kicking off a legislative sprint before the transfer of power on Jan. 3. Some Republicans are pushing to do as much as they can before they lose control. Congress is scheduled to be in session for five more weeks before the end of the year — but some Republicans in both chambers are urging their colleagues to work weekends and holidays to confirm as many of President Donald Trump’s nominees and pass as much legislation as they can in",
+  "hash": "f5c1fd4d0171593827737fc6922b559155b2702667f5957fbc062a2148d9ac10",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities November 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-29T09:05:16+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Beach Boys co-founder Mike Love dies aged 85 : NPR",
+    "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "Mike Love, the Beach Boys singer and co-founder who helped write some of the group's greatest hits, died Saturday night aged 85. \"Mike Love died this evening, surrounded by family. An American cultural icon, he will be remembered for his singular talent and inspiration to generations of musicians,\" his publicist Katie Altman told NPR in an emailed statement. No cause of death was given. Love sang lead vocals on songs like \"Surfin' U.S.A.\" and \"California Girls\" for the Beach Boys, who became famous in the early 1960s with their melodic, innocent pop music about Californian life: summer, surfing, girls and cars. ... Love went on to co-write the Beach Boys number one hit \"Kokomo\" in 1988. It was the first chart topper for the band in a couple of decades and the only one without Brian Wilson's input."
+   },
+   {
+    "title": "November 2026 – Deadline",
+    "url": "https://deadline.com/2026/11/",
+    "source": "deadline.com",
+    "published": "",
+    "excerpt": "### Danny Trejo Claims He “Tried” To Get Out Of Daily Wire’s Pro-ICE Movie: “They ... d Sue The Hell Out Of Me” With Pawn Shop officially in the can ... Danny Trejo has shed some light on his involvement in the controversial film. The Mexican-American"
+   },
+   {
+    "title": "What To Watch On TV And Streaming Sunday, November 29, 2026",
+    "url": "https://www.tvline.com/2326639/what-to-watch-november-29-2026-tv-shows-movies-streaming/",
+    "source": "tvline.com",
+    "published": "",
+    "excerpt": "## Showtimes for November 29, 2026 3:00 AM ET ### The Chosen Prime Video At his wife's urging, Pilate refuses to hear the case against Jesus, passing the buck to Herod instead. But when Herod passes it back, Pilate folds under pressure and gives the crowd what they want — and what the disciples fear most. 6:00 PM ET ### Eight Nights for Love ... An auction-house employee (Hunter King) receives an antique menorah that transports her to different moments from her past each night of Hanukkah, helping her recognize long-buried feelings for her"
+   },
+   {
+    "title": "Top Entertainment stories of the week: Andy Lau reflects on late fatherhood; Sora Ma quits livestreaming gig after 5 days; Joey Wong drops wedding photos | The Star",
+    "url": "https://www.thestar.com.my/lifestyle/entertainment/2026/11/29/top-entertainment-stories-of-the-week-andy-lau-reflects-on-late-fatherhood-sora-ma-quits-livestreaming-gig-after-5-days-joey-wong-drops-wedding-photos",
+    "source": "thestar.com.my",
+    "published": "",
+    "excerpt": "; Sora Ma quits livestreaming gig after 5 ... THE ENTERTAINMENT TEAM Sunday, 29 Nov 2026 | 10:10 AM MYT ... Top Entertainment stories of the week (Nov 23 – Nov 29) 5. 'The Glory' stars Lim Ji-yeon, Lee Do-hyun split after three years"
+   },
+   {
+    "title": "TXT's 'Angel Bite' wins on Music Bank and Music Core, ENHYPEN to play Mad Cool next year: November 29 news briefing — 노놀 매거진",
+    "url": "https://mag.nonol.co.kr/en/article/20261129-a83e9f",
+    "source": "mag.nonol.co.kr",
+    "published": "",
+    "excerpt": "November 29, 2026 at 09:30 AM ... ### 1. TXT's 'Angel Bite' wins on Music Bank and Music Core TXT won first place on KBS's Music Bank on the 27th with 'Angel Bite', scoring 9,898 points against 4,049 for fellow nominee NAYEON's 'BABY ANGEL'. It's the song's second music show win, after Show Champion on the 25th. On the 28th, MBC posted a Show! Music Core 'No. 1 fancam' of TXT on its official channel. ### 2. ENHYPEN at Mad Cool next July, JIHYO at Chile's Viña del Mar BELIFT LAB said on the 28th that ENHYPEN will headline Mad Cool 2027, held July 7 to 10 next year in Madrid. The group plays on day three, July 9, and is the only K-pop act on the lineup. TWICE's JIHYO will perform at Chile's 2027 Viña del Mar Festival on February 26, her agency Imithouse announced. Sources: Yonhap · iMBC Entertainment · Sports Kyunghyang (JIHYO) ### 3. ATEEZ heads to seven European cities next spring ATEEZ revealed the European leg of its 2027 world tour on the evening of the 27th. It opens in London on March 31 and runs through Lyon, Berlin, Kraków, Amsterdam and Cologne before closing in Antwerp, Belgium, on April 17: seven cities in six countries. Ticketing dates haven't been announced yet. Sources: Ilgan Sports · CBC News ... ### 4. Big Ocean revisits god's '촛불하나' Big Ocean released the digital single 'Make a wish' at 6 p.m. KST on the 28th, a new version of god's 2000 song '촛불하나'. The music video went up on the group's official channel at the same time. The 50-second story that opens before the song even starts, and the scene of clasped hands, are in our NONOL Pick at 11 a.m. on the 30th. Source: Big Ocean 'Make a wish' music video ### 5. 'Golden' marks 75 weeks in the UK Top 100 'Golden' from Netflix's animated film 'KPop Demon Hunters' placed 90th on the UK Official Singles Chart released on the 27th (local time). It fell 23 spots from the week before but stayed in the Top 100 for a 75th straight week. The soundtrack album ranked 44th on the latest Billboard 200. Source: Yonhap"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4013560-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "to be broadcast on BBC TV on Sunday, the 44-year-old princess, ... crying ​as she listens to messages from her three children during a charity challenge to scale Britain's three highest peaks in 24 hours, which she calls a \"pilgrimage\"."
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 1:12 a.m. EST | Ap | timesargus.com",
+    "url": "https://www.timesargus.com/ap/entertainment/ap-entertainment-summarybrief-at-1-12-a-m-est/article_d81ba36b-e635-500e-acdb-2e34dbdd4e53.html",
+    "source": "timesargus.com",
+    "published": "",
+    "excerpt": "— Peter Gabriel released the inventive art rock album “o\\i” on Friday. It is a companion piece to 2023's “i/o,” transforming the collection into 25 tracks. Gabriel shared his thoughts in a London-based interview with"
+   },
+   {
+    "title": "Quickreads: Get quick information on latest, top breaking news | Hindustan Times",
+    "url": "https://www.hindustantimes.com/quick-read/health/watch-katrina-kaif-tones-body-for-action-packed-avatar-in-salman-khan-s-tiger-3-101632021032596-quickread.html",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "her “lifeline,” although she never expected the Prime Video series to become a hit. At Sahitya 2026, she defended her casting as villager Manju Devi, telling director Deepak Kumar Mishra that fashionable clothes did not erase her Karol Bagh roots. Season"
+   },
+   {
+    "title": "This week on \"Sunday Morning\" (Nov. 29) - CBS News",
+    "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-nov-29-2026/",
+    "source": "cbsnews.com",
+    "published": "",
+    "excerpt": "when he was diagnosed with cancer at age 23. ... Jim Axelrod talks with star David Corenswet and director Jonathan Levine about their new biopic, \"Mr. Irrelevant,\" ... the ultimate underdog, who kept getting knocked down – and kept getting back up."
+   },
+   {
+    "title": "Newspaper headlines: 'Harry meets King' and 'Plea to vax kids' - BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c5kg7zdjr8k0o",
+    "source": "bbc.co.uk",
+    "published": "",
+    "excerpt": ", The Daily Star speaks to British pop star Tulisa who \"speaks out on X-rated tape\" under the headline: \"My sex ordeal.\" She tells the paper that \"she has only been able to be 'intimate' with one man in the past five years after being the victim of revenge"
+   }
+  ],
+  "text": "[1] Beach Boys co-founder Mike Love dies aged 85 : NPR (npr.org)\nMike Love, the Beach Boys singer and co-founder who helped write some of the group's greatest hits, died Saturday night aged 85. \"Mike Love died this evening, surrounded by family. An American cultural icon, he will be remembered for his singular talent and inspiration to generations of musicians,\" his publicist Katie Altman told NPR in an emailed statement. No cause of death was given. Love sang lead vocals on songs like \"Surfin' U.S.A.\" and \"California Girls\" for the Beach Boys, who became famous in the early 1960s with their melodic, innocent pop music about Californian life: summer, …\n\n[2] November 2026 – Deadline (deadline.com)\n### Danny Trejo Claims He “Tried” To Get Out Of Daily Wire’s Pro-ICE Movie: “They ... d Sue The Hell Out Of Me” With Pawn Shop officially in the can ... Danny Trejo has shed some light on his involvement in the controversial film. The Mexican-American\n\n[3] What To Watch On TV And Streaming Sunday, November 29, 2026 (tvline.com)\n## Showtimes for November 29, 2026 3:00 AM ET ### The Chosen Prime Video At his wife's urging, Pilate refuses to hear the case against Jesus, passing the buck to Herod instead. But when Herod passes it back, Pilate folds under pressure and gives the crowd what they want — and what the disciples fear most. 6:00 PM ET ### Eight Nights for Love ... An auction-house employee (Hunter King) receives an antique menorah that transports her to different moments from her past each night of Hanukkah, helping her recognize long-buried feelings for her\n\n[4] Top Entertainment stories of the week: Andy Lau reflects on late fatherhood; Sora Ma quits livestreaming gig after 5 days; Joey Wong drops wedding photos | The Star (thestar.com.my)\n; Sora Ma quits livestreaming gig after 5 ... THE ENTERTAINMENT TEAM Sunday, 29 Nov 2026 | 10:10 AM MYT ... Top Entertainment stories of the week (Nov 23 – Nov 29) 5. 'The Glory' stars Lim Ji-yeon, Lee Do-hyun split after three years\n\n[5] TXT's 'Angel Bite' wins on Music Bank and Music Core, ENHYPEN to play Mad Cool next year: November 29 news briefing — 노놀 매거진 (mag.nonol.co.kr)\nNovember 29, 2026 at 09:30 AM ... ### 1. TXT's 'Angel Bite' wins on Music Bank and Music Core TXT won first place on KBS's Music Bank on the 27th with 'Angel Bite', scoring 9,898 points against 4,049 for fellow nominee NAYEON's 'BABY ANGEL'. It's the song's second music show win, after Show Champion on the 25th. On the 28th, MBC posted a Show! Music Core 'No. 1 fancam' of TXT on its official channel. ### 2. ENHYPEN at Mad Cool next July, JIHYO at Chile's Viña del Mar BELIFT LAB said on the 28th that ENHYPEN will headline Mad Cool 2027, held July 7 to 10 next year in Madrid. The group plays on …\n\n[6] Reuters Entertainment News Summary | International (devdiscourse.com)\nto be broadcast on BBC TV on Sunday, the 44-year-old princess, ... crying ​as she listens to messages from her three children during a charity challenge to scale Britain's three highest peaks in 24 hours, which she calls a \"pilgrimage\".\n\n[7] AP Entertainment SummaryBrief at 1:12 a.m. EST | Ap | timesargus.com (timesargus.com)\n— Peter Gabriel released the inventive art rock album “o\\i” on Friday. It is a companion piece to 2023's “i/o,” transforming the collection into 25 tracks. Gabriel shared his thoughts in a London-based interview with\n\n[8] Quickreads: Get quick information on latest, top breaking news | Hindustan Times (hindustantimes.com)\nher “lifeline,” although she never expected the Prime Video series to become a hit. At Sahitya 2026, she defended her casting as villager Manju Devi, telling director Deepak Kumar Mishra that fashionable clothes did not erase her Karol Bagh roots. Season\n\n[9] This week on \"Sunday Morning\" (Nov. 29) - CBS News (cbsnews.com)\nwhen he was diagnosed with cancer at age 23. ... Jim Axelrod talks with star David Corenswet and director Jonathan Levine about their new biopic, \"Mr. Irrelevant,\" ... the ultimate underdog, who kept getting knocked down – and kept getting back up.\n\n[10] Newspaper headlines: 'Harry meets King' and 'Plea to vax kids' - BBC News (bbc.co.uk)\n, The Daily Star speaks to British pop star Tulisa who \"speaks out on X-rated tape\" under the headline: \"My sex ordeal.\" She tells the paper that \"she has only been able to be 'intimate' with one man in the past five years after being the victim of revenge",
+  "hash": "5e8de8aa2bdc508f0c9409c4ccdf3547b69d25bb347acbbca67e2f89125b180c",
+  "notes": []
+ }
+}
