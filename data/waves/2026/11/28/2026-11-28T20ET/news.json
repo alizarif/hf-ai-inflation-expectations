@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-11-29T01:03:59+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories November 28, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-29T01:03:59+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "AP Top Stories November 28 | AP News",
+    "url": "https://apnews.com/video/ap-top-stories-november-28-577f93f7b09744048b8cbbbc9b97ade1",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Here’s the latest for Saturday, November 28th: Postponed Macy’s 100th Thanksgiving Day parade gets a do-over with ... are gearing up for another snap election; An explosion at a school in eastern Afghanistan kills"
+   },
+   {
+    "title": "News 28 November 2026 - Archive Euronews",
+    "url": "https://www.euronews.com/2026/11/28",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "- Peru Floods hit Peru and Ecuador as powerful El Niño brings torrential rain Overflowing rivers have forced hundreds of people from their homes, damaged roads and disrupted preparations for Ecuador’s local elections, with forecasters warning of further"
+   },
+   {
+    "title": "Morning Briefing: Nov. 28, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-28-2026/4141123",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "- Hundreds of thousands remain without power in US as recovery continues after severe storm More than 400,000 customers were without electricity in the US, down from 656,377, with Pennsylvania reporting the highest outages at 99,317 from a storm, followed by New Jersey and Missouri, according to PowerOutage.us. FlightAware reported at least 2,489 flight delays and 144 cancellations within, into or out of the US as the storm disrupted holiday travel. Virginia Gov. Abigail Spanberger declared a state of emergency to support recovery efforts, following similar declarations in New Jersey and New York. - UEFA opens probes into violence at Besiktas-Hapoel, Marseille-Levski matches UEFA condemned serious incidents of violence and disorder during Europa League matches involving Besiktas and Hapoel Beer-Sheva in Georgia and Marseille and Levski Sofia in France, announcing disciplinary investigations into both. Clashes in Batumi erupted after Besiktas supporters displayed Palestinian flags during Thursday's match, with Georgian police intervening in the stands and the referee suspending play for around 30 minutes. Georgian authorities said officers broke up a fight among Besiktas fans, denying any link to the flag. Sixteen detained Besiktas supporters were released, and Türkiye summoned the Georgian ambassador. In Marseille, clashes between supporters left 11 Bulgarian fans injured, including five who were hospitalized."
+   },
+   {
+    "title": "Top news of the day November 28 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/top-news-of-the-day-november-28-2026/article71754286.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Rahul Gandhi calls proposed 850-seat Lok Sabha expansion ‘BJP’s escape plan’ Addressing the Gen Z at a press conference on Delimitation Bill, Leader of the Opposition of Lok Sabha, Rahul Gandhi, said, “This is the BJP’s escape plan and the number, 850, represents the murder of democracy. We’ve trapped PM Modi, Amit Shah, Gyanesh Kumar; they have come out with this new idea.” He said the number of problems they [the ruling NDA government] can create is much more with 850 seats, adding that the idea gives the BJP a massive advantage before a single vote is cast. ... #### At least seven killed, 97 injured in explosion at a middle school in eastern Afghanistan An explosion at a school in the eastern Afghan province of Kunar on Saturday (November 28, 2026) killed seven people and wounded more than 90, the province’s culture and information director said, adding that the blast appeared to have originated in a neighbouring depot for explosives. Sami ul Haq Bayan said initial information indicated the blast at the school on the outskirts of the provincial capital, Asadabad, occurred due to negligence at the depot storing explosives belonging to mining companies. “An investigation into the incident was under way,” he said. “Up to 15 of the wounded remain in hospital, while the rest were discharged after treatment,” he added. Earlier, Kunar Provincial Police Headquarters spokesperson Farid Dehqan said the explosion occurred at 10 a.m. at a school in the Andar Ser area on the outskirts of Asadabad. ... #### INDIA bloc decides to oppose Delimitation Bill, says it is against SCs/STs, will end democracy INDIA bloc leaders on Saturday (November 28, 2026) decided to jointly oppose the Constitution Amendment Bill on delimitation-linked women quota in Parliament, terming the move a bid by the BJP-RSS to permanently remain in power and end democracy in the country. Addressing reporters after the two-hour meeting with floor leaders of Opposition parties, Congress chief Mallikarjun Kharge claimed that the Delimitation Bill is against the interests of Scheduled Castes (SC) and the Scheduled Tribes (ST) as they will not get increased seats according to their increased numbers and the bill threatens to “finish democracy”. He said Prime Minister Narendra Modi had earlier given the slogan ‘400-paar’ during the last general elections, but by getting this bill passed, he intends to achieve the ‘800-paar’ figure to permanently remain in power and alter the Constitution. “Once the power goes into their hands, they will do anything to use this bill as a weapon to remain in power permanently. We will oppose this bill,” Mr. Kharge told reporters. ... Taiwan ‌voted for mayors and county chiefs on Saturday (November 28, 2026) in an election dominated by local issues ​as China surged warplanes around the island and its state media issued ⁠a string of rebukes against the ruling party’s Taipei candidate. Campaigning in the races in all of Taiwan’s 22"
+   },
+   {
+    "title": "Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian",
+    "url": "https://www.theguardian.com/theguardian/2026/nov/28",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Saturday 28 November 2026 - ### DWP ‘cyber incident’ knocks almost all pensions and benefits systems offline Department for Work and Pensions urges people to be alert to scams related to outage and contact helpline with urgent difficulties"
+   },
+   {
+    "title": "Reuters World News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4013448-reuters-world-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Spain's Sanchez insists he will defy polls as election campaign wraps up Spain's Prime Minister Pedro Sanchez said on Friday he was convinced he would secure a left-wing majority in a snap general election despite adverse public polling, as the political parties prepared to wrap up campaigning ahead of Sunday's vote. Amid a legal ban on publishing opinion ​surveys, the Socialist leader insisted that internal data suggested his party would win the most votes, allowing him to clinch re-election with the support of smaller leftist allies. Afghanistan school blast kills 7 students, injures up to 99 An explosion near a school in ​Afghanistan's northeastern Kunar province killed seven students and injured up to 99 others on Saturday, a spokesperson for the Taliban Interior Ministry said. Preliminary reports indicated the explosion originated ‌at a depot storing explosives ​belonging to mining companies near the school, spokesperson Abdul Mateen Qani said in a statement. Kunar province, which borders Pakistan, is home to a number of mining operations."
+   },
+   {
+    "title": "Spain Votes; Myanmar and Afghan Blasts Kill Dozens: world news, November 28, 2026 | One Turn",
+    "url": "https://oneturn.news/day/2026-11-28/",
+    "source": "oneturn.news",
+    "published": "",
+    "excerpt": "airstrikes over several days that killed dozens of civilians. About 20 people died when a wedding venue was hit in the northeast, according to witnesses. Another strike hit a market in the west. A monitoring group says the civil war has killed"
+   },
+   {
+    "title": "Daily World Briefing, Nov. 28 -Xinhua",
+    "url": "https://english.news.cn/20261128/29f387bb6551413896cc510fc3c37310/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "final election results have produced a hung parliament, with neither the governing coalition nor the ... another election, according to the Electoral Commission on Friday. The National-led coalition won 65 seats, falling one short of the"
+   },
+   {
+    "title": "28 Nov 2026 — Planet Briefing",
+    "url": "https://planetbriefing.org/archive/2026-11-28/index.html",
+    "source": "planetbriefing.org",
+    "published": "",
+    "excerpt": "#### Iran points to Europe’s war role after Italians killed in Kuwait strike > Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may ... Workers at Gaza Clinic, Doctors Without Borders Says > The aid group condemned"
+   },
+   {
+    "title": "News from Saturday, 28 November 2026 · NewsMarkets",
+    "url": "https://newsmarkets.org/archive/2026-11-28",
+    "source": "newsmarkets.org",
+    "published": "",
+    "excerpt": "# Saturday, 28 November 2026 73 stories, most covered first What mattered that day: the stories most outlets covered, not every headline. For everything published on Saturday, 28 November 2026, newest first, see A River of News."
+   }
+  ],
+  "text": "[1] AP Top Stories November 28 | AP News (apnews.com)\nHere’s the latest for Saturday, November 28th: Postponed Macy’s 100th Thanksgiving Day parade gets a do-over with ... are gearing up for another snap election; An explosion at a school in eastern Afghanistan kills\n\n[2] News 28 November 2026 - Archive Euronews (euronews.com)\n- Peru Floods hit Peru and Ecuador as powerful El Niño brings torrential rain Overflowing rivers have forced hundreds of people from their homes, damaged roads and disrupted preparations for Ecuador’s local elections, with forecasters warning of further\n\n[3] Morning Briefing: Nov. 28, 2026 (aa.com.tr)\n- Hundreds of thousands remain without power in US as recovery continues after severe storm More than 400,000 customers were without electricity in the US, down from 656,377, with Pennsylvania reporting the highest outages at 99,317 from a storm, followed by New Jersey and Missouri, according to PowerOutage.us. FlightAware reported at least 2,489 flight delays and 144 cancellations within, into or out of the US as the storm disrupted holiday travel. Virginia Gov. Abigail Spanberger declared a state of emergency to support recovery efforts, following similar declarations in New Jersey and New …\n\n[4] Top news of the day November 28 2026 - The Hindu (thehindu.com)\n#### Rahul Gandhi calls proposed 850-seat Lok Sabha expansion ‘BJP’s escape plan’ Addressing the Gen Z at a press conference on Delimitation Bill, Leader of the Opposition of Lok Sabha, Rahul Gandhi, said, “This is the BJP’s escape plan and the number, 850, represents the murder of democracy. We’ve trapped PM Modi, Amit Shah, Gyanesh Kumar; they have come out with this new idea.” He said the number of problems they [the ruling NDA government] can create is much more with 850 seats, adding that the idea gives the BJP a massive advantage before a single vote is cast. ... #### At least seven …\n\n[5] Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian (theguardian.com)\nSaturday 28 November 2026 - ### DWP ‘cyber incident’ knocks almost all pensions and benefits systems offline Department for Work and Pensions urges people to be alert to scams related to outage and contact helpline with urgent difficulties\n\n[6] Reuters World News Summary | International (devdiscourse.com)\nSpain's Sanchez insists he will defy polls as election campaign wraps up Spain's Prime Minister Pedro Sanchez said on Friday he was convinced he would secure a left-wing majority in a snap general election despite adverse public polling, as the political parties prepared to wrap up campaigning ahead of Sunday's vote. Amid a legal ban on publishing opinion ​surveys, the Socialist leader insisted that internal data suggested his party would win the most votes, allowing him to clinch re-election with the support of smaller leftist allies. Afghanistan school blast kills 7 students, injures up to …\n\n[7] Spain Votes; Myanmar and Afghan Blasts Kill Dozens: world news, November 28, 2026 | One Turn (oneturn.news)\nairstrikes over several days that killed dozens of civilians. About 20 people died when a wedding venue was hit in the northeast, according to witnesses. Another strike hit a market in the west. A monitoring group says the civil war has killed\n\n[8] Daily World Briefing, Nov. 28 -Xinhua (english.news.cn)\nfinal election results have produced a hung parliament, with neither the governing coalition nor the ... another election, according to the Electoral Commission on Friday. The National-led coalition won 65 seats, falling one short of the\n\n[9] 28 Nov 2026 — Planet Briefing (planetbriefing.org)\n#### Iran points to Europe’s war role after Italians killed in Kuwait strike > Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may ... Workers at Gaza Clinic, Doctors Without Borders Says > The aid group condemned\n\n[10] News from Saturday, 28 November 2026 · NewsMarkets (newsmarkets.org)\n# Saturday, 28 November 2026 73 stories, most covered first What mattered that day: the stories most outlets covered, not every headline. For everything published on Saturday, 28 November 2026, newest first, see A River of News.",
+  "hash": "020e3eeb45c350cc320f4a27ea5a5e0e894d0dd37db0d496612217b0958703ee",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news November 28, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-29T01:04:15+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Inflation remains uncomfortably high despite a retreat in gas prices as challenges mount for the Fed",
+    "url": "https://apnews.com/article/consumer-spending-prices-inflation-tariffs-31fab1e32dda1ad3a29c192f620d5733",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Yet ... Gas prices rose just 0.8% last month, according to the department, after surging 9.2% in September. Food prices, however, jumped 0.4% from September to October, the biggest monthly increase since April."
+   },
+   {
+    "title": "US economy roars ahead in third quarter, inflation remains high in October By Reuters",
+    "url": "https://www.investing.com/news/economy-news/us-inflation-rises-further-in-october-5050840",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Nov 25 (Reuters) - The US economy grew much faster than initially estimated in the third quarter, while inflation increased further in October, reinforcing expectations that the Federal Reserve will raise interest rates next month and again in early 2027. The sharp upward revision to gross domestic product last quarter, reported by the Commerce Department on Wednesday, marked the quickest economic growth pace in three years. It reflected upgrades to consumer spending and business investment, mostly related to artificial intelligence. Robust domestic demand is fueling inflation, with a measure of underlying price pressures in October posting its biggest year-over-year increase since late 2023. The economy has powered ahead despite the ongoing US-Israeli war with Iran. \"It is more urgent than ever that Fed officials step up the pace of interest rate hikes to cool off economic demand,\" said Christopher Rupkey, chief economist at FWDBONDS. \"It was once thought that import tariffs and energy prices from the Mideast war were one-off factors behind the higher inflation numbers, but increasingly the inflation fires look to be stoked by old-fashioned economic demand pressures.\" GDP increased at a 4.3% annualized rate last quarter, the Commerce Department’s Bureau of Economic Analysis said in its second estimate of third-quarter GDP. It was the fastest pace since the third quarter of 2023. The economy was previously estimated to have grown at a 3.4% pace. Economists polled by Reuters had expected GDP growth to be revised up to a 3.5% pace. The economy grew at a 2.2% rate in the April-June quarter. Growth in consumer spending, which accounts for more than two-thirds of the economy, was revised up to a 4.2% rate. That was the strongest pace since the fourth quarter of 2024 and was an upgrade from the previously reported 3.8% pace. Spending is being driven mostly by higher-income households, whose wealth was boosted by the stock market before the ongoing AI-led selloff. Economists expect consumer spending to slow to a still-healthy pace in the fourth quarter, though declining gasoline prices should ease some of the financial pressure on middle- and lower-income households. Average retail gasoline prices have dropped below $4 a gallon for the first time since mid-July, data from the US Energy Information Administration showed. Disposable household income, adjusted for taxes and inflation, rebounded in October, and the saving rate increased after declining for two straight months, the BEA said in another report. Low layoffs, with first-time claims for state unemployment benefits at a 57-year low, are also expected to help underpin spending. But some of the relief at the gasoline pump could be offset by higher prices elsewhere after President Donald Trump on Wednesday fired a new tariff salvo against 14 major trading partners, including China, Japan and the European Union. ... The Personal Consumption Expenditures Price Index increased 0.3% in October after gaining 0.5% in September, the BEA said. PCE inflation was lifted by higher prices for goods, including food and household furnishings, as well as services such as recreation, dining out and hotel stays. In the 12 months through October, PCE inflation increased 3.8% after advancing 3.6% in September. Excluding the volatile food and energy components, the PCE Price Index increased 0.3% for the third straight month. So-called core PCE inflation increased 3.3% on a year-over-year basis in October, the largest advance since November 2023, after climbing 3.1% in September. The Fed tracks the PCE price measures for its 2% inflation target. Financial markets have priced in a quarter-percentage-point rate hike at the US central bank’s December 8-9 meeting from the current 3.75%-4.00% range, and are expecting another increase in January, CME Group’s FedWatch tool showed."
+   },
+   {
+    "title": "Jobs and how consumers and businesses feel about the economy will be in focus this week - The Washington Post",
+    "url": "https://www.washingtonpost.com/business/2026/11/28/jobs-consumer-sentiment-services-manufacturing-inflation/39555556-eb0a-11f1-8db0-6f1e3c389e7c_story.html",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "to clothing have been squeezing household budgets and businesses. Unrelenting price increases have also cast a cloud of uncertainty over growth prospects for a wide range of industries, while making people increasingly cautious"
+   },
+   {
+    "title": "US inflation rises - Business Recorder",
+    "url": "https://www.brecorder.com/news/40451172",
+    "source": "brecorder.com",
+    "published": "",
+    "excerpt": "2 percent inflation target. Financial markets have priced in a ... 8-9 meeting from the current 3.75 percent-4.00 percent range ... hiring are also helping other households to sustain spending, though inflation is eroding wage gains"
+   },
+   {
+    "title": "Personal Income and Outlays, October 2026 | U.S. Bureau of Economic Analysis (BEA)",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+    "source": "bea.gov",
+    "published": "",
+    "excerpt": "EMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, November 25, 2026 # Personal Income and Outlays, October 2026 Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays—the sum of PCE, personal interest payments, and personal current transfer payments—increased $69.3 billion in October. Personal saving was $1.00 trillion, and the personal saving rate—personal saving as a percentage of DPI—was 4.1 percent. The increase in current-dollar personal income in October primarily reflected increases in compensation, government social benefits, and personal income receipts on assets. The $63.8 billion increase in current-dollar PCE in October reflected increases of $11.8 billion in spending on goods and $52.1 billion in spending on services. Real PCE decreased $5.8 billion (less than 0.1 percent at a monthly rate) in October. From the preceding month, the PCE price index for October increased 0.3 percent. Excluding food and energy, the PCE price index also increased 0.3 percent. From the same month one year ago, the PCE price index for October increased 3.8 percent. Excluding food and energy, the PCE price index increased 3.3 percent from one year ago. | Personal Income and Related Measures [Percent change from preceding month] | | | | --- | --- | --- | | | September | October | | Current-dollar personal income | 0.3 | 0.7 | | Current-dollar DPI | 0.3 | 0.8 | | Real DPI | -0.2 | 0.5 |"
+   },
+   {
+    "title": "PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8%",
+    "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "expected core inflation figure, expectations eased a bit for Fed rate hikes in 2027. Traders continued to price in two more increases but lowered odds for a third hike to about ... 3, compared to 50-50 on Tuesday, according to the CME Group's FedWatch."
+   },
+   {
+    "title": "US inflation hits highest since May after prices climb 3.8% over the last year | US economy | The Guardian",
+    "url": "https://www.theguardian.com/business/2026/nov/25/consumer-prices-september-october-energy-inflation",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "prices climbed 0.4% from September to October, higher than economists had anticipated. Energy prices, including gas prices at the pump, have cooled, going from a high of $4.41 a gallon in early October to $3.61 a gallon by mid-November, according to AAA."
+   },
+   {
+    "title": "U.S. GDP Hits 4.3% as Inflation Keeps the Fed Under Pressure | FinDocket",
+    "url": "https://findocket.com/us-gdp-pce-inflation-november-2026",
+    "source": "findocket.com",
+    "published": "",
+    "excerpt": "% annualized rate in the third quarter, according to the Bureau of Economic Analysis’ second estimate released November 25. October PCE inflation was 3.8% year over year and core ... 2023. Real consumer spending was flat. The mix pairs strong growth with"
+   },
+   {
+    "title": "New Inflation Data Brings Worrisome News to President Donald Trump's Economy and the AI-Fueled Stock Market | The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/11/28/new-inflation-data-worrisome-news-donald-trump-economy-and-ai-fueled-stock-market/",
+    "source": "fool.com",
+    "published": "",
+    "excerpt": "Based on the latest BLS report for October 2026, the Import Price Index for Computer and Electronic Product Manufacturing surged to 82.5, up nearly 15% year-to-date. It's also the highest level since March 2012! We're watching the overwhelming demand for"
+   },
+   {
+    "title": "Market news 28 Nov 2026: US PCE inflation reaches 3.8% and core 3.3%; S&P 500…",
+    "url": "https://worldmacronews.com/briefing/2026-11-28",
+    "source": "worldmacronews.com",
+    "published": "",
+    "excerpt": "Research as of Sat 28 Nov 2026, 3:15 PM IST · Only news with a verified market reaction, ranked by impact. Each story shows ... y, and Q3 GDP was revised up to 4.3% ... .2% and the Nasdaq as much as 4.6% intraday, then closed -0.25% (7,182"
+   }
+  ],
+  "text": "[1] Inflation remains uncomfortably high despite a retreat in gas prices as challenges mount for the Fed (apnews.com)\nYet ... Gas prices rose just 0.8% last month, according to the department, after surging 9.2% in September. Food prices, however, jumped 0.4% from September to October, the biggest monthly increase since April.\n\n[2] US economy roars ahead in third quarter, inflation remains high in October By Reuters (investing.com)\nWASHINGTON, Nov 25 (Reuters) - The US economy grew much faster than initially estimated in the third quarter, while inflation increased further in October, reinforcing expectations that the Federal Reserve will raise interest rates next month and again in early 2027. The sharp upward revision to gross domestic product last quarter, reported by the Commerce Department on Wednesday, marked the quickest economic growth pace in three years. It reflected upgrades to consumer spending and business investment, mostly related to artificial intelligence. Robust domestic demand is fueling inflation, …\n\n[3] Jobs and how consumers and businesses feel about the economy will be in focus this week - The Washington Post (washingtonpost.com)\nto clothing have been squeezing household budgets and businesses. Unrelenting price increases have also cast a cloud of uncertainty over growth prospects for a wide range of industries, while making people increasingly cautious\n\n[4] US inflation rises - Business Recorder (brecorder.com)\n2 percent inflation target. Financial markets have priced in a ... 8-9 meeting from the current 3.75 percent-4.00 percent range ... hiring are also helping other households to sustain spending, though inflation is eroding wage gains\n\n[5] Personal Income and Outlays, October 2026 | U.S. Bureau of Economic Analysis (BEA) (bea.gov)\nEMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, November 25, 2026 # Personal Income and Outlays, October 2026 Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays—the sum of PCE, personal interest payments, and personal current transfer payments—increased …\n\n[6] PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8% (cnbc.com)\nexpected core inflation figure, expectations eased a bit for Fed rate hikes in 2027. Traders continued to price in two more increases but lowered odds for a third hike to about ... 3, compared to 50-50 on Tuesday, according to the CME Group's FedWatch.\n\n[7] US inflation hits highest since May after prices climb 3.8% over the last year | US economy | The Guardian (theguardian.com)\nprices climbed 0.4% from September to October, higher than economists had anticipated. Energy prices, including gas prices at the pump, have cooled, going from a high of $4.41 a gallon in early October to $3.61 a gallon by mid-November, according to AAA.\n\n[8] U.S. GDP Hits 4.3% as Inflation Keeps the Fed Under Pressure | FinDocket (findocket.com)\n% annualized rate in the third quarter, according to the Bureau of Economic Analysis’ second estimate released November 25. October PCE inflation was 3.8% year over year and core ... 2023. Real consumer spending was flat. The mix pairs strong growth with\n\n[9] New Inflation Data Brings Worrisome News to President Donald Trump's Economy and the AI-Fueled Stock Market | The Motley Fool (fool.com)\nBased on the latest BLS report for October 2026, the Import Price Index for Computer and Electronic Product Manufacturing surged to 82.5, up nearly 15% year-to-date. It's also the highest level since March 2012! We're watching the overwhelming demand for\n\n[10] Market news 28 Nov 2026: US PCE inflation reaches 3.8% and core 3.3%; S&P 500… (worldmacronews.com)\nResearch as of Sat 28 Nov 2026, 3:15 PM IST · Only news with a verified market reaction, ranked by impact. Each story shows ... y, and Q3 GDP was revised up to 4.3% ... .2% and the Nasdaq as much as 4.6% intraday, then closed -0.25% (7,182",
+  "hash": "4fd18085f0ac8fe676afa3e6ddcbadad747b112bd7a7ba7e7fb06a6a8b4047a7",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news November 28, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-29T01:04:31+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/11/28",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "Congress is weighing new workplace protections after six House members accused of sexual misconduct or domestic abuse resigned, abandoned reelection bids or lost elections this year. ... : Nearly a decade after Congress overhauled its harassment rules,"
+   },
+   {
+    "title": "Republicans have tried not to break with Trump on trade. It's getting harder. - POLITICO",
+    "url": "https://www.politico.com/news/2026/11/28/trump-gop-trade-midterms-01183714",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "wrote in a Substack post that Republicans need to return to their roots on free trade. Sen. Todd Young (R-Ind.) ... afraid to articulate or vocalize their concerns about trade. ... raise prices. Period. Full Stop,” Young said in an interview earlier"
+   },
+   {
+    "title": "Voters delivered a rebuke. But Trump is sticking to his agenda - The Washington Post",
+    "url": "https://www.washingtonpost.com/politics/2026/11/28/trump-huang-nvidia-midterms-tariffs-unpopular-billionaires/78a8ad96-eb2a-11f1-8db0-6f1e3c389e7c_story.html",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "in the recent midterm elections November 28, 2026 ... 7:51 a.m. EST Today at 7:51 a ... . — President Donald Trump is doubling down on ideas that voters say they dislike, a historically unique response to a midterms thrashing"
+   },
+   {
+    "title": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list : NPR",
+    "url": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "trade partners, including China, the EU, India and more. ... MOORE: Yeah. The proposed tariff rates range depending on the country and could go as high as 40% on Chinese goods, for example. We don't know when exactly they could be implemented, and rates could change depending on negotiations between countries. Remember, though, the Supreme Court struck down Trump's earlier tariffs, and he's been trying to find ways to replace those import taxes ever since. And the White House says these tariffs are in response to unfair trading practices, but polls show politically this has been a losing issue. You know, according to midterm exit polls, 66% of Americans believe Trump's tariff policies have hurt the national economy. And we should say, you know, trying to undo some of these tariffs is going to be a focus for Democrats when they retake a majority in Congress next year. ... SIMON: The caucus in the House of Representatives seems to be falling behind Hakeem Jeffries to be the next House speaker. More complicated for another New York Democrat in the Senate, where there does seem to be some contention over who should be the next majority leader. MOORE: Yeah, yeah. Hakeem Jeffries is going to be working with a historically large majority in the House next term. Over in the Senate, it's going to be a smaller margin for dissent, and the leadership election may be an early test for that. It's a race currently between Senate Minority Leader Chuck Schumer of New York and Chris Van Hollen of Maryland. Schumer has been the top Democrat in the Senate since 2017. He says he has enough votes from his colleagues to win. Van Hollen, on the other hand, is positioning himself as more of a populist alternative, invoking similar messaging we heard on the campaign trail this cycle, you know, where we saw successful Senate candidates make no secret of their dissatisfaction with the party establishment. And, Scott, that's something Schumer is very much a part of. So that vote will be done by secret ballot, and it's set for Tuesday. SIMON: The current Congress, the outgoing one, still has a lot to do, don't they? MOORE: Yeah. I mean, the biggest thing is we are once again on shutdown watch. Senate Republicans are going to need to have some buy-in from Democrats if they want to pass a spending bill. But there are divides over whether that bill should include funding for the Iran war. Democrats campaigned on ending the conflict when they retake a majority. But some lawmakers think that should - you know, they should take action now. That's - you know, there's not a lot of time to reach consensus here. Government funding is set to run out on December 11."
+   },
+   {
+    "title": "Presidential hopefuls focus on cost and corruption this Thanksgiving",
+    "url": "https://www.washingtonpost.com/politics/2026/11/28/2028-presidential-hopefuls-weigh-costs-corruption-this-thanksgiving/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The Democratic National Committee said on Monday that it will host a dozen presidential primary debates in the 2028 cycle, with the first scheduled for June 2027. Five debates will take place in 2027, with seven scheduled for"
+   },
+   {
+    "title": "🔵🔴 Split Senate delegations in the new Congress | Pew Research Center",
+    "url": "https://www.pewresearch.org/newsletter/weekly-roundup/weekly-11-28-26/",
+    "source": "pewresearch.org",
+    "published": "",
+    "excerpt": "Congress convenes in early January, 10 states will each be represented by one Democrat and one Republican in the Senate – the most split delegations since 2019. The new Congress also ... the first in over a decade with more unified Democratic (23) than"
+   },
+   {
+    "title": "All Things Considered for November 28, 2026 : NPR",
+    "url": "https://www.npr.org/programs/all-things-considered/nx-s1-6010891/all-things-considered-for-november-28-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Crowds celebrate as delayed 100th Macy's Thanksgiving Day Parade marches on by Steve Kastenbaum, Felix Contreras ... ### Taiwan's local elections could have big impact on geopolitics across the region by Jan Camenzind Broomby, Felix Contreras ####"
+   },
+   {
+    "title": "AP News Summary at 7:06 p.m. EST | National | guardonline.com",
+    "url": "https://www.guardonline.com/news/national/ap-news-summary-at-3-28-p-m-est/article_52b33e53-5216-5512-8db9-74813ee45091.html",
+    "source": "guardonline.com",
+    "published": "",
+    "excerpt": "country's largest bank failure in over two years. The Federal Deposit Insurance Corp. says First Citizens Bank will take over all of United Fidelity ... S. Virgin Islands will reopen as First Citizens branches by Monday. The FDIC assures"
+   },
+   {
+    "title": "November 2026 Archive | The Country",
+    "url": "https://thecountry.news/archive/2026-11",
+    "source": "thecountry.news",
+    "published": "",
+    "excerpt": "- Rep. Hakeem Jeffries says Democrats will move to end congressional stock trading; The Hill explains the House-passed bill that bars buying new stocks; Rep. Bryan Steil says it is time to ban members from buying individual stocks"
+   },
+   {
+    "title": "AP News in Brief at 6:04 p.m. EST | National | guardonline.com",
+    "url": "https://www.guardonline.com/news/national/ap-news-in-brief-at-6-04-p-m-est/article_ee5221bc-9fc5-57af-8551-b36d0ce8d8f3.html",
+    "source": "guardonline.com",
+    "published": "",
+    "excerpt": "s 22 branches in Indiana, Illinois, Florida, Colorado, and the Virgin Islands will reopen as First Citizens branches by Monday, and customer accounts will be ... of the end of September, according to the FDIC. All deposits are safe and insured up to"
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\nCongress is weighing new workplace protections after six House members accused of sexual misconduct or domestic abuse resigned, abandoned reelection bids or lost elections this year. ... : Nearly a decade after Congress overhauled its harassment rules,\n\n[2] Republicans have tried not to break with Trump on trade. It's getting harder. - POLITICO (politico.com)\nwrote in a Substack post that Republicans need to return to their roots on free trade. Sen. Todd Young (R-Ind.) ... afraid to articulate or vocalize their concerns about trade. ... raise prices. Period. Full Stop,” Young said in an interview earlier\n\n[3] Voters delivered a rebuke. But Trump is sticking to his agenda - The Washington Post (washingtonpost.com)\nin the recent midterm elections November 28, 2026 ... 7:51 a.m. EST Today at 7:51 a ... . — President Donald Trump is doubling down on ideas that voters say they dislike, a historically unique response to a midterms thrashing\n\n[4] Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list : NPR (npr.org)\ntrade partners, including China, the EU, India and more. ... MOORE: Yeah. The proposed tariff rates range depending on the country and could go as high as 40% on Chinese goods, for example. We don't know when exactly they could be implemented, and rates could change depending on negotiations between countries. Remember, though, the Supreme Court struck down Trump's earlier tariffs, and he's been trying to find ways to replace those import taxes ever since. And the White House says these tariffs are in response to unfair trading practices, but polls show politically this has been a losing …\n\n[5] Presidential hopefuls focus on cost and corruption this Thanksgiving (washingtonpost.com)\nThe Democratic National Committee said on Monday that it will host a dozen presidential primary debates in the 2028 cycle, with the first scheduled for June 2027. Five debates will take place in 2027, with seven scheduled for\n\n[6] 🔵🔴 Split Senate delegations in the new Congress | Pew Research Center (pewresearch.org)\nCongress convenes in early January, 10 states will each be represented by one Democrat and one Republican in the Senate – the most split delegations since 2019. The new Congress also ... the first in over a decade with more unified Democratic (23) than\n\n[7] All Things Considered for November 28, 2026 : NPR (npr.org)\n### Crowds celebrate as delayed 100th Macy's Thanksgiving Day Parade marches on by Steve Kastenbaum, Felix Contreras ... ### Taiwan's local elections could have big impact on geopolitics across the region by Jan Camenzind Broomby, Felix Contreras ####\n\n[8] AP News Summary at 7:06 p.m. EST | National | guardonline.com (guardonline.com)\ncountry's largest bank failure in over two years. The Federal Deposit Insurance Corp. says First Citizens Bank will take over all of United Fidelity ... S. Virgin Islands will reopen as First Citizens branches by Monday. The FDIC assures\n\n[9] November 2026 Archive | The Country (thecountry.news)\n- Rep. Hakeem Jeffries says Democrats will move to end congressional stock trading; The Hill explains the House-passed bill that bars buying new stocks; Rep. Bryan Steil says it is time to ban members from buying individual stocks\n\n[10] AP News in Brief at 6:04 p.m. EST | National | guardonline.com (guardonline.com)\ns 22 branches in Indiana, Illinois, Florida, Colorado, and the Virgin Islands will reopen as First Citizens branches by Monday, and customer accounts will be ... of the end of September, according to the FDIC. All deposits are safe and insured up to",
+  "hash": "1f454c65d185f0e0ff27d913c2c2fff1dcdd72b4f068e7c0e519a368b8752be7",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities November 28, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-29T01:04:45+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Celebrity Photos Updated Daily: Queen Latifah, Jack McBrayer, Rita Ora, JoJo, Jessica Chastain",
+    "url": "https://people.com/star-tracks-saturday-november-28-2026-new-celebrity-photos-updated-daily-12280888-12283198",
+    "source": "people.com",
+    "published": "",
+    "excerpt": "Updated on November 28, 2026 11:47AM EST Celebrities have been everywhere this week, from Queen Latifah and Jack McBrayer in New York City to Rita Ora in Los Angeles. ... during the 100th annual Macy’s Thanksgiving Day Parade in New York City on Nov."
+   },
+   {
+    "title": "Box Office: 'Hunger Games: Sunrise on the Reaping' Continues Its Rule",
+    "url": "https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-on-the-reaping-focker-in-law-1236960026/",
+    "source": "variety.com",
+    "published": "",
+    "excerpt": "“The Hunger Games” may have first hit theaters 14 years ago, but moviegoers are proving they still can’t get enough of the dystopian franchise as “ Sunrise on the Reaping,” the latest entry, continues to rule the box office. “Sunrise on the Reaping” took the No. 1 spot on Friday, generating $22.5 million from 4,018 North American theaters. The number proves the prequel remains an audience favorite after opening domestically on Nov. 20; it looks to add $83.5 million by Sunday, bringing its cumulative gross to $231.68 million. With the new release, the “Hunger Games” franchise has generated more than $3.437 billion at the worldwide box office. The Francis Lawrence-directed film takes place 25 years before the original “Hunger Games” series and follows the origin story of Haymitch Abernathy as he’s forced to compete in the second Quarter Quell. Joseph Zada, McKenna Grace, Ralph Fiennes, Jesse Plemons, Elle Fanning and more star, with appearances from original “The Hunger Games” cast members Jennifer Lawrence, Josh Hutcherson and Woody Harrelson. In second place was Universal’s “ Focker-in-Law,” which grossed $10.5 million from 3,382 North American theaters on Friday. The newly released comedy is expected to pull in $40.1 million by Sunday, after hitting theaters on Wednesday ahead of Thanksgiving. “Focker-In-Law” is the fourth film in the “Focker” film universe, following 2000’s “Meet the Parents,” 2004’s “Meet the Fockers” and 2010’s “Little Fockers.” All three of the films generated more than $300 million, with “Meet the Fockers” bringing in nearly $530 million worldwide. Original cast members Ben Stiller and Robert De Niro return for the film as Greg Focker and Jack Byrnes, respectively, though this time the Focker family member at the center is Henry (Skyler Gisondo), who brings home his girlfriend, Olivia (Ariana Grande). Disney’s “ Hexed” took the No. 3 spot with $8.45 million from 3,725 North American theaters in its first Friday in theaters. The family-friendly film is projected to bring in $21.1 million by Sunday for a $33.36 million opening over the five-day Thanksgiving break. In “Hexed,” Hailee Steinfeld stars as a teenage witch who discovers her powers and gets transported to a world of magic. Rashida Jones and Jodie Foster also lend their voices for the animated flick. Paramount Pictures’ “Ebenezer” followed in fourth place with $3.3 million from 3,009 locations. The film, which first hit theaters earlier this month, has made more than $35 million domestically so far. “Ebenezer” reimagines the Christmas classic “A Christmas Carol,” this time starring Depp as Scrooge. Directed by Ti West, “Ebenezer” boasts an ensemble including Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, Tramell Tillman and Ian McKellen. In fifth place was Amazon MGM’s “I Play Rocky,” which earned $2.73 million on Friday from 2,711 North American theaters. The film, which tells the true story behind the tumultuous making of the 1976 boxing classic “Rocky,” is expected to add $6.6 million by Sunday, bringing its cumulative gross to $22.532 million. Anthony Ippolito portrays a young Sylvester Stallone, with AnnaSophia Robb, Kiki Seto, Matt Dillon, Stephan James and more also starring."
+   },
+   {
+    "title": "What To Watch On TV And Streaming Saturday, November 28, 2026",
+    "url": "https://www.tvline.com/2325016/what-to-watch-november-28-2026-tv-shows-movies-streaming/",
+    "source": "tvline.com",
+    "published": "",
+    "excerpt": "On TV this Saturday: The delayed Macy's Thanksgiving Day Parade airs on NBC, Lacey Chabert visits Disney World in her new Hallmark movie, and Claire Foy and Andrew Garfield's \"The Magic Faraway Tree\" hits HBO proper. ... 8:30 AM ET ### Macy's Thanksgiving Day Parade NBC Natasha Bedingfield, Baha Men, Blues Traveler, DEVO, Jimmy Fallon and The Roots, Feid, EJAE, Mckenna Grace, Indigo Girls, Icona Pop, JoJo, Wyclef Jean, Queen Latifah, Il Volo, Natalie Merchant, Jamie Miller, Ryan Peter Murphy, Leslie Odom Jr., Keke Palmer, Anthony Ramos, RAYE, RIIZE, and Smash Mouth ... ### Holiday Ever After: A Disney World Wish Come True Hallmark Channel MOVIE PREMIERE A woman (Lacey Chabert) spends Christmas at Walt Disney World with her family, only to discover that a disastrous recent first date (Travis Van Winkle) is staying next door; Richard Kind and Christy Carlson Romano co-star. ### The Magic Faraway Tree"
+   },
+   {
+    "title": "November 28, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/11/28/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "### Channing Tatum’s ‘Josephine’ movie is one of the best films of 2026 By Jesse Hassenger • Nov. 28, 2026, 9:00 a.m. ET In this small, serious movie, Channing Tatum delivers one of his best performances ever."
+   },
+   {
+    "title": "From The Slightest Touch to Bob Dylan: the week in rave reviews | Culture | The Guardian",
+    "url": "https://www.theguardian.com/culture/2026/nov/28/from-the-slightest-touch-to-bob-dylan-the-week-in-rave-reviews",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "## The Slightest Touch HBO; available 26 November Summed up in a sentence Film about the friendship of Colin Farrell and Emma Fogarty, as they prepare for the Dublin race to raise awareness of Fogarty’s epidermolysis bullosa. What our reviewer said “It"
+   },
+   {
+    "title": "Music News Today — November 28, 2026 — MusicNewsletter.com",
+    "url": "https://musicnewsletter.com/news/daily-signal-20261128",
+    "source": "musicnewsletter.com",
+    "published": "",
+    "excerpt": "and soundtracks, including the origin story of Quasimodo in 'The Hunchback, Soul of Paris' and the soundtrack for 'Hunger Games: Sunrise on the Reaping', which promises to bring memorable music moments from Haymitch Abernathy's prequel movie."
+   },
+   {
+    "title": "Hot right now – I Love Classic Soul",
+    "url": "https://iloveclassicsoul.com/category/hot-right-now/",
+    "source": "iloveclassicsoul.com",
+    "published": "",
+    "excerpt": "Ye surprised fans with a new song on Black Friday. The 49-year-old rap superstar, formerly known as Kanye West, released his latest single, “Out of My Mind,” on streaming platforms Friday (Nov. ... Day Parade with a performance of her song “Joy.”"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4013447-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "French actor Gerard Depardieu to face trial for rape, court rules Film star Gerard Depardieu, one of the leading faces of ... cinema, will face trial on charges of raping actress Charlotte Arnould in"
+   },
+   {
+    "title": "November 2026 Archive | KTRENZ",
+    "url": "https://ktrenz.com/archive/2026/11",
+    "source": "ktrenz.com",
+    "published": "",
+    "excerpt": "- Exclusive ### Cha Kang-yoon in talks for lead role in Studio Dragon drama Billboard Special Agent ... ITZY's Chaeryeong details the diet and daily routine behind her solo debut physique ... Lee Na-yeon shares update amid breakup rumors with ice hockey"
+   },
+   {
+    "title": "Entertainment News Today (Nov 28): New Films & Albums Worth Your Time",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Films & Albums Worth Your Time. Also: Harry Styles concert review highlights genre-bending performance receiving critical praise; 'All of a Sudden' exceeds 3 hours; critic plans third viewing of the film."
+   }
+  ],
+  "text": "[1] Celebrity Photos Updated Daily: Queen Latifah, Jack McBrayer, Rita Ora, JoJo, Jessica Chastain (people.com)\nUpdated on November 28, 2026 11:47AM EST Celebrities have been everywhere this week, from Queen Latifah and Jack McBrayer in New York City to Rita Ora in Los Angeles. ... during the 100th annual Macy’s Thanksgiving Day Parade in New York City on Nov.\n\n[2] Box Office: 'Hunger Games: Sunrise on the Reaping' Continues Its Rule (variety.com)\n“The Hunger Games” may have first hit theaters 14 years ago, but moviegoers are proving they still can’t get enough of the dystopian franchise as “ Sunrise on the Reaping,” the latest entry, continues to rule the box office. “Sunrise on the Reaping” took the No. 1 spot on Friday, generating $22.5 million from 4,018 North American theaters. The number proves the prequel remains an audience favorite after opening domestically on Nov. 20; it looks to add $83.5 million by Sunday, bringing its cumulative gross to $231.68 million. With the new release, the “Hunger Games” franchise has generated …\n\n[3] What To Watch On TV And Streaming Saturday, November 28, 2026 (tvline.com)\nOn TV this Saturday: The delayed Macy's Thanksgiving Day Parade airs on NBC, Lacey Chabert visits Disney World in her new Hallmark movie, and Claire Foy and Andrew Garfield's \"The Magic Faraway Tree\" hits HBO proper. ... 8:30 AM ET ### Macy's Thanksgiving Day Parade NBC Natasha Bedingfield, Baha Men, Blues Traveler, DEVO, Jimmy Fallon and The Roots, Feid, EJAE, Mckenna Grace, Indigo Girls, Icona Pop, JoJo, Wyclef Jean, Queen Latifah, Il Volo, Natalie Merchant, Jamie Miller, Ryan Peter Murphy, Leslie Odom Jr., Keke Palmer, Anthony Ramos, RAYE, RIIZE, and Smash Mouth ... ### Holiday Ever After: …\n\n[4] November 28, 2026 | News Headlines | Decider (decider.com)\n### Channing Tatum’s ‘Josephine’ movie is one of the best films of 2026 By Jesse Hassenger • Nov. 28, 2026, 9:00 a.m. ET In this small, serious movie, Channing Tatum delivers one of his best performances ever.\n\n[5] From The Slightest Touch to Bob Dylan: the week in rave reviews | Culture | The Guardian (theguardian.com)\n## The Slightest Touch HBO; available 26 November Summed up in a sentence Film about the friendship of Colin Farrell and Emma Fogarty, as they prepare for the Dublin race to raise awareness of Fogarty’s epidermolysis bullosa. What our reviewer said “It\n\n[6] Music News Today — November 28, 2026 — MusicNewsletter.com (musicnewsletter.com)\nand soundtracks, including the origin story of Quasimodo in 'The Hunchback, Soul of Paris' and the soundtrack for 'Hunger Games: Sunrise on the Reaping', which promises to bring memorable music moments from Haymitch Abernathy's prequel movie.\n\n[7] Hot right now – I Love Classic Soul (iloveclassicsoul.com)\nYe surprised fans with a new song on Black Friday. The 49-year-old rap superstar, formerly known as Kanye West, released his latest single, “Out of My Mind,” on streaming platforms Friday (Nov. ... Day Parade with a performance of her song “Joy.”\n\n[8] Reuters Entertainment News Summary | International (devdiscourse.com)\nFrench actor Gerard Depardieu to face trial for rape, court rules Film star Gerard Depardieu, one of the leading faces of ... cinema, will face trial on charges of raping actress Charlotte Arnould in\n\n[9] November 2026 Archive | KTRENZ (ktrenz.com)\n- Exclusive ### Cha Kang-yoon in talks for lead role in Studio Dragon drama Billboard Special Agent ... ITZY's Chaeryeong details the diet and daily routine behind her solo debut physique ... Lee Na-yeon shares update amid breakup rumors with ice hockey\n\n[10] Entertainment News Today (Nov 28): New Films & Albums Worth Your Time (todayin.email)\nFilms & Albums Worth Your Time. Also: Harry Styles concert review highlights genre-bending performance receiving critical praise; 'All of a Sudden' exceeds 3 hours; critic plans third viewing of the film.",
+  "hash": "5edab718d4c5f5384c509033f6dd32e170d82b018d02b127ab31b7bd583bfb25",
+  "notes": []
+ }
+}
