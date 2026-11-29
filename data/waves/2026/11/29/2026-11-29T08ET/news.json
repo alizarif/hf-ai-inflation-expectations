@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-11-29T13:00:20+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories November 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-29T13:00:20+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Briefing Nov. 29, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-29-2026/4141754",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "- 8 people killed in Peruvian military helicopter crash Eight people were killed when a Peruvian military helicopter crashed during a mission above the Apurimac, Ene and Mantaro River Valleys (VRAEM), one of the country's largest coca-growing regions, according to reports. The BBC said Peru's Defense Ministry said the crash occurred. Rescue teams located the helicopter and all nine military personnel on board. The pilot, whose identity has not been disclosed, was the only survivor of the crash. He was evacuated for medical treatment. The cause of the accident remains unknown."
+   },
+   {
+    "title": "Daily World Briefing, Nov. 29-Xinhua",
+    "url": "https://english.news.cn/20261129/0f53060c4b8e40c797948eae09af7025/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "people were killed and more than 110 others injured in an explosion near a school in eastern Afghanistan's Kunar province on Saturday, the Ministry of Interior Affairs announced ... showed the blast occurred at an explosives storage site belonging to"
+   },
+   {
+    "title": "Israeli military kills a Palestinian in the occupied West Bank, and other Mideast news",
+    "url": "https://apnews.com/article/west-bank-gaza-israel-november-29-2026-3c8ad3d80773d80de6ed5968ae912c75",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Israeli Prime Minister Benjamin Netanyahu sat down Sunday with opposition leader Gadi Eisenkot just hours after Netanyahu offered to allow him to serve first as prime minister if the two leaders formed a new unity government. Eisenkot has not said whether he would sign on to a rotation arrangement. He has less than a week to form a government, though he could ask Israel’s president for a two-week extension. After the meeting, the two leaders did not announce any progress. In a"
+   },
+   {
+    "title": "Latest India & World News Today LIVE updates: Kharge to meet DMK chief over Delimitation Bill, Iran used Starlink during war with US",
+    "url": "https://www.wionews.com/world/live-blog-latest-india-world-news-today-live-updates-november-29-us-iran-war-starlink-musk-los-angeles-earthquake-india-delimitation-bill-partliament-bjp-1795930002371",
+    "source": "wionews.com",
+    "published": "",
+    "excerpt": "2026, 11:04 IST | Updated: Nov 29, ... An earthquake of magnitude 5.0 triggered chaos and panic across Los Angeles on Saturday ... Southern California coast, with tremors felt across Los Angeles. The earthquake struck at around"
+   },
+   {
+    "title": "Top news of the day Nov 29, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/top-news-of-the-day-india-bloc-leaders-meet-stalin-in-chennai-over-delimitation-bill-cag-signs-249-audit-reports-in-2025-26-recovering-over-4000-crore-and-more/article71757520.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### INDIA bloc leaders meet Stalin in Chennai over Delimitation Bill Congress leaders Sonia Gandhi, Mallikarjun Kharge, Rahul Gandhi and others arrived at DMK leader M.K. Stalin’s residence in Chennai seeking support against the Delimitation bill. The DMK had already announced its support for the Centre’s proposal. Last night, DMK MPs Kanimozhi, T.R. Baalu and others also met Home Minister Amit Shah to convey their support. Later, the leaders are expected to travel to Mumbai to meet NCP(SP)’s Sharad Pawar #### CAG signs 249 audit reports in 2025-26; recoveries at ₹4,251 crore The Comptroller and Auditor General of India (CAG) approved and signed 249 audit reports in 2025-26 for presentation to Parliament and State legislatures, a sharp rise from 156 the previous year. Of the 249 reports, 39 were related to the Union government and 210 to the States. A total of 214 reports were tabled during the year, as against 157 in 2024-25, and they contained 3,742 recommendations, up from 2,706, according to a CAG statement .The CAG’s interventions led to recoveries of ₹4,251.34 crore during the year."
+   },
+   {
+    "title": "The Hindu Morning Digest: November 29, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-november-29-2026/article71755583.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Iran used Starlink in attacks on U.S. forces: report Iran used SpaceX’s Starlink satellite internet services in attacks ​on U.S. forces after the United States and ‌Israel launched strikes against Iran, the Washington ​Post said in a report ⁠on"
+   },
+   {
+    "title": "World News November 29, 2026: Israel unity talks | Daily Summary Of",
+    "url": "https://dailysummaryof.com/world/2026-11-29",
+    "source": "dailysummaryof.com",
+    "published": "",
+    "excerpt": "## Duterte ICC trial opens as victims' families seek justice Former Philippine president Rodrigo Duterte, 81, opens trial Monday at the International Criminal Court over crimes against humanity charges linked to his war on drugs. Prosecutors say the crackdown involved extrajudicial killings, while his lawyers argue the alleged murders do not amount to crimes against humanity and warn of his frail health. Victims' families sought justice in The Hague as the court faces pressure from Washington."
+   },
+   {
+    "title": "Xinhua world news summary at 0030 GMT, Nov. 29 -Xinhua",
+    "url": "https://english.news.cn/20261129/5765d544f83d4f2e924f9629ce997dc4/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "TIRANA -- At least 35 people were injured during an anti-government protest in Albania ... , as clashes broke out between demonstrators and police, according to Albanian media reports ... were killed and hundreds of others poisoned after consuming"
+   },
+   {
+    "title": "World in 24 Hours: Netanyahu Offers Rotating Premiership, Russian Drone Attacks Kill 10 in Ukraine | Globe TV",
+    "url": "https://globetv.app/news/world-news-24-hours-november-29-2026",
+    "source": "globetv.app",
+    "published": "",
+    "excerpt": "occupied Zaporizhzhia, a Ukrainian drone strike on a hospital vehicle killed a nurse and a driver and wounded ... to Kremlin-installed authorities. Russia's Defense Ministry reported that its air defences brought down"
+   },
+   {
+    "title": "Today's essential news — November 29, 2026 | Finite",
+    "url": "https://finite.news/brief/2026-11-29/",
+    "source": "finite.news",
+    "published": "",
+    "excerpt": "### UK benefits and pensions portals remain offline after cyber incident Online services for UK pensions, universal credit ... . President Javier Milei's government had sought to stop the British-Israeli project and said it would continue its challenge"
+   }
+  ],
+  "text": "[1] Morning Briefing Nov. 29, 2026 (aa.com.tr)\n- 8 people killed in Peruvian military helicopter crash Eight people were killed when a Peruvian military helicopter crashed during a mission above the Apurimac, Ene and Mantaro River Valleys (VRAEM), one of the country's largest coca-growing regions, according to reports. The BBC said Peru's Defense Ministry said the crash occurred. Rescue teams located the helicopter and all nine military personnel on board. The pilot, whose identity has not been disclosed, was the only survivor of the crash. He was evacuated for medical treatment. The cause of the accident remains unknown.\n\n[2] Daily World Briefing, Nov. 29-Xinhua (english.news.cn)\npeople were killed and more than 110 others injured in an explosion near a school in eastern Afghanistan's Kunar province on Saturday, the Ministry of Interior Affairs announced ... showed the blast occurred at an explosives storage site belonging to\n\n[3] Israeli military kills a Palestinian in the occupied West Bank, and other Mideast news (apnews.com)\nIsraeli Prime Minister Benjamin Netanyahu sat down Sunday with opposition leader Gadi Eisenkot just hours after Netanyahu offered to allow him to serve first as prime minister if the two leaders formed a new unity government. Eisenkot has not said whether he would sign on to a rotation arrangement. He has less than a week to form a government, though he could ask Israel’s president for a two-week extension. After the meeting, the two leaders did not announce any progress. In a\n\n[4] Latest India & World News Today LIVE updates: Kharge to meet DMK chief over Delimitation Bill, Iran used Starlink during war with US (wionews.com)\n2026, 11:04 IST | Updated: Nov 29, ... An earthquake of magnitude 5.0 triggered chaos and panic across Los Angeles on Saturday ... Southern California coast, with tremors felt across Los Angeles. The earthquake struck at around\n\n[5] Top news of the day Nov 29, 2026 - The Hindu (thehindu.com)\n#### INDIA bloc leaders meet Stalin in Chennai over Delimitation Bill Congress leaders Sonia Gandhi, Mallikarjun Kharge, Rahul Gandhi and others arrived at DMK leader M.K. Stalin’s residence in Chennai seeking support against the Delimitation bill. The DMK had already announced its support for the Centre’s proposal. Last night, DMK MPs Kanimozhi, T.R. Baalu and others also met Home Minister Amit Shah to convey their support. Later, the leaders are expected to travel to Mumbai to meet NCP(SP)’s Sharad Pawar #### CAG signs 249 audit reports in 2025-26; recoveries at ₹4,251 crore The Comptroller …\n\n[6] The Hindu Morning Digest: November 29, 2026 - The Hindu (thehindu.com)\n#### Iran used Starlink in attacks on U.S. forces: report Iran used SpaceX’s Starlink satellite internet services in attacks ​on U.S. forces after the United States and ‌Israel launched strikes against Iran, the Washington ​Post said in a report ⁠on\n\n[7] World News November 29, 2026: Israel unity talks | Daily Summary Of (dailysummaryof.com)\n## Duterte ICC trial opens as victims' families seek justice Former Philippine president Rodrigo Duterte, 81, opens trial Monday at the International Criminal Court over crimes against humanity charges linked to his war on drugs. Prosecutors say the crackdown involved extrajudicial killings, while his lawyers argue the alleged murders do not amount to crimes against humanity and warn of his frail health. Victims' families sought justice in The Hague as the court faces pressure from Washington.\n\n[8] Xinhua world news summary at 0030 GMT, Nov. 29 -Xinhua (english.news.cn)\nTIRANA -- At least 35 people were injured during an anti-government protest in Albania ... , as clashes broke out between demonstrators and police, according to Albanian media reports ... were killed and hundreds of others poisoned after consuming\n\n[9] World in 24 Hours: Netanyahu Offers Rotating Premiership, Russian Drone Attacks Kill 10 in Ukraine | Globe TV (globetv.app)\noccupied Zaporizhzhia, a Ukrainian drone strike on a hospital vehicle killed a nurse and a driver and wounded ... to Kremlin-installed authorities. Russia's Defense Ministry reported that its air defences brought down\n\n[10] Today's essential news — November 29, 2026 | Finite (finite.news)\n### UK benefits and pensions portals remain offline after cyber incident Online services for UK pensions, universal credit ... . President Javier Milei's government had sought to stop the British-Israeli project and said it would continue its challenge",
+  "hash": "e92bc3375466c937cedb079965b8f23a6a287a5f399d2bec659b9cec2939e1e9",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news November 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-29T13:00:39+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "US inflation hits highest since May after prices climb 3.8% over the last year | US economy | The Guardian",
+    "url": "https://www.theguardian.com/business/2026/nov/25/consumer-prices-september-october-energy-inflation",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "meeting showed that some expressed concern about inflation’s stickiness. “A few of them warned that further delay risked allowing high inflation to become entrenched or necessitating a larger and more disruptive tightening later,” the minutes said."
+   },
+   {
+    "title": "US economy roars ahead in third quarter, inflation remains high in October By Reuters",
+    "url": "https://www.investing.com/news/economy-news/us-inflation-rises-further-in-october-5050840",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Nov 25 (Reuters) - The US economy grew much faster than initially estimated in the third quarter, while inflation increased further in October, reinforcing expectations that the Federal Reserve will raise interest rates next month and again in early 2027. The sharp upward revision to gross domestic product last quarter, reported by the Commerce Department on Wednesday, marked the quickest economic growth pace in three years. It reflected upgrades to consumer spending and business investment, mostly related to artificial intelligence. Robust domestic demand is fueling inflation, with a measure of underlying price pressures in October posting its biggest year-over-year increase since late 2023. The economy has powered ahead despite the ongoing US-Israeli war with Iran. ... GDP increased at a 4.3% annualized rate last quarter, the Commerce Department’s Bureau of Economic Analysis said in its second estimate of third-quarter GDP. It was the fastest pace since the third quarter of 2023. The economy was previously estimated to have grown at a 3.4% pace. Economists polled by Reuters had expected GDP growth to be revised up to a 3.5% pace. The economy grew at a 2.2% rate in the April-June quarter. Growth in consumer spending, which accounts for more than two-thirds of the economy, was revised up to a 4.2% rate. That was the strongest pace since the fourth quarter of 2024 and was an upgrade from the previously reported 3.8% pace. Spending is being driven mostly by higher-income households, whose wealth was boosted by the stock market before the ongoing AI-led selloff. Economists expect consumer spending to slow to a still-healthy pace in the fourth quarter, though declining gasoline prices should ease some of the financial pressure on middle- and lower-income households. ... The Personal Consumption Expenditures Price Index increased 0.3% in October after gaining 0.5% in September, the BEA said. ... In the 12 ... Excluding the volatile food and energy components, the PCE Price Index increased 0.3% for the third straight month. So-called core PCE inflation increased 3.3% on a year-over-year basis in October, the largest advance since November 2023, after climbing 3.1% in September."
+   },
+   {
+    "title": "US inflation rises - Business Recorder",
+    "url": "https://www.brecorder.com/news/40451172",
+    "source": "brecorder.com",
+    "published": "",
+    "excerpt": "WASHINGTON: US inflation increased further in October, reinforcing expectations that the Federal Reserve could continue raising interest rates into early 2027. The Personal Consumption Expenditures Price Index rose 0.3 percent last month after an unrevised 0.5 percent gain in September, the Commerce Department’s Bureau of Economic Analysis said on Wednesday. Economists polled by Reuters had forecast PCE inflation climbing 0.3 percent. In the 12 months through October, PCE inflation increased 3.8 percent after advancing 3.6 percent in September. Excluding the volatile food and energy components, the PCE Price Index increased 0.3 percent over the month after an unrevised 0.3 percent rise in September. The so-called core PCE inflation increased 3.3 percent year-on-year in October after climbing 3.1 percent in September. The US central bank tracks the PCE price measures for its 2 percent inflation target. Financial markets have priced in a quarter-percentage-point rate hike at the Fed’s December 8-9 meeting from the current 3.75 percent-4.00 percent range, and expected another increase in January, CME’s FedWatch tool showed. Fed Governor Christopher Waller has signaled he could support a bigger half-percentage-point increase to quell inflation. Robust consumer spending and aggressive business investment in artificial intelligence are fueling inflation. Consumer spending, which accounts for more than two-thirds of economic activity, rose 0.3 percent last month after an upwardly revised 0.6 percent increase in September, the BEA said. It was previously reported to have increased 0.5 percent in September. Spending is being driven mostly by higher-income households, whose wealth was boosted by the stock market, before the recent AI-led selloff. Historically low layoffs and moderate hiring are also helping other households to sustain spending, though inflation is eroding wage gains. Households are also saving less and dipping into their nest eggs. Economists expect consumer spending to slow into 2027 because of inflation."
+   },
+   {
+    "title": "PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8%",
+    "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "point above the forecast. While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends. ... compared to 50-50 on Tuesday, according to the CME Group's FedWatch."
+   },
+   {
+    "title": "Personal Income and Outlays, October 2026 | U.S. Bureau of Economic Analysis (BEA)",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+    "source": "bea.gov",
+    "published": "",
+    "excerpt": "EMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, November 25, 2026 # Personal Income and Outlays, October 2026 Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays—the sum of PCE, personal interest payments, and personal current transfer payments—increased $69.3 billion in October. Personal saving was $1.00 trillion, and the personal saving rate—personal saving as a percentage of DPI—was 4.1 percent. The increase in current-dollar personal income in October primarily reflected increases in compensation, government social benefits, and personal income receipts on assets. The $63.8 billion increase in current-dollar PCE in October reflected increases of $11.8 billion in spending on goods and $52.1 billion in spending on services. Real PCE decreased $5.8 billion (less than 0.1 percent at a monthly rate) in October. From the preceding month, the PCE price index for October increased 0.3 percent. Excluding food and energy, the PCE price index also increased 0.3 percent. From the same month one year ago, the PCE price index for October increased 3.8 percent. Excluding food and energy, the PCE price index increased 3.3 percent from one year ago. | Personal Income and Related Measures [Percent change from preceding month] | | | | --- | --- | --- | | | September | October |"
+   },
+   {
+    "title": "Trump's GDP Boost, China's Power Surge, Peter Schiff's Crisis Warnings and More: This Week in Economics",
+    "url": "https://www.benzinga.com/markets/economic-data/26/11/63689919/weekly-market-recap-gdp-growth-energy-shortages-housing-crash-financial-risks",
+    "source": "benzinga.com",
+    "published": "",
+    "excerpt": "November 29, 2026, 6:00 AM ETNov 29, ... the week balancing stronger economic data against warnings about energy shortages, financial instability and another potential housing collapse. Here’s a quick recap of the major market stories that stood out over"
+   },
+   {
+    "title": "US consumer prices rise briskly for third straight month | Reuters",
+    "url": "https://www.reuters.com/5f374b32b07b/world/us/us-consumer-prices-rise-above-expectations-october-2026-11-10/",
+    "source": "reuters.com",
+    "published": "",
+    "excerpt": "forecast the CPI would climb 0.3% over the month. The BLS did not publish year-over-year inflation readings because last year's federal government ⁠shutdown prevented the collection of consumer price data in October 2025, leaving no comparison base."
+   },
+   {
+    "title": "US Economy Grew 4.3% in Q3 as GDP Revised Higher and Core Inflation Runs Hot - US News Pulse",
+    "url": "https://usnewspulse.com/business/us-economy-grew-43-in-q3-as-gdp-revised-higher-and-core-inflation-runs-hot",
+    "source": "usnewspulse.com",
+    "published": "",
+    "excerpt": "in the third quarter of 2026, far faster than first estimated, while the Federal Reserve's preferred inflation gauge ran hotter than expected in October ... 25, hand the central bank a difficult pair of signals two weeks before its December meeting:"
+   },
+   {
+    "title": "CPI inflation report: October 2026",
+    "url": "https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Though gasoline prices have been falling in recent weeks, the energy index rose 0.7% and the gasoline index ... The natural gas index, though, was off 0.8%. Food costs accelerated 0 ... 0.9% for beef and 0.5% for meats, poultry, fish and eggs."
+   },
+   {
+    "title": "US Third-Quarter Growth Hits 4.3% as Inflation Pressures the Fed · VietVance",
+    "url": "https://vietvance.com/en/posts/us-growth-inflation-fed-policy-2026-9135",
+    "source": "vietvance.com",
+    "published": "",
+    "excerpt": "Beige Book showed that economic activity expanded modestly in eight of its 12 districts ... to prices and more cautious about nonessential purchases; tourism remained active, while the housing market weakened amid affordability pressures and high"
+   }
+  ],
+  "text": "[1] US inflation hits highest since May after prices climb 3.8% over the last year | US economy | The Guardian (theguardian.com)\nmeeting showed that some expressed concern about inflation’s stickiness. “A few of them warned that further delay risked allowing high inflation to become entrenched or necessitating a larger and more disruptive tightening later,” the minutes said.\n\n[2] US economy roars ahead in third quarter, inflation remains high in October By Reuters (investing.com)\nWASHINGTON, Nov 25 (Reuters) - The US economy grew much faster than initially estimated in the third quarter, while inflation increased further in October, reinforcing expectations that the Federal Reserve will raise interest rates next month and again in early 2027. The sharp upward revision to gross domestic product last quarter, reported by the Commerce Department on Wednesday, marked the quickest economic growth pace in three years. It reflected upgrades to consumer spending and business investment, mostly related to artificial intelligence. Robust domestic demand is fueling inflation, …\n\n[3] US inflation rises - Business Recorder (brecorder.com)\nWASHINGTON: US inflation increased further in October, reinforcing expectations that the Federal Reserve could continue raising interest rates into early 2027. The Personal Consumption Expenditures Price Index rose 0.3 percent last month after an unrevised 0.5 percent gain in September, the Commerce Department’s Bureau of Economic Analysis said on Wednesday. Economists polled by Reuters had forecast PCE inflation climbing 0.3 percent. In the 12 months through October, PCE inflation increased 3.8 percent after advancing 3.6 percent in September. Excluding the volatile food and energy …\n\n[4] PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8% (cnbc.com)\npoint above the forecast. While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends. ... compared to 50-50 on Tuesday, according to the CME Group's FedWatch.\n\n[5] Personal Income and Outlays, October 2026 | U.S. Bureau of Economic Analysis (BEA) (bea.gov)\nEMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, November 25, 2026 # Personal Income and Outlays, October 2026 Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays—the sum of PCE, personal interest payments, and personal current transfer payments—increased …\n\n[6] Trump's GDP Boost, China's Power Surge, Peter Schiff's Crisis Warnings and More: This Week in Economics (benzinga.com)\nNovember 29, 2026, 6:00 AM ETNov 29, ... the week balancing stronger economic data against warnings about energy shortages, financial instability and another potential housing collapse. Here’s a quick recap of the major market stories that stood out over\n\n[7] US consumer prices rise briskly for third straight month | Reuters (reuters.com)\nforecast the CPI would climb 0.3% over the month. The BLS did not publish year-over-year inflation readings because last year's federal government ⁠shutdown prevented the collection of consumer price data in October 2025, leaving no comparison base.\n\n[8] US Economy Grew 4.3% in Q3 as GDP Revised Higher and Core Inflation Runs Hot - US News Pulse (usnewspulse.com)\nin the third quarter of 2026, far faster than first estimated, while the Federal Reserve's preferred inflation gauge ran hotter than expected in October ... 25, hand the central bank a difficult pair of signals two weeks before its December meeting:\n\n[9] CPI inflation report: October 2026 (cnbc.com)\nThough gasoline prices have been falling in recent weeks, the energy index rose 0.7% and the gasoline index ... The natural gas index, though, was off 0.8%. Food costs accelerated 0 ... 0.9% for beef and 0.5% for meats, poultry, fish and eggs.\n\n[10] US Third-Quarter Growth Hits 4.3% as Inflation Pressures the Fed · VietVance (vietvance.com)\nBeige Book showed that economic activity expanded modestly in eight of its 12 districts ... to prices and more cautious about nonessential purchases; tourism remained active, while the housing market weakened amid affordability pressures and high",
+  "hash": "54521ef2214dbc855db8442eeb0d2ac8893266c3655d724423cab5456ecb77b1",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news November 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-29T13:00:56+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Shutdown fight, Democratic leadership race and Nvidia hearings await Congress – WTOP News",
+    "url": "https://wtop.com/us-politics/2026/11/fw-post-holiday-push-for-congress-to-wrap-up-lame-duck-session/",
+    "source": "wtop.com",
+    "published": "",
+    "excerpt": "Congress returns to session on Monday, and lawmakers will need to quickly ramp up and deal with a wide range of issues: the Senate Democratic leadership vote, testimony from recently reinstated Nvidia CEO Jensen Huang and a looming deadline to avoid a government shutdown. Republicans will remain in control for only about four more weeks during the lame duck session, before Democrats take over the House and Senate on Jan. 3, for the 120th Congress. Senate Majority Leader John Thune wants to approve as many judicial nominees as possible in the coming weeks. Lawmakers will need to agree on a new federal spending plan before a Dec. 11 deadline for a government shutdown. After extensive shutdowns last year and earlier this year, both party leaders have indicated they hope a short-term continuing resolution can be approved to avoid more political drama. But some Democrats have said they won’t approve more funding for the war with Iran, and that could complicate matters, as appropriators try to reach a spending agreement that can carry into 2027. Defense Secretary Pete Hegseth has been pressing GOP lawmakers to approve a budget reconciliation bill including $350 billion for the Pentagon, but some Republicans are not on board. Lawmakers also need to approve the National Defense Authorization Act (NDAA), which is the rare legislation that has been passed annually for more than six decades. #### Senate Democrats consider new leadership Senate Democrats plan to vote Tuesday on who will lead their party after a midterm election in which they flipped nine seats, to gain a 56-44 majority next year. Despite the huge gains, some within the party believe it is time to replace Senate Minority Leader Chuck Schumer, 76. Maryland U.S. Sen. Chris Van Hollen is challenging Schumer, arguing he would better represent the change that voters indicated they are seeking after the midterms. He has said that Democrats need to earn the trust that voters put in them with the election results. “My view is that you can’t earn that trust with old leadership,” Van Hollen said. “You need to move on with new leadership.” Van Hollen supports a wide range of reforms for the Senate and believes that ultimately the 60-vote filibuster has to be eliminated. But he has said if he became the party’s leader, that would need to be a discussion within the Democratic caucus. Incoming Senators-elect have said they will not support Schumer as the party leader. But Schumer has maintained that he has more than enough votes to be reelected. Schumer remains the favorite to be reelected as Democratic leader, and many longtime lawmakers still support him. In the House, Democrats have already chosen Hakeem Jeffries as their leader. He is poised to become House Speaker when the new Congress convenes next year. ... He is scheduled to testify behind closed doors starting on Tuesday, before the House Intelligence Committee, the House Foreign Affairs"
+   },
+   {
+    "title": "Let’s make a deal? The 6 bipartisan-curious GOP senators to watch - POLITICO",
+    "url": "https://www.politico.com/news/2026/11/29/senate-republicans-democrats-deals-01183902",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "The Senate can’t advance most bills without 60 votes, Democrats will only have 56, and they will need Republican buy-in if they want any hope of securing President Donald ... pass bills with 51 votes, but many Democratic senators remain wary of taking"
+   },
+   {
+    "title": "The Democratic wave is set to change abortion laws in several states",
+    "url": "https://www.washingtonpost.com/politics/2026/11/29/democratic-wave-will-likely-change-abortion-laws-several-states/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Less than a week after the midterm elections, a Texas Democrat filed a bill in the state House to repeal the near-complete** **abortion ban there, one of the nation’s most restrictive. While voters were not nearly as motivated by abortion as they were the economy this year, Democrats are seizing on the election results as their most sweeping opportunity to reshape abortion law since the Supreme Court overturned *Roe v. Wade* in 2022. Efforts like the one in Texas, where abortion proponents are still staring down a Republican-held Senate, remain uphill battles. ... Lawmakers there and elsewhere who support abortion rights"
+   },
+   {
+    "title": "AP Top U.S. News at 3:15 a.m. EST - AccessNorthGA",
+    "url": "https://accessnorthga.com/ap_article/ap-top-u-s-news-at-1213-a-m-est-5",
+    "source": "accessnorthga.com",
+    "published": "",
+    "excerpt": "storm soaks East Coast The Supreme Court will decide whether assault weapons bans violate the Second Amendment Voters delivered a rebuke. But Trump is sticking to his agenda United Fidelity Bank seized in biggest US bank failure since 2024"
+   },
+   {
+    "title": "How states could expand voting access after Democrats' wins : NPR",
+    "url": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "Nationwide, voting access has largely expanded in the past few decades. But policy trends have been mixed in many Republican-led states. Since 2020, a number of GOP-led states enacted laws that create new voting restrictions, chiefly related to voter registration and mail voting."
+   },
+   {
+    "title": "How California's new House members seek to make their mark - Los Angeles Times",
+    "url": "https://www.latimes.com/politics/story/2026-11-29/how-californias-new-house-members-seek-to-make-their-mark",
+    "source": "latimes.com",
+    "published": "",
+    "excerpt": "next three most populous states of Texas, Florida and New York combined. California Republicans ... four seats from eight seats plus one independent who caucused with the GOP — a rout compounded by district lines redrawn under Proposition 50 to further"
+   },
+   {
+    "title": "Morning Briefing Nov. 29, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-29-2026/4141754",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "The American Civil Liberties Union has filed a class action lawsuit against the Trump administration, alleging that federal authorities are using secretive grand jury subpoenas to identify and investigate those who anonymously criticize US immigration"
+   },
+   {
+    "title": "Iran War, Housing Affordability, Congressional Stock Trading and Trump's OPEC Push: This Week in Politics",
+    "url": "https://www.benzinga.com/news/politics/26/11/63689861/weekly-political-recap-iran-war-congress-trump-oil-politics",
+    "source": "benzinga.com",
+    "published": "",
+    "excerpt": "in January House Democratic leader Hakeem Jeffries (D-N.Y.) pledged to make banning congressional stock trading an early priority when Democrats take control of the House in January. Speaking on CBS News’ “Face the Nation,” he said lawmakers should begin"
+   },
+   {
+    "title": "AP News Summary at 7:43 a.m. EST | National | guardonline.com",
+    "url": "https://www.guardonline.com/news/national/ap-news-summary-at-2-38-a-m-est/article_711c6d03-de2f-53d6-8ce9-637d21beb1f3.html",
+    "source": "guardonline.com",
+    "published": "",
+    "excerpt": "shoppers have remained unfazed by high inflation and economic uncertainty this year, spending billions to kick off ... sales were up 5.8% compared with last year. Meanwhile Adobe ... . That was an 11% increase from last year. Salesforce reports a higher"
+   },
+   {
+    "title": "Site Map - November 29, 2026 - The Washington Post",
+    "url": "https://www.washingtonpost.com/sitemap/2026/11/29/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Stories published on November 29, 2026 ... is set to change abortion laws in several states - Botched air base plot shows Iran’s ambitions and limits in hitting U.S. targets ... - OPEC+ to set oil production targets for 2027 amid internal divisions"
+   }
+  ],
+  "text": "[1] Shutdown fight, Democratic leadership race and Nvidia hearings await Congress – WTOP News (wtop.com)\nCongress returns to session on Monday, and lawmakers will need to quickly ramp up and deal with a wide range of issues: the Senate Democratic leadership vote, testimony from recently reinstated Nvidia CEO Jensen Huang and a looming deadline to avoid a government shutdown. Republicans will remain in control for only about four more weeks during the lame duck session, before Democrats take over the House and Senate on Jan. 3, for the 120th Congress. Senate Majority Leader John Thune wants to approve as many judicial nominees as possible in the coming weeks. Lawmakers will need to agree on a new …\n\n[2] Let’s make a deal? The 6 bipartisan-curious GOP senators to watch - POLITICO (politico.com)\nThe Senate can’t advance most bills without 60 votes, Democrats will only have 56, and they will need Republican buy-in if they want any hope of securing President Donald ... pass bills with 51 votes, but many Democratic senators remain wary of taking\n\n[3] The Democratic wave is set to change abortion laws in several states (washingtonpost.com)\nLess than a week after the midterm elections, a Texas Democrat filed a bill in the state House to repeal the near-complete** **abortion ban there, one of the nation’s most restrictive. While voters were not nearly as motivated by abortion as they were the economy this year, Democrats are seizing on the election results as their most sweeping opportunity to reshape abortion law since the Supreme Court overturned *Roe v. Wade* in 2022. Efforts like the one in Texas, where abortion proponents are still staring down a Republican-held Senate, remain uphill battles. ... Lawmakers there and …\n\n[4] AP Top U.S. News at 3:15 a.m. EST - AccessNorthGA (accessnorthga.com)\nstorm soaks East Coast The Supreme Court will decide whether assault weapons bans violate the Second Amendment Voters delivered a rebuke. But Trump is sticking to his agenda United Fidelity Bank seized in biggest US bank failure since 2024\n\n[5] How states could expand voting access after Democrats' wins : NPR (npr.org)\nNationwide, voting access has largely expanded in the past few decades. But policy trends have been mixed in many Republican-led states. Since 2020, a number of GOP-led states enacted laws that create new voting restrictions, chiefly related to voter registration and mail voting.\n\n[6] How California's new House members seek to make their mark - Los Angeles Times (latimes.com)\nnext three most populous states of Texas, Florida and New York combined. California Republicans ... four seats from eight seats plus one independent who caucused with the GOP — a rout compounded by district lines redrawn under Proposition 50 to further\n\n[7] Morning Briefing Nov. 29, 2026 (aa.com.tr)\nThe American Civil Liberties Union has filed a class action lawsuit against the Trump administration, alleging that federal authorities are using secretive grand jury subpoenas to identify and investigate those who anonymously criticize US immigration\n\n[8] Iran War, Housing Affordability, Congressional Stock Trading and Trump's OPEC Push: This Week in Politics (benzinga.com)\nin January House Democratic leader Hakeem Jeffries (D-N.Y.) pledged to make banning congressional stock trading an early priority when Democrats take control of the House in January. Speaking on CBS News’ “Face the Nation,” he said lawmakers should begin\n\n[9] AP News Summary at 7:43 a.m. EST | National | guardonline.com (guardonline.com)\nshoppers have remained unfazed by high inflation and economic uncertainty this year, spending billions to kick off ... sales were up 5.8% compared with last year. Meanwhile Adobe ... . That was an 11% increase from last year. Salesforce reports a higher\n\n[10] Site Map - November 29, 2026 - The Washington Post (washingtonpost.com)\n# Stories published on November 29, 2026 ... is set to change abortion laws in several states - Botched air base plot shows Iran’s ambitions and limits in hitting U.S. targets ... - OPEC+ to set oil production targets for 2027 amid internal divisions",
+  "hash": "d84a8506995df7a53365e0c4f1a90c71659eb7712c1c3df4a66f8b78488606ce",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities November 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-29T13:01:12+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Celebrity Photos Updated Daily: Laura Whitmore, Mariah Carey, Keke Palmer and More",
+    "url": "https://people.com/star-tracks-sunday-november-29-2026-new-celebrity-photos-updated-daily-12285223",
+    "source": "people.com",
+    "published": "",
+    "excerpt": "Published on November 29, 2026 06:00AM EST Celebrities have been everywhere this week. Laura Whitmore attends the VIP opening of The Snowman in London, while Mariah Carey spreads holiday cheer during a performance in Birmingham, England. Here"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 3:15 a.m. EST | Features | rutlandherald.com",
+    "url": "https://www.rutlandherald.com/features/ap-entertainment/ap-entertainment-summarybrief-at-3-15-a-m-est/article_c8e4368e-5aa3-59af-81ec-bb3017c5db8e.html",
+    "source": "rutlandherald.com",
+    "published": "",
+    "excerpt": "- AP - Nov 29, 2026 - Nov 29, 2026 Updated 4 hrs ago Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85 Mike Love, co-founder of the Beach Boys and lead singer of hits like “California Girls,” has died. He was 85. Love, known for his upbeat vocals and stage presence, helped form the Beach Boys in the early 1960s with his cousins, the Wilson brothers. They gained fame with songs about surfing, cars, and girls. Love’s relationship with Brian Wilson was complex, marked by creative collaboration and legal battles. Despite controversies and a reputation for feuds, Love continued to tour with the Beach Boys. His contributions to music were recognized when he was inducted into the Songwriters Hall of Fame in 2025. Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns NEW YORK (AP) — Macy's 100th Thanksgiving Day Parade took place a few days later than the holiday after being postponed due to bad weather. The parade began Saturday and featured the same balloons, floats, and most of the celebrities originally planned for Thursday. And there were new additions: LL Cool J and Gloria Gaynor. This marks the first time the parade has been postponed. Some marching bands had to extend their stays in New York, facing significant costs. NBC broadcast the event, which offered dry and less windy weather. Organizers faced challenges in deflating and preparing the balloons again for the rescheduled parade. Peter Gabriel on his full moon albums, the future of AI and the end of Genesis LONDON (AP) — Peter Gabriel released the inventive art rock album “o\\i” on Friday. It is a companion piece to 2023's “i/o,” transforming the collection into 25 tracks. Gabriel shared his thoughts in a London-based interview with The Associated Press' Hilary Fox. He discussed the symbolism of full moons, artificial intelligence's impact and the role of activism in music. He believes AI can democratize creativity but acknowledges it could lead to job losses. Gabriel also touched on the importance of speaking out for causes and reflected on his time with Genesis. He attended their final show in London, finding it an emotional and significant moment. Princess Kate takes to the mountains to face mortality in film about cancer recovery LONDON (AP) — Princess Catherine shares her journey of cancer diagnosis and recovery in a new documentary called \"Heal.\" The film follows her as she takes on the Three Peaks Challenge, climbing the tallest mountains in England, Scotland, and Wales. She reflects on the importance of having someone by her side during her darkest times. The documentary highlights her gratitude for medical treatment and the realization that life is short. Proceeds from the film will support the Royal Marsden hospital. Catherine emphasizes holistic healing, balancing effort and acceptance, and the power of vulnerability in connecting with others."
+   },
+   {
+    "title": "November 2026 – Deadline",
+    "url": "https://deadline.com/2026/11/",
+    "source": "deadline.com",
+    "published": "",
+    "excerpt": "### Danny Trejo Claims He “Tried” To Get Out Of Daily Wire’s Pro-ICE Movie: “They’d Sue The Hell Out Of Me” ... shed some light on his involvement in the controversial film. The Mexican-American actor explained"
+   },
+   {
+    "title": "What To Watch On TV And Streaming Sunday, November 29, 2026",
+    "url": "https://www.tvline.com/2326639/what-to-watch-november-29-2026-tv-shows-movies-streaming/",
+    "source": "tvline.com",
+    "published": "",
+    "excerpt": "On TV this Sunday: \"The Gilded Age\" braces for a showdown, Pilate folds under pressure on \"The Chosen,\" and Ashley Williams travels \"Miles to Christmas\" on the Hallmark Channel. ## Showtimes for November 29, 2026 3:00 AM ET ### The Chosen Prime Video At his wife's urging, Pilate refuses to hear the case against Jesus, passing the buck to Herod instead. But when Herod passes it back, Pilate folds under pressure and gives the crowd what they want — and what the disciples fear most. 6:00 PM ET ### Eight Nights for Love Hallmark Channel MOVIE PREMIERE An auction-house employee (Hunter King) receives an antique menorah that transports her to different moments from her past each night of Hanukkah, helping her recognize long-buried feelings for her best friend (Dan Jeannotte). ... ### A Firefighter's Christmas Calendar Lifetime MOVIE PREMIERE ... ### The Greatest Christmas Gift Great American Family MOVIE PREMIERE"
+   },
+   {
+    "title": "Top Entertainment stories of the week: Andy Lau reflects on late fatherhood; Sora Ma quits livestreaming gig after 5 days; Joey Wong drops wedding photos | The Star",
+    "url": "https://www.thestar.com.my/lifestyle/entertainment/2026/11/29/top-entertainment-stories-of-the-week-andy-lau-reflects-on-late-fatherhood-sora-ma-quits-livestreaming-gig-after-5-days-joey-wong-drops-wedding-photos",
+    "source": "thestar.com.my",
+    "published": "",
+    "excerpt": "fatherhood; Sora Ma quits livestreaming gig after 5 ... THE ENTERTAINMENT TEAM Sunday, 29 Nov 2026 | 10:10 AM MYT ... Top Entertainment stories of the week (Nov 23 – Nov 29) 5. 'The Glory' stars Lim Ji-yeon, Lee Do-hyun split after three years"
+   },
+   {
+    "title": "Music News Today — November 29, 2026 — MusicNewsletter.com",
+    "url": "https://musicnewsletter.com/news/daily-signal-20261129",
+    "source": "musicnewsletter.com",
+    "published": "",
+    "excerpt": "world is abuzz with exciting new projects and releases. Reza Rahadian's ... Meanwhile, at the box office, \"Hunger Games: Sunrise on the Reaping\" continues to dominate with a recent $22.5 million haul, while \"Focker-In-Law\" made $10.5 million on Friday"
+   },
+   {
+    "title": "TXT's 'Angel Bite' wins on Music Bank and Music Core, ENHYPEN to play Mad Cool next year: November 29 news briefing — 노놀 매거진",
+    "url": "https://mag.nonol.co.kr/en/article/20261129-a83e9f",
+    "source": "mag.nonol.co.kr",
+    "published": "",
+    "excerpt": "### 1. TXT's 'Angel Bite' wins on Music Bank and Music Core TXT won first place on KBS's Music Bank on the 27th with 'Angel Bite', scoring 9,898 points against 4,049 for fellow nominee NAYEON's 'BABY ANGEL'. It's the song's second music show win, after Show Champion on the 25th. On the 28th, MBC posted a Show! Music Core 'No. 1 fancam' of TXT on its official channel. ### 2. ENHYPEN at Mad Cool next July, JIHYO at Chile's Viña del Mar BELIFT LAB said on the 28th that ENHYPEN will headline Mad Cool 2027, held July 7 to 10 next year in Madrid. The group plays on day three, July 9, and is the only K-pop act on the lineup. TWICE's JIHYO will perform at Chile's 2027 Viña del Mar Festival on February 26, her agency Imithouse announced. Sources: Yonhap · iMBC Entertainment · Sports Kyunghyang (JIHYO) ### 3. ATEEZ heads to seven European cities next spring ATEEZ revealed the European leg of its 2027 world tour on the evening of the 27th. It opens in London on March 31 and runs through Lyon, Berlin, Kraków, Amsterdam and Cologne before closing in Antwerp, Belgium, on April 17: seven cities in six countries. Ticketing dates haven't been announced yet. Sources: Ilgan Sports · CBC News ... Big Ocean revisits god's ... Big Ocean released the digital single 'Make a wish' at 6 p.m. KST on the 28th, a new version of god's 2000 song '촛불하나'. The music video went up on the group's official channel at the same time."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4013560-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "she endured while being treated for cancer in one of the most revealing films about ... -year-old princess, wife of heir-to-the-throne ... during a charity challenge to scale Britain's three highest peaks in 24 hours, which she calls a \"pilgrimage\"."
+   },
+   {
+    "title": "Ogie, Regine, Moira, turn up the music on \"ASAP XP\"",
+    "url": "https://corporate.abs-cbn.com/newsroom/news-releases/2026/11/27/ogie-regine-moira-turn-up-the-music-on-asap-xp?lang=en",
+    "source": "corporate.abs-cbn.com",
+    "published": "",
+    "excerpt": "Alcasid, and Moira Dela Torre bring a powerhouse lineup of performances to “ASAP ... ). Asia’s Songbird Regine Velasquez-Alcasid will ... collaboration. Moira Dela Torre, meanwhile, will deliver heartfelt performances of “Paubaya” and “Torete.”"
+   },
+   {
+    "title": "Music News for Sunday, November 29, 2026 — Headlines & New Albums as Drum Beats | RockBlocks",
+    "url": "https://rockblocks.app/news/2026-11-29",
+    "source": "rockblocks.app",
+    "published": "",
+    "excerpt": "from Sunday, November 29, 2026, each one a drum beat. See ... - Rolling Stone ### See Mike Love and Brian Wilson Close Out Their Last Concerts With Same Song ... ### John Stamos Mourns Beach Boys’ Mike Love: ‘The Deeper the Joy, the Deeper the Sorrow’"
+   }
+  ],
+  "text": "[1] Celebrity Photos Updated Daily: Laura Whitmore, Mariah Carey, Keke Palmer and More (people.com)\nPublished on November 29, 2026 06:00AM EST Celebrities have been everywhere this week. Laura Whitmore attends the VIP opening of The Snowman in London, while Mariah Carey spreads holiday cheer during a performance in Birmingham, England. Here\n\n[2] AP Entertainment SummaryBrief at 3:15 a.m. EST | Features | rutlandherald.com (rutlandherald.com)\n- AP - Nov 29, 2026 - Nov 29, 2026 Updated 4 hrs ago Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85 Mike Love, co-founder of the Beach Boys and lead singer of hits like “California Girls,” has died. He was 85. Love, known for his upbeat vocals and stage presence, helped form the Beach Boys in the early 1960s with his cousins, the Wilson brothers. They gained fame with songs about surfing, cars, and girls. Love’s relationship with Brian Wilson was complex, marked by creative collaboration and legal battles. Despite controversies and a reputation for …\n\n[3] November 2026 – Deadline (deadline.com)\n### Danny Trejo Claims He “Tried” To Get Out Of Daily Wire’s Pro-ICE Movie: “They’d Sue The Hell Out Of Me” ... shed some light on his involvement in the controversial film. The Mexican-American actor explained\n\n[4] What To Watch On TV And Streaming Sunday, November 29, 2026 (tvline.com)\nOn TV this Sunday: \"The Gilded Age\" braces for a showdown, Pilate folds under pressure on \"The Chosen,\" and Ashley Williams travels \"Miles to Christmas\" on the Hallmark Channel. ## Showtimes for November 29, 2026 3:00 AM ET ### The Chosen Prime Video At his wife's urging, Pilate refuses to hear the case against Jesus, passing the buck to Herod instead. But when Herod passes it back, Pilate folds under pressure and gives the crowd what they want — and what the disciples fear most. 6:00 PM ET ### Eight Nights for Love Hallmark Channel MOVIE PREMIERE An auction-house employee (Hunter King) …\n\n[5] Top Entertainment stories of the week: Andy Lau reflects on late fatherhood; Sora Ma quits livestreaming gig after 5 days; Joey Wong drops wedding photos | The Star (thestar.com.my)\nfatherhood; Sora Ma quits livestreaming gig after 5 ... THE ENTERTAINMENT TEAM Sunday, 29 Nov 2026 | 10:10 AM MYT ... Top Entertainment stories of the week (Nov 23 – Nov 29) 5. 'The Glory' stars Lim Ji-yeon, Lee Do-hyun split after three years\n\n[6] Music News Today — November 29, 2026 — MusicNewsletter.com (musicnewsletter.com)\nworld is abuzz with exciting new projects and releases. Reza Rahadian's ... Meanwhile, at the box office, \"Hunger Games: Sunrise on the Reaping\" continues to dominate with a recent $22.5 million haul, while \"Focker-In-Law\" made $10.5 million on Friday\n\n[7] TXT's 'Angel Bite' wins on Music Bank and Music Core, ENHYPEN to play Mad Cool next year: November 29 news briefing — 노놀 매거진 (mag.nonol.co.kr)\n### 1. TXT's 'Angel Bite' wins on Music Bank and Music Core TXT won first place on KBS's Music Bank on the 27th with 'Angel Bite', scoring 9,898 points against 4,049 for fellow nominee NAYEON's 'BABY ANGEL'. It's the song's second music show win, after Show Champion on the 25th. On the 28th, MBC posted a Show! Music Core 'No. 1 fancam' of TXT on its official channel. ### 2. ENHYPEN at Mad Cool next July, JIHYO at Chile's Viña del Mar BELIFT LAB said on the 28th that ENHYPEN will headline Mad Cool 2027, held July 7 to 10 next year in Madrid. The group plays on day three, July 9, and is the …\n\n[8] Reuters Entertainment News Summary | International (devdiscourse.com)\nshe endured while being treated for cancer in one of the most revealing films about ... -year-old princess, wife of heir-to-the-throne ... during a charity challenge to scale Britain's three highest peaks in 24 hours, which she calls a \"pilgrimage\".\n\n[9] Ogie, Regine, Moira, turn up the music on \"ASAP XP\" (corporate.abs-cbn.com)\nAlcasid, and Moira Dela Torre bring a powerhouse lineup of performances to “ASAP ... ). Asia’s Songbird Regine Velasquez-Alcasid will ... collaboration. Moira Dela Torre, meanwhile, will deliver heartfelt performances of “Paubaya” and “Torete.”\n\n[10] Music News for Sunday, November 29, 2026 — Headlines & New Albums as Drum Beats | RockBlocks (rockblocks.app)\nfrom Sunday, November 29, 2026, each one a drum beat. See ... - Rolling Stone ### See Mike Love and Brian Wilson Close Out Their Last Concerts With Same Song ... ### John Stamos Mourns Beach Boys’ Mike Love: ‘The Deeper the Joy, the Deeper the Sorrow’",
+  "hash": "2bf6028641e6912f6837c34510cd626242201dbe773ee4f46391a9790fdef6a1",
+  "notes": []
+ }
+}
