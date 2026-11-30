@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-11-30T13:05:32+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories November 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-30T13:05:32+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Briefing Nov. 30, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Here’s a rundown of all the news you need to start your Monday, including Spain’s right-wing bloc securing an absolute parliamentary majority in snap elections, a 7.4-magnitude earthquake off Alaska’s Aleutian Islands triggering tsunami warning, Israel approving a trial deployment of the International Stabilization Force in Gaza, and US President Donald Trump saying that Iran may have accessed SpaceX’s Starlink satellite internet system at the start of the war with the US and Israel. Spain's conservative Popular Party (PP) and far-right Vox won an absolute parliamentary majority in snap general elections, paving the way for an end to Socialist Prime Minister Pedro Sanchez's eight years in power, according to final provisional results. The Interior Ministry reported the figures after 99.97% of the ballots had been counted, which put the PP, led by Alberto Nunez Feijoo, at 132 seats, followed by Sanchez's Socialist Party (PSOE) with 116. ... The PP and Vox secured 184 seats combined, exceeding the 176 required for an absolute majority in the 350-seat Congress of Deputies by eight. ... - 7.4-magnitude earthquake off Alaska’s Aleutian Islands triggers tsunami warning A magnitude 7.4 earthquake struck off Alaska’s Aleutian Islands on Sunday, triggering a tsunami warning for parts of the state, the US Geological Survey said. Hazardous tsunami waves are possible along coasts within 300 kilometers (186 miles) of the epicenter, according to the US Tsunami Warning Center. The warning covers the Aleutian Islands from Samalga Pass to Attu, including the Pribilof Islands. The earthquake struck the Rat Islands at 0308GMT at a preliminary depth of 31 kilometers (19 miles). The Pacific Tsunami Warning Center said no areas covered by its message appeared to be “immediately threatened,” while the situation remained under investigation. The center said it would update its assessment as more information became available. - Israel approves trial deployment of International Stabilization Force in Gaza Israel announced that its security cabinet had approved allowing the International Stabilization Force (ISF) to enter the Gaza Strip. “The cabinet decided this evening to allow an initial pilot deployment of the International Stabilization Force (ISF) to enter Gaza with one defined mission: disarming Hamas,” the Israeli Foreign Ministry said in a statement. The ministry said that “no reconstruction in Gaza will begin before Hamas is disarmed and the entire Strip is demilitarized.” The Israeli public broadcaster KAN, citing a political source, reported that the decision came amid US pressure to advance President Donald Trump’s Gaza plan. It followed talks between Israeli Prime Minister Benjamin Netanyahu and Trump envoy Jared Kushner, during which Netanyahu indicated he was willing to approve further steps under the plan, KAN reported. The proposed steps include allowing Palestinian police officers to travel to Egypt for training and ensuring their return to Gaza, as well as preparations to establish bases for the multinational force. - Trump says Iran may have accessed Starlink despite denial from Pentagon, SpaceX US President Donald Trump said it is \"possible\" that Iran had access to SpaceX’s Starlink satellite internet system at the beginning of the war with the US and Israel. Trump made the remarks while responding to a reporter’s question as he returned to Washington following the Thanksgiving weekend at his Mar-a-Lago estate in Florida. \"It is possible they would,\" he said. \"We have access to everything that everybody has, whether it's China or Russia. We have more access ... The US Defense Department on Sunday disputed a media report alleging that Iran used the Starlink satellite internet system during military operations against American forces."
+   },
+   {
+    "title": "The 7 things to know for Monday, November 30 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/11/30/7-things-know-monday-november-30/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Jensen Huang is preparing to deliver high-risk testimony in Congress this week. ... Tomorrow and Thursday: The reinstated Nvidia CEO will appear on Capitol Hill as ... Iran used Elon Musk’s Starlink to help wage attacks against the United States."
+   },
+   {
+    "title": "Conservative and far-right parties win Spain’s national election | AP News",
+    "url": "https://apnews.com/newsletter/morning-wire/november-30-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Read more. ... Bill sponsors say the goal is to help more seniors understand the impact of claiming Social Security benefits from the earliest age of eligibility, 62, through age 70. ... ## Tide shifts in Sudan’s war as commanders defect from a notorious militia On an almost weekly basis, senior commanders of the paramilitary Rapid Support Forces have switched sides as they lose ground to the military in a key region. The four-year civil war has devastated the African country and sparked allegations of genocide. Read more. Why this matters: - Earlier this year, the leader of Sudan’s armed forces renewed an offer"
+   },
+   {
+    "title": "News 30 November 2026 - Archive Euronews",
+    "url": "https://www.euronews.com/2026/11/30",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "and school staff 24-hour national strike sees ... - Health news Ebola outbreak kills more than 6,000 in DR Congo as violence slows response The outbreak has so far caused 6,025 deaths, with 12,254 cases recorded in the Democratic Republic of Congo."
+   },
+   {
+    "title": "Daily World Briefing, Nov. 30-Xinhua",
+    "url": "https://english.news.cn/20261130/55c1c8e5bb094f9da7370c62ca308671/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "The country had recorded 12,254 confirmed cases, ... with a case fatality rate of 49.2 percent, according to the latest situation report ... provinces, with the eastern province of Ituri remaining the epicenter, accounting for about two-thirds of all"
+   },
+   {
+    "title": "World news | World | The Guardian",
+    "url": "https://www.theguardian.com/world/2026/nov/30/all",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Sánchez resigns as leader of Spain’s Socialist party ... - ### Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’ Former president, 81, faces charges of crimes against humanity at international criminal court in The Hague"
+   },
+   {
+    "title": "Morning Edition for November 30, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6035878/morning-edition-for-november-30-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Congress returns to D.C. with government funding and Nvidia hearing on its agenda by Eric McDaniel, Leila Fadel ... ### Fort Hood shooter seeks to delay execution with last-minute legal challenge by Eleanor Fitzgerald, Steve Inskeep"
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "November 30, 2026 4:39 AM ET Heard on Morning Edition ... Leila Fadel Steve Inskeep Congress returns with budget negotiations and Nvidia hearing on its agenda, Spain's conservative party wins election, holiday spending expected to break records."
+   },
+   {
+    "title": "Duterte Pleads Not Guilty To Crimes Against Humanity, Trump Welcomes Sánchez's Defeat In Spain Election: Live Updates | HuffPost Latest News",
+    "url": "https://www.huffpost.com/entry/live-updates_n_6b0d40f6e4b0944088255480",
+    "source": "huffpost.com",
+    "published": "",
+    "excerpt": "Humanity At ICC Trial Former Philippines President Rodrigo Duterte on Monday pleaded not guilty to all three charges against him at the International Criminal Court trial in the Hague. Duterte ... s deadly crackdown on drugs from November 2011 to March"
+   },
+   {
+    "title": "10 Things Global News - 30th November 2026",
+    "url": "https://www.10things.news/p/10-things-global-news-30th-november",
+    "source": "10things.news",
+    "published": "",
+    "excerpt": "in The Hague since March 2025. Official government figures put the death toll from his anti-drug campaign at more than 6,000, although human rights groups estimate it could be twice that number. His defence team disputes his links to the alleged crimes."
+   }
+  ],
+  "text": "[1] Morning Briefing Nov. 30, 2026 (aa.com.tr)\nHere’s a rundown of all the news you need to start your Monday, including Spain’s right-wing bloc securing an absolute parliamentary majority in snap elections, a 7.4-magnitude earthquake off Alaska’s Aleutian Islands triggering tsunami warning, Israel approving a trial deployment of the International Stabilization Force in Gaza, and US President Donald Trump saying that Iran may have accessed SpaceX’s Starlink satellite internet system at the start of the war with the US and Israel. Spain's conservative Popular Party (PP) and far-right Vox won an absolute parliamentary majority in snap …\n\n[2] The 7 things to know for Monday, November 30 - The Washington Post (washingtonpost.com)\nJensen Huang is preparing to deliver high-risk testimony in Congress this week. ... Tomorrow and Thursday: The reinstated Nvidia CEO will appear on Capitol Hill as ... Iran used Elon Musk’s Starlink to help wage attacks against the United States.\n\n[3] Conservative and far-right parties win Spain’s national election | AP News (apnews.com)\nRead more. ... Bill sponsors say the goal is to help more seniors understand the impact of claiming Social Security benefits from the earliest age of eligibility, 62, through age 70. ... ## Tide shifts in Sudan’s war as commanders defect from a notorious militia On an almost weekly basis, senior commanders of the paramilitary Rapid Support Forces have switched sides as they lose ground to the military in a key region. The four-year civil war has devastated the African country and sparked allegations of genocide. Read more. Why this matters: - Earlier this year, the leader of Sudan’s armed …\n\n[4] News 30 November 2026 - Archive Euronews (euronews.com)\nand school staff 24-hour national strike sees ... - Health news Ebola outbreak kills more than 6,000 in DR Congo as violence slows response The outbreak has so far caused 6,025 deaths, with 12,254 cases recorded in the Democratic Republic of Congo.\n\n[5] Daily World Briefing, Nov. 30-Xinhua (english.news.cn)\nThe country had recorded 12,254 confirmed cases, ... with a case fatality rate of 49.2 percent, according to the latest situation report ... provinces, with the eastern province of Ituri remaining the epicenter, accounting for about two-thirds of all\n\n[6] World news | World | The Guardian (theguardian.com)\nSánchez resigns as leader of Spain’s Socialist party ... - ### Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’ Former president, 81, faces charges of crimes against humanity at international criminal court in The Hague\n\n[7] Morning Edition for November 30, 2026 : NPR (npr.org)\n### Congress returns to D.C. with government funding and Nvidia hearing on its agenda by Eric McDaniel, Leila Fadel ... ### Fort Hood shooter seeks to delay execution with last-minute legal challenge by Eleanor Fitzgerald, Steve Inskeep\n\n[8] Morning news brief : NPR (npr.org)\nNovember 30, 2026 4:39 AM ET Heard on Morning Edition ... Leila Fadel Steve Inskeep Congress returns with budget negotiations and Nvidia hearing on its agenda, Spain's conservative party wins election, holiday spending expected to break records.\n\n[9] Duterte Pleads Not Guilty To Crimes Against Humanity, Trump Welcomes Sánchez's Defeat In Spain Election: Live Updates | HuffPost Latest News (huffpost.com)\nHumanity At ICC Trial Former Philippines President Rodrigo Duterte on Monday pleaded not guilty to all three charges against him at the International Criminal Court trial in the Hague. Duterte ... s deadly crackdown on drugs from November 2011 to March\n\n[10] 10 Things Global News - 30th November 2026 (10things.news)\nin The Hague since March 2025. Official government figures put the death toll from his anti-drug campaign at more than 6,000, although human rights groups estimate it could be twice that number. His defence team disputes his links to the alleged crimes.",
+  "hash": "5963f73c21f56895de536dc5051e4639cffa9d4358f6cad61fe680024a004fcb",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news November 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-30T13:05:43+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "US growth and inflation reignite rate-hike expectations: What it means for stocks, the Dollar and Gold",
+    "url": "https://www.fxstreet.com/analysis/us-growth-and-inflation-reignite-rate-hike-expectations-what-it-means-for-stocks-the-dollar-and-gold-202611300738",
+    "source": "fxstreet.com",
+    "published": "",
+    "excerpt": "pressures. If inflation were falling rapidly toward 2%, the Fed could potentially tolerate stronger economic growth. But with inflation moving in the opposite direction ... reason to keep monetary policy restrictive. This creates the central problem for"
+   },
+   {
+    "title": "Dollar 'barely moves' despite higher core PCE inflation and stronger US growth",
+    "url": "https://www.fxstreet.com/analysis/dollar-barely-moves-despite-higher-core-pce-inflation-and-stronger-us-growth-202611301225",
+    "source": "fxstreet.com",
+    "published": "",
+    "excerpt": ". Markets now treat a December hike as a done deal and put roughly two-in-three odds on another in January. We still see December as the last hike of ... FOMC plenty of ammunition in upcoming discussions, and certainly raises the risk that we could see"
+   },
+   {
+    "title": "US economy roars ahead in third quarter, inflation remains high in October By Reuters",
+    "url": "https://www.investing.com/news/economy-news/us-inflation-rises-further-in-october-5050840",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Nov 25 (Reuters) - The US economy grew much faster than initially estimated in the third quarter, while inflation increased further in October, reinforcing expectations that the Federal Reserve will raise interest rates next month and again in early 2027. The sharp upward revision to gross domestic product last quarter, reported by the Commerce Department on Wednesday, marked the quickest economic growth pace in three years. It reflected upgrades to consumer spending and business investment, mostly related to artificial intelligence. Robust domestic demand is fueling inflation, with a measure of underlying price pressures in October posting its biggest year-over-year increase since late 2023. The economy has powered ahead despite the ongoing US-Israeli war with Iran. \"It is more urgent than ever that Fed officials step up the pace of interest rate hikes to cool off economic demand,\" said Christopher Rupkey, chief economist at FWDBONDS. \"It was once thought that import tariffs and energy prices from the Mideast war were one-off factors behind the higher inflation numbers, but increasingly the inflation fires look to be stoked by old-fashioned economic demand pressures.\" GDP increased at a 4.3% annualized rate last quarter, the Commerce Department’s Bureau of Economic Analysis said in its second estimate of third-quarter GDP. It was the fastest pace since the third quarter of 2023. The economy was previously estimated to have grown at a 3.4% pace. Economists polled by Reuters had expected GDP growth to be revised up to a 3.5% pace. The economy grew at a 2.2% rate in the April-June quarter. Growth in consumer spending, which accounts for more than two-thirds of the economy, was revised up to a 4.2% rate. That was the strongest pace since the fourth quarter of 2024 and was an upgrade from the previously reported 3.8% pace. Spending is being driven mostly by higher-income households, whose wealth was boosted by the stock market before the ongoing AI-led selloff. Economists expect consumer spending to slow to a still-healthy pace in the fourth quarter, though declining gasoline prices should ease some of the financial pressure on middle- and lower-income households. Average retail gasoline prices have dropped below $4 a gallon for the first time since mid-July, data from the US Energy Information Administration showed. Disposable household income, adjusted for taxes and inflation, rebounded in October, and the saving rate increased after declining for two straight months, the BEA said in another report. ... But some of the relief at the gasoline ... The Personal Consumption Expenditures Price Index increased 0.3% in October after gaining 0.5% in September, the BEA said. PCE inflation was lifted by higher prices for goods, including food and household furnishings, as well as services such as recreation, dining out and hotel stays. In the 12 months through October, PCE inflation increased 3.8% after advancing 3.6% in September. Excluding the volatile food and energy components, the PCE Price Index increased 0.3% for the third straight month. So-called core PCE inflation increased 3.3% on a year-over-year basis in October, the largest advance since November 2023, after climbing 3.1% in September. The Fed tracks the PCE price measures for its 2% inflation target. Financial markets have priced in a quarter-percentage-point rate hike at the US central bank’s December 8-9 meeting from the current 3.75%-4.00% range, and are expecting another increase in January, CME Group’s FedWatch tool showed. Fed Governor Christopher Waller has signaled he could support a bigger half-percentage-point rate increase to quell inflation. Economists, however, said tightening financial market conditions amid an equities selloff had reduced the need for such an aggressive move."
+   },
+   {
+    "title": "Personal Income and Outlays, October 2026 | U.S. Bureau of Economic Analysis (BEA)",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+    "source": "bea.gov",
+    "published": "",
+    "excerpt": "EMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, November 25, 2026 # Personal Income and Outlays, October 2026 Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays—the sum of PCE, personal interest payments, and personal current transfer payments—increased $69.3 billion in October. Personal saving was $1.00 trillion, and the personal saving rate—personal saving as a percentage of DPI—was 4.1 percent. The increase in current-dollar personal income in October primarily reflected increases in compensation, government social benefits, and personal income receipts on assets. The $63.8 billion increase in current-dollar PCE in October reflected increases of $11.8 billion in spending on goods and $52.1 billion in spending on services. Real PCE decreased $5.8 billion (less than 0.1 percent at a monthly rate) in October. From the preceding month, the PCE price index for October increased 0.3 percent. Excluding food and energy, the PCE price index also increased 0.3 percent. From the same month one year ago, the PCE price index for October increased 3.8 percent. Excluding food and energy, the PCE price index increased 3.3 percent from one year ago."
+   },
+   {
+    "title": "Treasury yields mixed on final November trading day as markets await jobs data",
+    "url": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Treasury yields were mixed on the final trading day of November as investors returned from Friday's holiday-shortened session, with a busy week of ... point to an increase of 90,000 jobs last month, while unemployment is expected to hold firm at"
+   },
+   {
+    "title": "PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8%",
+    "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "0.1 percentage point above the forecast. While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends. ... -than-expected core inflation figure, expectations eased a bit"
+   },
+   {
+    "title": "U.S. inflation report highlights strain of rising food, energy and housing costs - Montreal Mount Royal",
+    "url": "https://montreal.localnews.com/u-s-inflation-report-highlights-strain-of-rising-food-energy-and-housing-costs/",
+    "source": "montreal.localnews.com",
+    "published": "",
+    "excerpt": ". And the — perhaps the most troubling part is that ... not coming down, is probably not mostly driven by oil prices or tariffs or things that might be transitory. ... , rising way too fast, far higher than our target rate of 2 percent inflation."
+   },
+   {
+    "title": "Is The Fed Fighting The Wrong War? You Don't Fix A Supply Shock By Hiking, Says This Strategist",
+    "url": "https://finance.yahoo.com/economy/policy/articles/fed-fighting-wrong-war-dont-060224866.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "ago when the lingering effects of pandemic-era demand shocks were the driver.\" ... by energy sector prices. Meanwhile, Core PCE, which came in at ... %, was also impacted by supply shocks, which accounted for more than two-thirds of excess inflation."
+   },
+   {
+    "title": "Inflation remains stubbornly high, despite a drop in gas prices | PBS News",
+    "url": "https://www.pbs.org/newshour/economy/inflation-remains-stubbornly-high-despite-a-drop-in-gas-prices",
+    "source": "pbs.org",
+    "published": "",
+    "excerpt": ". The stubbornly elevated price figures come as the economy is expanding at a healthy pace, driven by strong consumer spending and surging ... Gas prices rose just 0.8% last month, according to the department, after surging 9.2% in September. Food prices,"
+   },
+   {
+    "title": "US inflation hits highest since May after prices climb 3.8% over the last year | US economy | The Guardian",
+    "url": "https://www.theguardian.com/business/2026/nov/25/consumer-prices-september-october-energy-inflation",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Energy prices, including gas prices at the pump, have cooled, going from a high of $4. ... a gallon in early October to $3.61 a gallon by mid-November, according to AAA. ... “A few of them warned that further delay risked allowing high inflation to"
+   }
+  ],
+  "text": "[1] US growth and inflation reignite rate-hike expectations: What it means for stocks, the Dollar and Gold (fxstreet.com)\npressures. If inflation were falling rapidly toward 2%, the Fed could potentially tolerate stronger economic growth. But with inflation moving in the opposite direction ... reason to keep monetary policy restrictive. This creates the central problem for\n\n[2] Dollar 'barely moves' despite higher core PCE inflation and stronger US growth (fxstreet.com)\n. Markets now treat a December hike as a done deal and put roughly two-in-three odds on another in January. We still see December as the last hike of ... FOMC plenty of ammunition in upcoming discussions, and certainly raises the risk that we could see\n\n[3] US economy roars ahead in third quarter, inflation remains high in October By Reuters (investing.com)\nWASHINGTON, Nov 25 (Reuters) - The US economy grew much faster than initially estimated in the third quarter, while inflation increased further in October, reinforcing expectations that the Federal Reserve will raise interest rates next month and again in early 2027. The sharp upward revision to gross domestic product last quarter, reported by the Commerce Department on Wednesday, marked the quickest economic growth pace in three years. It reflected upgrades to consumer spending and business investment, mostly related to artificial intelligence. Robust domestic demand is fueling inflation, …\n\n[4] Personal Income and Outlays, October 2026 | U.S. Bureau of Economic Analysis (BEA) (bea.gov)\nEMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, November 25, 2026 # Personal Income and Outlays, October 2026 Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays—the sum of PCE, personal interest payments, and personal current transfer payments—increased …\n\n[5] Treasury yields mixed on final November trading day as markets await jobs data (cnbc.com)\nTreasury yields were mixed on the final trading day of November as investors returned from Friday's holiday-shortened session, with a busy week of ... point to an increase of 90,000 jobs last month, while unemployment is expected to hold firm at\n\n[6] PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8% (cnbc.com)\n0.1 percentage point above the forecast. While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends. ... -than-expected core inflation figure, expectations eased a bit\n\n[7] U.S. inflation report highlights strain of rising food, energy and housing costs - Montreal Mount Royal (montreal.localnews.com)\n. And the — perhaps the most troubling part is that ... not coming down, is probably not mostly driven by oil prices or tariffs or things that might be transitory. ... , rising way too fast, far higher than our target rate of 2 percent inflation.\n\n[8] Is The Fed Fighting The Wrong War? You Don't Fix A Supply Shock By Hiking, Says This Strategist (finance.yahoo.com)\nago when the lingering effects of pandemic-era demand shocks were the driver.\" ... by energy sector prices. Meanwhile, Core PCE, which came in at ... %, was also impacted by supply shocks, which accounted for more than two-thirds of excess inflation.\n\n[9] Inflation remains stubbornly high, despite a drop in gas prices | PBS News (pbs.org)\n. The stubbornly elevated price figures come as the economy is expanding at a healthy pace, driven by strong consumer spending and surging ... Gas prices rose just 0.8% last month, according to the department, after surging 9.2% in September. Food prices,\n\n[10] US inflation hits highest since May after prices climb 3.8% over the last year | US economy | The Guardian (theguardian.com)\nEnergy prices, including gas prices at the pump, have cooled, going from a high of $4. ... a gallon in early October to $3.61 a gallon by mid-November, according to AAA. ... “A few of them warned that further delay risked allowing high inflation to",
+  "hash": "5f1ba36205c166b00d421f7d51b37b0bbec54f2915b74c4e50d9333c1e46fb2d",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news November 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-30T13:05:57+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
+    "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Sunday he has “north of 15” votes in his bid to become the next Senate ... leader, short of the 28 he needs to defeat Chuck Schumer in Tuesday’s vote, but greater than the seven senators ... , predicted the result of the leadership contest would be known"
+   },
+   {
+    "title": "Morning Edition for November 30, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6035878/morning-edition-for-november-30-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "returns to D.C. with government funding and Nvidia hearing on its agenda ... , D-Md., on what's at stake in congressional budget negotiations ... ### New Mexico will start to pay lawmakers, but some question if standards will also rise by Florian Knowles"
+   },
+   {
+    "title": "The 7 things to know for Monday, November 30 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/11/30/7-things-know-monday-november-30/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: Jensen Huang; Spanish election; foie gras ban Today’s seven most important and interesting stories. Today at 6:15 a.m. EST By Jamie Ross ... ## 1 Jensen Huang is preparing to deliver high-risk testimony in Congress this week."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/11/30",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "2028 presidential hopefuls from blowing it on the border as badly as their last two presidential nominees. Why it matters: Immigration experts expect a post-Trump border surge regardless of who wins, and the party is bitterly divided over what changes —"
+   },
+   {
+    "title": "Congress returns for jam-packed session: Here's what to watch for",
+    "url": "https://thehill.com/newsletters/morning-report/6247976-congress-lame-duck-finale-senate-leadership-fight-trump-administration/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "The weeks-long battle over who should lead Senate Democrats in their incoming majority will come ... . He repeated on Sunday that more than 15 senators support his ... the challenge is a warning shot from progressives seeking to push Schumer to the"
+   },
+   {
+    "title": "Congress' Busy Week Ahead, Conservatives Win Spain Election, Record Holiday Spending : Up First from NPR : NPR",
+    "url": "https://www.npr.org/2026/11/30/nx-s1-6057832/congress-busy-week-ahead-conservatives-win-spain-election-record-holiday-spending",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "Congress returns from Thanksgiving with less than two weeks to avoid a government shutdown, as lawmakers also weigh new restrictions on stock trading by elected officials and prepare to question Nvidia CEO Jensen Huang over national security concerns."
+   },
+   {
+    "title": "Supreme Court to weigh in on AR-15s and a win for the right in Spain sends shockwaves across Europe: Morning Rundown",
+    "url": "https://www.nbcnews.com/news/us-news/supreme-court-ar-15s-conservative-parties-win-spain-morning-rundown-rcna611746",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "banned AR-15-type weapons after the Sandy Hook shooting — and the other from Cook County, Illinois. In previous rulings, the court ... or are in “common use” and thus protected by the Constitution."
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "# Morning news brief November 30, 2026 4:39 AM ET Heard on Morning Edition By Leila Fadel Steve Inskeep Congress returns with budget negotiations and Nvidia hearing on its agenda, Spain's conservative party wins election, holiday spending"
+   },
+   {
+    "title": "This week: Senate Democrats elect a leader, Nvidia CEO testifies | Roll Call",
+    "url": "https://rollcall.com/2026/11/30/this-week-senate-democrats-elect-a-leader-nvidia-ceo-testifies",
+    "source": "rollcall.com",
+    "published": "",
+    "excerpt": "Recently reinstated CEO Jensen Huang is scheduled to appear behind closed doors for a transcribed interview with a trio of House committees on ... testify publicly on Thursday before the Senate Banking, Housing and Urban Affairs Committee. Huang"
+   },
+   {
+    "title": "Congress strains to finish lame-duck business - POLITICO",
+    "url": "https://www.politico.com/newsletters/inside-congress/2026/11/30/congress-strains-to-finish-lame-duck-business-01184710",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "The 119th Congress is back with less than three weeks scheduled to finish its work. Lawmakers are facing a Dec. 11 deadline to strike a deal to avoid a government shutdown while also grappling with a long list of must-pass and GOP-priority bills. That includes the annual defense policy bill; farm bill; nominations; and legislation on permitting reform, college athletics and to ban congressional stock trading. Here’s what we’re watching on each front: — GOVERNMENT FUNDING: Top appropriators are expected to continue negotiations this week on the text of a stopgap funding measure after talking through recess, Jennifer Scholtes and Jordain Carney report. Negotiators are still settling on so-called “anomalies” to boost funding for some programs while retaining status-quo spending levels elsewhere. A group of Senate Democrats drafting a proposal to cut off Iran war funding as part of the spending deal has yet to present the plan to their caucus. Some Republicans are expecting any"
+   }
+  ],
+  "text": "[1] Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live (theguardian.com)\nSunday he has “north of 15” votes in his bid to become the next Senate ... leader, short of the 28 he needs to defeat Chuck Schumer in Tuesday’s vote, but greater than the seven senators ... , predicted the result of the leadership contest would be known\n\n[2] Morning Edition for November 30, 2026 : NPR (npr.org)\nreturns to D.C. with government funding and Nvidia hearing on its agenda ... , D-Md., on what's at stake in congressional budget negotiations ... ### New Mexico will start to pay lawmakers, but some question if standards will also rise by Florian Knowles\n\n[3] The 7 things to know for Monday, November 30 - The Washington Post (washingtonpost.com)\n# Catch up quickly: Jensen Huang; Spanish election; foie gras ban Today’s seven most important and interesting stories. Today at 6:15 a.m. EST By Jamie Ross ... ## 1 Jensen Huang is preparing to deliver high-risk testimony in Congress this week.\n\n[4] Politics & Policy - Axios (axios.com)\n2028 presidential hopefuls from blowing it on the border as badly as their last two presidential nominees. Why it matters: Immigration experts expect a post-Trump border surge regardless of who wins, and the party is bitterly divided over what changes —\n\n[5] Congress returns for jam-packed session: Here's what to watch for (thehill.com)\nThe weeks-long battle over who should lead Senate Democrats in their incoming majority will come ... . He repeated on Sunday that more than 15 senators support his ... the challenge is a warning shot from progressives seeking to push Schumer to the\n\n[6] Congress' Busy Week Ahead, Conservatives Win Spain Election, Record Holiday Spending : Up First from NPR : NPR (npr.org)\nCongress returns from Thanksgiving with less than two weeks to avoid a government shutdown, as lawmakers also weigh new restrictions on stock trading by elected officials and prepare to question Nvidia CEO Jensen Huang over national security concerns.\n\n[7] Supreme Court to weigh in on AR-15s and a win for the right in Spain sends shockwaves across Europe: Morning Rundown (nbcnews.com)\nbanned AR-15-type weapons after the Sandy Hook shooting — and the other from Cook County, Illinois. In previous rulings, the court ... or are in “common use” and thus protected by the Constitution.\n\n[8] Morning news brief : NPR (npr.org)\n# Morning news brief November 30, 2026 4:39 AM ET Heard on Morning Edition By Leila Fadel Steve Inskeep Congress returns with budget negotiations and Nvidia hearing on its agenda, Spain's conservative party wins election, holiday spending\n\n[9] This week: Senate Democrats elect a leader, Nvidia CEO testifies | Roll Call (rollcall.com)\nRecently reinstated CEO Jensen Huang is scheduled to appear behind closed doors for a transcribed interview with a trio of House committees on ... testify publicly on Thursday before the Senate Banking, Housing and Urban Affairs Committee. Huang\n\n[10] Congress strains to finish lame-duck business - POLITICO (politico.com)\nThe 119th Congress is back with less than three weeks scheduled to finish its work. Lawmakers are facing a Dec. 11 deadline to strike a deal to avoid a government shutdown while also grappling with a long list of must-pass and GOP-priority bills. That includes the annual defense policy bill; farm bill; nominations; and legislation on permitting reform, college athletics and to ban congressional stock trading. Here’s what we’re watching on each front: — GOVERNMENT FUNDING: Top appropriators are expected to continue negotiations this week on the text of a stopgap funding measure after talking …",
+  "hash": "7de44c1da6f6cafd20ac303fa5f5481e2c613e33a1832d229995eae502de104f",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities November 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-30T13:06:12+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Celebrity Photos Updated Daily: Taylor Momsen, Raye, Madelyn Cline and More",
+    "url": "https://people.com/star-tracks-monday-november-30-2026-new-celebrity-photos-updated-daily-12287820",
+    "source": "people.com",
+    "published": "",
+    "excerpt": "Published on November 30, 2026 06:00AM EST Celebrities have been everywhere this week. Taylor Momsen rocks out in Manchester, England, while Raye performs during the Macy’s Thanksgiving Day Parade in N.Y.C."
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 4:13 a.m. EST | Features | rutlandherald.com",
+    "url": "https://www.rutlandherald.com/features/ap-entertainment/ap-entertainment-summarybrief-at-4-13-a-m-est/article_722f3401-7c80-5767-9f9b-9624d28ab867.html",
+    "source": "rutlandherald.com",
+    "published": "",
+    "excerpt": "- Nov 30, 2026 - Nov 30, 2026 Updated 56 mins ago The death of Mike Love of the Beach Boys brings tributes and sorrow from family, admirers Mike Love, a founding member of the Beach Boys, is being remembered a day after his death at age 85. Love last performed in October in Nashville, Tennessee, with a touring version of the Beach Boys. Actor and musician John Stamos was on stage that night. After learning about Love's death, Stamos said he would cry himself to sleep. “The deeper the joy, the deeper the sorrow,” Stamos says. Al Jardine, one of the original Beach Boys, wrote on Facebook, “RIP Mike Love.” Love co-wrote and sang lead on such 1960s classics as “Surfin’ USA” and “California Girls.” ... NEW YORK (AP) — Macy's 100th Thanksgiving Day Parade took place a few days later than ... ‘The Hunger Games’ dominates Thanksgiving box office while Disney's ‘Hexed’ starts slow Studio estimates on Sunday say “The Hunger Games: Sunrise on the Reaping” is leading the box office for a second weekend, earning $56.8 million. Its total now stands at $419.2 million. “Focker In-Law” debuts in second place with $26.4 million. “Hexed,” Disney Animation's first original feature in three years, lands in third with $20 million. “The Further Mis-Adventures of Cliff Booth” earns $2.7 million debuting in a relatively few 252 locations. Overall, Thanksgiving box office numbers are down 23% from last year, but the annual domestic box office is up 18.7%. Box office analysts predict that earnings will surpass $10 billion for the first time since the pandemic. Peter Gabriel on his full moon albums, the future of AI and the end of Genesis LONDON (AP) — Peter Gabriel released the inventive art rock album “o\\i” on Friday. It is a companion piece to 2023's “i/o,” transforming the collection into 25 tracks. Gabriel shared his thoughts in a London-based interview with The Associated Press' Hilary Fox. He discussed the symbolism of full moons, artificial intelligence's impact and the role of activism in music. He believes AI can democratize creativity but acknowledges it could lead to job losses. Gabriel also touched on the importance of speaking out for causes and reflected on his time with Genesis. He attended their final show in London, finding it an emotional and significant moment. Princess Kate takes to the mountains to face mortality in film about cancer recovery LONDON (AP) — Princess Catherine shares her journey of cancer diagnosis and recovery in a new documentary called \"Heal.\" The film follows her as she takes on the Three Peaks Challenge, climbing the tallest mountains in England, Scotland, and Wales. She reflects on the importance of having someone by her side during her darkest times. The documentary highlights her gratitude for medical treatment and the realization that life is short. Proceeds from the film will support the Royal Marsden hospital. Catherine emphasizes holistic healing, balancing effort and acceptance, and the power of vulnerability in connecting with others."
+   },
+   {
+    "title": "Ann Wilson Cancels Sydney Concerts After Breaking Her Leg",
+    "url": "https://www.rollingstone.com/music/music-news/ann-wilson-sydney-concert-cancellation-broken-leg-1235665909/",
+    "source": "rollingstone.com",
+    "published": "",
+    "excerpt": "Ann Wilson has cancelled her upcoming concerts in Sydney after breaking her femur. The Heart singer shared a statement on Instagram, noting that she is receiving “immediate medical care.” “Ann Wilson has cancelled her upcoming Sydney appearances after breaking her femur earlier today,” the statement reads. “As a result, tonight’s Ann Wilson & Tripsitter concert at The State Theatre in Sydney, Australia, and her upcoming appearance with José Carreras and Friends will not take place. Wilson is receiving immediate medical care for the injury.” Wilson was scheduled to perform today, Nov. 30, at Sydney’s State Theatre with her band Tripsitter and on Dec. 5 as part of the José Carreras and Friends concert at the Gabba. Refunds will be given to ticket holders of today’s show. The statement added that “further updates will be shared as they become available.”"
+   },
+   {
+    "title": "What To Watch On TV And Streaming Monday, November 30, 2026",
+    "url": "https://www.tvline.com/2326192/what-to-watch-november-30-2026-tv-shows-movies-streaming/",
+    "source": "tvline.com",
+    "published": "",
+    "excerpt": "Wonderful World of Disney: Holiday Spectacular Quinta Brunson narrates the annual special that shares how the Disney Parks sparkle to life for ... holidays, with host Derek Hough and musical performances by Kelly Clarkson, Alanis Morissette, and more."
+   },
+   {
+    "title": "Once reviled by cinemas, Netflix warms up to the big screen - Los Angeles Times",
+    "url": "https://www.latimes.com/entertainment-arts/business/story/2026-11-30/once-reviled-by-cinemas-netflix-warms-up-to-big-screen",
+    "source": "latimes.com",
+    "published": "",
+    "excerpt": "Nov. 30, 2026 3 AM PT - Netflix is taking two films to Imax, including David Fincher’s “Cliff Booth” follow-up and Greta Gerwig’s “Narnia,” which is slated for an unusually long 45-day theatrical run. - The shift comes amid investor pressure and criticism from filmmakers and theater chains over Netflix’s short theatrical windows and strained relationships with Hollywood talent. - The streamer says it remains open to longer theatrical releases for certain films, but the priority remains its streaming subscription business. The king of the small screen is taking a large step toward the big screen. On Wednesday, Netflix released “ The Further Mis-Adventures of Cliff Booth,” the David Fincher-directed follow-up to 2019’s “Once Upon a Time ... in Hollywood,” on 525 wide screens across the U.S. and Canada. The much-anticipated movie has generated $5.6 million in global ticket sales and is the first of two Imax releases from Netflix. The next will come in February with Greta Gerwig’s"
+   },
+   {
+    "title": "November 2026 – Deadline",
+    "url": "https://deadline.com/2026/11/",
+    "source": "deadline.com",
+    "published": "",
+    "excerpt": "### BBC Buys First Microdrama With Cooking Thriller ‘Chef’s Kiss’ The BBC is serving up some serious microdrama ... ’s 100-year-old broadcaster has bought its first vertical video, a cooking thriller starring actors from The Witcher and Supacell, about"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4013804-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "back to US US President Donald ⁠Trump said on Sunday that he is working on legislation ⁠to ​bring back production of film, TV and other entertainment to ... US, keen ⁠to reduce Hollywood's growing reliance on overseas production hubs. Hollywood"
+   },
+   {
+    "title": "News 30 November 2026 - Archive Euronews",
+    "url": "https://www.euronews.com/2026/11/30",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": ", woof! Buenos Aires festival puts dogs in the spotlight Dogs joined filmmakers and ... enthusiasts, with 10 short films competing for the festival's top prize ... week David Harbour returns as a John Wick-style Santa in 'Violent Night 2' while London'"
+   },
+   {
+    "title": "The Mistress Carrie ‘Sit Rep’ 11-30-2026 – Mistress Carrie",
+    "url": "https://mistresscarrie.com/the-mistress-carrie-sit-rep-11-30-2026/",
+    "source": "mistresscarrie.com",
+    "published": "",
+    "excerpt": "This is the Mistress Carrie Situation Report! The ‘Sit Rep’ your daily Entertainment headlines, Industry Info, and everything ROCK, all in 5 minutes! 11-30-2026. ... ! Mastodon Ann Wilson GTA 6 Kelly Osbourne Beach Boys Metallica The CEO New films in"
+   },
+   {
+    "title": "Music News Today — November 30, 2026 — MusicNewsletter.com",
+    "url": "https://musicnewsletter.com/news/daily-signal-20261130",
+    "source": "musicnewsletter.com",
+    "published": "",
+    "excerpt": ") • Indonesian Family Drama ‘Somewhere Between’ Explores Faith, Death and Social Injustice at JAFF Market (variety.com) • ‘The Gilded Age’ ... Disastrous Presidential Dinner: ‘It’s Devastating for Her’ (variety."
+   }
+  ],
+  "text": "[1] Celebrity Photos Updated Daily: Taylor Momsen, Raye, Madelyn Cline and More (people.com)\nPublished on November 30, 2026 06:00AM EST Celebrities have been everywhere this week. Taylor Momsen rocks out in Manchester, England, while Raye performs during the Macy’s Thanksgiving Day Parade in N.Y.C.\n\n[2] AP Entertainment SummaryBrief at 4:13 a.m. EST | Features | rutlandherald.com (rutlandherald.com)\n- Nov 30, 2026 - Nov 30, 2026 Updated 56 mins ago The death of Mike Love of the Beach Boys brings tributes and sorrow from family, admirers Mike Love, a founding member of the Beach Boys, is being remembered a day after his death at age 85. Love last performed in October in Nashville, Tennessee, with a touring version of the Beach Boys. Actor and musician John Stamos was on stage that night. After learning about Love's death, Stamos said he would cry himself to sleep. “The deeper the joy, the deeper the sorrow,” Stamos says. Al Jardine, one of the original Beach Boys, wrote on Facebook, “RIP …\n\n[3] Ann Wilson Cancels Sydney Concerts After Breaking Her Leg (rollingstone.com)\nAnn Wilson has cancelled her upcoming concerts in Sydney after breaking her femur. The Heart singer shared a statement on Instagram, noting that she is receiving “immediate medical care.” “Ann Wilson has cancelled her upcoming Sydney appearances after breaking her femur earlier today,” the statement reads. “As a result, tonight’s Ann Wilson & Tripsitter concert at The State Theatre in Sydney, Australia, and her upcoming appearance with José Carreras and Friends will not take place. Wilson is receiving immediate medical care for the injury.” Wilson was scheduled to perform today, Nov. 30, at …\n\n[4] What To Watch On TV And Streaming Monday, November 30, 2026 (tvline.com)\nWonderful World of Disney: Holiday Spectacular Quinta Brunson narrates the annual special that shares how the Disney Parks sparkle to life for ... holidays, with host Derek Hough and musical performances by Kelly Clarkson, Alanis Morissette, and more.\n\n[5] Once reviled by cinemas, Netflix warms up to the big screen - Los Angeles Times (latimes.com)\nNov. 30, 2026 3 AM PT - Netflix is taking two films to Imax, including David Fincher’s “Cliff Booth” follow-up and Greta Gerwig’s “Narnia,” which is slated for an unusually long 45-day theatrical run. - The shift comes amid investor pressure and criticism from filmmakers and theater chains over Netflix’s short theatrical windows and strained relationships with Hollywood talent. - The streamer says it remains open to longer theatrical releases for certain films, but the priority remains its streaming subscription business. The king of the small screen is taking a large step toward the big …\n\n[6] November 2026 – Deadline (deadline.com)\n### BBC Buys First Microdrama With Cooking Thriller ‘Chef’s Kiss’ The BBC is serving up some serious microdrama ... ’s 100-year-old broadcaster has bought its first vertical video, a cooking thriller starring actors from The Witcher and Supacell, about\n\n[7] Reuters Entertainment News Summary | International (devdiscourse.com)\nback to US US President Donald ⁠Trump said on Sunday that he is working on legislation ⁠to ​bring back production of film, TV and other entertainment to ... US, keen ⁠to reduce Hollywood's growing reliance on overseas production hubs. Hollywood\n\n[8] News 30 November 2026 - Archive Euronews (euronews.com)\n, woof! Buenos Aires festival puts dogs in the spotlight Dogs joined filmmakers and ... enthusiasts, with 10 short films competing for the festival's top prize ... week David Harbour returns as a John Wick-style Santa in 'Violent Night 2' while London'\n\n[9] The Mistress Carrie ‘Sit Rep’ 11-30-2026 – Mistress Carrie (mistresscarrie.com)\nThis is the Mistress Carrie Situation Report! The ‘Sit Rep’ your daily Entertainment headlines, Industry Info, and everything ROCK, all in 5 minutes! 11-30-2026. ... ! Mastodon Ann Wilson GTA 6 Kelly Osbourne Beach Boys Metallica The CEO New films in\n\n[10] Music News Today — November 30, 2026 — MusicNewsletter.com (musicnewsletter.com)\n) • Indonesian Family Drama ‘Somewhere Between’ Explores Faith, Death and Social Injustice at JAFF Market (variety.com) • ‘The Gilded Age’ ... Disastrous Presidential Dinner: ‘It’s Devastating for Her’ (variety.",
+  "hash": "48044aa841950706bdcbfffd4cd03bc741e9b1fbd658645c1927e43e34ee9835",
+  "notes": []
+ }
+}
