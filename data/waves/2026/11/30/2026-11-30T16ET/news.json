@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-11-30T21:04:49+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories November 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-30T21:04:49+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Briefing Nov. 30, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "- 7.4-magnitude earthquake off Alaska’s Aleutian Islands triggers tsunami warning A magnitude 7.4 earthquake struck off Alaska’s Aleutian Islands on Sunday, triggering a tsunami warning for parts of the state, the US Geological Survey said. Hazardous tsunami waves are possible along coasts within 300 kilometers (186 miles) of the epicenter, according to the US Tsunami Warning Center. The warning covers the Aleutian Islands from Samalga Pass to Attu, including the Pribilof Islands. The earthquake struck the Rat Islands at 0308GMT at a preliminary depth of 31 kilometers (19 miles). The Pacific Tsunami Warning Center said no areas covered by its message appeared to be “immediately threatened,” while the situation remained under investigation. The center said it would update its assessment as more information became available. ... Israel announced that its security cabinet had approved allowing the International Stabilization Force (ISF) to enter the Gaza Strip."
+   },
+   {
+    "title": "Headlines for November 30, 2026 | Democracy Now!",
+    "url": "https://www.democracynow.org/2026/11/30/headlines",
+    "source": "democracynow.org",
+    "published": "",
+    "excerpt": "## Former Philippines President Rodrigo Duterte Pleads Not Guilty at ICC Trial ... Prosecutors allege that from 2011 to 2019, Duterte created, funded and armed death squads that killed as many as 30,000 people in anti-drug operations, according to"
+   },
+   {
+    "title": "World news | World | The Guardian",
+    "url": "https://www.theguardian.com/world/2026/nov/30/all",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Monday 30 November 2026 - ### Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates ... - ### Italian court fines Netflix over movie joke about Michelangelo’s David’s penis Court orders streamer to pay over €400,000 for comment in"
+   },
+   {
+    "title": "The 7 things to know for Monday, November 30 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/11/30/7-things-know-monday-november-30/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: Jensen Huang; Spanish election; foie gras ban Today’s seven most important and interesting stories. Today at 6:15 a.m. EST By ... Izin Akhabau ## 1 Jensen Huang is preparing to deliver high-risk testimony in Congress this week."
+   },
+   {
+    "title": "News 30 November 2026 - Archive Euronews",
+    "url": "https://www.euronews.com/2026/11/30",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "# 30 November 2026 | Euronews - EU News Man, 22, ... - Health news Ebola outbreak kills more than 6,000 in DR Congo as violence slows response The outbreak has so far caused 6,025 deaths, with 12,254 cases recorded in the Democratic Republic of Congo."
+   },
+   {
+    "title": "Daily World Briefing, Nov. 30-Xinhua",
+    "url": "https://english.news.cn/20261130/55c1c8e5bb094f9da7370c62ca308671/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "The country had recorded 12,254 confirmed cases, including 6,025 deaths, as of Friday, with a case fatality rate of 49.2 percent, according to the latest situation report. The outbreak has affected 69 health zones across eight provinces, with the eastern"
+   },
+   {
+    "title": "Morning Edition for November 30, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6035878/morning-edition-for-november-30-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Congress returns to D.C. with government funding and Nvidia hearing on its agenda ... ### Another government shutdown would be a 'major distraction,' says Rep. Glen ... ### Fort Hood shooter seeks to delay execution with last-minute legal challenge"
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "November 30, 2026 4:39 AM ET Heard on Morning Edition ... Leila Fadel Steve Inskeep Congress returns with budget negotiations and Nvidia hearing on its agenda, Spain's conservative party wins election, holiday spending expected to break records."
+   },
+   {
+    "title": "Early Edition: November 30, 2026",
+    "url": "https://www.justsecurity.org/166170/166170/",
+    "source": "justsecurity.org",
+    "published": "",
+    "excerpt": "Drone attacks on Saturday killed at least 10 Ukrainian civilians, while Russia downed over 1,000 Ukrainian drones. Ukraine’s State Emergency Service on Saturday said seven people were killed and seven others wounded in a Russian attack on an enterprise in"
+   },
+   {
+    "title": "Key Iranian Official Has A Warning For The U.S., Trump's Main Critic In Europe Loses Election: Live Updates | HuffPost Latest News",
+    "url": "https://www.huffpost.com/entry/live-updates_n_6b0d40f6e4b0944088255480",
+    "source": "huffpost.com",
+    "published": "",
+    "excerpt": "to strike Iran this week but was discouraged ... Netanyahu said Israel would carry out the strike alone but asked the United States to help defend Israel against any counterattack, meeting resistance within the administration, said a regional diplomat."
+   }
+  ],
+  "text": "[1] Morning Briefing Nov. 30, 2026 (aa.com.tr)\n- 7.4-magnitude earthquake off Alaska’s Aleutian Islands triggers tsunami warning A magnitude 7.4 earthquake struck off Alaska’s Aleutian Islands on Sunday, triggering a tsunami warning for parts of the state, the US Geological Survey said. Hazardous tsunami waves are possible along coasts within 300 kilometers (186 miles) of the epicenter, according to the US Tsunami Warning Center. The warning covers the Aleutian Islands from Samalga Pass to Attu, including the Pribilof Islands. The earthquake struck the Rat Islands at 0308GMT at a preliminary depth of 31 kilometers (19 miles). The Pacific …\n\n[2] Headlines for November 30, 2026 | Democracy Now! (democracynow.org)\n## Former Philippines President Rodrigo Duterte Pleads Not Guilty at ICC Trial ... Prosecutors allege that from 2011 to 2019, Duterte created, funded and armed death squads that killed as many as 30,000 people in anti-drug operations, according to\n\n[3] World news | World | The Guardian (theguardian.com)\nMonday 30 November 2026 - ### Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates ... - ### Italian court fines Netflix over movie joke about Michelangelo’s David’s penis Court orders streamer to pay over €400,000 for comment in\n\n[4] The 7 things to know for Monday, November 30 - The Washington Post (washingtonpost.com)\n# Catch up quickly: Jensen Huang; Spanish election; foie gras ban Today’s seven most important and interesting stories. Today at 6:15 a.m. EST By ... Izin Akhabau ## 1 Jensen Huang is preparing to deliver high-risk testimony in Congress this week.\n\n[5] News 30 November 2026 - Archive Euronews (euronews.com)\n# 30 November 2026 | Euronews - EU News Man, 22, ... - Health news Ebola outbreak kills more than 6,000 in DR Congo as violence slows response The outbreak has so far caused 6,025 deaths, with 12,254 cases recorded in the Democratic Republic of Congo.\n\n[6] Daily World Briefing, Nov. 30-Xinhua (english.news.cn)\nThe country had recorded 12,254 confirmed cases, including 6,025 deaths, as of Friday, with a case fatality rate of 49.2 percent, according to the latest situation report. The outbreak has affected 69 health zones across eight provinces, with the eastern\n\n[7] Morning Edition for November 30, 2026 : NPR (npr.org)\n### Congress returns to D.C. with government funding and Nvidia hearing on its agenda ... ### Another government shutdown would be a 'major distraction,' says Rep. Glen ... ### Fort Hood shooter seeks to delay execution with last-minute legal challenge\n\n[8] Morning news brief : NPR (npr.org)\nNovember 30, 2026 4:39 AM ET Heard on Morning Edition ... Leila Fadel Steve Inskeep Congress returns with budget negotiations and Nvidia hearing on its agenda, Spain's conservative party wins election, holiday spending expected to break records.\n\n[9] Early Edition: November 30, 2026 (justsecurity.org)\nDrone attacks on Saturday killed at least 10 Ukrainian civilians, while Russia downed over 1,000 Ukrainian drones. Ukraine’s State Emergency Service on Saturday said seven people were killed and seven others wounded in a Russian attack on an enterprise in\n\n[10] Key Iranian Official Has A Warning For The U.S., Trump's Main Critic In Europe Loses Election: Live Updates | HuffPost Latest News (huffpost.com)\nto strike Iran this week but was discouraged ... Netanyahu said Israel would carry out the strike alone but asked the United States to help defend Israel against any counterattack, meeting resistance within the administration, said a regional diplomat.",
+  "hash": "4c2c9bbafb91f0843b2ece4e977e648977189421396efb0cd832ffc0a2b44886",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news November 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-30T21:05:01+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "US growth and inflation reignite rate-hike expectations: What it means for stocks, the Dollar and Gold",
+    "url": "https://www.fxstreet.com/analysis/us-growth-and-inflation-reignite-rate-hike-expectations-what-it-means-for-stocks-the-dollar-and-gold-202611300738",
+    "source": "fxstreet.com",
+    "published": "",
+    "excerpt": "The significance of core inflation is that it provides a better indication of underlying price pressures. If inflation ... But with inflation moving in the opposite direction, policymakers have a much stronger reason to keep monetary policy restrictive."
+   },
+   {
+    "title": "Economic Update: Week of November 30, 2026",
+    "url": "https://www.interactivebrokers.com/campus/traders-insight/securities/macro/economic-update-week-of-november-30-2026/",
+    "source": "interactivebrokers.com",
+    "published": "",
+    "excerpt": "Core inflation was led higher by several categories, including shelter, transportation services and medical care, while used car and truck prices provided some relief. With this being the final CPI report before the December meeting, the core reading strengthens the case for further tightening, with the size of the next move increasingly in focus."
+   },
+   {
+    "title": "Dollar 'barely moves' despite higher core PCE inflation and stronger US growth",
+    "url": "https://www.fxstreet.com/analysis/dollar-barely-moves-despite-higher-core-pce-inflation-and-stronger-us-growth-202611301225",
+    "source": "fxstreet.com",
+    "published": "",
+    "excerpt": "Markets now treat a December hike as a done deal and put roughly two-in-three odds on another in January. ... Yet recent impressive data will give the hawks on the FOMC plenty of ammunition in upcoming discussions, and certainly raises the risk that we"
+   },
+   {
+    "title": "PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8%",
+    "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Inflation moved further away from the Federal Reserve's target in October, reinforcing expectations that another ... The personal consumption expenditures price index, the Fed's preferred inflation gauge, showed a seasonally adjusted 3.8% annual inflation rate, in line with the Dow Jones consensus estimate and nearly twice the central bank's goal. The reading was 0.1 percentage point higher than September. Excluding food and energy, core PCE was 3.3%, the Commerce Department reported Wednesday. That was 0.1 percentage point above the forecast. While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends. A separate report also showed much stronger economic growth for the third quarter, with gross domestic product rising at a 4.3% annualized rate, according to a revised Commerce Department estimate. The strong top-line gain for the economy adds further fuel to the notion that Fed monetary policy is not restricting economic activity. Consumer spending rose 0.3% for the month, which matched the pace of price increases but was 0.1 percentage point lower than forecast. Income, on the other hand, surged 0.7%, much more than the 0.4% estimate. The personal saving rate rose to 4.1%. Stock market futures added to losses following the release, while Treasury yields also were sharply lower. Even with the higher-than-expected core inflation figure, expectations eased a bit for Fed rate hikes in 2027. Traders continued to price in two more increases but lowered odds for a third hike to about 1-in-3, compared to 50-50 on Tuesday, according to the CME Group's FedWatch. \"Inflation is too hot and it will not be brought under control as long as economic demand is also too hot,\" said Chris Rupkey, chief economist at Fwdbonds. The report comes with the market fully pricing in a quarter percentage point interest rate hike when the Fed meets Dec. 8-9. Less certain is how much more rates will need to increase to get inflation back down to the Fed's 2% target. Inflation has been running above target for some 5½ years. Inflation had been drifting lower but spiked again following the late-February attacks on Iran led by the U.S. ... Tariffs also have continued to exert pressure, as has strong demand associated with the artificial intelligence buildout."
+   },
+   {
+    "title": "Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data – The White House",
+    "url": "https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/",
+    "source": "whitehouse.gov",
+    "published": "",
+    "excerpt": "November 30, 2026 ... - Americans are spending. Shoppers spent a record $13.1 billion online ... - Gas prices are plunging. The national average is down more than 70 cents from a month ago, with sub-$3 per gallon now the most common price at the pump."
+   },
+   {
+    "title": "Personal Income and Outlays, October 2026 | U.S. Bureau of Economic Analysis (BEA)",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+    "source": "bea.gov",
+    "published": "",
+    "excerpt": "EMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, November 25, 2026 # Personal Income and Outlays, October 2026 Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays—the sum of PCE, personal interest payments, and personal current transfer payments—increased $69.3 billion in October. Personal saving was $1.00 trillion, and the personal saving rate—personal saving as a percentage of DPI—was 4.1 percent. The increase in current-dollar personal income in October primarily reflected increases in compensation, government social benefits, and personal income receipts on assets. The $63.8 billion increase in current-dollar PCE in October reflected increases of $11.8 billion in spending on goods and $52.1 billion in spending on services. Real PCE decreased $5.8 billion (less than 0.1 percent at a monthly rate) in October. From the preceding month, the PCE price index for October increased 0.3 percent. Excluding food and energy, the PCE price index also increased 0.3 percent. From the same month one year ago, the PCE price index for October increased 3.8 percent. Excluding food and energy, the PCE price index increased 3.3 percent from one year ago. | Personal Income and Related Measures [Percent change from preceding month] | | | | --- | --- | --- | | | September | October | | Current-dollar personal income | 0.3 | 0.7 | | Current-dollar DPI | 0.3 | 0.8 | | Real DPI | -0.2 | 0.5 | | Current-dollar PCE | 0.6 | 0.3 | | Real PCE | 0.1 | 0.0 | | PCE price index | 0.5 | 0.3 | | PCE price index excluding food and energy | 0.3 | 0.3 |"
+   },
+   {
+    "title": "The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Going Up in December | The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/11/30/the-latest-inflation-data-all-but-seals-the-deal-interest-rates-are-likely-going-up-in-december/",
+    "source": "fool.com",
+    "published": "",
+    "excerpt": "By David Jagielski, CPA – Nov 30, 2026 at 10:28AM EST ... While higher commodity prices are to blame in large part for higher costs, even when excluding food and energy, the core PCE came in at 3.3%, which was slightly higher than what was expected."
+   },
+   {
+    "title": "Economy - Axios",
+    "url": "https://www.axios.com/economy/2026/11/30",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "By the numbers: Economists anticipate that employers added roughly 80,000 jobs last month. That would be in line with the average monthly job gains so far in 2026. - But the labor market has defied economists' expectations several times this year: For"
+   },
+   {
+    "title": "Personal Consumption Expenditures Price Index | U.S. Bureau of Economic Analysis (BEA)",
+    "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
+    "source": "bea.gov",
+    "published": "",
+    "excerpt": "| Change From Month One Year Ago | | | --- | --- | | October 2026 | +3.8% | | September 2026 | +3.7% | | August 2026 | +3.5% | | July 2026 | +3.4% | The PCE price index, released each month in the Personal Income and Outlays report, reflects changes in"
+   },
+   {
+    "title": "U.S. inflation rises further in October, bolstering odds of successive Fed rate hikes - The Globe and Mail",
+    "url": "https://www.theglobeandmail.com/business/article-us-inflation-rises-further-in-october-bolstering-odds-of-successive/",
+    "source": "theglobeandmail.com",
+    "published": "",
+    "excerpt": "On a monthly basis, consumer prices climbed 0.3 per cent from September to October, down from a 0.6 per cent increase the previous month. The stubbornly elevated price figures come as the economy is expanding at a healthy pace, driven by strong consumer spending and surging business investment as large tech firms splurge on building out AI infrastructure. Consumer spending has been resilient even as persistent inflation raises the costs of many necessities and has soured most Americans on the economy. Yet much of the spending is driven by upper-income households, and there are signs poorer Americans are relying more on credit to sustain their spending. Gas prices rose just 0.8 per cent last month, according to the department, after surging 9.2 per cent in September. Food prices, however, jumped 0.4 per cent from September to October, the biggest monthly increase since April. Excluding the volatile food and energy categories, core inflation accelerated to 3.3 per cent in October from a year earlier, up from 3.1 per cent in September. On a monthly basis, core prices rose 0.3 per cent for the third month in a row. The yearly core figure is now at its highest level in three years and above the Fed’s target of 2 per cent, which will likely intensify concerns among Fed officials that inflation is getting worse and further rate hikes are necessary."
+   }
+  ],
+  "text": "[1] US growth and inflation reignite rate-hike expectations: What it means for stocks, the Dollar and Gold (fxstreet.com)\nThe significance of core inflation is that it provides a better indication of underlying price pressures. If inflation ... But with inflation moving in the opposite direction, policymakers have a much stronger reason to keep monetary policy restrictive.\n\n[2] Economic Update: Week of November 30, 2026 (interactivebrokers.com)\nCore inflation was led higher by several categories, including shelter, transportation services and medical care, while used car and truck prices provided some relief. With this being the final CPI report before the December meeting, the core reading strengthens the case for further tightening, with the size of the next move increasingly in focus.\n\n[3] Dollar 'barely moves' despite higher core PCE inflation and stronger US growth (fxstreet.com)\nMarkets now treat a December hike as a done deal and put roughly two-in-three odds on another in January. ... Yet recent impressive data will give the hawks on the FOMC plenty of ammunition in upcoming discussions, and certainly raises the risk that we\n\n[4] PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8% (cnbc.com)\nInflation moved further away from the Federal Reserve's target in October, reinforcing expectations that another ... The personal consumption expenditures price index, the Fed's preferred inflation gauge, showed a seasonally adjusted 3.8% annual inflation rate, in line with the Dow Jones consensus estimate and nearly twice the central bank's goal. The reading was 0.1 percentage point higher than September. Excluding food and energy, core PCE was 3.3%, the Commerce Department reported Wednesday. That was 0.1 percentage point above the forecast. While the Fed officially follows the headline …\n\n[5] Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data – The White House (whitehouse.gov)\nNovember 30, 2026 ... - Americans are spending. Shoppers spent a record $13.1 billion online ... - Gas prices are plunging. The national average is down more than 70 cents from a month ago, with sub-$3 per gallon now the most common price at the pump.\n\n[6] Personal Income and Outlays, October 2026 | U.S. Bureau of Economic Analysis (BEA) (bea.gov)\nEMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, November 25, 2026 # Personal Income and Outlays, October 2026 Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays—the sum of PCE, personal interest payments, and personal current transfer payments—increased …\n\n[7] The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Going Up in December | The Motley Fool (fool.com)\nBy David Jagielski, CPA – Nov 30, 2026 at 10:28AM EST ... While higher commodity prices are to blame in large part for higher costs, even when excluding food and energy, the core PCE came in at 3.3%, which was slightly higher than what was expected.\n\n[8] Economy - Axios (axios.com)\nBy the numbers: Economists anticipate that employers added roughly 80,000 jobs last month. That would be in line with the average monthly job gains so far in 2026. - But the labor market has defied economists' expectations several times this year: For\n\n[9] Personal Consumption Expenditures Price Index | U.S. Bureau of Economic Analysis (BEA) (bea.gov)\n| Change From Month One Year Ago | | | --- | --- | | October 2026 | +3.8% | | September 2026 | +3.7% | | August 2026 | +3.5% | | July 2026 | +3.4% | The PCE price index, released each month in the Personal Income and Outlays report, reflects changes in\n\n[10] U.S. inflation rises further in October, bolstering odds of successive Fed rate hikes - The Globe and Mail (theglobeandmail.com)\nOn a monthly basis, consumer prices climbed 0.3 per cent from September to October, down from a 0.6 per cent increase the previous month. The stubbornly elevated price figures come as the economy is expanding at a healthy pace, driven by strong consumer spending and surging business investment as large tech firms splurge on building out AI infrastructure. Consumer spending has been resilient even as persistent inflation raises the costs of many necessities and has soured most Americans on the economy. Yet much of the spending is driven by upper-income households, and there are signs poorer …",
+  "hash": "052530f966ef94f91d4c11577c7dc9a383b7b275d42899023f1bc8b32865cf9f",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news November 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-30T21:05:08+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Top Democrat accuses Republicans of ‘trying to bury’ Jensen Huang ‘scandal’ – US politics live",
+    "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Hakeem Jeffries, the likely House speaker, told reporters today that the upcoming congressional interviews with Nvidia CEO Jensen Huang, are ineffective. “House Republicans are doing everything they can to bury this scandal,” Jeffries said. “House"
+   },
+   {
+    "title": "Morning Edition for November 30, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6035878/morning-edition-for-november-30-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Fort Hood shooter seeks to delay execution with last-minute legal challenge ... ### Trial over Alabama prison conditions begins Monday ... ### New Mexico will ... ### Spain's conservative party wins election, but will need far-right to govern"
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/11/30",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "House Republicans have excised the Intelligence Committee from Tuesday's closed-door briefing with recently re-installed Nvidia CEO Jensen Huang, multiple lawmakers familiar with the matter tell Axios. Why it matters: The decision to include only the"
+   },
+   {
+    "title": "Supreme Court to weigh in on AR-15s and a win for the right in Spain sends shockwaves across Europe: Morning Rundown",
+    "url": "https://www.nbcnews.com/news/us-news/supreme-court-ar-15s-conservative-parties-win-spain-morning-rundown-rcna611746",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "The court will hear arguments this week in twin cases, one from Connecticut — which banned AR-15-type weapons after the Sandy Hook shooting — and the other from Cook County, Illinois. In previous rulings, the court has said that only “dangerous and"
+   },
+   {
+    "title": "Jensen Huang heads to Capitol Hill; Spain’s far-right surge; foie gras ban; and more - The Washington Post",
+    "url": "https://www.washingtonpost.com/podcasts/the-7/monday-november-30-2026/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Jensen Huang heads to Capitol Hill; Spain’s far-right surge; foie gras ... # Jensen Huang heads to Capitol Hill; Spain’s far-right surge; foie gras ban; and more Monday, November 30. The seven stories you need to know today. Monday, November 30, 2026"
+   },
+   {
+    "title": "Live updates: Lame-duck session of Congress opens; Nvidia CEO Jensen Huang in spotlight",
+    "url": "https://thehill.com/homenews/house/6247461-live-updates-trump-congress-lame-duck/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "Senate Democrats will elect leadership for the next Congress on Tuesday, with Sen. C ... having launched a challenge against Senate Minority Leader Chuck Schumer (N.Y.). One Democrat in particular has not weighed in on the contest: Sen. Elizabeth Warren (D"
+   },
+   {
+    "title": "House Democrats plan to ban US officials from prediction market betting | US news | The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/nov/30/democrats-propose-prediction-market-ban-on-officials",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Two congressional Democrats are pushing for a ban on US leaders using prediction markets and limit other officials from placing wagers on events related to their line of work. A bill set to be introduced on Monday is designed to address concerns about the lack of regulation around prediction markets, which have become a popular way for people to place bets on anything from sports to elections. Congressmen Jason Crow of Colorado and Mike Levin of California are expected to introduce the bill, MS Now reported. ... “Let’s ban the President, Members of Congress, and Supreme Court justices from making bets on prediction markets. It’s time to ... Under the terms of the bill, the president, members of Congress and supreme court justices would be prohibited from using prediction markets. Certain top officials – such as candidates for federal office, those who file public financial disclosures or nominees requiring Senate confirmation – would be prohibited from placing wagers on"
+   },
+   {
+    "title": "Congress returns with short timeline to avoid government shutdown - CBS News",
+    "url": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/",
+    "source": "cbsnews.com",
+    "published": "",
+    "excerpt": "Washington — Lawmakers are returning to Washington on Monday facing a short timeline to avoid a possible shutdown, with government funding set to expire after Dec. 11. Congress approved a short-term extension ahead of an initial Sept. 30 deadline to fund the government, looking to forgo a funding fight ahead of the midterm elections. But now, as lawmakers return from their Thanksgiving recess, they have yet to coalesce on a clear path forward — and the clock is ticking. Without time to approve all 12 annual funding bills, another stopgap measure to keep agencies funded at current levels and kick the can down the road on broader funding efforts appears inevitable. But leaders are navigating a number of dynamics, ranging from funding for the Iran war and defense to White House priorities. Fresh off a slew of victories in the midterm elections, Democrats are facing pressure from their base to use their leverage to block funds for the Iran war at the shutdown deadline. Some Democrats in both chambers have said they will withhold their support from any short-term funding extension if it does not restrict funding for the war — though the approach does not appear to have widespread support. In the Senate, the pressure has colored Democrats' leadership elections, in which Sen. Chuck Schumer of New York is facing a challenge from Sen. Chris Van Hollen of Maryland. Van Hollen, who's picked up public support from six of his colleagues, has argued that any deal must include language restricting the Trump administration from using funds Congress has appropriated to continue the war. But Schumer, who remains the front-runner in Tuesday's leadership contest, has stopped short of endorsing the approach. Previous funding fights became headaches for Schumer, spurring the pushback on his leadership that has persisted even after Senate Democrats' widespread victories in the midterm elections. In the House, top Democratic appropriator Rep. Rosa DeLauro of Connecticut said before the break that she prefers a short-term extension until February and has indicated that she does not support using a government shutdown as leverage. House Minority Leader Hakeem Jeffries of New York, who is poised to become speaker next year, has deferred to DeLauro on the issue. At the same time, GOP leaders have suggested that other priorities, like additional funding for defense, could be included in a stopgap measure. Senate Republicans emerged from a series of lengthy closed-door meetings earlier this month expressing openness to working with Democrats on defense funding, rather than pursuing a party-line process. But with the pushback on funds for the war, it's a fine line to toe."
+   },
+   {
+    "title": "Congress returns for jam-packed session: Here's what to watch for",
+    "url": "https://thehill.com/newsletters/morning-report/6247976-congress-lame-duck-finale-senate-leadership-fight-trump-administration/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "Schumer supporters say now isn’t the time to change leadership after he led ... Schumer has the lead among party members who have publicly backed a candidate, but Van Hollen has expressed confidence that his base of support is greater than it appears."
+   },
+   {
+    "title": "What Democrats in Congress want to get done",
+    "url": "https://www.washingtonpost.com/politics/2026/11/30/what-democrats-congress-want-get-done/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Nearly all Democrats, both liberal and moderate, say they want to find ways to limit the influence of the wealthy and corporations in politics. ... Some legal scholars say undoing that would actually require a constitutional amendment. ... Voters in"
+   }
+  ],
+  "text": "[1] Top Democrat accuses Republicans of ‘trying to bury’ Jensen Huang ‘scandal’ – US politics live (theguardian.com)\nHakeem Jeffries, the likely House speaker, told reporters today that the upcoming congressional interviews with Nvidia CEO Jensen Huang, are ineffective. “House Republicans are doing everything they can to bury this scandal,” Jeffries said. “House\n\n[2] Morning Edition for November 30, 2026 : NPR (npr.org)\n### Fort Hood shooter seeks to delay execution with last-minute legal challenge ... ### Trial over Alabama prison conditions begins Monday ... ### New Mexico will ... ### Spain's conservative party wins election, but will need far-right to govern\n\n[3] Politics & Policy - Axios (axios.com)\nHouse Republicans have excised the Intelligence Committee from Tuesday's closed-door briefing with recently re-installed Nvidia CEO Jensen Huang, multiple lawmakers familiar with the matter tell Axios. Why it matters: The decision to include only the\n\n[4] Supreme Court to weigh in on AR-15s and a win for the right in Spain sends shockwaves across Europe: Morning Rundown (nbcnews.com)\nThe court will hear arguments this week in twin cases, one from Connecticut — which banned AR-15-type weapons after the Sandy Hook shooting — and the other from Cook County, Illinois. In previous rulings, the court has said that only “dangerous and\n\n[5] Jensen Huang heads to Capitol Hill; Spain’s far-right surge; foie gras ban; and more - The Washington Post (washingtonpost.com)\nJensen Huang heads to Capitol Hill; Spain’s far-right surge; foie gras ... # Jensen Huang heads to Capitol Hill; Spain’s far-right surge; foie gras ban; and more Monday, November 30. The seven stories you need to know today. Monday, November 30, 2026\n\n[6] Live updates: Lame-duck session of Congress opens; Nvidia CEO Jensen Huang in spotlight (thehill.com)\nSenate Democrats will elect leadership for the next Congress on Tuesday, with Sen. C ... having launched a challenge against Senate Minority Leader Chuck Schumer (N.Y.). One Democrat in particular has not weighed in on the contest: Sen. Elizabeth Warren (D\n\n[7] House Democrats plan to ban US officials from prediction market betting | US news | The Guardian (theguardian.com)\nTwo congressional Democrats are pushing for a ban on US leaders using prediction markets and limit other officials from placing wagers on events related to their line of work. A bill set to be introduced on Monday is designed to address concerns about the lack of regulation around prediction markets, which have become a popular way for people to place bets on anything from sports to elections. Congressmen Jason Crow of Colorado and Mike Levin of California are expected to introduce the bill, MS Now reported. ... “Let’s ban the President, Members of Congress, and Supreme Court justices from …\n\n[8] Congress returns with short timeline to avoid government shutdown - CBS News (cbsnews.com)\nWashington — Lawmakers are returning to Washington on Monday facing a short timeline to avoid a possible shutdown, with government funding set to expire after Dec. 11. Congress approved a short-term extension ahead of an initial Sept. 30 deadline to fund the government, looking to forgo a funding fight ahead of the midterm elections. But now, as lawmakers return from their Thanksgiving recess, they have yet to coalesce on a clear path forward — and the clock is ticking. Without time to approve all 12 annual funding bills, another stopgap measure to keep agencies funded at current levels and …\n\n[9] Congress returns for jam-packed session: Here's what to watch for (thehill.com)\nSchumer supporters say now isn’t the time to change leadership after he led ... Schumer has the lead among party members who have publicly backed a candidate, but Van Hollen has expressed confidence that his base of support is greater than it appears.\n\n[10] What Democrats in Congress want to get done (washingtonpost.com)\nNearly all Democrats, both liberal and moderate, say they want to find ways to limit the influence of the wealthy and corporations in politics. ... Some legal scholars say undoing that would actually require a constitutional amendment. ... Voters in",
+  "hash": "b79708e76df70cd6bc4b0524c63e38acf3e78e223e27a0c4c15a0db5f0f4a4cc",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities November 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-11-30T21:05:24+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Celebrity Photos Updated Daily: Britney Spears, Robert Pattinson, Rihanna and More",
+    "url": "https://people.com/star-tracks-monday-november-30-2026-new-celebrity-photos-updated-daily-12287820",
+    "source": "people.com",
+    "published": "",
+    "excerpt": "Updated on November ... Celebrities have been everywhere this week. In New York City, Britney Spears enjoys dinner with her son Sean Preston Federline a day after Thanksgiving, while Robert Pattinson returns to the set of The Batman Part II in London."
+   },
+   {
+    "title": "'Dune 3' Premiere Postponed Until Wednesday Due to Severe Weather",
+    "url": "https://variety.com/2026/film/news/dune-3-premiere-postponed-wednesday-1236960627/",
+    "source": "variety.com",
+    "published": "",
+    "excerpt": "The world premiere of “Dune: Part 3” in Los Angeles set for Tuesday, Dec. 1 has been moved to Wednesday. A memo from Warner Bros. said, “Due to the forecast for severe weather in Los Angeles and in consultation with city officials, we are postponing the ‘Dune: Part Three’ world premiere one day to Wednesday, December 2. The safety of our guests, talent and those working on the event is our priority. The premiere remains at the TCL Chinese Theatre in Hollywood at 7:00 PM. We apologize for any inconvenience this may cause and look forward to seeing you on Wednesday.”"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4014048-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "US President Donald ⁠Trump said on Sunday that he is working on legislation ⁠to ​bring back production of film, TV and other entertainment to the US, keen ⁠to reduce Hollywood's growing reliance on overseas production hubs. Hollywood ⁠has ⁠increasingly"
+   },
+   {
+    "title": "Rihanna talks about LA shooting and raising Black children in US during Barbados visit - The Washington Post",
+    "url": "https://www.washingtonpost.com/world/2026/11/30/rihanna-riri-barbados-shooting/1ad31a5e-ecc8-11f1-9a60-dca748881cec_story.html",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "By Anselm Gibbs | AP PORT-OF-SPAIN, ... In what are believed to be her first public comments about the shooting, Rihanna said late Sunday that she and her family were lucky to be alive after gunfire rang out at her Beverly Hills-area home on March 8."
+   },
+   {
+    "title": "Mike Love's Cause of Death Revealed",
+    "url": "https://variety.com/2026/music/news/mike-love-cause-of-death-revealed-1236961215/",
+    "source": "variety.com",
+    "published": "",
+    "excerpt": "A cause of death has been revealed for Beach Boys co-founder Mike Love, who died Saturday at 85. Love died of cardiac arrest at a home his family was renting, his rep told the New York Times. Love, who had looked increasingly frail during the past year"
+   },
+   {
+    "title": "What to watch tonight: 36 new shows and movies just added to Netflix, Prime Video and more — including a true-story war drama starring Brendan Fraser (Nov. 30) | Tom's Guide",
+    "url": "https://www.tomsguide.com/entertainment/streaming/what-to-watch-tonight-36-new-shows-and-movies-just-added-to-netflix-prime-video-and-more-including-a-true-story-war-drama-starring-brendan-fraser-nov-30",
+    "source": "tomsguide.com",
+    "published": "",
+    "excerpt": "What it's about: \"Pressure\" takes place in the tense 72 hours before D-Day, following General Dwight D. Eisenhower (Brendan Fraser) and meteorologist Captain James Stagg (Andrew Scott) as they prepare for the Allied invasion of Normandy. ... As time runs"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 1:50 p.m. EST | Features | rutlandherald.com",
+    "url": "https://www.rutlandherald.com/features/ap-entertainment/ap-entertainment-summarybrief-at-4-13-a-m-est/article_722f3401-7c80-5767-9f9b-9624d28ab867.html",
+    "source": "rutlandherald.com",
+    "published": "",
+    "excerpt": "AP’s top songs of 2026: ‘Choosin' Texas,' 'Spend Dat,' 'Bby Wow' and more NEW YORK (AP) — The Associated Press has selected the 10 best songs of the year, showcasing a diverse range of artists and genres. It includes Ella Langley's “Choosin' Texas,” a simmering heartbreak song. There's also Olivia Rodrigo's “u + me = 3,” with its ’90s jangly guitar pop influences, the matured R&B romance of Ella Mai's “There Goes My Heart,” Iceage's haunted love song “Star,” Yung Miami's scammer single “Spend Dat” and more. Other picks include Karol G, Judeline and Rusowsky's “Bby Wow,” Lil Baby's “Dead Fresh,” Adéla's “Nicole Kidman,” Dalvin La Melodia's “Amnesia” and Lana Del Rey's “White Feather Hawk Tail Deer Hunter.” ... Ava DuVernay on the battle over birthright citizenship and her new documentary, '14th' NEW YORK (AP) — Ava DuVernay's new documentary, “14th,” explores the 14th Amendment amid ongoing debates about birthright citizenship. The film opened in theaters last Friday and will stream on Netflix starting this Friday. DuVernay's work arrives as the amendment's protections are hotly contested, especially its guarantee of citizenship to anyone born on U.S. soil. The documentary follows her earlier film, “13th,” which examined the amendment that abolished slavery. DuVernay says the film aims to engage viewers and energize them about current political battles. She emphasizes that the film is about understanding the present, not just the past. AP’s top albums of 2026: Olivia Rodrigo, BTS, Tinashe, Jill Scott, Vince Staples and more NEW YORK (AP) — The Associated Press has announced its top 10 albums of the year, showcasing a diverse range of artists. The list includes Olivia Rodrigo’s third and best album to date, “You seem pretty sad for a girl so in love,” as well as Kacey Musgraves' “Middle of Nowhere,” Charli xcx's “Music, Fashion, Film” and K-pop supergroup BTS' comeback record, “ARIRANG.” Other selections include the endlessly influential Bay Area metal greats Neurosis' first new album in a decade, “An Undying Love for a Burning World,” rapper Vince Staples' rock-and-then-some record “Cry Baby,” Tinashe's “Popstar,” Jill Scott's “To Whom This May Concern,” Ca7riel & Paco Amoroso's “Free Spirits” and Nirosta Steel's “My Skyscraper.” Apple Replay is here. What's the No. 1 song on Apple Music’s 2026 songs chart? NEW YORK (AP) — Ella Langley's “Choosin’ Texas” has topped Apple Music’s global song chart in 2026. The giant music streamer released year-end lists Monday and provided listeners with data on their own most-listened-to tunes. Langley is followed by Olivia Dean’s “Man I Need” and Drake’s “Janice STFU.” Last year’s Oscar-winning smash “Golden” from “KPop Demon Hunters” is in fourth and Taylor Swift’s “The Fate of Ophelia” rounds out the top five. Also available Monday is Replay. That is Apple’s alternative to Spotify’s Wrapped playlist. It allows Apple Music subscribers to uncover stats about their favorite music on the streaming service this year. What to stream: 'Bad Monkey,' Slayyyter, 'La Bola Negra' and a new 'Warhammer 40,000' game New streaming entertainment options are arriving soon, including “Bad Monkey” Season 2 and Slayyyter's new album. Ava DuVernay’s documentary on the 14th Amendment hits Netflix on Friday. The film explores its challenges during the Trump administration. Also, Callum Turner stars in the romantic comedy “One Night Only,” streaming on Peacock. On the music front, Mark Lee releases “Windmill” as an independent artist. Slayyyter drops her new album, “Wor$t Man in America,” on Friday. For gamers, “Warhammer 40,000: Dawn of War IV” and “Dragon Quest Monsters: The Withered World” are set to launch."
+   },
+   {
+    "title": "What To Watch On TV And Streaming Monday, November 30, 2026",
+    "url": "https://www.tvline.com/2326192/what-to-watch-november-30-2026-tv-shows-movies-streaming/",
+    "source": "tvline.com",
+    "published": "",
+    "excerpt": "On TV this Monday: \"Family Guy\" celebrates the holiday season, the Top 8 sing live on \"The Voice,\" and ABC gives us the gift of a Disney \"Holiday Spectacular.\" ... Wonderful World of Disney: Holiday Spectacular Quinta Brunson narrates the annual"
+   },
+   {
+    "title": "Daily Music Headlines November 30, 2026 - Daily Music Headlines | Acast",
+    "url": "https://shows.acast.com/daily-music-headlines/episodes/daily-music-headlines-november-30-2026",
+    "source": "shows.acast.com",
+    "published": "",
+    "excerpt": "Record Store Day Black Friday took place November 27, bringing more than 180 exclusive releases to independent record stores. Highlights included Noah Kahan's The Last of the Bugs, Playboi Carti's first vinyl release of MUSIC – SORRY 4 DA WAIT, the four-LP"
+   },
+   {
+    "title": "Rihanna opens up about ‘terrifying’ shooting at LA home | Rihanna | The Guardian",
+    "url": "https://www.theguardian.com/music/2026/nov/30/rihanna-shooting-los-angeles-home",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Rihanna has spoken out for the first time about the March shooting at her Los Angeles home, describing the incident as “traumatic”. In a conversation with the Barbados prime minister, Mia Amor Mottley, to mark 60 years of the country’s independence, the singer recalled a “terrifying” ordeal with bullets flying inches from her face. “Being face to face with"
+   }
+  ],
+  "text": "[1] Celebrity Photos Updated Daily: Britney Spears, Robert Pattinson, Rihanna and More (people.com)\nUpdated on November ... Celebrities have been everywhere this week. In New York City, Britney Spears enjoys dinner with her son Sean Preston Federline a day after Thanksgiving, while Robert Pattinson returns to the set of The Batman Part II in London.\n\n[2] 'Dune 3' Premiere Postponed Until Wednesday Due to Severe Weather (variety.com)\nThe world premiere of “Dune: Part 3” in Los Angeles set for Tuesday, Dec. 1 has been moved to Wednesday. A memo from Warner Bros. said, “Due to the forecast for severe weather in Los Angeles and in consultation with city officials, we are postponing the ‘Dune: Part Three’ world premiere one day to Wednesday, December 2. The safety of our guests, talent and those working on the event is our priority. The premiere remains at the TCL Chinese Theatre in Hollywood at 7:00 PM. We apologize for any inconvenience this may cause and look forward to seeing you on Wednesday.”\n\n[3] Reuters Entertainment News Summary | International (devdiscourse.com)\nUS President Donald ⁠Trump said on Sunday that he is working on legislation ⁠to ​bring back production of film, TV and other entertainment to the US, keen ⁠to reduce Hollywood's growing reliance on overseas production hubs. Hollywood ⁠has ⁠increasingly\n\n[4] Rihanna talks about LA shooting and raising Black children in US during Barbados visit - The Washington Post (washingtonpost.com)\nBy Anselm Gibbs | AP PORT-OF-SPAIN, ... In what are believed to be her first public comments about the shooting, Rihanna said late Sunday that she and her family were lucky to be alive after gunfire rang out at her Beverly Hills-area home on March 8.\n\n[5] Mike Love's Cause of Death Revealed (variety.com)\nA cause of death has been revealed for Beach Boys co-founder Mike Love, who died Saturday at 85. Love died of cardiac arrest at a home his family was renting, his rep told the New York Times. Love, who had looked increasingly frail during the past year\n\n[6] What to watch tonight: 36 new shows and movies just added to Netflix, Prime Video and more — including a true-story war drama starring Brendan Fraser (Nov. 30) | Tom's Guide (tomsguide.com)\nWhat it's about: \"Pressure\" takes place in the tense 72 hours before D-Day, following General Dwight D. Eisenhower (Brendan Fraser) and meteorologist Captain James Stagg (Andrew Scott) as they prepare for the Allied invasion of Normandy. ... As time runs\n\n[7] AP Entertainment SummaryBrief at 1:50 p.m. EST | Features | rutlandherald.com (rutlandherald.com)\nAP’s top songs of 2026: ‘Choosin' Texas,' 'Spend Dat,' 'Bby Wow' and more NEW YORK (AP) — The Associated Press has selected the 10 best songs of the year, showcasing a diverse range of artists and genres. It includes Ella Langley's “Choosin' Texas,” a simmering heartbreak song. There's also Olivia Rodrigo's “u + me = 3,” with its ’90s jangly guitar pop influences, the matured R&B romance of Ella Mai's “There Goes My Heart,” Iceage's haunted love song “Star,” Yung Miami's scammer single “Spend Dat” and more. Other picks include Karol G, Judeline and Rusowsky's “Bby Wow,” Lil Baby's “Dead …\n\n[8] What To Watch On TV And Streaming Monday, November 30, 2026 (tvline.com)\nOn TV this Monday: \"Family Guy\" celebrates the holiday season, the Top 8 sing live on \"The Voice,\" and ABC gives us the gift of a Disney \"Holiday Spectacular.\" ... Wonderful World of Disney: Holiday Spectacular Quinta Brunson narrates the annual\n\n[9] Daily Music Headlines November 30, 2026 - Daily Music Headlines | Acast (shows.acast.com)\nRecord Store Day Black Friday took place November 27, bringing more than 180 exclusive releases to independent record stores. Highlights included Noah Kahan's The Last of the Bugs, Playboi Carti's first vinyl release of MUSIC – SORRY 4 DA WAIT, the four-LP\n\n[10] Rihanna opens up about ‘terrifying’ shooting at LA home | Rihanna | The Guardian (theguardian.com)\nRihanna has spoken out for the first time about the March shooting at her Los Angeles home, describing the incident as “traumatic”. In a conversation with the Barbados prime minister, Mia Amor Mottley, to mark 60 years of the country’s independence, the singer recalled a “terrifying” ordeal with bullets flying inches from her face. “Being face to face with",
+  "hash": "1e15dde48d00aba9b5b8d541595ea2a260960e455d256b8b9cdaaf37352d6288",
+  "notes": []
+ }
+}
