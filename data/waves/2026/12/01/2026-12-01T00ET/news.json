@@ -1,0 +1,332 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-01T05:04:54+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 1, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-01T05:04:54+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Kyodo News Digest: Dec. 1",
+    "url": "https://english.kyodonews.net/articles/-/93074",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "NEW YORK - Countries belonging to the Treaty on the Prohibition of Nuclear Weapons convened the pact's first review conference in New York on Monday amid calls from atomic bomb survivors for stepped-up efforts to realize a world free of nuclear arms."
+   },
+   {
+    "title": "Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian",
+    "url": "https://www.theguardian.com/theguardian/2026/dec/01",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Tuesday 1 December 2026 - ### Spelling and grammar tests for primary school leavers to be scrapped in England Overhaul announced by education secretary will also cut time spent sitting GCSE exams by three hours ... - ### Rodrigo Duterte trial begins"
+   },
+   {
+    "title": "Globe at a glance: From Trump meeting 'Board of Peace' to Anthropic's new cryptography research",
+    "url": "https://www.firstpost.com/world/globe-at-a-glance-from-trump-meeting-board-of-peace-to-anthropics-new-cryptography-research-14063734.html",
+    "source": "firstpost.com",
+    "published": "",
+    "excerpt": "Trump reviews Gaza peace plan: Donald Trump met senior 'Board of Peace' officials to review his Gaza peace plan as Israel approved an initial multinational peacekeeping deployment. The proposed force, involving Moroccan and Ugandan troops, aims to disarm Hamas and stabilise the war-ravaged territory. US flags China business risks: The US has warned American companies about growing risks of doing business in China, citing six new Chinese decrees. Businesses could face asset seizures, criminal penalties, intellectual property disputes and travel bans for executives and employees, even when complying with US laws. US judge halts Nidal Hasan's execution: A US federal judge has temporarily halted Nidal Hasan's scheduled December 3 execution by firing squad. The former Army psychiatrist, convicted of killing 13 people at Fort Hood in 2009, has been given time to challenge his conviction and death sentence in federal court. Probe into Willie Walsh's past relationship: IndiGo CEO Willie Walsh is facing an independent investigation over allegations of a relationship with a female employee during his tenure as IATA chief. A whistleblower raised concerns about workplace conduct and potential conflicts of interest. Israel's massive AI expansion: Israel plans to deploy more than 200,000 Nvidia GPUs by 2030, building advanced AI data centres with companies including Crusoe and Nebius. The expansion aims to boost local AI research, strengthen data security and position Israel as a global AI hub. Anthropic's new cryptography research: Anthropic has published four theoretical papers on lattice cryptography, revealing a quantum algorithm that could eventually challenge some encryption standards. However, it poses no practical threat to current systems. The company still recommends transitioning to post-quantum cryptography."
+   },
+   {
+    "title": "Daily World Briefing, Dec. 1-Xinhua",
+    "url": "https://english.news.cn/20261201/ad71b5f8492d4682a459e57f80d15754/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Former Philippine President Rodrigo Duterte pleaded not guilty to crimes against humanity charges at a trial that opened at the International Criminal Court (ICC) in The Hague on Monday. \"I plead not guilty,\" Duterte, 81, said in response to a question"
+   },
+   {
+    "title": "Yonhap News Summary | Yonhap News Agency",
+    "url": "https://en.yna.co.kr/view/AEN20261201006700315",
+    "source": "en.yna.co.kr",
+    "published": "",
+    "excerpt": "■ (3rd LD) N. Korean leader expected in Beijing later Tue. for talks with Xi SEOUL -- North Korean leader Kim Jong-un is widely believed to be heading for Beijing on Tuesday after leaving Pyongyang by private train the previous day, in what would be his first state visit to the neighboring country. Kim \"left here by his private train\" Monday evening, the Korean Central News Agency (KCNA) said Tuesday, for a state visit during which he is expected to meet Chinese President Xi Jinping. ... ■ (LEAD) Wildfire in Gangneung under control; no casualties reported SEOUL -- Firefighters brought a wildfire under control in the eastern coastal city of Gangneung on Tuesday, nearly seven hours after it broke out, damaging a swath of forest and forcing more than 500 people to evacuate. No casualties were reported. The Korea Forest Service said the wildfire, which broke out at around 3:09 a.m., was put under control at around 10:05 a.m. ... ■ (2nd LD) Lee calls for introduction of life imprisonment without parole for serious crimes SEOUL -- President Lee Jae Myung on Tuesday called for the swift introduction of life imprisonment without parole for serious crimes, citing a growing number of violent offenses. Lee made the remarks at a Cabinet meeting at Cheong Wa Dae in Seoul as South Korea has seen a string of horrendous crimes, most recently a stabbing rampage at a school in the central city of Sejong the previous day that left one school worker dead and another seriously wounded. ... ■ (2nd LD) S. Korea's monthly exports hit record US$121.6 bln in Nov. on soaring chip sales SEOUL -- South Korea's exports nearly doubled to a record US$121.6 billion in November from a year earlier, driven by an unprecedented surge in semiconductor shipments, data showed Tuesday. The monthly export figure rose from US$61.04 billion a year earlier, the Ministry of Trade, Industry and Resources said in a press release."
+   },
+   {
+    "title": "World news digest for December 1, 2026 | World Watch",
+    "url": "https://worldwatch.media/en/digest/2026-12-01",
+    "source": "worldwatch.media",
+    "published": "",
+    "excerpt": "A US strike destroyed an Iranian unmanned vessel trying to lay mines in the Strait of Hormuz, and Tehran's warnings of ... In the Democratic Republic of the Congo, Ebola deaths have passed 6,000, with 12,254 people infected since the outbreak began.⁠ 7"
+   },
+   {
+    "title": "The Hindu Morning Digest: December 1, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-1-2026/article71762597.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Lok Sabha to vote on delimitation Bills As the Lok Sabha held a discussion that ran late into the night on day 1 of the special session, Parliamentary Affairs Minister Kiren Rijiju announced that voting on the delimitation-linked Constitution amendment bill to roll out women’s quota by 2029 would be taken up at 4 p.m. on Tuesday (December 1, 2026), with 14 hours allotted for a discussion on the Bills."
+   },
+   {
+    "title": "World News December 1, 2026: Kim heads to China | Daily Summary Of",
+    "url": "https://dailysummaryof.com/world/2026-12-01",
+    "source": "dailysummaryof.com",
+    "published": "",
+    "excerpt": "## US military kills six in Caribbean boat strike The US military killed six people traveling by boat in the Caribbean on Monday, saying the vessel was actively involved in narco-trafficking. US Southern Command did not say where the strike occurred, the suspects' nationalities or the drugs involved. The latest strike has added to more than 240 deaths in boat strikes since Donald Trump re-took the presidency in January last year, drawing legal challenges. ... Israel's military prosecution sought the first death penalty against Palestinian prisoner Kadri Samara on Monday, after he shot and killed an Israeli settler from Alei Zahav in September. It would be the first execution since a May bill allowed Israel to sentence exclusively Palestinians convicted of deadly acts of terrorism in the occupied West Bank."
+   },
+   {
+    "title": "HT morning brief Dec 1: Rahul Gandhi’s banter with Rijiju, US attacks ‘narco vessel’, rain dampens India vs New Zealand Test and more | India News",
+    "url": "https://www.hindustantimes.com/india-news/ht-morning-brief-december-1-rahul-gandhi-s-banter-with-rijiju-us-attacks-narco-vessel-rain-dampens-india-vs-new-zealand-test-and-more-101796092772390.html",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "## Six killed as US strikes ‘narco-trafficking’ vessel in Caribbean Six people were killed as the United States carried out a strike on a vessel with \"active involvement in narco-trafficking\" in the Caribbean, the US Southern Command said on Monday. The US Southern Command said that on November 30, Joint Task Force Western Hemisphere executed a lethal, kinetic strike on a go-fast vessel operating along established narco-trafficking routes in the"
+   },
+   {
+    "title": "News in 90 Seconds December 1",
+    "url": "https://www.1news.co.nz/2026/12/01/news-in-90-seconds-december-1/",
+    "source": "1news.co.nz",
+    "published": "",
+    "excerpt": "Erica Stanford says Opportunity has become more reasonable over time, as Labour leader Chris Hipkins says his stance on working with Winston Peters hasn't changed. ... The parents of a fringe religious group leader, Xiuyun Li and Jingui Liu, have been"
+   }
+  ],
+  "text": "[1] Kyodo News Digest: Dec. 1 (english.kyodonews.net)\nNEW YORK - Countries belonging to the Treaty on the Prohibition of Nuclear Weapons convened the pact's first review conference in New York on Monday amid calls from atomic bomb survivors for stepped-up efforts to realize a world free of nuclear arms.\n\n[2] Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian (theguardian.com)\nTuesday 1 December 2026 - ### Spelling and grammar tests for primary school leavers to be scrapped in England Overhaul announced by education secretary will also cut time spent sitting GCSE exams by three hours ... - ### Rodrigo Duterte trial begins\n\n[3] Globe at a glance: From Trump meeting 'Board of Peace' to Anthropic's new cryptography research (firstpost.com)\nTrump reviews Gaza peace plan: Donald Trump met senior 'Board of Peace' officials to review his Gaza peace plan as Israel approved an initial multinational peacekeeping deployment. The proposed force, involving Moroccan and Ugandan troops, aims to disarm Hamas and stabilise the war-ravaged territory. US flags China business risks: The US has warned American companies about growing risks of doing business in China, citing six new Chinese decrees. Businesses could face asset seizures, criminal penalties, intellectual property disputes and travel bans for executives and employees, even when …\n\n[4] Daily World Briefing, Dec. 1-Xinhua (english.news.cn)\nFormer Philippine President Rodrigo Duterte pleaded not guilty to crimes against humanity charges at a trial that opened at the International Criminal Court (ICC) in The Hague on Monday. \"I plead not guilty,\" Duterte, 81, said in response to a question\n\n[5] Yonhap News Summary | Yonhap News Agency (en.yna.co.kr)\n■ (3rd LD) N. Korean leader expected in Beijing later Tue. for talks with Xi SEOUL -- North Korean leader Kim Jong-un is widely believed to be heading for Beijing on Tuesday after leaving Pyongyang by private train the previous day, in what would be his first state visit to the neighboring country. Kim \"left here by his private train\" Monday evening, the Korean Central News Agency (KCNA) said Tuesday, for a state visit during which he is expected to meet Chinese President Xi Jinping. ... ■ (LEAD) Wildfire in Gangneung under control; no casualties reported SEOUL -- Firefighters brought a …\n\n[6] World news digest for December 1, 2026 | World Watch (worldwatch.media)\nA US strike destroyed an Iranian unmanned vessel trying to lay mines in the Strait of Hormuz, and Tehran's warnings of ... In the Democratic Republic of the Congo, Ebola deaths have passed 6,000, with 12,254 people infected since the outbreak began.⁠ 7\n\n[7] The Hindu Morning Digest: December 1, 2026 - The Hindu (thehindu.com)\n#### Lok Sabha to vote on delimitation Bills As the Lok Sabha held a discussion that ran late into the night on day 1 of the special session, Parliamentary Affairs Minister Kiren Rijiju announced that voting on the delimitation-linked Constitution amendment bill to roll out women’s quota by 2029 would be taken up at 4 p.m. on Tuesday (December 1, 2026), with 14 hours allotted for a discussion on the Bills.\n\n[8] World News December 1, 2026: Kim heads to China | Daily Summary Of (dailysummaryof.com)\n## US military kills six in Caribbean boat strike The US military killed six people traveling by boat in the Caribbean on Monday, saying the vessel was actively involved in narco-trafficking. US Southern Command did not say where the strike occurred, the suspects' nationalities or the drugs involved. The latest strike has added to more than 240 deaths in boat strikes since Donald Trump re-took the presidency in January last year, drawing legal challenges. ... Israel's military prosecution sought the first death penalty against Palestinian prisoner Kadri Samara on Monday, after he shot and …\n\n[9] HT morning brief Dec 1: Rahul Gandhi’s banter with Rijiju, US attacks ‘narco vessel’, rain dampens India vs New Zealand Test and more | India News (hindustantimes.com)\n## Six killed as US strikes ‘narco-trafficking’ vessel in Caribbean Six people were killed as the United States carried out a strike on a vessel with \"active involvement in narco-trafficking\" in the Caribbean, the US Southern Command said on Monday. The US Southern Command said that on November 30, Joint Task Force Western Hemisphere executed a lethal, kinetic strike on a go-fast vessel operating along established narco-trafficking routes in the\n\n[10] News in 90 Seconds December 1 (1news.co.nz)\nErica Stanford says Opportunity has become more reasonable over time, as Labour leader Chris Hipkins says his stance on working with Winston Peters hasn't changed. ... The parents of a fringe religious group leader, Xiuyun Li and Jingui Liu, have been",
+  "hash": "95c6f4a5b69d31e143b3e0512cb34383cee46b5bc8a8bdea55f8e25f7e238a1c",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 1, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-01T05:05:08+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "US recession gauges show no signals on Nov. 30 | EconoTimes",
+    "url": "https://econotimes.com/US-recession-gauges-show-no-signals-on-Nov-30-1781923",
+    "source": "econotimes.com",
+    "published": "",
+    "excerpt": "The gap between the 10-year and two-year Treasury yields was positive 0.19 percentage point. The yield curve signals a recession when the gap turns negative, meaning the ... The unemployment rate was 4.1%, matching its lowest level over the past year."
+   },
+   {
+    "title": "US PCE inflation matches expectations in October as annual core rate eases to 3.3pc",
+    "url": "https://www.sharecast.com/news/international-economic/us-pce-inflation-matches-expectations-in-october-as-annual-core-rate-eases-to-33pc--24289604.html",
+    "source": "sharecast.com",
+    "published": "",
+    "excerpt": "25 Nov, 2026 14:02 25 Nov, 2026 14:02 # US PCE inflation matches expectations in October as annual core rate eases to 3.3pc ... The Federal Reserve's preferred inflation measure matched expectations in October, with the personal consumption expenditures price index rising 0.3% month-on-month and 3.8% from a year earlier, according to the Bureau of Economic Analysis. Core PCE, which strips out volatile food and energy prices, also increased 0.3% on the month, while the annual rate eased to 3.3% - better than the 3.8% increase expected by economists. Separate data showed personal income rose 0.7% in October, while disposable personal income increased 0.8%. Consumer spending edged 0.3% higher, driven by a $52.1bn increase in services spending and an $11.8bn rise in goods purchases. However, after adjusting for inflation, real personal consumption expenditures were broadly flat, slipping by less than 0.1% during the month, while the personal savings rate came in at 4.1%, with total personal savings standing at $1.0trn. The increase in personal income was primarily attributed to gains in compensation, government social benefits and income from assets."
+   },
+   {
+    "title": "Dollar hovers near 20-month high ahead of US labour data | Reuters",
+    "url": "https://www.reuters.com/5f374b32b07b/world/africa/dollar-hovers-near-20-month-high-ahead-us-labour-data-2026-12-01/",
+    "source": "reuters.com",
+    "published": "",
+    "excerpt": "SINGAPORE, Dec 1 (Reuters) - The US dollar held near a 20-month high on Tuesday after clocking its strongest monthly ​gain since July 2025, as traders positioned for key US labour data ahead of a Federal Reserve ‌meeting next week where markets have priced in a rate increase. ... Markets are fully pricing in a rate hike of at least 25 basis points at the Fed's December 9 ​meeting, according to CME FedWatch, with focus this week on a string of reports on the US labour market, culminating in Friday's key government payrolls report. \"A December Fed hike is fully discounted, with the debate increasingly centred on whether stronger economic data and elevated inflation metrics ​bring consecutive hikes in January and March, and ultimately where the Fed’s terminal rate is implied to settle,\" said ​Chris Weston, head of research at Pepperstone."
+   },
+   {
+    "title": "[International Financial Report] U.S. Consumer Spending Remains Strong Despite High Interest Rates; China's Economy Contracts for Two Consecutive Months | Aju Press",
+    "url": "https://www.ajupress.com/view/20261201084070829",
+    "source": "ajupress.com",
+    "published": "",
+    "excerpt": "According to the International Financial Center on December 1, U.S. consumer spending continues to show resilience despite high prices and interest rates. Adobe has revised its Cyber Monday sales forecast upward from $15.1 billion to $15.7 billion. If this forecast holds, online consumer spending could increase by as much as 10% compared to the previous year. Spending during the five days surrounding Thanksgiving is estimated to exceed $47.5 billion. The increase in household assets and rising wages are believed to support the expansion of consumer spending. Notably, high-income and middle-income households have driven sales growth in high-priced products during the year-end shopping season. The University of Michigan's consumer sentiment index rose from 48.0 in October to 51.5 in November, an increase of 3.5 points."
+   },
+   {
+    "title": "Market news 1 Dec 2026: US PCE inflation reaches 3.8% and core 3.3%; S&P 500…",
+    "url": "https://worldmacronews.com/briefing/2026-12-01",
+    "source": "worldmacronews.com",
+    "published": "",
+    "excerpt": "## US PCE inflation reaches 3.8% and core 3.3%; S&P 500 falls 3.2% intraday, closes -0.25% What it means US inflation ran hotter in October: PCE prices rose 3.8% y/y and core 3.3% y/y, and Q3 GDP was revised up to 4.3%. Stocks fell sharply intraday as"
+   },
+   {
+    "title": "Key economic data to watch the week of Nov 30–Dec 4, 2026 By Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-5056669",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "Manufacturing is running hotter than forecast, which fits the hawkish ... ## Tuesday–Wednesday: Factories and jobs - ISM Manufacturing PMI (Tue Dec 1, 10:00 AM): forecast 55.2, prior 55.5. Above 50 means expansion, so a drift lower would not change the picture. - ISM Manufacturing Prices (Tue, 10:00 AM): forecast 71.1, prior 75.2. It is the inflation tell. A reading that stays elevated supports the hike case, and a faster drop would be the first crack in it. - JOLTS (Tue, 10:00 AM): forecast 7.49M, prior 7.523M. This shows labor demand. - ADP (Wed Dec 2, 8:15 AM): forecast 80K, prior 86K. ... - EIA crude inventories (Wed, 10:30 AM): matter for the energy and inflation angle."
+   },
+   {
+    "title": "Federal Reserve and Treasury Monitor Persistent Inflation and Labor Resilience Ahead of Interest Rate Decisions - WashingTone",
+    "url": "https://washingtone.com/nznpvm-federal-reserve-and-treasury-monitor-persistent-inflation-and-labor-resilience-ahead-of-interest-rate-decisions",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "Senior officials at the Board of Governors of the Federal Reserve System and the United States Department of the Treasury continue to analyze mixed economic indicators showing sticky inflation metrics and resilient consumer spending, shaping expectations"
+   },
+   {
+    "title": "美10月CPI回升增强升息预期爽报 12月01日最新消息_YesDaily.com!",
+    "url": "https://www.yesdaily.com/xinwen_61196.html",
+    "source": "yesdaily.com",
+    "published": "",
+    "excerpt": "美国10月消费者物价上升，结束2个月的下降趋势，因医疗保健和其他服务成本上升。这一通胀上升跡象，进一步支持外界观点，即美联储（FED）下月將升息。 週二公佈的其他数据显示，製造业產出在连续2个月下降后，10月稳步上升，也点亮了经济前景。 「今天没有可以打乱美联储12月加息的数据。通胀开始好转，製造业產出仍保持韧劲，」渣打银行驻纽约分析师科斯特格（Thomas Costerg）表示。 劳工部週二称，上月消费者物价指数（CPI）增长0.2%，逆转 ... 10月CPI较上年同期亦上升0.2%，9月为持平。"
+   },
+   {
+    "title": "Wall Street Sells Off as October Consumer Prices Exceed Forecasts - Time News",
+    "url": "https://time.news/wall-street-sells-off-as-october-consumer-prices-exceed-forecasts/",
+    "source": "time.news",
+    "published": "",
+    "excerpt": "consumer prices rose 0.4 percent in October, exceeding economists’ forecasts and triggering a sharp sell-off across Wall Street. The consumer price index increased 0.4 percent from September to October, according to data published by the Labor Department."
+   },
+   {
+    "title": "October Inflation Stays Firm as Treasury Yields Climb",
+    "url": "https://cbcal.com/economic-report/october-2026-inflation-treasury-yields/",
+    "source": "cbcal.com",
+    "published": "",
+    "excerpt": "However, the year-over-year picture remained much hotter, with PPI climbing 6.5%, its highest rate since November 2022. Energy prices provided some relief, declining slightly after September’s surge, but food prices rose 1.3%, ... warehousing costs"
+   }
+  ],
+  "text": "[1] US recession gauges show no signals on Nov. 30 | EconoTimes (econotimes.com)\nThe gap between the 10-year and two-year Treasury yields was positive 0.19 percentage point. The yield curve signals a recession when the gap turns negative, meaning the ... The unemployment rate was 4.1%, matching its lowest level over the past year.\n\n[2] US PCE inflation matches expectations in October as annual core rate eases to 3.3pc (sharecast.com)\n25 Nov, 2026 14:02 25 Nov, 2026 14:02 # US PCE inflation matches expectations in October as annual core rate eases to 3.3pc ... The Federal Reserve's preferred inflation measure matched expectations in October, with the personal consumption expenditures price index rising 0.3% month-on-month and 3.8% from a year earlier, according to the Bureau of Economic Analysis. Core PCE, which strips out volatile food and energy prices, also increased 0.3% on the month, while the annual rate eased to 3.3% - better than the 3.8% increase expected by economists. Separate data showed personal income rose …\n\n[3] Dollar hovers near 20-month high ahead of US labour data | Reuters (reuters.com)\nSINGAPORE, Dec 1 (Reuters) - The US dollar held near a 20-month high on Tuesday after clocking its strongest monthly ​gain since July 2025, as traders positioned for key US labour data ahead of a Federal Reserve ‌meeting next week where markets have priced in a rate increase. ... Markets are fully pricing in a rate hike of at least 25 basis points at the Fed's December 9 ​meeting, according to CME FedWatch, with focus this week on a string of reports on the US labour market, culminating in Friday's key government payrolls report. \"A December Fed hike is fully discounted, with the debate …\n\n[4] [International Financial Report] U.S. Consumer Spending Remains Strong Despite High Interest Rates; China's Economy Contracts for Two Consecutive Months | Aju Press (ajupress.com)\nAccording to the International Financial Center on December 1, U.S. consumer spending continues to show resilience despite high prices and interest rates. Adobe has revised its Cyber Monday sales forecast upward from $15.1 billion to $15.7 billion. If this forecast holds, online consumer spending could increase by as much as 10% compared to the previous year. Spending during the five days surrounding Thanksgiving is estimated to exceed $47.5 billion. The increase in household assets and rising wages are believed to support the expansion of consumer spending. Notably, high-income and …\n\n[5] Market news 1 Dec 2026: US PCE inflation reaches 3.8% and core 3.3%; S&P 500… (worldmacronews.com)\n## US PCE inflation reaches 3.8% and core 3.3%; S&P 500 falls 3.2% intraday, closes -0.25% What it means US inflation ran hotter in October: PCE prices rose 3.8% y/y and core 3.3% y/y, and Q3 GDP was revised up to 4.3%. Stocks fell sharply intraday as\n\n[6] Key economic data to watch the week of Nov 30–Dec 4, 2026 By Investing.com (investing.com)\nManufacturing is running hotter than forecast, which fits the hawkish ... ## Tuesday–Wednesday: Factories and jobs - ISM Manufacturing PMI (Tue Dec 1, 10:00 AM): forecast 55.2, prior 55.5. Above 50 means expansion, so a drift lower would not change the picture. - ISM Manufacturing Prices (Tue, 10:00 AM): forecast 71.1, prior 75.2. It is the inflation tell. A reading that stays elevated supports the hike case, and a faster drop would be the first crack in it. - JOLTS (Tue, 10:00 AM): forecast 7.49M, prior 7.523M. This shows labor demand. - ADP (Wed Dec 2, 8:15 AM): forecast 80K, prior 86K. ... …\n\n[7] Federal Reserve and Treasury Monitor Persistent Inflation and Labor Resilience Ahead of Interest Rate Decisions - WashingTone (washingtone.com)\nSenior officials at the Board of Governors of the Federal Reserve System and the United States Department of the Treasury continue to analyze mixed economic indicators showing sticky inflation metrics and resilient consumer spending, shaping expectations\n\n[8] 美10月CPI回升增强升息预期爽报 12月01日最新消息_YesDaily.com! (yesdaily.com)\n美国10月消费者物价上升，结束2个月的下降趋势，因医疗保健和其他服务成本上升。这一通胀上升跡象，进一步支持外界观点，即美联储（FED）下月將升息。 週二公佈的其他数据显示，製造业產出在连续2个月下降后，10月稳步上升，也点亮了经济前景。 「今天没有可以打乱美联储12月加息的数据。通胀开始好转，製造业產出仍保持韧劲，」渣打银行驻纽约分析师科斯特格（Thomas Costerg）表示。 劳工部週二称，上月消费者物价指数（CPI）增长0.2%，逆转 ... 10月CPI较上年同期亦上升0.2%，9月为持平。\n\n[9] Wall Street Sells Off as October Consumer Prices Exceed Forecasts - Time News (time.news)\nconsumer prices rose 0.4 percent in October, exceeding economists’ forecasts and triggering a sharp sell-off across Wall Street. The consumer price index increased 0.4 percent from September to October, according to data published by the Labor Department.\n\n[10] October Inflation Stays Firm as Treasury Yields Climb (cbcal.com)\nHowever, the year-over-year picture remained much hotter, with PPI climbing 6.5%, its highest rate since November 2022. Energy prices provided some relief, declining slightly after September’s surge, but food prices rose 1.3%, ... warehousing costs",
+  "hash": "548f065d269fa9052f2198f46db3a2e6913ff27b19b554d532dedc36f019efa5",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 1, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-01T05:05:21+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "House Democrats scramble to stop another internal revolt",
+    "url": "https://www.axios.com/2026/12/01/house-democrats-permitting-baaja-rule-vote-house",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "House Democrats are working feverishly to stop a group of their centrist members from breaking ranks and voting to help Republicans advance a major permitting reform bill this week. Why it matters: It would be the third time in as many months that moderate Democrats have helped the GOP on a key procedural measure that the majority party is typically responsible for. - Reps. Jared Golden (D-Maine) and Marie Gluesenkamp-Perez (D-Wash.) repeatedly broke with party leaders in September on votes to advance measures denouncing socialism and sanctioning Russia. - Now a larger group of moderates is discussing doing the same to help get the Bipartisan American Affordability and Jobs Act, or BAAJA, passed on Tuesday. Driving the news: House Minority Leader Hakeem Jeffries (D-N.Y.) said at a press conference Monday afternoon that the \"overwhelming majority of House Democrats have real concerns\" with BAAJA. - \"We always and will continue to strongly more-than-encourage that House Democrats vote no on the rule,\" he added, referring to the procedural measure that advances the bill to a final vote on the House floor. - Jeffries said at a closed-door House Democratic leadership meeting later Monday that the party is a hard no on the bill and won't be jammed by the Senate, according to a source familiar with his comments. Between the lines: Fossil fuel and clean energy interests, as well as many labor unions, have advocated for the legislation, which aims to streamline the federal permitting process for new energy projects and transmission lines. - Progressives and some outside advocacy groups have come out strongly against the legislation, saying it goes too far in cutting protections for the environment and Native American tribes. - The bill passed the Senate in a 62-33 vote earlier this month: 47 Republicans and 15 Democratic caucus members voted for it. What they're saying: Reps. Jared Huffman (D-Calif.) and Mike Levin (D-Calif.) both put out posts on social media Monday forewarning their fellow Democrats not to break with the party on Tuesday's procedural vote. - \"On procedural votes — like tomorrow's rule vote on BAAJA — sticking together is not optional,\" wrote Huffman, the top Democrat on the House Natural Resources Committee. - Levin noted that Republicans have been having attendance issues since their midterm walloping earlier this month and could lose the vote without Democratic help. ... Yes, but: Rep. Scott Peters (D-Calif.), one of House Democrats' most vocal supporters of permitting reform, told Axios he wants to \"get a vote\" on the underlying bill and that he planned to talk to leadership Monday night. - Peters said supporters of the bill could vote for the rule or abstain, which he described as \"half a yes vote\" because it would lower the threshold for Republicans to pass it on their own."
+   },
+   {
+    "title": "Trump administration names RFK Jr. ally to lead FDA on temporary basis",
+    "url": "https://apnews.com/article/fda-brenner-rfk-commissioner-314e69c5c8fe47165f79263f6b4b7b24",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Kennedy Jr. ... Sara Brenner becomes acting commissioner of the powerful health regulatory agency, two weeks after President Donald Trump pulled the nomination of Dr. Heidi Overton for the FDA amid signs of wavering support among Senate Republicans."
+   },
+   {
+    "title": "Vance, El-Sayed had a 'polite' conversation at the Capitol after trading attacks in the midterms",
+    "url": "https://apnews.com/article/jd-vance-abdul-elsayed-meeting-1360fa25538b670257c39475448133a6",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "The meeting, described by both men's teams in vague but cordial statements, marked a ... They have both relaxed their rhetoric since last month's election dealt heavy losses to the GOP, and have said they would be open to working to find common ground."
+   },
+   {
+    "title": "Opposition from White House Coming",
+    "url": "https://www.fedweek.com/fedweek/opposition-from-white-house-coming/",
+    "source": "fedweek.com",
+    "published": "",
+    "excerpt": "In a policy statement, the administration said that DHS needs flexibility in its personnel practices in order to carry out its mission and that repealing the special authority “would also have the effect of infringing on the President’s authority to"
+   },
+   {
+    "title": "Trump orders Justice Department to investigate Democrats over impeachment threats - [İLKHA] Ilke News Agency",
+    "url": "https://ilkha.com/english/world/trump-orders-justice-department-to-investigate-democrats-over-impeachment-threats-574472",
+    "source": "ilkha.com",
+    "published": "",
+    "excerpt": "US President Donald Trump on Saturday directed the Justice Department to investigate Democrats, accusing them of threatening individuals with impeachment and other forms of punishment, without providing evidence to support his allegations. In a social media post, Trump described the Democrats' actions as a potential \"criminal act,\" accusing them of sending \"threatening letters to many people, all innocent.\" The move comes after Democratic candidates scored major victories in Tuesday's midterm elections, securing control of Congress from January. Democratic leaders have pledged to intensify congressional oversight of the executive branch through hearings and investigations into the Trump administration's actions."
+   },
+   {
+    "title": "Supreme Court Permits Trump Administration to Temporarily Resume Migrant Deportations to Third Countries - WashingTone",
+    "url": "https://washingtone.com/nzekmm-supreme-court-permits-trump-administration-to-temporarily-resume-migrant-deportations-to-third-countries",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "A deeply divided Supreme Court granted an emergency request from the Department of Justice allowing federal immigration authorities to restart a controversial policy of deporting asylum seekers to third countries where they have no prior connections. The"
+   },
+   {
+    "title": "Congress Averts Immediate Shutdown With Federal Funding Extended Through Dec. 11 - WashingTone",
+    "url": "https://washingtone.com/npbtmp-congress-averts-immediate-shutdown-with-federal-funding-extended-through-dec-11",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "# Congress Averts Immediate Shutdown ... House Speaker Mike Johnson defended a bipartisan continuing resolution funding the federal government through Dec. 11 after Senate passage, postponing broader budget disputes until after the midterm elections."
+   },
+   {
+    "title": "Trump Stays on Illinois’ Ballot as the Election Board Says It Lacks Power to Remove Him over Jan. 6 - True News Psba Tribune",
+    "url": "https://news.psba.org/trump-stays-on-illinois-00313941/",
+    "source": "news.psba.org",
+    "published": "",
+    "excerpt": "CHICAGO (AP) — Illinois’ election board on Tuesday kept former President Donald Trump on the state’s primary ballot, a week before the U.S. Supreme Court hears arguments on whether his role in the Jan. 6, 2021, attack on the U.S. Capitol disqualifies him from the presidency. The board’s unanimous ruling comes after its hearing officer, a retired judge and Republican, found that a “preponderance of the evidence” shows Trump is ineligible to run for president because he violated a constitutional ban on those who “engaged in insurrection” from holding office. But the hearing officer recommended the board let the courts make the ultimate decision. The eight-member board, composed of four Democrats and four Republicans, agreed with a recommendation from its lawyer to let Trump — the front-runner in the Republican primary — remain on the ballot by determining it didn’t have the authority to determine whether he violated the U.S. Constitution. ... But McCrory said she agreed the board doesn’t have jurisdiction to enforce that conclusion. Trump’s attorney urged the board not to get involved, contending the former president never engaged in insurrection but that wasn’t something it could determine. ... The issue will likely be decided at a higher court, with the U.S. Supreme Court scheduled next week to hear arguments in Trump’s appeal of a Colorado ruling declaring him ineligible for the presidency in that state. The nation’s highest court has never ruled on a case involving Section 3 of the 14th Amendment, which was adopted in 1868 to prevent former Confederates from"
+   },
+   {
+    "title": "Republican Leaders and White House Negotiate Border Security and Spending Deal - WashingTone",
+    "url": "https://washingtone.com/ntmemb-republican-leaders-and-white-house-negotiate-border-security-and-spending-deal",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "# Republican Leaders and White ... Senior Republican lawmakers and White House officials are negotiating a large border enforcement and federal spending package that could reshape asylum processing and agency budgets ahead of upcoming funding deadlines."
+   },
+   {
+    "title": "World news digest for December 1, 2026 | World Watch",
+    "url": "https://worldwatch.media/en/digest/2026-12-01",
+    "source": "worldwatch.media",
+    "published": "",
+    "excerpt": "A US strike destroyed an Iranian unmanned vessel trying to lay mines in the Strait of Hormuz, and Tehran's warnings of economic damage to the United States have moved the standoff from military into economic terms.⁠ 1 2 ... Netanyahu is pressing for a"
+   }
+  ],
+  "text": "[1] House Democrats scramble to stop another internal revolt (axios.com)\nHouse Democrats are working feverishly to stop a group of their centrist members from breaking ranks and voting to help Republicans advance a major permitting reform bill this week. Why it matters: It would be the third time in as many months that moderate Democrats have helped the GOP on a key procedural measure that the majority party is typically responsible for. - Reps. Jared Golden (D-Maine) and Marie Gluesenkamp-Perez (D-Wash.) repeatedly broke with party leaders in September on votes to advance measures denouncing socialism and sanctioning Russia. - Now a larger group of moderates is …\n\n[2] Trump administration names RFK Jr. ally to lead FDA on temporary basis (apnews.com)\nKennedy Jr. ... Sara Brenner becomes acting commissioner of the powerful health regulatory agency, two weeks after President Donald Trump pulled the nomination of Dr. Heidi Overton for the FDA amid signs of wavering support among Senate Republicans.\n\n[3] Vance, El-Sayed had a 'polite' conversation at the Capitol after trading attacks in the midterms (apnews.com)\nThe meeting, described by both men's teams in vague but cordial statements, marked a ... They have both relaxed their rhetoric since last month's election dealt heavy losses to the GOP, and have said they would be open to working to find common ground.\n\n[4] Opposition from White House Coming (fedweek.com)\nIn a policy statement, the administration said that DHS needs flexibility in its personnel practices in order to carry out its mission and that repealing the special authority “would also have the effect of infringing on the President’s authority to\n\n[5] Trump orders Justice Department to investigate Democrats over impeachment threats - [İLKHA] Ilke News Agency (ilkha.com)\nUS President Donald Trump on Saturday directed the Justice Department to investigate Democrats, accusing them of threatening individuals with impeachment and other forms of punishment, without providing evidence to support his allegations. In a social media post, Trump described the Democrats' actions as a potential \"criminal act,\" accusing them of sending \"threatening letters to many people, all innocent.\" The move comes after Democratic candidates scored major victories in Tuesday's midterm elections, securing control of Congress from January. Democratic leaders have pledged to intensify …\n\n[6] Supreme Court Permits Trump Administration to Temporarily Resume Migrant Deportations to Third Countries - WashingTone (washingtone.com)\nA deeply divided Supreme Court granted an emergency request from the Department of Justice allowing federal immigration authorities to restart a controversial policy of deporting asylum seekers to third countries where they have no prior connections. The\n\n[7] Congress Averts Immediate Shutdown With Federal Funding Extended Through Dec. 11 - WashingTone (washingtone.com)\n# Congress Averts Immediate Shutdown ... House Speaker Mike Johnson defended a bipartisan continuing resolution funding the federal government through Dec. 11 after Senate passage, postponing broader budget disputes until after the midterm elections.\n\n[8] Trump Stays on Illinois’ Ballot as the Election Board Says It Lacks Power to Remove Him over Jan. 6 - True News Psba Tribune (news.psba.org)\nCHICAGO (AP) — Illinois’ election board on Tuesday kept former President Donald Trump on the state’s primary ballot, a week before the U.S. Supreme Court hears arguments on whether his role in the Jan. 6, 2021, attack on the U.S. Capitol disqualifies him from the presidency. The board’s unanimous ruling comes after its hearing officer, a retired judge and Republican, found that a “preponderance of the evidence” shows Trump is ineligible to run for president because he violated a constitutional ban on those who “engaged in insurrection” from holding office. But the hearing officer recommended …\n\n[9] Republican Leaders and White House Negotiate Border Security and Spending Deal - WashingTone (washingtone.com)\n# Republican Leaders and White ... Senior Republican lawmakers and White House officials are negotiating a large border enforcement and federal spending package that could reshape asylum processing and agency budgets ahead of upcoming funding deadlines.\n\n[10] World news digest for December 1, 2026 | World Watch (worldwatch.media)\nA US strike destroyed an Iranian unmanned vessel trying to lay mines in the Strait of Hormuz, and Tehran's warnings of economic damage to the United States have moved the standoff from military into economic terms.⁠ 1 2 ... Netanyahu is pressing for a",
+  "hash": "cca52d4fb527ee5f2491fe235b077d4c36aceb4ea967770ed4cd963bc04b97a7",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 1, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-01T05:05:33+00:00",
+  "n_items": 9,
+  "items": [
+   {
+    "title": "Entertainment News (12/01/26) - BusinessWorld Online",
+    "url": "https://bworldonline.com/arts-and-leisure/2026/11/30/797571/entertainment-news-12-01-26/",
+    "source": "bworldonline.com",
+    "published": "",
+    "excerpt": "Reyes. ... Meanwhile, the nostalgia of coming home during the holidays is portrayed in “Himig ng Pasko,” starring Kaila Estrada, JC Santos, Mika Salamanca, and Brent Manalo, whose characters also explore how traditions can be challenged yet remain"
+   },
+   {
+    "title": "'The Invite' and John Malkovich win at Gotham Awards, the first big bash of awards season",
+    "url": "https://apnews.com/article/gotham-awards-58ce1867ff6913f502d5ba2820aa0ecc",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "It was a muted finale to the first big bash of awards season: Neither Wilde nor any of the film's cast were in attendance at the ceremony, held at Cipriani Wall Street in downtown Manhattan. ... Best lead performance, a category of 10 nongendered"
+   },
+   {
+    "title": "meomuru's 'The Adult I Dreamed Of' wins Inkigayo, TXT at No. 3 on the Billboard 200: December 1 news briefing — 노놀 매거진",
+    "url": "https://mag.nonol.co.kr/en/article/20261201-d4eda0",
+    "source": "mag.nonol.co.kr",
+    "published": "",
+    "excerpt": "December 1, 2026 at 09:30 AM ... ### 1. meomuru's 'The Adult I Dreamed Of' wins Inkigayo On SBS Inkigayo's broadcast on the 29th, meomuru's 'The Adult I Dreamed Of' took first place for the last week of November with 4,997 points. The other nominees were ILLIT's 'You're Under Arrest' with 4,834 points and TXT's 'Angel Bite' with 4,720. With no singer to bring on stage, there was no acceptance speech or encore, and the show closed with a short congratulations from the MCs. In a written interview with Yonhap on the 30th, the producers behind the song said they chose the theme and wrote the lyrics themselves, generated the melody and vocals with the AI program SUNO, then rearranged and mixed the track. \"We were also quite shocked and resistant when we first came across AI music,\" they said, adding that they \"fully understand the public's varied reactions and views.\" The official video is a lyric video that loops a single shot of a Seoul road at night. Sources: Newsis · Yonhap (interview with the producers) ### 2. TXT at No. 3 on the Billboard 200, ENHYPEN tops Hanteo's weekly chart In Billboard's preview of its December 5 chart, published on the 29th (local time), TXT's 'PERFECT STORM' debuted at No. 3 with 63,000 equivalent album units. That's just 1,000 units behind Olivia Rodrigo at No. 2, while the 'GTA VI' video game soundtrack took No. 1 with 165,000. ENHYPEN's spin-off single 'THE SIN : PARALLEL WORLD' sold 814,209 copies in its first week (November 23 to 29) to top Hanteo Chart's weekly album ranking. ENHYPEN plays Tokyo Dome on the 1st and 2nd as part of its world tour. Sources: Newsis (Billboard) · Herald Business · Star Today (Hanteo Chart) ### 3. BIGBANG fills an Osaka dome three times: 150,000 fans YG Entertainment said on the 30th that BIGBANG played three sold-out shows at Kyocera Dome Osaka from the 27th to the 29th, the Japan leg of its 20th-anniversary world tour 'XX : COSMOS', for a total of 150,000 people. The new song 'GiiiRIP' also made its tour debut there. The group goes on to domes in Nagoya, Tokyo and Fukuoka, for ten shows across four Japanese cities. Sources: Sports Kyunghyang · SBS Entertainment News ... ### 4. TAEYEON's fourth album 'Unspecial' TAEYEON's fourth full album 'Unspecial' came out at 6 p.m. KST on the 30th. Its twelve tracks include 'In My Head', 'Taxi' and 'Nobody's Baby', and the title track shares the album's name. We ... ### 5. RIIZE and PLAVE's 'Lowkey' RIIZE and PLAVE released 'Lowkey', a single the two groups sing together, at noon on the 30th. It's a house-based dance track that lays synths and a heavy bass over a UK garage rhythm. The music video went up on the SMTOWN channel at the same time. ### 6. HYOLYN's 'My Santa' and two carols from Jukjae At 6 p.m. the same day, HYOLYN released the digital single 'My Santa' and Jukjae put out a carol single. A 'My Santa' live clip went up on HYOLYN's official channel. Jukjae's single has two songs: 'All I Want Is Christmas' with SAM KIM and 'Udangtangtang Christmas (우당탕탕 크리스마스)' with SUNMI."
+   },
+   {
+    "title": "影視娛樂_新聞_富聯網",
+    "url": "https://ww2.money-link.com.tw/RealTimeNews/Index.aspx?NType=0061&PGNum=1",
+    "source": "ww2.money-link.com.tw",
+    "published": "",
+    "excerpt": "### 《娛樂世界》韋禮安合體Tension開唱 喊追星成功 【時報-台北電】金曲創作才子韋禮安《LOVE WEI BACK》跨世紀戀曲系列三部曲EP，終於來到最終章，EP以他成長的千禧年代為背景，邀來已解散22年的青春偶像男團Tension合唱新歌〈失戀一萬次〉，讓追星成功的他開心直呼...(詳全文) ... ### ... 【時報-台北電】林心如製作的TVBS全新原創劇集《有愛我們床上談》11月28日首播，收視一度衝上0.84，收視高點落在男女主角李程彬與程予希的床上調情戲。"
+   },
+   {
+    "title": "2026年12月1日の映画ニュース - 映画.com",
+    "url": "https://eiga.com/news/20261201/",
+    "source": "eiga.com",
+    "published": "",
+    "excerpt": "## ... ## 「ハンガー・ゲーム」前日譚がV2！ 「ミート・ザ・ペアレンツ」新作は2位スタート【全米映画ランキング】 2026年12月1日 12:00 ## U-NEXT、12月の新着配信ラインナップを発表 「バックルームズ」「5秒で完全犯罪を生成する方法」などを独占先行配信 2026年12月1日 12:00 ... ## アリアナ・グランデ、「ミート・ザ・ペアレンツ」最新作参戦に歓喜「前世でいい事したのかしら」 元FBIの“ハイスペ彼女”役を語る特別映像が到着"
+   },
+   {
+    "title": "Movies Coming Out December 1, 2026",
+    "url": "https://www.movieinsider.com/movies/december/2026/1",
+    "source": "movieinsider.com",
+    "published": "",
+    "excerpt": "What initially appears to be an eccentric but cheerful obsession becomes increasingly unsettling as Mark and Julie Severson begin questioning the Kringles’ influence over their family — ultimately uncovering something far more sinister beneath the holiday"
+   },
+   {
+    "title": "2026년 12월 1일 K-pop 소식: 컴백·발매·생일·뉴스 | 케이팝투데이",
+    "url": "https://k-poptoday.com/daily/2026-12-01",
+    "source": "k-poptoday.com",
+    "published": "",
+    "excerpt": "2026년 12월 1일 ... ## 12월 1일 생일인 아이돌 2명 - 정채연 (아이오아이) 만 29세 생일 - 엘라 (미야오) 만 18세 생일 ## 2026년 12월 1일 K-pop 주요 기사 30건 - 아이브, 오늘(1일) 데뷔 5주년…\"다이브 덕분에 단단해진 5년, 앞으로도...아이브 · cbci.co.kr · 12:14 - 코르티스 ‘레드레드’, 올해 애플뮤직 국내 차트 1위…케데헌 ‘골든’...코르티스 · 한겨레 · 12:12"
+   },
+   {
+    "title": "新浪音乐热点小时报丨2026年12月01日12时_今日实时音乐热点速递|声乐|夺冠|专辑|徐佳莹|歌迷_新浪娱乐_新浪新闻",
+    "url": "https://k.sina.cn/article_7857201856_1d45362c001908wfqq.html",
+    "source": "k.sina.cn",
+    "published": "",
+    "excerpt": "2026 ... 历经初赛、复赛、半决赛层层遴选，十八强选手从来自30个省（区、市）的共273名选手中脱颖而出，站上总决赛舞台。最终，按综合成绩排名，王怡文、王凯、李广洲获得全国三强，郭换婉、肖琴、陈彦恺、黄延平、王杰、程前获得全国九强，雷新宇、印中群、江巴叶西、苏德那木、张波、罗发军、陈金灿、德庆玉珍、田福成、吴海妹获得全国十八强。 ... ## 5、Billboard单曲榜圣诞歌来袭，Ella Langley三十周夺冠"
+   },
+   {
+    "title": "Hong Kong SAR China entertainment news today: the latest headlines | Infomundi",
+    "url": "https://infomundi.net/news/hk/entertainment",
+    "source": "infomundi.net",
+    "published": "",
+    "excerpt": "Tuesday, December 1 · · ... ## 梁詠琪龍鳳胎細佬超靚仔 梁詠竣任房署工程師曾跟家姐不和睦 愛妻乖巧攙扶Gigi媽咪罕現身 歌手梁詠琪（Gigi）為紀念入行30周年，日前在紅館舉行一連三場《梁詠琪 LOVE GiGi 愛自己世界巡迴演唱會－香港站》，全場爆滿。在尾場當晚，除了多位圈中人到場，梁詠琪的龍鳳胎弟弟梁詠竣（Keith）更罕有地帶同太太及母親一同現身，全家動員現身支持！ ... 「唱作歌手」陳健安（安仔）昨日推出第六張個人唱片《時間感【早】》，結合上一張唱片《時"
+   }
+  ],
+  "text": "[1] Entertainment News (12/01/26) - BusinessWorld Online (bworldonline.com)\nReyes. ... Meanwhile, the nostalgia of coming home during the holidays is portrayed in “Himig ng Pasko,” starring Kaila Estrada, JC Santos, Mika Salamanca, and Brent Manalo, whose characters also explore how traditions can be challenged yet remain\n\n[2] 'The Invite' and John Malkovich win at Gotham Awards, the first big bash of awards season (apnews.com)\nIt was a muted finale to the first big bash of awards season: Neither Wilde nor any of the film's cast were in attendance at the ceremony, held at Cipriani Wall Street in downtown Manhattan. ... Best lead performance, a category of 10 nongendered\n\n[3] meomuru's 'The Adult I Dreamed Of' wins Inkigayo, TXT at No. 3 on the Billboard 200: December 1 news briefing — 노놀 매거진 (mag.nonol.co.kr)\nDecember 1, 2026 at 09:30 AM ... ### 1. meomuru's 'The Adult I Dreamed Of' wins Inkigayo On SBS Inkigayo's broadcast on the 29th, meomuru's 'The Adult I Dreamed Of' took first place for the last week of November with 4,997 points. The other nominees were ILLIT's 'You're Under Arrest' with 4,834 points and TXT's 'Angel Bite' with 4,720. With no singer to bring on stage, there was no acceptance speech or encore, and the show closed with a short congratulations from the MCs. In a written interview with Yonhap on the 30th, the producers behind the song said they chose the theme and wrote the …\n\n[4] 影視娛樂_新聞_富聯網 (ww2.money-link.com.tw)\n### 《娛樂世界》韋禮安合體Tension開唱 喊追星成功 【時報-台北電】金曲創作才子韋禮安《LOVE WEI BACK》跨世紀戀曲系列三部曲EP，終於來到最終章，EP以他成長的千禧年代為背景，邀來已解散22年的青春偶像男團Tension合唱新歌〈失戀一萬次〉，讓追星成功的他開心直呼...(詳全文) ... ### ... 【時報-台北電】林心如製作的TVBS全新原創劇集《有愛我們床上談》11月28日首播，收視一度衝上0.84，收視高點落在男女主角李程彬與程予希的床上調情戲。\n\n[5] 2026年12月1日の映画ニュース - 映画.com (eiga.com)\n## ... ## 「ハンガー・ゲーム」前日譚がV2！ 「ミート・ザ・ペアレンツ」新作は2位スタート【全米映画ランキング】 2026年12月1日 12:00 ## U-NEXT、12月の新着配信ラインナップを発表 「バックルームズ」「5秒で完全犯罪を生成する方法」などを独占先行配信 2026年12月1日 12:00 ... ## アリアナ・グランデ、「ミート・ザ・ペアレンツ」最新作参戦に歓喜「前世でいい事したのかしら」 元FBIの“ハイスペ彼女”役を語る特別映像が到着\n\n[6] Movies Coming Out December 1, 2026 (movieinsider.com)\nWhat initially appears to be an eccentric but cheerful obsession becomes increasingly unsettling as Mark and Julie Severson begin questioning the Kringles’ influence over their family — ultimately uncovering something far more sinister beneath the holiday\n\n[7] 2026년 12월 1일 K-pop 소식: 컴백·발매·생일·뉴스 | 케이팝투데이 (k-poptoday.com)\n2026년 12월 1일 ... ## 12월 1일 생일인 아이돌 2명 - 정채연 (아이오아이) 만 29세 생일 - 엘라 (미야오) 만 18세 생일 ## 2026년 12월 1일 K-pop 주요 기사 30건 - 아이브, 오늘(1일) 데뷔 5주년…\"다이브 덕분에 단단해진 5년, 앞으로도...아이브 · cbci.co.kr · 12:14 - 코르티스 ‘레드레드’, 올해 애플뮤직 국내 차트 1위…케데헌 ‘골든’...코르티스 · 한겨레 · 12:12\n\n[8] 新浪音乐热点小时报丨2026年12月01日12时_今日实时音乐热点速递|声乐|夺冠|专辑|徐佳莹|歌迷_新浪娱乐_新浪新闻 (k.sina.cn)\n2026 ... 历经初赛、复赛、半决赛层层遴选，十八强选手从来自30个省（区、市）的共273名选手中脱颖而出，站上总决赛舞台。最终，按综合成绩排名，王怡文、王凯、李广洲获得全国三强，郭换婉、肖琴、陈彦恺、黄延平、王杰、程前获得全国九强，雷新宇、印中群、江巴叶西、苏德那木、张波、罗发军、陈金灿、德庆玉珍、田福成、吴海妹获得全国十八强。 ... ## 5、Billboard单曲榜圣诞歌来袭，Ella Langley三十周夺冠\n\n[9] Hong Kong SAR China entertainment news today: the latest headlines | Infomundi (infomundi.net)\nTuesday, December 1 · · ... ## 梁詠琪龍鳳胎細佬超靚仔 梁詠竣任房署工程師曾跟家姐不和睦 愛妻乖巧攙扶Gigi媽咪罕現身 歌手梁詠琪（Gigi）為紀念入行30周年，日前在紅館舉行一連三場《梁詠琪 LOVE GiGi 愛自己世界巡迴演唱會－香港站》，全場爆滿。在尾場當晚，除了多位圈中人到場，梁詠琪的龍鳳胎弟弟梁詠竣（Keith）更罕有地帶同太太及母親一同現身，全家動員現身支持！ ... 「唱作歌手」陳健安（安仔）昨日推出第六張個人唱片《時間感【早】》，結合上一張唱片《時",
+  "hash": "d4013467222b3fcf8afe08142556c3d2776cfe870fbb46e1e7271c7a70df602f",
+  "notes": []
+ }
+}
