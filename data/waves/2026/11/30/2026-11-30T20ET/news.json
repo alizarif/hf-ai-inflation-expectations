@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-01T01:04:26+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories November 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-01T01:04:26+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Briefing Nov. 30, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Here’s a rundown of all the news you need to start your Monday, including Spain’s right-wing bloc securing an absolute parliamentary majority in snap elections, a 7.4-magnitude earthquake off Alaska’s Aleutian Islands triggering tsunami warning, Israel approving a trial deployment of the International Stabilization Force in Gaza, and US President Donald Trump saying that Iran may have accessed SpaceX’s Starlink satellite internet system at the start of the war with the US and Israel. Spain's conservative Popular Party (PP) and far-right Vox won an absolute parliamentary majority in snap general elections, paving the way for an end to Socialist Prime Minister Pedro Sanchez's eight years in power, according to final provisional results. The Interior Ministry reported the figures after 99.97% of the ballots had been counted, which put the PP, led by Alberto Nunez Feijoo, at 132 seats, followed by Sanchez's Socialist Party (PSOE) with 116. The Vox party led by Santiago Abascal secured 52 seats, while the left-wing Frente Amplio won 10 -- falling behind the Republican Left of Catalonia (ERC), which secured 11 seats. The PP and Vox secured 184 seats combined, exceeding the 176 required for an absolute majority in the 350-seat Congress of Deputies by eight. The Socialists and Frente Amplio together secured 126 seats. - 7.4-magnitude earthquake off Alaska’s Aleutian Islands triggers tsunami warning A magnitude 7.4 earthquake struck off Alaska’s Aleutian Islands on Sunday, triggering a tsunami warning for parts of the state, the US Geological Survey said. Hazardous tsunami waves are possible along coasts within 300 kilometers (186 miles) of the epicenter, according to the US Tsunami Warning Center. The warning covers the Aleutian Islands from Samalga Pass to Attu, including the Pribilof Islands. The earthquake struck the Rat Islands at 0308GMT at a preliminary depth of 31 kilometers (19 miles). The Pacific Tsunami Warning Center said no areas covered by its message appeared to be “immediately threatened,” while the situation remained under investigation. The center said it would update its assessment as more information became available. - Israel approves trial deployment of International Stabilization Force in Gaza Israel announced that its security cabinet had approved allowing the International Stabilization Force (ISF) to enter the Gaza Strip. “The cabinet decided this evening to allow an initial pilot deployment of the International Stabilization Force (ISF) to enter Gaza with one defined mission: disarming Hamas,” the Israeli Foreign Ministry said in a statement. The ministry said that “no reconstruction in Gaza will begin before Hamas is disarmed and the entire Strip is demilitarized.” The Israeli public broadcaster KAN, citing a political source, reported that the decision came amid US pressure to advance President Donald Trump’s Gaza plan. It followed talks between Israeli Prime Minister Benjamin Netanyahu and Trump envoy Jared Kushner, during which Netanyahu indicated he was willing to approve further steps under the plan, KAN reported. The proposed steps include allowing Palestinian police officers to travel to Egypt for training and ensuring their return to Gaza, as well as preparations to establish bases for the multinational force. - Trump says Iran may have accessed Starlink despite denial from Pentagon, SpaceX"
+   },
+   {
+    "title": "AP Top Stories November 30 - Yahoo News Canada",
+    "url": "https://ca.news.yahoo.com/ap-top-stories-november-30-123801175.html",
+    "source": "ca.news.yahoo.com",
+    "published": "",
+    "excerpt": "30th: Conservative and far-right parties won Spain's national election; Ex-Philippines President Duterte pleaded not guilty to crimes against humanity at ICC; US Central Command released video of strike on Iranian unmanned surface vessel; Venezuela's"
+   },
+   {
+    "title": "Headlines for November 30, 2026 | Democracy Now!",
+    "url": "https://www.democracynow.org/2026/11/30/headlines",
+    "source": "democracynow.org",
+    "published": "",
+    "excerpt": "## Spanish Voters Oust Socialist Prime Minister Pedro Sánchez Nov 30, 2026 In Spain, voters ousted Prime Minister Pedro Sánchez, one of Europe’s most well-known socialist leaders, in Sunday’s election. Voters handed power to a conservative bloc made up of Alberto Núñez Feijóo’s Popular Party and Santiago Abascal’s far-right Vox party, which together passed the 175 seats needed for a parliamentary majority. Feijóo is set to become Spain’s next prime ... Vox’s role means far-right nationalists will enter government for the first time since Spain’s dictatorship under Francisco Franco ended in the 1970s. ... ## Former Philippines President Rodrigo Duterte Pleads Not Guilty at ICC Trial In The Hague, former Philippines President Rodrigo Duterte has pleaded not guilty to charges of crimes against humanity over murders committed during his so-called war on drugs. Duterte entered the plea earlier today at the opening of his trial at the International Criminal Court. Prosecutors allege that from 2011 to 2019, Duterte created, funded and armed death squads that killed as many as 30,000 people in anti-drug operations, according to estimates from human rights groups. Duterte once said he would be “happy to slaughter” millions of drug addicts. The trial is expected to last months, with prosecutors prepared to call up to 100 witnesses. ## Trump Admin Announces New Tariffs on China, India, Japan and the European Union The Trump administration has unveiled plans to levy new tariffs on 14 major trading partners including China, India, Japan ​and the European Union. The new tariffs are set to take effect as soon as late January, after a mandatory public comment period. They could see the U.S. impose duties of up to 40%. The White House is using a section of the Trade Act of 1974 to impose the tariffs, alleging unfair foreign practices affecting U.S. commerce. In February, the Supreme Court struck down Trump’s broad global tariffs announced on April 2, 2025, which the White House called “Liberation Day.”"
+   },
+   {
+    "title": "Morning Edition for November 30, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6035878/morning-edition-for-november-30-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Congress returns to D.C. with government funding and Nvidia hearing on its agenda ... ### Fort Hood shooter seeks to delay execution with last-minute legal challenge ... ### Iran says its mines struck three more ships in the Strait of Hormuz"
+   },
+   {
+    "title": "World news | World | The Guardian",
+    "url": "https://www.theguardian.com/world/2026/nov/30/all",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Monday 30 November 2026 - ### United Nations at stalemate in vote to elect new secretary general United Nations may be without a leader from start of next year as US warns caretaker may be needed ... - ### Machado issues ‘come home and help’ plea to"
+   },
+   {
+    "title": "Reuters World News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4014050-reuters-world-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "firms wait as ... Prime Minister Andy Burnham's government is aiming to draw private capital into the effort, tasking the National Wealth Fund and British Business Bank with ... OPEC+ fails to agree on how to handle an oil market ‌that doesn't exist:"
+   },
+   {
+    "title": "Troops from Uganda, Morocco would be part of stabilization effort in Gaza, and other Mideast news",
+    "url": "https://apnews.com/article/mideast-israel-gaza-ukraine-libya-israel-houthis-november-30-2026-ab83ba3e35348124047ffadb20188ee3",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Israel said troops from Morocco and Uganda would be entering Gaza for the first time to disarm Hamas, a key step in the U.S. ceasefire plan that has largely stalled. It's not known when the deployment would begin. Israel says it will not allow"
+   },
+   {
+    "title": "News 30 November 2026 - Archive Euronews",
+    "url": "https://www.euronews.com/2026/11/30",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "# 30 November 2026 | Euronews - Colombia Six missing and 15 injured after ship carrying gas cylinders explodes in Colombia Video footage circulating on social media shows a large fire and thick black smoke billowing from the ship. 23:01 ... - No"
+   },
+   {
+    "title": "Daily World Briefing, Nov. 30-Xinhua",
+    "url": "https://english.news.cn/20261130/55c1c8e5bb094f9da7370c62ca308671/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "The country had recorded 12,254 confirmed cases, including 6,025 deaths, as of Friday, with a case fatality rate of 49.2 percent, according to the latest situation report. The outbreak has affected 69 health zones across eight provinces, with the eastern"
+   },
+   {
+    "title": "10 Things Global News - 30th November 2026",
+    "url": "https://www.10things.news/p/10-things-global-news-30th-november",
+    "source": "10things.news",
+    "published": "",
+    "excerpt": "1. ... 3. ... 5. Iranian Rial Falls To ... 7. Argentina Loses Bid To Halt Falklands Oil Project (South America) ... Myanmar Military Intensifies Attacks On Opposition Areas (Asia) ... Switzerland Votes To Ease Arms Export Restrictions (Europe)"
+   }
+  ],
+  "text": "[1] Morning Briefing Nov. 30, 2026 (aa.com.tr)\nHere’s a rundown of all the news you need to start your Monday, including Spain’s right-wing bloc securing an absolute parliamentary majority in snap elections, a 7.4-magnitude earthquake off Alaska’s Aleutian Islands triggering tsunami warning, Israel approving a trial deployment of the International Stabilization Force in Gaza, and US President Donald Trump saying that Iran may have accessed SpaceX’s Starlink satellite internet system at the start of the war with the US and Israel. Spain's conservative Popular Party (PP) and far-right Vox won an absolute parliamentary majority in snap …\n\n[2] AP Top Stories November 30 - Yahoo News Canada (ca.news.yahoo.com)\n30th: Conservative and far-right parties won Spain's national election; Ex-Philippines President Duterte pleaded not guilty to crimes against humanity at ICC; US Central Command released video of strike on Iranian unmanned surface vessel; Venezuela's\n\n[3] Headlines for November 30, 2026 | Democracy Now! (democracynow.org)\n## Spanish Voters Oust Socialist Prime Minister Pedro Sánchez Nov 30, 2026 In Spain, voters ousted Prime Minister Pedro Sánchez, one of Europe’s most well-known socialist leaders, in Sunday’s election. Voters handed power to a conservative bloc made up of Alberto Núñez Feijóo’s Popular Party and Santiago Abascal’s far-right Vox party, which together passed the 175 seats needed for a parliamentary majority. Feijóo is set to become Spain’s next prime ... Vox’s role means far-right nationalists will enter government for the first time since Spain’s dictatorship under Francisco Franco ended in …\n\n[4] Morning Edition for November 30, 2026 : NPR (npr.org)\n### Congress returns to D.C. with government funding and Nvidia hearing on its agenda ... ### Fort Hood shooter seeks to delay execution with last-minute legal challenge ... ### Iran says its mines struck three more ships in the Strait of Hormuz\n\n[5] World news | World | The Guardian (theguardian.com)\nMonday 30 November 2026 - ### United Nations at stalemate in vote to elect new secretary general United Nations may be without a leader from start of next year as US warns caretaker may be needed ... - ### Machado issues ‘come home and help’ plea to\n\n[6] Reuters World News Summary | International (devdiscourse.com)\nfirms wait as ... Prime Minister Andy Burnham's government is aiming to draw private capital into the effort, tasking the National Wealth Fund and British Business Bank with ... OPEC+ fails to agree on how to handle an oil market ‌that doesn't exist:\n\n[7] Troops from Uganda, Morocco would be part of stabilization effort in Gaza, and other Mideast news (apnews.com)\nIsrael said troops from Morocco and Uganda would be entering Gaza for the first time to disarm Hamas, a key step in the U.S. ceasefire plan that has largely stalled. It's not known when the deployment would begin. Israel says it will not allow\n\n[8] News 30 November 2026 - Archive Euronews (euronews.com)\n# 30 November 2026 | Euronews - Colombia Six missing and 15 injured after ship carrying gas cylinders explodes in Colombia Video footage circulating on social media shows a large fire and thick black smoke billowing from the ship. 23:01 ... - No\n\n[9] Daily World Briefing, Nov. 30-Xinhua (english.news.cn)\nThe country had recorded 12,254 confirmed cases, including 6,025 deaths, as of Friday, with a case fatality rate of 49.2 percent, according to the latest situation report. The outbreak has affected 69 health zones across eight provinces, with the eastern\n\n[10] 10 Things Global News - 30th November 2026 (10things.news)\n1. ... 3. ... 5. Iranian Rial Falls To ... 7. Argentina Loses Bid To Halt Falklands Oil Project (South America) ... Myanmar Military Intensifies Attacks On Opposition Areas (Asia) ... Switzerland Votes To Ease Arms Export Restrictions (Europe)",
+  "hash": "f6f7bfe827d6692c9a1fc375601fde43c0a53956ca3632bbfa86b6851abbedcf",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news November 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-01T01:04:37+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Toyflation? US holiday shoppers face rare price rises for playthings By Reuters",
+    "url": "https://www.investing.com/news/stock-market-news/toyflation-us-holiday-shoppers-face-rare-price-rises-for-playthings-5055354",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "Nov 30 (Reuters) - Shoppers are in for a big sticker shock in the toy aisle this holiday season as the effects of high oil prices from the war in Iran deliver a lasting bite. Not only will shoppers find things pricier, in some cases they may find slimmer pickings as some retailers opt not to carry some toys rather than pass along higher costs. Government data shows toy prices have climbed about 13.2% over the last 10 months, roughly three times the pace of overall inflation. If that rate is sustained through the end of the year, it would mark the largest annual increase since the US began tracking toys as a category about 50 years ago, according to the Bureau of Labor Statistics. This is a dramatic shift for consumers who have come to expect falling prices for playthings. Since the 1990s, toy prices almost always fell each year — until the post-pandemic inflation surge that boosted all prices. But even in the big year for COVID inflation, 2021, toys only rose 2.2% compared to the overall 7% inflation rate that year. Some economists blame this year’s price jump on tariffs, which have contributed. But the main reason is the war in the Middle East, they say. Research by Caroline Freund, an economics professor at the University of California, San Diego, looked at the largest toy import category from China and found that when duties went up, import prices fell, largely offsetting the tariffs. Consumer prices followed suit: She said that toy inflation in the Consumer Price Index was below 1% after tariffs hit and only began to rise notably after the US-Iran war began, and oil prices spiked due to shipping disruptions."
+   },
+   {
+    "title": "US growth and inflation reignite rate-hike expectations: What it means for stocks, the Dollar and Gold",
+    "url": "https://www.fxstreet.com/analysis/us-growth-and-inflation-reignite-rate-hike-expectations-what-it-means-for-stocks-the-dollar-and-gold-202611300738",
+    "source": "fxstreet.com",
+    "published": "",
+    "excerpt": "The significance of core inflation is that it provides a better indication of underlying price pressures. If inflation were falling rapidly toward 2%, the Fed could potentially tolerate stronger economic growth. ... This creates the central problem for"
+   },
+   {
+    "title": "The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Going Up in December | The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/11/30/the-latest-inflation-data-all-but-seals-the-deal-interest-rates-are-likely-going-up-in-december/",
+    "source": "fool.com",
+    "published": "",
+    "excerpt": "The seasonally adjusted inflation rate came in at 3.8%, ... While higher commodity prices are to blame in large part for higher costs, even when excluding food and energy, the core PCE came in at 3.3%, which was slightly higher than what was expected."
+   },
+   {
+    "title": "Dollar 'barely moves' despite higher core PCE inflation and stronger US growth",
+    "url": "https://www.fxstreet.com/analysis/dollar-barely-moves-despite-higher-core-pce-inflation-and-stronger-us-growth-202611301225",
+    "source": "fxstreet.com",
+    "published": "",
+    "excerpt": "Markets now treat a December hike as a done deal and put roughly two-in-three odds on another in January. We still see December as the last hike of the cycle, and a January follow-up as a bet too far. Yet recent impressive data will give the hawks on the"
+   },
+   {
+    "title": "Economic Update: Week of November 30, 2026",
+    "url": "https://www.interactivebrokers.com/campus/traders-insight/securities/macro/economic-update-week-of-november-30-2026/",
+    "source": "interactivebrokers.com",
+    "published": "",
+    "excerpt": "## Growth Real GDP grew 4.3% SAAR in 3Q, accelerating from 2.2% in 2Q and exceeding expectations, as strong business investment and consumer spending outweighed a drag from net exports. Real final sales to private domestic purchasers rose 5.8%, while nonresidential investment surged 16.1%, supported by continued AI-related spending. Consumer spending rose 4.2%, and federal spending added nearly 1% to growth, while residential investment fell 3.4% amid demographic shifts and high mortgage rates. Looking ahead, growth may moderate as fiscal support fades and housing remains weak, though business investment should continue to provide support. Imports of AI-related hardware may keep net exports a drag, but with PCE inflation at 3.8%, the Fed looks likely to raise rates in December. ## Jobs The October jobs report showed payrolls rising by 165k, well above expectations of 70k, while August and September payrolls were revised higher by a combined 84k. Hiring was driven by professional and business services, health care and transportation and warehousing, helping private-sector payrolls rise by 159k. Government employment was relatively muted, adding just 6k jobs. The unemployment rate fell to 4.1%, while wage growth came in above expectations at 3.1% year-over-year, though it remained below headline inflation for the seventh consecutive month. For the Fed, a strengthening labor market leaves more room to focus on inflation. ... ## Inflation Headline CPI rose 0.4% m/m, driven in part by higher food and energy prices. Core CPI again came in hotter than expected, rising 0.3% m/m compared to expectations of 0.2%. Core inflation was led higher by several categories, including shelter, transportation services and medical care, while used car and truck prices provided some relief. With this being the final CPI report before the December meeting, the core reading strengthens the case for further tightening, with the size of the next move increasingly in focus. ... The committee upgraded its growth assessment to “strong” ... Economic strength outside of AI was also highlighted while the committee reaffirmed its commitment to returning to 2% inflation."
+   },
+   {
+    "title": "PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8%",
+    "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Excluding food and energy, core PCE was 3.3%, the Commerce ... That was 0.1 percentage point above the forecast. While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends."
+   },
+   {
+    "title": "Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data – The White House",
+    "url": "https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/",
+    "source": "whitehouse.gov",
+    "published": "",
+    "excerpt": "Third-quarter GDP was revised up to 4.3% (from 3.4%), crushing forecasts and ... U.S. ... - Gas prices are plunging. The national average is down more than 70 cents from a month ago, with sub-$3 per gallon now the most common price at the pump."
+   },
+   {
+    "title": "Personal Income and Outlays, October 2026 | U.S. Bureau of Economic Analysis (BEA)",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+    "source": "bea.gov",
+    "published": "",
+    "excerpt": "EMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, November 25, 2026 # Personal Income and Outlays, October 2026 Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays—the sum of PCE, personal interest payments, and personal current transfer payments—increased $69.3 billion in October. Personal saving was $1.00 trillion, and the personal saving rate—personal saving as a percentage of DPI—was 4.1 percent. The increase in current-dollar personal income in October primarily reflected increases in compensation, government social benefits, and personal income receipts on assets. The $63.8 billion increase in current-dollar PCE in October reflected increases of $11.8 billion in spending on goods and $52.1 billion in spending on services. Real PCE decreased $5.8 billion (less than 0.1 percent at a monthly rate) in October. From the preceding month, the PCE price index for October increased 0.3 percent. Excluding food and energy, the PCE price index also increased 0.3 percent. From the same month one year ago, the PCE price index for October increased 3.8 percent. Excluding food and energy, the PCE price index increased 3.3 percent from one year ago. | Personal Income and Related Measures [Percent change from preceding month] | | | | --- | --- | --- | | | September | October | | Current-dollar personal income | 0.3 | 0.7 | | Current-dollar DPI | 0.3 | 0.8 | | Real DPI | -0.2 | 0.5 | | Current-dollar PCE | 0.6 | 0.3 | | Real PCE | 0.1 | 0.0 | | PCE price index | 0.5 | 0.3 | | PCE price index excluding food and energy | 0.3 | 0.3 |"
+   },
+   {
+    "title": "Personal Consumption Expenditures Price Index | U.S. Bureau of Economic Analysis (BEA)",
+    "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
+    "source": "bea.gov",
+    "published": "",
+    "excerpt": "## Personal Consumption Expenditures Price Index | Change From Month One Year Ago | | | --- | --- | | October 2026 | +3.8% | | September 2026 | +3.7% | | August 2026 | +3.5% | | July 2026 | +3.4% | The PCE price index, released each month in the"
+   },
+   {
+    "title": "Trading Day: AI trade ends bruising month on a high By Reuters",
+    "url": "https://www.investing.com/news/economy-news/trading-day-ai-trade-ends-bruising-month-on-a-high-5056995",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "ORLANDO, Florida, Nov 30 (Reuters) - US stocks ended a bruising month on a high note on Monday, as confidence in the AI trade lifted the Nasdaq 1.4%, while the dollar hit a 19-month high after surprisingly strong regional US manufacturing data kept alive"
+   }
+  ],
+  "text": "[1] Toyflation? US holiday shoppers face rare price rises for playthings By Reuters (investing.com)\nNov 30 (Reuters) - Shoppers are in for a big sticker shock in the toy aisle this holiday season as the effects of high oil prices from the war in Iran deliver a lasting bite. Not only will shoppers find things pricier, in some cases they may find slimmer pickings as some retailers opt not to carry some toys rather than pass along higher costs. Government data shows toy prices have climbed about 13.2% over the last 10 months, roughly three times the pace of overall inflation. If that rate is sustained through the end of the year, it would mark the largest annual increase since the US began …\n\n[2] US growth and inflation reignite rate-hike expectations: What it means for stocks, the Dollar and Gold (fxstreet.com)\nThe significance of core inflation is that it provides a better indication of underlying price pressures. If inflation were falling rapidly toward 2%, the Fed could potentially tolerate stronger economic growth. ... This creates the central problem for\n\n[3] The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Going Up in December | The Motley Fool (fool.com)\nThe seasonally adjusted inflation rate came in at 3.8%, ... While higher commodity prices are to blame in large part for higher costs, even when excluding food and energy, the core PCE came in at 3.3%, which was slightly higher than what was expected.\n\n[4] Dollar 'barely moves' despite higher core PCE inflation and stronger US growth (fxstreet.com)\nMarkets now treat a December hike as a done deal and put roughly two-in-three odds on another in January. We still see December as the last hike of the cycle, and a January follow-up as a bet too far. Yet recent impressive data will give the hawks on the\n\n[5] Economic Update: Week of November 30, 2026 (interactivebrokers.com)\n## Growth Real GDP grew 4.3% SAAR in 3Q, accelerating from 2.2% in 2Q and exceeding expectations, as strong business investment and consumer spending outweighed a drag from net exports. Real final sales to private domestic purchasers rose 5.8%, while nonresidential investment surged 16.1%, supported by continued AI-related spending. Consumer spending rose 4.2%, and federal spending added nearly 1% to growth, while residential investment fell 3.4% amid demographic shifts and high mortgage rates. Looking ahead, growth may moderate as fiscal support fades and housing remains weak, though …\n\n[6] PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8% (cnbc.com)\nExcluding food and energy, core PCE was 3.3%, the Commerce ... That was 0.1 percentage point above the forecast. While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends.\n\n[7] Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data – The White House (whitehouse.gov)\nThird-quarter GDP was revised up to 4.3% (from 3.4%), crushing forecasts and ... U.S. ... - Gas prices are plunging. The national average is down more than 70 cents from a month ago, with sub-$3 per gallon now the most common price at the pump.\n\n[8] Personal Income and Outlays, October 2026 | U.S. Bureau of Economic Analysis (BEA) (bea.gov)\nEMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, November 25, 2026 # Personal Income and Outlays, October 2026 Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays—the sum of PCE, personal interest payments, and personal current transfer payments—increased …\n\n[9] Personal Consumption Expenditures Price Index | U.S. Bureau of Economic Analysis (BEA) (bea.gov)\n## Personal Consumption Expenditures Price Index | Change From Month One Year Ago | | | --- | --- | | October 2026 | +3.8% | | September 2026 | +3.7% | | August 2026 | +3.5% | | July 2026 | +3.4% | The PCE price index, released each month in the\n\n[10] Trading Day: AI trade ends bruising month on a high By Reuters (investing.com)\nORLANDO, Florida, Nov 30 (Reuters) - US stocks ended a bruising month on a high note on Monday, as confidence in the AI trade lifted the Nasdaq 1.4%, while the dollar hit a 19-month high after surprisingly strong regional US manufacturing data kept alive",
+  "hash": "fc6c9ceede5515f2c53898cff73903cb4d30a755c449c75e887a69abc9d43875",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news November 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-01T01:04:46+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "The 7 things to know for Monday, November 30 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/11/30/7-things-know-monday-november-30/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: Jensen Huang; Spanish election; foie gras ban Today’s seven most important and interesting stories. Today at 6:15 a.m. EST ... and Izin Akhabau ## 1 Jensen Huang is preparing to deliver high-risk testimony in Congress this week."
+   },
+   {
+    "title": "Live updates: Lame-duck session of Congress opens; Nvidia CEO Jensen Huang in spotlight",
+    "url": "https://thehill.com/homenews/house/6247461-live-updates-trump-congress-lame-duck/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "The spotlight will be on Nvidia CEO Jensen Huang, who will appear for ... having launched a challenge against Senate Minority Leader Chuck Schumer (N.Y.). One Democrat in particular has not weighed in on the contest: Sen. Elizabeth Warren (D-Mass.)."
+   },
+   {
+    "title": "Up First briefing: Congress' agenda; Spain elections; Holiday spending : NPR",
+    "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "To move forward, Congress needs to reach agreements on multiple issues: handling special funding requests from the Trump administration, addressing the unpopular Iran war funding and determining the length of the government funding. While a shutdown isn't"
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/11/30",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "House Republicans have excised the ... Why it matters: The decision to include only the Foreign Affairs and China Select committees in the briefing, despite House Intelligence wanting in, sources said, is already being bitterly contested by Democrats."
+   },
+   {
+    "title": "Morning Edition for November 30, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6035878/morning-edition-for-november-30-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Congress returns to D.C. with government funding and Nvidia hearing on its agenda by Eric McDaniel, Leila Fadel ... ### Another government shutdown would be a 'major distraction,' says Rep. Glenn Ivey by Steve Inskeep ... ### New Mexico will"
+   },
+   {
+    "title": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – live",
+    "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "In a Zoom news conference on Monday, Senator Chris Van Hollen, the progressive Maryland Democrat running to be the new Senate majority leader, told reporters that one of his priorities would be reforming the filibuster, the Senate rule that requires 60"
+   },
+   {
+    "title": "Warning letters to Democrats thrust Texas prosecutor into spotlight",
+    "url": "https://apnews.com/article/texas-trump-congress-paxton-justice-department-97873015f0c5699766260582de743410",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Aaron Reitz has leveraged his position as U.S. attorney for the Southern District of Texas to put Democrats on notice that their planned investigations may be illegal. The warnings have little legal basis, experts said. Nevertheless, they represent the"
+   },
+   {
+    "title": "Congress’ year-end to-do list: From the Politics Desk",
+    "url": "https://www.nbcnews.com/politics/politics-news/congress-year-end-list-politics-desk-rcna612064",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "The lame duck session of Congress kicks into high gear this week as the House and Senate return from Thanksgiving recess for one last push before the end of the year. Here is what’s on the agenda: Senate Democratic leadership election: Senate Republicans and both caucuses in the House have already chosen their leaders. The last group to do so is Senate Democrats, who will vote tomorrow for the leader of their newly won majority. The incumbent leader, Sen. Chuck Schumer, D-N.Y., is the favorite to win another two years on the job. But he’s facing the most serious challenge of his decade-long tenure from Sen. Chris Van Hollen, D-Md. Even if Schumer holds on, the leadership team is in for a shakeup, with the Democratic whip and No. 2 leader Sen. Dick Durbin, D-Ill., retiring. He’s likely to be replaced by Sen. Brian Schatz, D-Hawaii. Funding the government: The most important must-pass bill involves keeping the government funded and averting a shutdown when money expires at the end of the day on Dec. 11. Congress is unlikely to reach a full-year funding agreement by then, and both parties increasingly expect to punt it to next year with a stopgap bill. The question is when, with some Democrats preferring late February or March as the new deadline to give lawmakers time to reach a deal — rather than require another short-term bill. One complication is the Iran war, with some Democrats reluctant to support any funding of the government without slapping restraints on — if not forcing the administration to end — the conflict. Relatedly, the National Defense Authorization Act is up in the air as disputes persist on the overall military funding level, the Iran war and whether to impose stricter export controls for AI chips, especially in the wake of the Jensen Huang saga at Nvidia. There’s no guarantee it’ll pass before the new year. Permitting reform: The fate of one of the most consequential bills of the 119th Congress is hanging in the balance. The Senate voted 62-33 on Nov. 19 to pass the Bipartisan American Affordability and Jobs Act, or BAAJA, which would overhaul federal rules to make it easier to build energy and infrastructure. The bill has divided Democrats as environmental and tribal advocates argue it would slash important protections. The legislation now goes to the House, where GOP leaders are hoping to pass it this week. Democratic votes remain uncertain, so with these narrow margins — and potential for some Republican defections — it’s not a done deal yet. Confirming judges: Already in the post-election session, Senate Republicans have confirmed a handful of judges nominated by President Donald Trump. They plan to confirm more before the year is over, knowing that Democrats could slam the brakes on some — or all — of his judicial nominees when they take control on Jan. 3. Confirming judicial nominees requires a simple majority, or 50 Senate votes, as Vice President JD Vance can break the tie. Republicans have 53 senators, which will be cut to 52 on Dec. 15 when Democrat Sherrod Brown is eligible to be sworn in and replace Sen. Jon Husted, R-Ohio, whom he defeated in a special election. College sports bill: The Senate recently voted 77-22 to pass the Protect College Sports Act, which seeks to set national rules to stabilize college sports while establishing a revenue-sharing framework and raising the amount of money schools can pay directly to student athletes. It could come to a vote in the House early December."
+   },
+   {
+    "title": "Supreme Court to weigh in on AR-15s and a win for the right in Spain sends shockwaves across Europe: Morning Rundown",
+    "url": "https://www.nbcnews.com/news/us-news/supreme-court-ar-15s-conservative-parties-win-spain-morning-rundown-rcna611746",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "The court will hear arguments this week in twin cases, one from Connecticut — which banned AR-15-type weapons after the Sandy Hook shooting ... In previous rulings, the court has said that only “dangerous and unusual” weapons can potentially be banned."
+   },
+   {
+    "title": "What Democrats in Congress want to get done",
+    "url": "https://www.washingtonpost.com/politics/2026/11/30/what-democrats-congress-want-get-done/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The progressive dream is a universal, low-cost national health insurance plan, called Medicare-for-all, that takes the place of private insurance. ... But Medicare-for-all is expensive, and moderate Democrats worry such a dramatic change to the health"
+   }
+  ],
+  "text": "[1] The 7 things to know for Monday, November 30 - The Washington Post (washingtonpost.com)\n# Catch up quickly: Jensen Huang; Spanish election; foie gras ban Today’s seven most important and interesting stories. Today at 6:15 a.m. EST ... and Izin Akhabau ## 1 Jensen Huang is preparing to deliver high-risk testimony in Congress this week.\n\n[2] Live updates: Lame-duck session of Congress opens; Nvidia CEO Jensen Huang in spotlight (thehill.com)\nThe spotlight will be on Nvidia CEO Jensen Huang, who will appear for ... having launched a challenge against Senate Minority Leader Chuck Schumer (N.Y.). One Democrat in particular has not weighed in on the contest: Sen. Elizabeth Warren (D-Mass.).\n\n[3] Up First briefing: Congress' agenda; Spain elections; Holiday spending : NPR (npr.org)\nTo move forward, Congress needs to reach agreements on multiple issues: handling special funding requests from the Trump administration, addressing the unpopular Iran war funding and determining the length of the government funding. While a shutdown isn't\n\n[4] Politics & Policy - Axios (axios.com)\nHouse Republicans have excised the ... Why it matters: The decision to include only the Foreign Affairs and China Select committees in the briefing, despite House Intelligence wanting in, sources said, is already being bitterly contested by Democrats.\n\n[5] Morning Edition for November 30, 2026 : NPR (npr.org)\n### Congress returns to D.C. with government funding and Nvidia hearing on its agenda by Eric McDaniel, Leila Fadel ... ### Another government shutdown would be a 'major distraction,' says Rep. Glenn Ivey by Steve Inskeep ... ### New Mexico will\n\n[6] Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – live (theguardian.com)\nIn a Zoom news conference on Monday, Senator Chris Van Hollen, the progressive Maryland Democrat running to be the new Senate majority leader, told reporters that one of his priorities would be reforming the filibuster, the Senate rule that requires 60\n\n[7] Warning letters to Democrats thrust Texas prosecutor into spotlight (apnews.com)\nAaron Reitz has leveraged his position as U.S. attorney for the Southern District of Texas to put Democrats on notice that their planned investigations may be illegal. The warnings have little legal basis, experts said. Nevertheless, they represent the\n\n[8] Congress’ year-end to-do list: From the Politics Desk (nbcnews.com)\nThe lame duck session of Congress kicks into high gear this week as the House and Senate return from Thanksgiving recess for one last push before the end of the year. Here is what’s on the agenda: Senate Democratic leadership election: Senate Republicans and both caucuses in the House have already chosen their leaders. The last group to do so is Senate Democrats, who will vote tomorrow for the leader of their newly won majority. The incumbent leader, Sen. Chuck Schumer, D-N.Y., is the favorite to win another two years on the job. But he’s facing the most serious challenge of his decade-long …\n\n[9] Supreme Court to weigh in on AR-15s and a win for the right in Spain sends shockwaves across Europe: Morning Rundown (nbcnews.com)\nThe court will hear arguments this week in twin cases, one from Connecticut — which banned AR-15-type weapons after the Sandy Hook shooting ... In previous rulings, the court has said that only “dangerous and unusual” weapons can potentially be banned.\n\n[10] What Democrats in Congress want to get done (washingtonpost.com)\nThe progressive dream is a universal, low-cost national health insurance plan, called Medicare-for-all, that takes the place of private insurance. ... But Medicare-for-all is expensive, and moderate Democrats worry such a dramatic change to the health",
+  "hash": "4d5a84a8e2321b01296d889f1b27c91f75a2076ff1c33e14bb0dd387c1be7cf5",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities November 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-01T01:05:00+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Music News Nov. 30: The Beach Boys' Mike Love dies at 85, 'Grand Theft Auto VI' first No. 1 video game soundtrack",
+    "url": "https://www.thecurrent.org/feature/2026/11/30/music-news-nov-30-the-beach-boys-mike-love-dies-at-85",
+    "source": "thecurrent.org",
+    "published": "",
+    "excerpt": "### Mike Love, co-founder of The Beach Boys, dies at 85 (NPR) Mike Love, co-founder of The Beach Boys, died Saturday night at the age of 85. “An American cultural icon, he will be remembered for his singular talent and inspiration to generations of musicians,\" his publicist told NPR in an emailed statement. No cause of death was given. The Beach Boys are one of the most influential pop bands of all-time, and Love co-wrote some of their biggest hits – including \"Fun Fun Fun,\" \"I Get Around,\" \"Good Vibrations,\" and \"California Girls.” ... ### Andy Taylor, guitarist of Duran Duran, dies at 65 (NPR) Andy Taylor, the original guitarist of the 1980s English new wave band Duran Duran, died Wednesday afternoon at the age of 65. His guitar work can be heard on the band’s 21 Top 100 hits in the U.S., including “Girls on Film,” “The Reflex” and “Hungry Like The Wolf.” ... Dave Keuning, lead guitarist and co-founder of The Killers, shared that he had a stroke earlier this month, with a blood clot on the right side of his brain causing partial paralysis and blindness in one eye. ... ### Grand Theft Auto VI becomes the first video game soundtrack to go No. 1 (Billboard) Grand Theft Auto VI: The Album has stolen the No. 1 spot on the Billboard 200 albums chart, making it the first video game soundtrack to top the list – or even reach the top 20. The 34-song soundtrack features artists like Justice, Tame Impala, SZA, King Gizzard & The Lizard Wizard, Lana Del Rey, Robert Glasper and Kali Uchis. It sold 165,000 album units in its first week in the U.S., the biggest week for a multi-artist soundtrack since A Star Is Born in 2018."
+   },
+   {
+    "title": "Celebrity Photos Updated Daily: Britney Spears, Robert Pattinson, Rihanna and More",
+    "url": "https://people.com/star-tracks-monday-november-30-2026-new-celebrity-photos-updated-daily-12287820",
+    "source": "people.com",
+    "published": "",
+    "excerpt": "Updated on November 30, 2026 11:49AM EST Celebrities have been ... In New York City, Britney Spears enjoys dinner with her son Sean Preston Federline a day after Thanksgiving, while Robert Pattinson returns to the set of The Batman Part II in London."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4014048-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "US President Donald ⁠Trump said on Sunday that he is working on legislation ⁠to ​bring back production of film, TV and other entertainment to the US, keen ⁠to reduce Hollywood's growing reliance on overseas production hubs. Hollywood ⁠has ⁠increasingly"
+   },
+   {
+    "title": "DWTS Pro Rylee Arnold Confirms Breakup, More Top Us Stories",
+    "url": "https://www.usmagazine.com/celebrity-news/news/dwts-pro-rylee-arnold-confirms-breakup-more-top-us-stories/",
+    "source": "usmagazine.com",
+    "published": "",
+    "excerpt": "• Dancing With the Stars pro Rylee Arnold and Walker Lyons announced the pair mutually ended their two-year relationship in a November 30 joint Instagram statement, citing long-distance challenges. Arnold asked fans to stop spreading false narratives about"
+   },
+   {
+    "title": "'Dune 3' premiere in L.A. delayed due to severe weather - Los Angeles Times",
+    "url": "https://www.latimes.com/entertainment-arts/story/2026-11-30/dune-3-premiere-delayed-severe-weather",
+    "source": "latimes.com",
+    "published": "",
+    "excerpt": "The world premiere of “Dune: Part Three” at the TCL Chinese Theatre in Hollywood — originally slated for Tuesday evening — has been moved to Wednesday because of a severe weather forecast in the L.A. area. “Due to the forecast for severe weather in Los Angeles and in consultation with city officials, we are postponing the ‘Dune: Part Three’ world premiere one day to Wednesday, December 2,” Warner Bros. Pictures, the studio distributing the film, announced in a statement Monday. “The safety of our guests, talent and those working on the event is our priority.”"
+   },
+   {
+    "title": "What to watch tonight: 36 new shows and movies just added to Netflix, Prime Video and more — including a true-story war drama starring Brendan Fraser (Nov. 30) | Tom's Guide",
+    "url": "https://www.tomsguide.com/entertainment/streaming/what-to-watch-tonight-36-new-shows-and-movies-just-added-to-netflix-prime-video-and-more-including-a-true-story-war-drama-starring-brendan-fraser-nov-30",
+    "source": "tomsguide.com",
+    "published": "",
+    "excerpt": "Eisenhower (Brendan Fraser) and meteorologist Captain James Stagg (Andrew Scott) as they prepare for the Allied invasion of Normandy. With unpredictable weather threatening the operation, Stagg must convince military leaders that launching could prove"
+   },
+   {
+    "title": "What To Watch On TV And Streaming Monday, November 30, 2026",
+    "url": "https://www.tvline.com/2326192/what-to-watch-november-30-2026-tv-shows-movies-streaming/",
+    "source": "tvline.com",
+    "published": "",
+    "excerpt": "On ... \" celebrates the holiday season, the Top 8 sing live on \"The Voice,\" and ABC gives us the gift of a Disney \"Holiday Spectacular.\" ... Quinta Brunson narrates the annual special that shares how the Disney Parks sparkle to life for the holidays,"
+   },
+   {
+    "title": "News 30 November 2026 - Archive Euronews",
+    "url": "https://www.euronews.com/2026/11/30",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "- Culture news Judi Dench and Cate Blanchett among actors urging UK government to take action on ‘malicious’ AI deepfakes Judi Dench, Cate Blanchett, Kate Winslet and Ian McKellen are among actors who have signed an open letter by actors' union Equity,"
+   },
+   {
+    "title": "Latest Entertainment News | WBAL Baltimore News",
+    "url": "https://www.wbal.com/latest-entertainment-news",
+    "source": "wbal.com",
+    "published": "",
+    "excerpt": "### Apple Replay is here. ... 1 song on Apple Music’s 2026 songs chart? ... ### In brief: ‘The Pitt’ season 3 release date and more - November 30, 2026 8:30 am| Paging Dr. Robby: HBO Max has announced The Pitt’s season 3 release date. The ER doctors…"
+   },
+   {
+    "title": "Music News Today — November 30, 2026 — MusicNewsletter.com",
+    "url": "https://musicnewsletter.com/news/daily-signal-20261130",
+    "source": "musicnewsletter.com",
+    "published": "",
+    "excerpt": "Today's signal: • Kelly Osbourne Responds to Public Reaction to Her Weight Loss: ‘How F-cking Cruel’ (rollingstone.com) • Indonesian Family Drama ‘Somewhere Between’ Explores Faith, Death and Social Injustice at JAFF Market (variety.com) • ‘The Gilded"
+   }
+  ],
+  "text": "[1] Music News Nov. 30: The Beach Boys' Mike Love dies at 85, 'Grand Theft Auto VI' first No. 1 video game soundtrack (thecurrent.org)\n### Mike Love, co-founder of The Beach Boys, dies at 85 (NPR) Mike Love, co-founder of The Beach Boys, died Saturday night at the age of 85. “An American cultural icon, he will be remembered for his singular talent and inspiration to generations of musicians,\" his publicist told NPR in an emailed statement. No cause of death was given. The Beach Boys are one of the most influential pop bands of all-time, and Love co-wrote some of their biggest hits – including \"Fun Fun Fun,\" \"I Get Around,\" \"Good Vibrations,\" and \"California Girls.” ... ### Andy Taylor, guitarist of Duran Duran, dies at 65 …\n\n[2] Celebrity Photos Updated Daily: Britney Spears, Robert Pattinson, Rihanna and More (people.com)\nUpdated on November 30, 2026 11:49AM EST Celebrities have been ... In New York City, Britney Spears enjoys dinner with her son Sean Preston Federline a day after Thanksgiving, while Robert Pattinson returns to the set of The Batman Part II in London.\n\n[3] Reuters Entertainment News Summary | International (devdiscourse.com)\nUS President Donald ⁠Trump said on Sunday that he is working on legislation ⁠to ​bring back production of film, TV and other entertainment to the US, keen ⁠to reduce Hollywood's growing reliance on overseas production hubs. Hollywood ⁠has ⁠increasingly\n\n[4] DWTS Pro Rylee Arnold Confirms Breakup, More Top Us Stories (usmagazine.com)\n• Dancing With the Stars pro Rylee Arnold and Walker Lyons announced the pair mutually ended their two-year relationship in a November 30 joint Instagram statement, citing long-distance challenges. Arnold asked fans to stop spreading false narratives about\n\n[5] 'Dune 3' premiere in L.A. delayed due to severe weather - Los Angeles Times (latimes.com)\nThe world premiere of “Dune: Part Three” at the TCL Chinese Theatre in Hollywood — originally slated for Tuesday evening — has been moved to Wednesday because of a severe weather forecast in the L.A. area. “Due to the forecast for severe weather in Los Angeles and in consultation with city officials, we are postponing the ‘Dune: Part Three’ world premiere one day to Wednesday, December 2,” Warner Bros. Pictures, the studio distributing the film, announced in a statement Monday. “The safety of our guests, talent and those working on the event is our priority.”\n\n[6] What to watch tonight: 36 new shows and movies just added to Netflix, Prime Video and more — including a true-story war drama starring Brendan Fraser (Nov. 30) | Tom's Guide (tomsguide.com)\nEisenhower (Brendan Fraser) and meteorologist Captain James Stagg (Andrew Scott) as they prepare for the Allied invasion of Normandy. With unpredictable weather threatening the operation, Stagg must convince military leaders that launching could prove\n\n[7] What To Watch On TV And Streaming Monday, November 30, 2026 (tvline.com)\nOn ... \" celebrates the holiday season, the Top 8 sing live on \"The Voice,\" and ABC gives us the gift of a Disney \"Holiday Spectacular.\" ... Quinta Brunson narrates the annual special that shares how the Disney Parks sparkle to life for the holidays,\n\n[8] News 30 November 2026 - Archive Euronews (euronews.com)\n- Culture news Judi Dench and Cate Blanchett among actors urging UK government to take action on ‘malicious’ AI deepfakes Judi Dench, Cate Blanchett, Kate Winslet and Ian McKellen are among actors who have signed an open letter by actors' union Equity,\n\n[9] Latest Entertainment News | WBAL Baltimore News (wbal.com)\n### Apple Replay is here. ... 1 song on Apple Music’s 2026 songs chart? ... ### In brief: ‘The Pitt’ season 3 release date and more - November 30, 2026 8:30 am| Paging Dr. Robby: HBO Max has announced The Pitt’s season 3 release date. The ER doctors…\n\n[10] Music News Today — November 30, 2026 — MusicNewsletter.com (musicnewsletter.com)\nToday's signal: • Kelly Osbourne Responds to Public Reaction to Her Weight Loss: ‘How F-cking Cruel’ (rollingstone.com) • Indonesian Family Drama ‘Somewhere Between’ Explores Faith, Death and Social Injustice at JAFF Market (variety.com) • ‘The Gilded",
+  "hash": "fcce58088f6f224331abb75f646a34d15d764b4f2044852c0e12938ff2abe45e",
+  "notes": []
+ }
+}
