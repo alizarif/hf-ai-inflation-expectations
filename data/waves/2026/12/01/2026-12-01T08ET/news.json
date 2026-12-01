@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-01T13:05:09+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 1, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-01T13:05:09+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "The 7 things to know for Tuesday, December 1 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/01/7-things-know-tuesday-december-1/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: Fort Hood shooter; Supreme Court; holiday price gouging Today’s seven most important and interesting stories. 19 minutes ago By Jamie Ross and Izin Akhabau ## 1 A federal judge halted the Fort Hood shooter’s execution. The"
+   },
+   {
+    "title": "AP Top Stories December 1 - Yahoo News Canada",
+    "url": "https://ca.news.yahoo.com/ap-top-stories-december-1-112200005.html",
+    "source": "ca.news.yahoo.com",
+    "published": "",
+    "excerpt": "Here's the latest for Tuesday, December 1: North Korean leader Kim Jong Un arrives in China for talks with Xi Jinping; A U.S. federal judge halts the execution of the Fort Hood shooter; A powerful storm threatens Southern California; First lady Melania Trump unveiled this year's holiday decorations at the White House"
+   },
+   {
+    "title": "Morning Briefing: Dec. 1, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Here’s a rundown of all the news you need to start your Tuesday, including Iran threatening to target US data centers in the Middle East if war resumes, Sweden’s parliament reelecting Moderate Party leader Ulf Kristersson as prime minister, Türkiye, US seeking to advance defense cooperation, defense chief says after talks with Hegseth, North Korea's Kim Jong Un heading to China for first state visit, and Spain’s Sanchez quitting Socialist Party leadership, giving up parliamentary seat after election defeat. Iran warned that it will target data centers belonging to US companies across the Middle East if Washington resumes military action against Tehran, threatening to trigger “the greatest economic crisis of the century.” “The heart of the US economy is now right under our feet,” Iranian media quoted Mohsen Rezaei, secretary of Iran's Supreme National Security Council, as saying in an interview with CNN. He threatened that Tehran will target data centers belonging to US companies that are under construction in the region to power investment in artificial intelligence. Rezaei warned that striking such facilities could trigger an economic crisis in the US more severe than the Wall Street crash of 1929, which helped usher in the Great Depression. - Swedish parliament reelects Ulf Kristersson as prime minister, ending 78-day deadlock Sweden’s parliament reelected Moderate Party leader Ulf Kristersson as prime minister, ending a 78-day deadlock over who would form a government after the Sept. 13 general election. Kristersson won approval in the Riksdag’s third vote on the premiership since the election, public broadcaster SVT reported. The vote was 127 in favor, 158 against and 63 abstentions. Under Sweden’s parliamentary rules, a nominee is approved unless at least 175 lawmakers in the 349-seat chamber vote against the nomination. - Türkiye, US seek to advance defense cooperation, defense chief says after talks with Hegseth ... - North Korea's Kim Jong Un heads to China for first state visit North Korean leader Kim Jong Un left Pyongyang aboard his private train Monday evening for his first state visit to China at the invitation of Chinese President Xi Jinping, South Korean news agency Yonhap reported Tuesday, citing North Korean state media. Kim is accompanied by senior ruling Workers' Party official Jo Yong Won, Foreign Minister Choe Son Hui and other senior party and government officials, according to the Korean Central News Agency (KCNA). ... - Spain’s Sanchez quits Socialist Party leadership, gives up parliamentary seat after election defeat Spain’s acting Prime Minister Pedro Sanchez resigned Monday as leader of the Spanish Socialist Workers’ Party (PSOE) after the party’s defeat in Sunday’s general election, confirming earlier media reports. Sanchez also stepped down as president of the Socialist International and said he would not take up his seat in parliament as a representative for Madrid. “I am doing all this out of consistency and responsibility toward the country and my organization,” he told reporters. An interim committee is set to lead the party until after regional and local elections scheduled for May 2027, according to media reports. The party will then hold an extraordinary congress to elect its next leadership. Sanchez described his departure as the first step toward a new beginning for a party that had weathered greater defeats."
+   },
+   {
+    "title": "Morning Edition for December 1, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6018275/morning-edition-for-december-1-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Trump's Board of Peace says Israel is delaying crucial steps in Gaza peace plan ... ### Ukrainians adapt to Russian attacks on railway system ... ### SCOTUS to decide whether a pilot's plane being confiscated over beer was excessive ... ###"
+   },
+   {
+    "title": "Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian",
+    "url": "https://www.theguardian.com/theguardian/2026/dec/01",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Tuesday 1 December 2026 - ### Spelling and grammar tests for primary school leavers to be scrapped in England Overhaul announced by education secretary will also cut time spent sitting GCSE exams by three hours ... - ### Far-right Vox vows to be"
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 1",
+    "url": "https://english.kyodonews.net/articles/-/93074",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "TOKYO - Japan's ruling coalition and a major opposition party on Tuesday voted through an electoral reform bill in the House of Representatives to cut 31 of its 465 seats, bringing one of the key bills of the Diet session closer to enactment. The three"
+   },
+   {
+    "title": "Trump speaks with Israeli opposition leader Gadi Eisenkot, and other Mideast news",
+    "url": "https://apnews.com/article/mideast-israel-west-bank-iran-december-1-2026-cc674d27b102be4d9707105a774afc06",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Opposition head Eisenkot spoke with Trump for the first time on Monday night, according to Eisenkot’s party. It said the conversation took place at Trump’s initiative. The conversation is the latest setback for Netanyahu, who could be facing an end to his"
+   },
+   {
+    "title": "The Christian Science Monitor Daily for December 1, 2026",
+    "url": "https://www.csmonitor.com/Daily/2026/20261201",
+    "source": "csmonitor.com",
+    "published": "",
+    "excerpt": "Judge Tony Mattivi granted the delay on Monday after a public hearing that day at his courtroom in Kansas City, Kansas. The shooter, Nidal ... Army major and psychiatrist, killed 13 people and wounded 31 others in the 2009 shooting in Fort Hood, Texas."
+   },
+   {
+    "title": "Top news of the day December 1 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/top-news-of-the-day-ncp-sp-mla-rohit-pawar-alleges-horsetrading-amid-delimitation-bill-voting-in-the-lok-sabha-congress-mp-padole-declared-fit-to-fly-after-accident-en-route-to-parliament-and-more/article71765130.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Horse-trading ahead of ... NCP (SP) MLA Rohit Pawar on Tuesday (December 1, 2026) alleged horse-trading in Delhi ahead of voting on the delimitation bill, claiming three MPs were offered between ₹90 crore and ₹130 crore each for their support."
+   },
+   {
+    "title": "Kim Visits Beijing; Estonia Seals Border: world news, December 1, 2026 | One Turn",
+    "url": "https://oneturn.news/day/2026-12-01/",
+    "source": "oneturn.news",
+    "published": "",
+    "excerpt": "Kim Jong Un held talks with Xi Jinping in Beijing on Tuesday and the talks have ended, Chinese state media said. It is Kim's first state visit to China and the first by a North Korean leader in 44 years. He arrived by armored train and was welcomed at the Great Hall of the People. It is his second meeting with Xi this year. ... ### Estonia seals all border crossings with Russia ... Estonia closed all five crossings with Russia, and soldiers added concrete blocks and razor wire on Tuesday. The closure lasts at least six months. Tallinn cites alleged Russian-orchestrated sabotage, including a foiled plot against defense facilities. The Kremlin promised political and diplomatic measures. Families living on both sides of the border are saying goodbye. ... The UN human rights office said there are reasonable grounds to believe Israel committed war crimes and crimes against humanity in Lebanon this year. Examples include killings and forced mass displacement in the south. Lebanon says Israeli attacks since March have killed more than 4,300 people. The report demands investigations and international action. The input gives no Israeli response. ... ### Ebola deaths in Congo top 6,000; vaccine trial begins Ebola deaths in Congo exceeded 6,000, with rebel attacks on health teams disrupting the response. Volunteers in Ituri province received a candidate vaccine against the Bundibugyo strain. Trials of treatments could give results in three weeks. ... The judge gave him more time to file a habeas corpus petition."
+   }
+  ],
+  "text": "[1] The 7 things to know for Tuesday, December 1 - The Washington Post (washingtonpost.com)\n# Catch up quickly: Fort Hood shooter; Supreme Court; holiday price gouging Today’s seven most important and interesting stories. 19 minutes ago By Jamie Ross and Izin Akhabau ## 1 A federal judge halted the Fort Hood shooter’s execution. The\n\n[2] AP Top Stories December 1 - Yahoo News Canada (ca.news.yahoo.com)\nHere's the latest for Tuesday, December 1: North Korean leader Kim Jong Un arrives in China for talks with Xi Jinping; A U.S. federal judge halts the execution of the Fort Hood shooter; A powerful storm threatens Southern California; First lady Melania Trump unveiled this year's holiday decorations at the White House\n\n[3] Morning Briefing: Dec. 1, 2026 (aa.com.tr)\nHere’s a rundown of all the news you need to start your Tuesday, including Iran threatening to target US data centers in the Middle East if war resumes, Sweden’s parliament reelecting Moderate Party leader Ulf Kristersson as prime minister, Türkiye, US seeking to advance defense cooperation, defense chief says after talks with Hegseth, North Korea's Kim Jong Un heading to China for first state visit, and Spain’s Sanchez quitting Socialist Party leadership, giving up parliamentary seat after election defeat. Iran warned that it will target data centers belonging to US companies across the …\n\n[4] Morning Edition for December 1, 2026 : NPR (npr.org)\n### Trump's Board of Peace says Israel is delaying crucial steps in Gaza peace plan ... ### Ukrainians adapt to Russian attacks on railway system ... ### SCOTUS to decide whether a pilot's plane being confiscated over beer was excessive ... ###\n\n[5] Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian (theguardian.com)\nTuesday 1 December 2026 - ### Spelling and grammar tests for primary school leavers to be scrapped in England Overhaul announced by education secretary will also cut time spent sitting GCSE exams by three hours ... - ### Far-right Vox vows to be\n\n[6] Kyodo News Digest: Dec. 1 (english.kyodonews.net)\nTOKYO - Japan's ruling coalition and a major opposition party on Tuesday voted through an electoral reform bill in the House of Representatives to cut 31 of its 465 seats, bringing one of the key bills of the Diet session closer to enactment. The three\n\n[7] Trump speaks with Israeli opposition leader Gadi Eisenkot, and other Mideast news (apnews.com)\nOpposition head Eisenkot spoke with Trump for the first time on Monday night, according to Eisenkot’s party. It said the conversation took place at Trump’s initiative. The conversation is the latest setback for Netanyahu, who could be facing an end to his\n\n[8] The Christian Science Monitor Daily for December 1, 2026 (csmonitor.com)\nJudge Tony Mattivi granted the delay on Monday after a public hearing that day at his courtroom in Kansas City, Kansas. The shooter, Nidal ... Army major and psychiatrist, killed 13 people and wounded 31 others in the 2009 shooting in Fort Hood, Texas.\n\n[9] Top news of the day December 1 2026 - The Hindu (thehindu.com)\n#### Horse-trading ahead of ... NCP (SP) MLA Rohit Pawar on Tuesday (December 1, 2026) alleged horse-trading in Delhi ahead of voting on the delimitation bill, claiming three MPs were offered between ₹90 crore and ₹130 crore each for their support.\n\n[10] Kim Visits Beijing; Estonia Seals Border: world news, December 1, 2026 | One Turn (oneturn.news)\nKim Jong Un held talks with Xi Jinping in Beijing on Tuesday and the talks have ended, Chinese state media said. It is Kim's first state visit to China and the first by a North Korean leader in 44 years. He arrived by armored train and was welcomed at the Great Hall of the People. It is his second meeting with Xi this year. ... ### Estonia seals all border crossings with Russia ... Estonia closed all five crossings with Russia, and soldiers added concrete blocks and razor wire on Tuesday. The closure lasts at least six months. Tallinn cites alleged Russian-orchestrated sabotage, including a …",
+  "hash": "3494134d0b0f7e206b2508264489cceb9fb524c866d2cfb382df64283f1884f0",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 1, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-01T13:05:24+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Treasury Yields Rise on Worries Over Inflation Pressures, Financial Conditions",
+    "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120126/card/treasury-yields-rise-on-worries-over-inflation-pressures-financial-conditions-0vT5uKUgoQXK2wCnvJrI",
+    "source": "barrons.com",
+    "published": "",
+    "excerpt": "Renewed bets on a series of Federal Reserve interest-rate hikes bled into markets on Monday as a reading of business activity from the ISM’s Chicago Business Barometer showed quickening overall activity in the region paired with still-elevated price"
+   },
+   {
+    "title": "PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8%",
+    "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Excluding food and energy, core PCE was 3.3%, the Commerce Department reported Wednesday. That was 0.1 ... While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends."
+   },
+   {
+    "title": "Consumer Price Index October 2026 | EY - US",
+    "url": "https://www.ey.com/en_us/insights/strategy/macroeconomics/cpi-report",
+    "source": "ey.com",
+    "published": "",
+    "excerpt": "### Broad and uncomfortable inflation surprise Inflation surprised to the upside in October, with broad-based pressures across food, goods and services. Headline Consumer Price Index (CPI) rose a hotter-than-expected 0.4% month over month (m/m) following a 0.6% surge in September, while headline inflation, calculated using gap-estimated Haver figures, firmed 0.4 percentage points (ppt) to 4.1% year over year (y/y), the second-fastest pace since 2023. Energy commodity prices rose 0.8% m/m, following a 9.3% surge in September, while food prices climbed 0.5%, with restaurant and grocery prices posting their second- and third-largest monthly gains, respectively, since 2023. Core price pressures also surpassed expectations. Core CPI rose a concerningly strong 0.3% m/m, while core inflation firmed 0.2ppt to 2.8% y/y, a six-month high. Core goods prices rose 0.2% m/m with broad-based pressure across household furniture and furnishings, drugs, video and audio equipment, toys and textbooks, computers, smartphones, and personal care products. Core services inflation remained sticky, rising 0.3% m/m. Shelter costs rose 0.3%, with hotel prices again rising strongly and airfares continuing to creep higher. Intra-city transportation costs surged 6.6% on the month, the fifth-largest advance on record, likely reflecting higher diesel prices. Elsewhere, price pressures were broad across medical care, car repair, auto insurance and recreation services. While crude oil prices have fallen more than $15 per barrel over the past couple of weeks, refined fuel prices remain historically elevated. Diesel in particular has eased little from its recent high and remains about 70% more expensive than a year ago, feeding into transportation, distribution, manufacturing and construction costs across the economy. At the same time, the AI capex boom continues to fuel price pressures across parts of the tech ecosystem. Together, these forces are likely to keep headline and core inflation elevated heading into 2027, further pressuring household purchasing power. This hotter and broader inflation report likely seals the deal for a Fed rate hike in December. The latest employment report gives policymakers greater latitude to focus squarely on inflation for now. While the Fed justified its October hold by pointing to the lack of urgency to tighten policy, failing to deliver the expected December hike would risk calling into question its resolve to restore price stability. The possibility of a more aggressive 50 basis point hike at year-end should not be discounted. Governor Christopher Waller has raised that possibility, and several of the more hawkish Federal Open Market Committee members may favor a more forceful response to persistent inflation pressures."
+   },
+   {
+    "title": "Treasury yields inch higher as investors await jobs data",
+    "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "October's ... ISM Manufacturing PMI data, which tracks the economic activity in the U.S. manufacturing sector, is also due Tuesday. The index is expected to show a reading of 55, down from 55.5 in October, according to Trading Economics' forecasts."
+   },
+   {
+    "title": "Economy - Axios",
+    "url": "https://www.axios.com/economy/2026/12/01",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "That would be in line with the average monthly job gains so ... - But the labor market has defied economists' expectations several times this year: For instance, the economy added 165,000 jobs in October, more than double what economists had forecast."
+   },
+   {
+    "title": "Hotter US Inflation Strengthens The Case For A December Fed Hike",
+    "url": "https://coinsinsight.com/1111943248/Hotter-US-Inflation-Strengthens-The-Case-For-A-December-Fed-Hike",
+    "source": "coinsinsight.com",
+    "published": "",
+    "excerpt": "Nonetheless, hopes of a Middle East de-escalation are pulling energy costs lower, with retail gasoline prices now below $4/gallon for the first time since mid-July. If that continues, it should provide a meaningful drag on November headline inflation, but"
+   },
+   {
+    "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data -- 2nd Update - MarketWatch",
+    "url": "https://www.marketwatch.com/story/u-s-treasury-yields-rise-on-wall-street-optimism-eurozone-yields-shake-off-lower-inflation-data-2nd-update-cfae0ffc",
+    "source": "marketwatch.com",
+    "published": "",
+    "excerpt": "Dec. 1, 2026, 7:48 a.m. ET By Emese Bartha Treasury yields and eurozone government bond yields rose on Tuesday following Monday's U.S. equity rebound as expectations for more interest-rate hikes by central banks remained firm. Yields on government bonds across the single-currency area rose despite latest data showing inflation has slowed. Inflation cooled to 3.7% in November from 4.0% in October, coming in below analysts' forecast of 3.9% in The Wall Street Journal's poll. \"Good news for the European Central Bank,\" Nordea analysts said in a note. \"Energy price inflation is slowing, and there are no signs of second-round effects.\" Core inflation came in at 2.4%, also lower than expected. However, the softer data didn't change SEB's forecasts for two rate hikes by the ECB--this month and in March 2027. \"We remain cautious about interpreting these numbers as a shift in the underlying trend, given seasonal volatility and the risk of delayed direct and indirect effects from higher energy prices,\" economists Marcus Widen and Pia Fromlet said in a note. ... The two-year Treasury yield rose 4.6 basis points to 4.780%, while the 10-year yield rose 7.4 basis points to 4.999% as investors waited for U.S. data. Ahead of Friday's closely watched U.S. November payrolls report, market attention will turn to Tuesday's ISM manufacturing data and Thursday's ISM services release. However, none of these indicators are expected to deter the Federal Reserve from delivering a fully priced 25-basis-point rate hike on Dec. 9, according to LSEG data. Money markets price a 9% probability for a 50-basis-point increase next week and a total of 78 basis points of Fed hikes by mid-2027, according to LSEG. \"It remains an open question whether the Fed will subsequently decide on two further interest rate hikes [beyond one in December],\" Helaba analysts wrote in a note. The U.S. economy remains resilient with healthy balance sheets and a labor market at full employment, though consumer spending is expected to normalize due to reduced asset growth, Jay Barry, head of global rates strategy at J.P. Morgan, said in a webinar Monday. The Fed is set to continue raising interest rates toward the mid-to-high 4%, signaling a higher-for-longer monetary policy stance, he said."
+   },
+   {
+    "title": "Dollar retreats from 20-month high before US labour data | Reuters",
+    "url": "https://www.reuters.com/5f374b32b07b/world/africa/dollar-hovers-near-20-month-high-ahead-us-labour-data-2026-12-01/",
+    "source": "reuters.com",
+    "published": "",
+    "excerpt": "LONDON/SINGAPORE Dec 1 (Reuters) - The dollar retreated ​from a 20-month high on Tuesday after clocking its strongest monthly gain since July 2025 in November, ahead of US ‌labour data and a Federal Reserve meeting next week for which markets are pricing"
+   },
+   {
+    "title": "Food Price Outlook - Summary Findings | Economic Research Service",
+    "url": "https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings",
+    "source": "ers.usda.gov",
+    "published": "",
+    "excerpt": "### Consumer Price Index for Food (not ... The all-items CPI, a measure of economy-wide inflation, increased 0.2 percent from September 2026 to October 2026. ... The CPI for all food increased 0.4 percent from September 2026 to October 2026. ... 2"
+   },
+   {
+    "title": "October CPI Outpaces Forecasts as Food and Rent Costs Surge - Time News",
+    "url": "https://time.news/october-cpi-outpaces-forecasts-as-food-and-rent-costs-surge/",
+    "source": "time.news",
+    "published": "",
+    "excerpt": "The latest Consumer Price Index ... Energy prices rose 0.7 percent in October, a sharp deceleration from the 5.2 percent surge recorded in September. ... Electricity costs increased 0.9 percent last month, while natural gas prices fell 0.8 percent."
+   }
+  ],
+  "text": "[1] Treasury Yields Rise on Worries Over Inflation Pressures, Financial Conditions (barrons.com)\nRenewed bets on a series of Federal Reserve interest-rate hikes bled into markets on Monday as a reading of business activity from the ISM’s Chicago Business Barometer showed quickening overall activity in the region paired with still-elevated price\n\n[2] PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8% (cnbc.com)\nExcluding food and energy, core PCE was 3.3%, the Commerce Department reported Wednesday. That was 0.1 ... While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends.\n\n[3] Consumer Price Index October 2026 | EY - US (ey.com)\n### Broad and uncomfortable inflation surprise Inflation surprised to the upside in October, with broad-based pressures across food, goods and services. Headline Consumer Price Index (CPI) rose a hotter-than-expected 0.4% month over month (m/m) following a 0.6% surge in September, while headline inflation, calculated using gap-estimated Haver figures, firmed 0.4 percentage points (ppt) to 4.1% year over year (y/y), the second-fastest pace since 2023. Energy commodity prices rose 0.8% m/m, following a 9.3% surge in September, while food prices climbed 0.5%, with restaurant and grocery prices …\n\n[4] Treasury yields inch higher as investors await jobs data (cnbc.com)\nOctober's ... ISM Manufacturing PMI data, which tracks the economic activity in the U.S. manufacturing sector, is also due Tuesday. The index is expected to show a reading of 55, down from 55.5 in October, according to Trading Economics' forecasts.\n\n[5] Economy - Axios (axios.com)\nThat would be in line with the average monthly job gains so ... - But the labor market has defied economists' expectations several times this year: For instance, the economy added 165,000 jobs in October, more than double what economists had forecast.\n\n[6] Hotter US Inflation Strengthens The Case For A December Fed Hike (coinsinsight.com)\nNonetheless, hopes of a Middle East de-escalation are pulling energy costs lower, with retail gasoline prices now below $4/gallon for the first time since mid-July. If that continues, it should provide a meaningful drag on November headline inflation, but\n\n[7] U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data -- 2nd Update - MarketWatch (marketwatch.com)\nDec. 1, 2026, 7:48 a.m. ET By Emese Bartha Treasury yields and eurozone government bond yields rose on Tuesday following Monday's U.S. equity rebound as expectations for more interest-rate hikes by central banks remained firm. Yields on government bonds across the single-currency area rose despite latest data showing inflation has slowed. Inflation cooled to 3.7% in November from 4.0% in October, coming in below analysts' forecast of 3.9% in The Wall Street Journal's poll. \"Good news for the European Central Bank,\" Nordea analysts said in a note. \"Energy price inflation is slowing, and there …\n\n[8] Dollar retreats from 20-month high before US labour data | Reuters (reuters.com)\nLONDON/SINGAPORE Dec 1 (Reuters) - The dollar retreated ​from a 20-month high on Tuesday after clocking its strongest monthly gain since July 2025 in November, ahead of US ‌labour data and a Federal Reserve meeting next week for which markets are pricing\n\n[9] Food Price Outlook - Summary Findings | Economic Research Service (ers.usda.gov)\n### Consumer Price Index for Food (not ... The all-items CPI, a measure of economy-wide inflation, increased 0.2 percent from September 2026 to October 2026. ... The CPI for all food increased 0.4 percent from September 2026 to October 2026. ... 2\n\n[10] October CPI Outpaces Forecasts as Food and Rent Costs Surge - Time News (time.news)\nThe latest Consumer Price Index ... Energy prices rose 0.7 percent in October, a sharp deceleration from the 5.2 percent surge recorded in September. ... Electricity costs increased 0.9 percent last month, while natural gas prices fell 0.8 percent.",
+  "hash": "cfeb9bade79625ef638668b5dc9ccc041ec3b3e749160e54ca87c11735e4b248",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 1, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-01T13:05:43+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Up First briefing: Schumer and Van Hollen; Jensen Huang; FAA; SCOTUS : NPR",
+    "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "**Senate Democrats will meet behind closed doors today to choose their next leader. **Maryland Sen. Chris Van Hollen is challenging current Minority Leader Chuck Schumer of New York for the top position. After the Democrats' significant midterm win, Van Hollen argues that voters want change and believes he can drive the populist agenda that resonated in traditionally red areas. Under Schumer's leadership, Senate Democrats gained nine seats in the midterms, and he has promised to prioritize affordability and accountability. ... **Nvidia CEO Jensen Huang must convince Congress this week** that he isn't a national security risk. He faces questions about an affair he admitted to with a woman U.S. officials believe may have had contact with a Chinese spy agency. House leaders in the Foreign Affairs and China Select committees will hold a closed-door interview today. Nvidia's top lawyer, Tim Teter, will testify before the committees on Wednesday, and Huang will appear before the Senate Banking Committee on Thursday. ... **Today, the head of the Federal Aviation Administration will testify before Congress **for the first time since the nationwide ground stop that crippled the U.S. aviation system last month. Transportation Secretary Sean Duffy is set to testify tomorrow, following a busy Thanksgiving travel weekend without signs of the telecommunications issues that caused the ground stop. * 🎧 **NPR's ... The FAA attributed the incident to a contractor's router upgrade, which involved replacing copper wires with fiber-optic cables. ... **The Supreme Court is set to hear arguments this week on states' authority to regulate semi-automatic weapons.** In 1994, Congress banned these assault weapons, but the ban expired a decade later due to strong opposition from gun enthusiasts. Today, at least 16 million such weapons are in circulation. In response, some states, especially those with large urban populations, have enacted their own bans, which lower courts have mostly upheld."
+   },
+   {
+    "title": "Congress live updates as Senate Democrats elect leader and Jensen Huang testifies",
+    "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
+    "source": "cbsnews.com",
+    "published": "",
+    "excerpt": "* Meanwhile, Nvidia CEO Jensen Huang will be on Capitol Hill on Tuesday morning for a closed-door interview with House committees probing the scandal surrounding his company. Huang was reinstated atop the company days after stepping down over reports of"
+   },
+   {
+    "title": "The 7 things to know for Tuesday, December 1 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/01/7-things-know-tuesday-december-1/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: Fort Hood shooter; Supreme Court; holiday price gouging Today’s seven most important and interesting stories. 19 minutes ago By Jamie Ross and Izin Akhabau ## 1 A federal judge halted the Fort Hood shooter’s execution. The"
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/12/01/nx-s1-6054037/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "December 1, 2026 4:45 AM ET Heard on Morning Edition ... Leila ... Senate Democrats to vote for their majority leader, Nvidia CEO Jensen Huang will appear before Congress, FAA head to testify before Congress for first time since nationwide ground stop."
+   },
+   {
+    "title": "Schumer seeks Senate leadership re-election and severe weather hits California: Morning Rundown",
+    "url": "https://www.nbcnews.com/news/us-news/schumer-senate-leadership-severe-weather-california-morning-rundown-rcna612142",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "* Supreme Court justices **face an unusual case ... * Mississippi Gov. Tate Reeves, a Republican, **called lawmakers into a special session** to redraw the state’s Supreme Court districts, the first concrete redistricting move since the midterms."
+   },
+   {
+    "title": "Live updates: Nvidia’s Jensen Huang will appear on Capitol Hill | AP News",
+    "url": "https://apnews.com/live/nvidia-jensen-huang-congress-news-updates-12-01-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "He is seen by industry backers as indispensable to Nvidia, but is also under intensifying scrutiny over whether Nvidia’s most advanced technology has been making its way to China, in violation of U.S. export controls. ... Huang faces a public grilling"
+   },
+   {
+    "title": "Senate Dems' chaos caucus tests Schumer",
+    "url": "https://www.axios.com/2026/12/01/senate-democrats-chuck-schumer-leadership-elections-van-hollen",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "Why it matters: The next Senate majority leader ... - Democrats will be under pressure to investigate President Trump and his circle, while still delivering legislative victories and avoiding overreach that could alienate voters who gave them power."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/01",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "The Supreme Court will consider ... Why it matters: A ruling striking down the bans could expand Second Amendment protections, unravel decades of restrictions and, depending on how broadly they rule, make it harder for lawmakers to regulate any firearms."
+   },
+   {
+    "title": "After months of trading barbs, Vance and El-Sayed meet for ‘polite’ talk - The Washington Post",
+    "url": "https://www.washingtonpost.com/politics/2026/12/01/after-months-trading-barbs-vance-el-sayed-meet-polite-talk/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "“They spoke about raising kids in the Senate and finding common ground to support working people and improve healthcare for Americans,” Richner said in a statement. Vance’s office in a statement described the meeting as a “productive introductory"
+   },
+   {
+    "title": "Democrats test shutdown leverage in bid to curb Trump’s Iran war",
+    "url": "https://www.washingtonexaminer.com/news/senate/4818317/democrats-test-shutdown-leverage-bid-curb-trump-iran-war/",
+    "source": "washingtonexaminer.com",
+    "published": "",
+    "excerpt": "Democrats are threatening to use a looming government shutdown as leverage to rein in President Donald Trump‘s war in Iran, but divisions within their own ranks could undermine their efforts before negotiations even begin. Fresh off their election victories and sensing Republican fatigue over the nine-month conflict, Democrats are pushing to attach restrictions on Trump’s military operations to a stopgap spending deal ahead of a Dec. 11 deadline. The question is whether they’re willing to shut down the government to get their way. “I would really need to see that,” Sen. Tim Kaine (D-VA), a lead advocate that Iran restrictions be in any spending bill, along with Sen. Tammy Duckworth (D-IL) and others, told the Washington Examiner. “But I do not want to see government shut down.” Underscoring the ranging views, Sen. Jacky Rosen (D-NV), a member of the centrist “Mod Squad,” offered a more tempered position that the war demand be coupled with a funding deal on the cusp of another spending cliff. “Let’s see where we pick our battles because, of course, no one wants a government shutdown,” she said. Democrats will discuss their proposal and political strategy Tuesday during a closed-door party lunch. Their measure would bar any previous or new funding from being used for military action against Iran unless deemed necessary to defend troops or assets. Whether the effort takes form as an amendment vote or they insist it be included as any yet-to-be-made deal remained to be seen. Senate Democrats’ internal, secret-ballot election for incoming majority leader between Sens. Chuck Schumer (D-NY) and Chris Van Hollen (D-MD) will precede the meeting, a contest that Republicans say is crucial to put to rest before negotiations can make substantial progress. “Hopefully, if they get this leadership election behind them tomorrow, they’ll engage,” Senate Majority Leader John Thune (R-SD) said Monday. Under consideration is a monthslong stopgap funding measure to take Congress into the new year, and new majorities as it works to finalize the fiscal 2027 budget. Bipartisan support will be required to avert a shutdown, which is set to kick in Dec. 12 without additional funding. ... The political calculation from Democrats like Kaine is that, should Trump violate the spirit of the language limiting offensive moves by unnecessarily deeming actions defensive maneuvers, Democrats maintain leverage with the power of the purse. The administration is pushing a $350 billion military supplemental for items like munitions production, Golden Dome missile defense, autonomous systems, and artificial intelligence, a hefty package that Republicans seem increasingly unlikely to pass via a party-line reconciliation process before control of Congress shifts in January. Democrats appropriating the funds on a piecemeal basis give them the opportunity to withhold any further money if they feel Trump flouts restrictions against offensive strikes. “If you violate what you’ve agreed to, well, then good luck asking for the remainders of the funds,” Kaine said. On the other side of the Capitol, incoming House Speaker Hakeem Jeffries (D-NY) dodged whether Iran restrictions should be included in a funding deal. “We’ve made clear that we’re going to do everything in our power to end this reckless and costly war of choice in Iran, and those discussions are ongoing right now, in terms of the appropriations process,” Jeffries told reporters."
+   }
+  ],
+  "text": "[1] Up First briefing: Schumer and Van Hollen; Jensen Huang; FAA; SCOTUS : NPR (npr.org)\n**Senate Democrats will meet behind closed doors today to choose their next leader. **Maryland Sen. Chris Van Hollen is challenging current Minority Leader Chuck Schumer of New York for the top position. After the Democrats' significant midterm win, Van Hollen argues that voters want change and believes he can drive the populist agenda that resonated in traditionally red areas. Under Schumer's leadership, Senate Democrats gained nine seats in the midterms, and he has promised to prioritize affordability and accountability. ... **Nvidia CEO Jensen Huang must convince Congress this week** that …\n\n[2] Congress live updates as Senate Democrats elect leader and Jensen Huang testifies (cbsnews.com)\n* Meanwhile, Nvidia CEO Jensen Huang will be on Capitol Hill on Tuesday morning for a closed-door interview with House committees probing the scandal surrounding his company. Huang was reinstated atop the company days after stepping down over reports of\n\n[3] The 7 things to know for Tuesday, December 1 - The Washington Post (washingtonpost.com)\n# Catch up quickly: Fort Hood shooter; Supreme Court; holiday price gouging Today’s seven most important and interesting stories. 19 minutes ago By Jamie Ross and Izin Akhabau ## 1 A federal judge halted the Fort Hood shooter’s execution. The\n\n[4] Morning news brief : NPR (npr.org)\nDecember 1, 2026 4:45 AM ET Heard on Morning Edition ... Leila ... Senate Democrats to vote for their majority leader, Nvidia CEO Jensen Huang will appear before Congress, FAA head to testify before Congress for first time since nationwide ground stop.\n\n[5] Schumer seeks Senate leadership re-election and severe weather hits California: Morning Rundown (nbcnews.com)\n* Supreme Court justices **face an unusual case ... * Mississippi Gov. Tate Reeves, a Republican, **called lawmakers into a special session** to redraw the state’s Supreme Court districts, the first concrete redistricting move since the midterms.\n\n[6] Live updates: Nvidia’s Jensen Huang will appear on Capitol Hill | AP News (apnews.com)\nHe is seen by industry backers as indispensable to Nvidia, but is also under intensifying scrutiny over whether Nvidia’s most advanced technology has been making its way to China, in violation of U.S. export controls. ... Huang faces a public grilling\n\n[7] Senate Dems' chaos caucus tests Schumer (axios.com)\nWhy it matters: The next Senate majority leader ... - Democrats will be under pressure to investigate President Trump and his circle, while still delivering legislative victories and avoiding overreach that could alienate voters who gave them power.\n\n[8] Politics & Policy - Axios (axios.com)\nThe Supreme Court will consider ... Why it matters: A ruling striking down the bans could expand Second Amendment protections, unravel decades of restrictions and, depending on how broadly they rule, make it harder for lawmakers to regulate any firearms.\n\n[9] After months of trading barbs, Vance and El-Sayed meet for ‘polite’ talk - The Washington Post (washingtonpost.com)\n“They spoke about raising kids in the Senate and finding common ground to support working people and improve healthcare for Americans,” Richner said in a statement. Vance’s office in a statement described the meeting as a “productive introductory\n\n[10] Democrats test shutdown leverage in bid to curb Trump’s Iran war (washingtonexaminer.com)\nDemocrats are threatening to use a looming government shutdown as leverage to rein in President Donald Trump‘s war in Iran, but divisions within their own ranks could undermine their efforts before negotiations even begin. Fresh off their election victories and sensing Republican fatigue over the nine-month conflict, Democrats are pushing to attach restrictions on Trump’s military operations to a stopgap spending deal ahead of a Dec. 11 deadline. The question is whether they’re willing to shut down the government to get their way. “I would really need to see that,” Sen. Tim Kaine (D-VA), a …",
+  "hash": "2ba5aad757242c35789c86733d546c52fa9bb3a16dc0768a8a1fd53994cb6b9d",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 1, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-01T13:05:58+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "'The Invite' and John Malkovich win at Gotham Awards, the first big bash of awards season",
+    "url": "https://apnews.com/article/gotham-awards-58ce1867ff6913f502d5ba2820aa0ecc",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "It was a muted finale to the first big ... Best lead performance, a category of 10 nongendered nominees, was given to two Oscar front-runners: John Malkovich for Martin McDonagh's “Wild Horse Nine” and Julianne Moore for Jesse Eisenberg's “The Debut.”"
+   },
+   {
+    "title": "Entertainment News (12/01/26) - BusinessWorld Online",
+    "url": "https://bworldonline.com/arts-and-leisure/2026/11/30/797571/entertainment-news-12-01-26/",
+    "source": "bworldonline.com",
+    "published": "",
+    "excerpt": "Embedded in the Filipino expression of enduring heavy rains in the hope that they will eventually subside, the EP uses rain as a metaphor for emotional struggles, longing, and the determination to hold on to meaningful connections. According to the"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4014620-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "British actor and broadcaster Sir Michael ​Palin ... The 83-year-old, famed for his role in the influential ‌comedy ​troupe Monty Python was given a standing ovation as he accepted the annual honour for work that stretches to decades of travel programming."
+   },
+   {
+    "title": "Wake Up With BroadwayWorld December 1, 2026- First Look at Rosamund Pike in INTER ALIA and More",
+    "url": "https://www.broadwayworld.com/article/Wake-Up-With-BroadwayWorld-December-1-2026--First-Look-at-Rosamund-Pike-in-INTER-ALIA-and-More-20261201",
+    "source": "broadwayworld.com",
+    "published": "",
+    "excerpt": "Yesterday was a big one on the ... Rosamund Pike's Broadway debut in INTER ALIA got its first look, and Whitney Leavitt revealed how she rehearsed for JUST IN TIME while filming THE TRAITORS, ahead of her six-week run at the Circle in the Square Theatre."
+   },
+   {
+    "title": "meomuru's 'The Adult I Dreamed Of' wins Inkigayo, TXT at No. 3 on the Billboard 200: December 1 news briefing — 노놀 매거진",
+    "url": "https://mag.nonol.co.kr/en/article/20261201-d4eda0",
+    "source": "mag.nonol.co.kr",
+    "published": "",
+    "excerpt": "### 1. meomuru's 'The Adult I Dreamed Of' wins Inkigayo On SBS Inkigayo's broadcast on the 29th, meomuru's 'The Adult I Dreamed Of' took first place for the last week of November with 4,997 points. The other nominees were ILLIT's 'You're Under Arrest' with 4,834 points and TXT's 'Angel Bite' with 4,720. With no singer to bring on stage, there was no acceptance speech or encore, and the show closed with a short congratulations from the MCs. In a written interview with Yonhap on the 30th, the producers behind the song said they chose the theme and wrote the lyrics themselves, generated the melody and vocals with the AI program SUNO, then rearranged and mixed the track. \"We were also quite shocked and resistant when we first came across AI music,\" they said, adding that they \"fully understand the public's varied reactions and views.\" The official video is a lyric video that loops a single shot of a Seoul road at night. Sources: Newsis · Yonhap (interview with the producers) ### 2. TXT at No. 3 on the Billboard 200, ENHYPEN tops Hanteo's weekly chart In Billboard's preview of its December 5 chart, published on the 29th (local time), TXT's 'PERFECT STORM' debuted at No. 3 with 63,000 equivalent album units. That's just 1,000 units behind Olivia Rodrigo at No. 2, while the 'GTA VI' video game soundtrack took No. 1 with 165,000. ENHYPEN's spin-off single 'THE SIN : PARALLEL WORLD' sold 814,209 copies in its first week (November 23 to 29) to top Hanteo Chart's weekly album ranking. ENHYPEN plays Tokyo Dome on the 1st and 2nd as part of its world tour. Sources: Newsis (Billboard) · Herald Business · Star Today (Hanteo Chart) ### 3. BIGBANG fills an Osaka dome three times: 150,000 fans YG Entertainment said on the 30th that BIGBANG played three sold-out shows at Kyocera Dome Osaka from the 27th to the 29th, the Japan leg of its 20th-anniversary world tour 'XX : COSMOS', for a total of 150,000 people. The new song 'GiiiRIP' also made its tour debut there. The group goes on to domes in Nagoya, Tokyo and Fukuoka, for ten shows across four Japanese cities. Sources: Sports Kyunghyang · SBS Entertainment News"
+   },
+   {
+    "title": "What To Watch On TV And Streaming Tuesday, December 1, 2026",
+    "url": "https://www.tvline.com/2327616/what-to-watch-december-1-2026-tv-shows-movies-streaming/",
+    "source": "tvline.com",
+    "published": "",
+    "excerpt": "On TV this Tuesday: \"NCIS: Origins\" welcomes Roma Maffia's Vera, \"Dancing With the Stars\" celebrates the holidays, and \"Phony\" wraps up on Hulu. ... ### An Open Field ... Through collective grief and compassion, the documentary follows director Teboho"
+   },
+   {
+    "title": "Music News Digest - Dec 1, 2026 | UpcomingSounds Blog",
+    "url": "https://upcomingsounds.com/blog/en-us/music-news-digest-2026-12-01",
+    "source": "upcomingsounds.com",
+    "published": "",
+    "excerpt": "Olivia Dean Cleans Up on Apple Music’s 2026 Year-End Chart For Australia(Billboard, Dec 1) It’s official: Olivia Dean crushed it in Australia this year. The British pop star takes top spot on Apple Music’s year-end chart for the land down under with “Man I"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4014348-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Actors Emma ... Faithful to the 1813 book, the Netflix mini-series, set to be released on Thursday, follows the five Bennet ⁠sisters as they navigate love, family and social pressures following the arrival of wealthy bachelors Mr Bingley and Mr Darcy."
+   },
+   {
+    "title": "Nerds News 12/1: Starfighter, Dune & Tarantino | The Chairshot",
+    "url": "https://thechairshot.com/2026/12/bandwagon-nerds-news-report-12-1-2026-starfighter-takes-flight-dune-premiere-moves-tarantino-reconsiders-retirement/",
+    "source": "thechairshot.com",
+    "published": "",
+    "excerpt": "Star Wars: Starfighter Releases Its First Public Teaser Lucasfilm has released the first public teaser and poster for Star Wars: Starfighter, introducing Ryan Gosling’s Kade Auberon ahead of the film’s May 28, 2027 theatrical arrival. Shawn Levy directs the standalone adventure from a screenplay by Jonathan Tropper. The footage opens with an aerial confrontation before introducing a young boy named Rone Acroline, played by Flynn Gray, whose search for Kade draws the pilot into a larger adventure. Lucasfilm’s accompanying description presents Kade as a cynical rogue confronted by his mysterious past, giving the story a personal hook alongside its spaceship action. The teaser also offers glimpses of characters played by Matt Smith, Amy Adams and Mia Goth, along with new ships, a new droid design and an ominous red lightsaber. The emphasis is on introducing this particular corner of the galaxy through unfamiliar faces and locations. Lucasfilm says the teaser will also play theatrically ahead of Avengers: Doomsday this December. Starfighter itself arrives over the original Star Wars film’s fiftieth-anniversary weekend, giving its new characters a particularly significant date on the franchise calendar. ... ### Dune: Part Three Moves Its World Premiere to December 2 Warner Bros. has postponed the Dune: Part Three world premiere by one day because of severe weather forecast for Los Angeles. The screening at Hollywood’s Chinese Theatre moves from Tuesday, December 1, to Wednesday, December 2. The studio cited the safety of guests, talent and event workers in announcing the change Monday. Los Angeles officials were warning about heavy rainfall, strong winds, flooded roads and potential debris flows, with Mayor Karen Bass urging residents to avoid driving during the storm’s expected peak. This announcement concerns the premiere event rather than a newly announced change to the film’s December 18 theatrical release. For audiences planning an ordinary cinema trip later in the month, the distinction keeps a red-carpet scheduling adjustment from being confused with a wider release delay. Denis Villeneuve’s trilogy concludes by adapting Frank Herbert’s Dune Messiah, with Timothée Chalamet, Zendaya and Florence Pugh returning alongside newcomers including Robert Pattinson. ... ### Quentin Tarantino Softens His Ten-Film Retirement Position Quentin Tarantino sounds less certain that directing ten films will automatically mean retirement. During a Netflix roundtable with David Fincher and Brad Pitt about The Further Mis-Adventures of Cliff Booth, he reconsidered the reasoning behind his long-discussed cutoff. Tarantino explained that his earlier position reflected concerns about making weaker films late in his career and preserving confidence in his filmography. Now 63, he acknowledged that the prospect of making movies as an older filmmaker feels different than it did when he first discussed the subject years ago. His remarks leave the possibility of an eleventh film open without announcing one. That is a meaningful shift in emphasis, although it does not provide a production schedule or identify a project"
+   },
+   {
+    "title": "연예 | 기사리스트 - 더팩트",
+    "url": "https://news.tf.co.kr/list/entertain/101040000000000",
+    "source": "news.tf.co.kr",
+    "published": "",
+    "excerpt": "- '신병 더 무비', 귀신까지 상대하는 '신병즈'…호러 코미디 출격 메인 포스터·예고편 공개…상상 초월 군병원 라이프 30일 극장 개봉영화 '신병 더 무비: 군병원에 귀신이 산다' 메인 포스터가 공개됐다. /KT스튜디오지니[더팩트ㅣ최수빈 기자] 2026.12.01 15:43 ... - 스트레이 키즈 승민, 싱글 'FOREVER' 발매…한로로 참여 'SKZ-PLAYER' 네 번째 싱글 1일 오후 6시 발매그룹 스트레이 키즈의 승민이"
+   }
+  ],
+  "text": "[1] 'The Invite' and John Malkovich win at Gotham Awards, the first big bash of awards season (apnews.com)\nIt was a muted finale to the first big ... Best lead performance, a category of 10 nongendered nominees, was given to two Oscar front-runners: John Malkovich for Martin McDonagh's “Wild Horse Nine” and Julianne Moore for Jesse Eisenberg's “The Debut.”\n\n[2] Entertainment News (12/01/26) - BusinessWorld Online (bworldonline.com)\nEmbedded in the Filipino expression of enduring heavy rains in the hope that they will eventually subside, the EP uses rain as a metaphor for emotional struggles, longing, and the determination to hold on to meaningful connections. According to the\n\n[3] Reuters Entertainment News Summary | International (devdiscourse.com)\nBritish actor and broadcaster Sir Michael ​Palin ... The 83-year-old, famed for his role in the influential ‌comedy ​troupe Monty Python was given a standing ovation as he accepted the annual honour for work that stretches to decades of travel programming.\n\n[4] Wake Up With BroadwayWorld December 1, 2026- First Look at Rosamund Pike in INTER ALIA and More (broadwayworld.com)\nYesterday was a big one on the ... Rosamund Pike's Broadway debut in INTER ALIA got its first look, and Whitney Leavitt revealed how she rehearsed for JUST IN TIME while filming THE TRAITORS, ahead of her six-week run at the Circle in the Square Theatre.\n\n[5] meomuru's 'The Adult I Dreamed Of' wins Inkigayo, TXT at No. 3 on the Billboard 200: December 1 news briefing — 노놀 매거진 (mag.nonol.co.kr)\n### 1. meomuru's 'The Adult I Dreamed Of' wins Inkigayo On SBS Inkigayo's broadcast on the 29th, meomuru's 'The Adult I Dreamed Of' took first place for the last week of November with 4,997 points. The other nominees were ILLIT's 'You're Under Arrest' with 4,834 points and TXT's 'Angel Bite' with 4,720. With no singer to bring on stage, there was no acceptance speech or encore, and the show closed with a short congratulations from the MCs. In a written interview with Yonhap on the 30th, the producers behind the song said they chose the theme and wrote the lyrics themselves, generated the …\n\n[6] What To Watch On TV And Streaming Tuesday, December 1, 2026 (tvline.com)\nOn TV this Tuesday: \"NCIS: Origins\" welcomes Roma Maffia's Vera, \"Dancing With the Stars\" celebrates the holidays, and \"Phony\" wraps up on Hulu. ... ### An Open Field ... Through collective grief and compassion, the documentary follows director Teboho\n\n[7] Music News Digest - Dec 1, 2026 | UpcomingSounds Blog (upcomingsounds.com)\nOlivia Dean Cleans Up on Apple Music’s 2026 Year-End Chart For Australia(Billboard, Dec 1) It’s official: Olivia Dean crushed it in Australia this year. The British pop star takes top spot on Apple Music’s year-end chart for the land down under with “Man I\n\n[8] Reuters Entertainment News Summary | International (devdiscourse.com)\nActors Emma ... Faithful to the 1813 book, the Netflix mini-series, set to be released on Thursday, follows the five Bennet ⁠sisters as they navigate love, family and social pressures following the arrival of wealthy bachelors Mr Bingley and Mr Darcy.\n\n[9] Nerds News 12/1: Starfighter, Dune & Tarantino | The Chairshot (thechairshot.com)\nStar Wars: Starfighter Releases Its First Public Teaser Lucasfilm has released the first public teaser and poster for Star Wars: Starfighter, introducing Ryan Gosling’s Kade Auberon ahead of the film’s May 28, 2027 theatrical arrival. Shawn Levy directs the standalone adventure from a screenplay by Jonathan Tropper. The footage opens with an aerial confrontation before introducing a young boy named Rone Acroline, played by Flynn Gray, whose search for Kade draws the pilot into a larger adventure. Lucasfilm’s accompanying description presents Kade as a cynical rogue confronted by his …\n\n[10] 연예 | 기사리스트 - 더팩트 (news.tf.co.kr)\n- '신병 더 무비', 귀신까지 상대하는 '신병즈'…호러 코미디 출격 메인 포스터·예고편 공개…상상 초월 군병원 라이프 30일 극장 개봉영화 '신병 더 무비: 군병원에 귀신이 산다' 메인 포스터가 공개됐다. /KT스튜디오지니[더팩트ㅣ최수빈 기자] 2026.12.01 15:43 ... - 스트레이 키즈 승민, 싱글 'FOREVER' 발매…한로로 참여 'SKZ-PLAYER' 네 번째 싱글 1일 오후 6시 발매그룹 스트레이 키즈의 승민이",
+  "hash": "d9ef7231ea5703e1b64c1ca385e3d72ed337e9f82ca442c1dc7fac79266ea970",
+  "notes": []
+ }
+}
