@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-01T21:05:02+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 1, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-01T21:05:02+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "The 7 things to know for Tuesday, December 1 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/01/7-things-know-tuesday-december-1/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: Fort Hood shooter; Supreme Court; holiday price gouging Today’s seven most important and interesting stories. Today at 6:15 a.m. EST By Jamie Ross and Izin Akhabau ## 1 A federal judge halted the Fort Hood shooter’s execution."
+   },
+   {
+    "title": "Morning Briefing: Dec. 1, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Iran warned that it will target data centers belonging to US companies across the Middle East if Washington resumes military action against Tehran, threatening to trigger “the greatest economic crisis of the century.” ... Sweden’ ... 13 general election."
+   },
+   {
+    "title": "Headlines for December 01, 2026 | Democracy Now!",
+    "url": "https://www.democracynow.org/2026/12/1/headlines",
+    "source": "democracynow.org",
+    "published": "",
+    "excerpt": "## Pentagon Says It Killed 6 in Caribbean Boat Strike, Provides No Evidence Backing Drug Claims Dec 01, 2026 The Pentagon says it has blown up another boat in the Caribbean, once again providing no evidence to back its claims the vessel was carrying drugs. U.S. Southern Command released black-and-white video showing what it said was an attack that killed six people it labeled “narco-terrorists.” The strike brings the death toll in such attacks to at least 246, assuming the Pentagon’s figures are accurate. Last month, a U.N. human rights expert concluded U.S. strikes on civilian ships in the Caribbean and eastern Pacific violate international law and may amount to crimes against humanity. ## Trump Reportedly Weighs Strikes on Cuba as WHO Warns U.S. Fuel Blockade Is Devastating Healthcare Dec 01, 2026 The U.S. military has studied plans to launch airstrikes on Cuba, backed by thousands of troops with the 101st Airborne Division. That’s according to the Spanish newspaper ABC, which reported on Monday that White House officials are looking to install a “Cuban Delcy” — a reference to Delcy Rodríguez, whom the U.S. appointed as Venezuela’s interim president after U.S. forces abducted President Nicolás Maduro and his wife in January. This comes as the head of the World Health Organization, Dr. Tedros Adhanom Ghebreyesus, is calling for the lifting of the U.S. fuel blockade on Cuba, saying it’s devastating Cuba’s healthcare system and endangering the lives of children. He met in Havana last week with Cuban President Miguel Díaz-Canel. **> President Miguel Díaz-Canel **> : “Today we have more than 100,000 people on waiting lists for surgery that we know how to perform, but that are held back by the energy situation and the shortage of supplies. Among those 100,000 people, more than 20,000 are children waiting for surgery.” ## Palestinian Mother and Child Are Among Victims of Latest Israeli Strikes on Gaza In Gaza, an Israeli strike killed one Palestinian and injured two others in the al-Mawasi area. Israel has repeatedly attacked the region even after declaring it a so-called safe zone. The strike followed an Israeli artillery attack Monday that destroyed a home in Khan Younis, killing a woman and her 3-year-old daughter. Separately, an Israeli drone killed a 14-year-old in central Gaza. ... ## Rare Russian Daytime Attacks Kill Four People in Ukraine Dec 01, 2026 In Ukraine, at least four people are dead after Russia launched a rare daytime attack on Kyiv. Authorities closed every bridge spanning the Dnipro River, halting rush-hour traffic, with many residents sheltering in subway stations. The attacks follow Russian strikes a day earlier that killed five people and wounded dozens. In Zaporizhzhia, a 14-year-old girl was pulled alive from the rubble of her home after an airstrike that killed her mother."
+   },
+   {
+    "title": "Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian",
+    "url": "https://www.theguardian.com/theguardian/2026/dec/01",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Tuesday 1 December 2026 - ### Spelling and grammar tests for primary school leavers to be scrapped in England Overhaul announced by education secretary will also cut time spent sitting GCSE exams by three hours ... - ### Far-right Vox vows to be"
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 1",
+    "url": "https://english.kyodonews.net/articles/-/93074",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "TOKYO - Japan's ruling coalition and a major opposition party on Tuesday voted through an electoral reform bill in the House of Representatives to cut 31 of its 465 seats, bringing one of the key bills of the Diet session closer to enactment. The three"
+   },
+   {
+    "title": "Morning Edition for December 1, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6018275/morning-edition-for-december-1-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Federal judge delays execution of Fort Hood shooter by Eleanor Fitzgerald ... ### Trump's Board of Peace says Israel is delaying crucial steps in Gaza peace plan ... ### Ukrainians adapt to ... ### Chuck Schumer elected Senate majority leader"
+   },
+   {
+    "title": "News 1 December 2026 - Archive Euronews",
+    "url": "https://www.euronews.com/2026/12/01",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "- Europe News Russia welcomes Meloni's ... - Europe News Defence minister says Poland would aid NATO allies under attack even before Article 5 of the treaty Poland says it will not wait for a NATO-wide decision if any eastern-flank state is attacked."
+   },
+   {
+    "title": "Reuters World News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4014622-reuters-world-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Israel committed ... A UN investigation found on Tuesday that Israel committed war crimes in Lebanon this year, citing examples of the mass forcible transfer of people in the south and lethal drone strikes on civilians such as uniformed rescue ⁠workers."
+   },
+   {
+    "title": "Early Edition: December 1, 2026",
+    "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/",
+    "source": "justsecurity.org",
+    "published": "",
+    "excerpt": "Human Rights Office today said it has found “reasonable grounds to believe” that Israel committed war crimes and ... The new report is not legally binding but could be considered by international prosecutors in current or future investigations or trials."
+   },
+   {
+    "title": "Yonhap News Summary | Yonhap News Agency",
+    "url": "https://en.yna.co.kr/view/AEN20261201006700315",
+    "source": "en.yna.co.kr",
+    "published": "",
+    "excerpt": "■ ... SEOUL -- Firefighters brought a wildfire under control in the eastern coastal city of Gangneung on Tuesday, nearly seven hours after it broke out, damaging a swath of forest and forcing more than 500 people to evacuate. No casualties were reported."
+   }
+  ],
+  "text": "[1] The 7 things to know for Tuesday, December 1 - The Washington Post (washingtonpost.com)\n# Catch up quickly: Fort Hood shooter; Supreme Court; holiday price gouging Today’s seven most important and interesting stories. Today at 6:15 a.m. EST By Jamie Ross and Izin Akhabau ## 1 A federal judge halted the Fort Hood shooter’s execution.\n\n[2] Morning Briefing: Dec. 1, 2026 (aa.com.tr)\nIran warned that it will target data centers belonging to US companies across the Middle East if Washington resumes military action against Tehran, threatening to trigger “the greatest economic crisis of the century.” ... Sweden’ ... 13 general election.\n\n[3] Headlines for December 01, 2026 | Democracy Now! (democracynow.org)\n## Pentagon Says It Killed 6 in Caribbean Boat Strike, Provides No Evidence Backing Drug Claims Dec 01, 2026 The Pentagon says it has blown up another boat in the Caribbean, once again providing no evidence to back its claims the vessel was carrying drugs. U.S. Southern Command released black-and-white video showing what it said was an attack that killed six people it labeled “narco-terrorists.” The strike brings the death toll in such attacks to at least 246, assuming the Pentagon’s figures are accurate. Last month, a U.N. human rights expert concluded U.S. strikes on civilian ships in the …\n\n[4] Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian (theguardian.com)\nTuesday 1 December 2026 - ### Spelling and grammar tests for primary school leavers to be scrapped in England Overhaul announced by education secretary will also cut time spent sitting GCSE exams by three hours ... - ### Far-right Vox vows to be\n\n[5] Kyodo News Digest: Dec. 1 (english.kyodonews.net)\nTOKYO - Japan's ruling coalition and a major opposition party on Tuesday voted through an electoral reform bill in the House of Representatives to cut 31 of its 465 seats, bringing one of the key bills of the Diet session closer to enactment. The three\n\n[6] Morning Edition for December 1, 2026 : NPR (npr.org)\n### Federal judge delays execution of Fort Hood shooter by Eleanor Fitzgerald ... ### Trump's Board of Peace says Israel is delaying crucial steps in Gaza peace plan ... ### Ukrainians adapt to ... ### Chuck Schumer elected Senate majority leader\n\n[7] News 1 December 2026 - Archive Euronews (euronews.com)\n- Europe News Russia welcomes Meloni's ... - Europe News Defence minister says Poland would aid NATO allies under attack even before Article 5 of the treaty Poland says it will not wait for a NATO-wide decision if any eastern-flank state is attacked.\n\n[8] Reuters World News Summary | International (devdiscourse.com)\nIsrael committed ... A UN investigation found on Tuesday that Israel committed war crimes in Lebanon this year, citing examples of the mass forcible transfer of people in the south and lethal drone strikes on civilians such as uniformed rescue ⁠workers.\n\n[9] Early Edition: December 1, 2026 (justsecurity.org)\nHuman Rights Office today said it has found “reasonable grounds to believe” that Israel committed war crimes and ... The new report is not legally binding but could be considered by international prosecutors in current or future investigations or trials.\n\n[10] Yonhap News Summary | Yonhap News Agency (en.yna.co.kr)\n■ ... SEOUL -- Firefighters brought a wildfire under control in the eastern coastal city of Gangneung on Tuesday, nearly seven hours after it broke out, damaging a swath of forest and forcing more than 500 people to evacuate. No casualties were reported.",
+  "hash": "a88abc3378c4306d98763402f91c8e97a346b94a2cf7e00223a02a70f1fdf62d",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 1, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-01T21:05:16+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Strong demand keeps US manufacturing PMI near four-year high in November By Reuters",
+    "url": "https://www.investing.com/news/economy-news/strong-demand-keeps-us-manufacturing-pmi-near-fouryear-high-in-november-5059046",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 1 (Reuters) - US manufacturing activity hovered near four-year highs in November, underpinned by strong order growth that is boosting factory employment, though price pressures remained elevated. The Institute for Supply Management said on Tuesday its manufacturing PMI inched down to 55.4 last month from 55.5 in October. The PMI is within striking distance of July’s reading of 55.6, which was the highest level since May 2022. Economists polled by Reuters had forecast the PMI dipping to 55.0. The PMI has stayed above the 50 threshold this year, indicating growth in manufacturing, which accounts for about 9.7% of the economy. Robust domestic demand, mostly resilient consumer spending and businesses aggressively investing in artificial intelligence, have blunted the hit on manufacturing from the US-Israeli war with Iran. The conflict, now in its 10th month, has raised energy prices and is fueling inflation. A cloud, however, is hanging over AI. Broader ⁠questions about AI ​funding, profitability, regulation and public resistance to data-center developments have emerged and persist even after the surprise reinstatement of Nvidia CEO Jensen Huang. Tech firms have borrowed huge sums over ​the past year for AI spending. Economists said these factors could slow AI-related investment next year. They were already expecting higher interest rates as the Federal Reserve tries to tame inflation to weigh on the non-AI segments of manufacturing. The ISM survey’s new orders measure increased to 56.9 last month from 55.5 in October. There was also an increase in export orders. Strong demand kept supply chains under strain. The survey’s supplier deliveries index rose to 60.2 from 59.1 in October. A reading above 50 indicates slower deliveries. As a result, input prices remained elevated, though the pace of increase slowed. That likely reflected a pullback in oil prices. The survey’s gauge of prices paid for inputs slipped to a still-high 70.2 from 75.2 in October, compared with forecasts for 72.0. Economists expect inflation will remain above the Federal Reserve’s 2% target next year. The US central bank is expected to raise its benchmark overnight interest rate by 25 basis points next week to a 4.00%-4.25% range. Some economists expect another rate hike in January. With demand remaining strong, manufacturing employment increased further. A measure of factory jobs rose to 54.2, the highest reading since August 2022, from 52.4 in October and above forecasts for 52.5. Manufacturing payrolls have increased by 101,000 jobs this year."
+   },
+   {
+    "title": "PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8%",
+    "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "- The personal consumption expenditures price index rose by a seasonally adjusted 3.8% annual rate in October, nearly twice the Federal Reserve’s target. - Excluding food and energy, so-called core PCE was 3.3%, the Commerce Department said. - The headline number was in line with the Dow Jones consensus estimate, while core PCE was 0.1 percentage point above the forecast. Inflation moved further away from the Federal Reserve's target in October, reinforcing expectations that another interest rate hike is in the cards for December and raising questions about how much more work the central bank will have to do in 2027. The personal consumption expenditures price index, the Fed's preferred inflation gauge, showed a seasonally adjusted 3.8% annual inflation rate, in line with the Dow Jones consensus estimate and nearly twice the central bank's goal. The reading was 0.1 percentage point higher than September. Excluding food and energy, core PCE was 3.3%, the Commerce Department reported Wednesday. That was 0.1 percentage point above the forecast. While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends. A separate report also showed much stronger economic growth for the third quarter, with gross domestic product rising at a 4.3% annualized rate, according to a revised Commerce Department estimate. The strong top-line gain for the economy adds further fuel to the notion that Fed monetary policy is not restricting economic activity. Consumer spending rose 0.3% for the month, which matched the pace of price increases but was 0.1 percentage point lower than forecast. Income, on the other hand, surged 0.7%, much more than the 0.4% estimate. The personal saving rate rose to 4.1%. Stock market futures added to losses following the release, while Treasury yields also were sharply lower. Even with the higher-than-expected core inflation figure, expectations eased a bit for Fed rate hikes in 2027. Traders continued to price in two more increases but lowered odds for a third hike to about 1-in-3, compared to 50-50 on Tuesday, according to the CME Group's FedWatch. \"Inflation is too hot and it will not be brought under control as long as economic demand is also too hot,\" said Chris Rupkey, chief economist at Fwdbonds. The report comes with the market fully pricing in a quarter percentage point interest rate hike when the Fed meets Dec. 8-9. Less certain is how much more rates will need to increase to get inflation back down to the Fed's 2% target. Inflation has been running above target for some 5½ years. Inflation had been drifting lower but spiked again following the late-February attacks on Iran led by the U.S. and Israel. Tariffs also have continued to exert pressure, as has strong demand associated with the artificial intelligence buildout."
+   },
+   {
+    "title": "Dollar rises for fourth day on data, oil prices jump | Reuters",
+    "url": "https://www.reuters.com/5f374b32b07b/world/africa/dollar-hovers-near-20-month-high-ahead-us-labour-data-2026-12-01/",
+    "source": "reuters.com",
+    "published": "",
+    "excerpt": "NEW YORK, Dec 1 (Reuters) - The dollar rebounded from earlier lows and was poised for its fourth straight daily advance on Tuesday, touching its highest level in nearly 21 months, after data ​signaled the US economy remained on stable footing while crude"
+   },
+   {
+    "title": "Which Inflation Index Is Right? | Investing.com",
+    "url": "https://www.investing.com/analysis/which-inflation-index-is-right-200692602",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "CPI tracks what urban households pay for a ... PCE is broader, capturing spending made on consumers’ behalf such as employer-paid health premiums, and carrying far less weight on shelter. That is why the Fed targets PCE and why CPI typically runs higher."
+   },
+   {
+    "title": "10-year Treasury yield moves back above 5%",
+    "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Treasury yields climbed on Tuesday, with the 10-year Add To Watchlist note yield back above 5% as investors moved into riskier assets. The 10-year yield — the main benchmark for mortgages, auto loans and credit card debt — rose 13 basis points to 5.056%."
+   },
+   {
+    "title": "Black Friday, Cyber Monday spending rises despite inflation",
+    "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "That spending comes ... The personal consumption expenditures price index rose to a seasonally adjusted 3.8% in October compared with last year, and October retail sales grew at their slowest pace in nearly a year, according to the CNBC/NRF Retail Monitor."
+   },
+   {
+    "title": "Dollar climbs after data as oil prices jump",
+    "url": "https://www.cnbc.com/2026/12/01/us-dollar-euro-forex-data-federal-reserve.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "labor data ahead of a Federal Reserve meeting next ... After easing from a 20-month high, the greenback reversed course as oil prices ​were up about 5% after attacks on ​shipping in the Strait of Hormuz overshadowed signs ​of improving crude supply."
+   },
+   {
+    "title": "Economy - Axios",
+    "url": "https://www.axios.com/economy/2026/12/01",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "By the numbers: The S&P 500 ended November down 3.1%. - Large-cap tech was the epicenter of the damage, with the Nasdaq 100 index dropping 4.7%, led by big losses from ... - Semiconductors got smoked, with the SOX semiconductor index dropping 11.7%."
+   },
+   {
+    "title": "Hot Inflation Pushes The 10-Year Yield To 5%",
+    "url": "https://coinsinsight.com/1111945858/Hot-Inflation-Pushes-The-10-Year-Yield-To-5",
+    "source": "coinsinsight.com",
+    "published": "",
+    "excerpt": "Core services rose 0.34% and core goods 0.39%, according to Wolf Street's ... Housing costs, the biggest piece of the index, kept rising too: owners' equivalent rent was up 0.32%, though actual rents rose a softer 0.20%. Food at home climbed 0.44%."
+   },
+   {
+    "title": "U.S. inflation jumps back to 3.8 percent, tightening through 2027 beyond December rate hike?",
+    "url": "https://www.digitaltoday.co.kr/en/view/130854/us-inflation-jumps-back-to-38-percent-tightening-through-2027-beyond-december-rate-hike",
+    "source": "digitaltoday.co.kr",
+    "published": "",
+    "excerpt": "Core PCE inflation, excluding food and energy, rose 3.3 percent from a year earlier, above the market ... The Fed is closely watching core inflation because volatility in food and energy prices can affect assessments of longer-term inflation trends."
+   }
+  ],
+  "text": "[1] Strong demand keeps US manufacturing PMI near four-year high in November By Reuters (investing.com)\nWASHINGTON, Dec 1 (Reuters) - US manufacturing activity hovered near four-year highs in November, underpinned by strong order growth that is boosting factory employment, though price pressures remained elevated. The Institute for Supply Management said on Tuesday its manufacturing PMI inched down to 55.4 last month from 55.5 in October. The PMI is within striking distance of July’s reading of 55.6, which was the highest level since May 2022. Economists polled by Reuters had forecast the PMI dipping to 55.0. The PMI has stayed above the 50 threshold this year, indicating growth in …\n\n[2] PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8% (cnbc.com)\n- The personal consumption expenditures price index rose by a seasonally adjusted 3.8% annual rate in October, nearly twice the Federal Reserve’s target. - Excluding food and energy, so-called core PCE was 3.3%, the Commerce Department said. - The headline number was in line with the Dow Jones consensus estimate, while core PCE was 0.1 percentage point above the forecast. Inflation moved further away from the Federal Reserve's target in October, reinforcing expectations that another interest rate hike is in the cards for December and raising questions about how much more work the central bank …\n\n[3] Dollar rises for fourth day on data, oil prices jump | Reuters (reuters.com)\nNEW YORK, Dec 1 (Reuters) - The dollar rebounded from earlier lows and was poised for its fourth straight daily advance on Tuesday, touching its highest level in nearly 21 months, after data ​signaled the US economy remained on stable footing while crude\n\n[4] Which Inflation Index Is Right? | Investing.com (investing.com)\nCPI tracks what urban households pay for a ... PCE is broader, capturing spending made on consumers’ behalf such as employer-paid health premiums, and carrying far less weight on shelter. That is why the Fed targets PCE and why CPI typically runs higher.\n\n[5] 10-year Treasury yield moves back above 5% (cnbc.com)\nTreasury yields climbed on Tuesday, with the 10-year Add To Watchlist note yield back above 5% as investors moved into riskier assets. The 10-year yield — the main benchmark for mortgages, auto loans and credit card debt — rose 13 basis points to 5.056%.\n\n[6] Black Friday, Cyber Monday spending rises despite inflation (cnbc.com)\nThat spending comes ... The personal consumption expenditures price index rose to a seasonally adjusted 3.8% in October compared with last year, and October retail sales grew at their slowest pace in nearly a year, according to the CNBC/NRF Retail Monitor.\n\n[7] Dollar climbs after data as oil prices jump (cnbc.com)\nlabor data ahead of a Federal Reserve meeting next ... After easing from a 20-month high, the greenback reversed course as oil prices ​were up about 5% after attacks on ​shipping in the Strait of Hormuz overshadowed signs ​of improving crude supply.\n\n[8] Economy - Axios (axios.com)\nBy the numbers: The S&P 500 ended November down 3.1%. - Large-cap tech was the epicenter of the damage, with the Nasdaq 100 index dropping 4.7%, led by big losses from ... - Semiconductors got smoked, with the SOX semiconductor index dropping 11.7%.\n\n[9] Hot Inflation Pushes The 10-Year Yield To 5% (coinsinsight.com)\nCore services rose 0.34% and core goods 0.39%, according to Wolf Street's ... Housing costs, the biggest piece of the index, kept rising too: owners' equivalent rent was up 0.32%, though actual rents rose a softer 0.20%. Food at home climbed 0.44%.\n\n[10] U.S. inflation jumps back to 3.8 percent, tightening through 2027 beyond December rate hike? (digitaltoday.co.kr)\nCore PCE inflation, excluding food and energy, rose 3.3 percent from a year earlier, above the market ... The Fed is closely watching core inflation because volatility in food and energy prices can affect assessments of longer-term inflation trends.",
+  "hash": "a5f79770912a4d426805fea16c593f8972531b1f49f550c206559b0fc6c571e0",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 1, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-01T21:05:26+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Schumer wins Senate leadership battle and Jensen Huang testifies to House — live updates",
+    "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
+    "source": "cbsnews.com",
+    "published": "",
+    "excerpt": "In his opening statement, Huang told lawmakers that he did not believe Alice Huang, a former executive at the firm Megaspeed with whom he had an affair, was a Chinese intelligence asset. He also denied sharing sensitive information with her. - Lawmakers"
+   },
+   {
+    "title": "Schumer wins Senate Democratic majority leader, beating Van Hollen | AP News",
+    "url": "https://apnews.com/live/congress-democrats-leadership-schumer-van-hollen-news-updates-12-01-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Chris Van Hollen that was fueled by calls for change after the party’s massive wins in November’s election. - The Senate ... While the two men align on most issues, Van Hollen said Democrats needed a new face after Schumer’s decade-long tenure as leader."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/01",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## House Dems face 11th-hour standoff before taking ... Top House Democrats beseeched their members in a closed-door meeting Tuesday morning: Even if you support the Senate's energy permitting bill, do not help Republicans get it to the House floor."
+   },
+   {
+    "title": "The 7 things to know for Tuesday, December 1 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/01/7-things-know-tuesday-december-1/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: Fort Hood shooter; Supreme Court; holiday price gouging Today’s seven most important and interesting stories. Today at 6:15 a.m. EST By Jamie Ross and Izin Akhabau ## 1 A federal judge halted the Fort Hood shooter’s execution."
+   },
+   {
+    "title": "Trump withdraws judge nomination after outgoing Texas Sen. John Cornyn objected",
+    "url": "https://apnews.com/article/trump-cornyn-judicial-nominee-d6960b6119e4e3585cd54c2423b26493",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "President Donald Trump withdrew the nomination of a top Justice Department official to be a federal judge after outgoing Texas Republican Sen. John Cornyn objected. The White House announced late Monday that it was pulling the nomination of Elliot Gaiser, who leads the Justice Department's Office of Legal Counsel, after Cornyn effectively blocked his nomination, saying Gaiser wasn't from Texas and hadn't been vetted for the lifetime appointment. The president has now instead nominated Stephen Fahey, whom Cornyn has backed, for the Dallas-based federal district judgeship. It's the second time during the final weeks of the GOP majority in Congress"
+   },
+   {
+    "title": "Morning Edition for December 1, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6018275/morning-edition-for-december-1-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Federal judge delays execution of Fort Hood shooter ... ### Trump's Board of Peace says Israel is delaying crucial steps in Gaza peace plan ... ### ... ### SCOTUS to decide whether a pilot's plane being confiscated over beer was excessive"
+   },
+   {
+    "title": "Live updates: Chuck Schumer beats Chris Van Hollen to lead Senate Democrats in new Congress",
+    "url": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "The Bipartisan American Affordability and Jobs Act (BAAJA) passed a procedural test on Tuesday, clearing a rule vote in the House, 213-210. Bryan Bedford, head of the Federal Aviation Administration, testified in front of a House Transportation"
+   },
+   {
+    "title": "Senate Leadership Vote, Jensen Huang On Capitol Hill, Lawmakers Question FAA Head : Up First from NPR : NPR",
+    "url": "https://www.npr.org/2026/12/01/nx-s1-6059973/senate-leadership-vote-jensen-huang-on-capitol-hill-lawmakers-question-faa-head",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "Congress begins a week of hearings on Nvidia, with lawmakers seeking answers about the company’s chip sales and the national security concerns surrounding CEO Jensen Huang. The head of the Federal Aviation Administration faces lawmakers for the first time"
+   },
+   {
+    "title": "Up First briefing: Schumer and Van Hollen; Jensen Huang; FAA; SCOTUS : NPR",
+    "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "The Supreme Court is set to hear arguments this week on states' authority to regulate semi-automatic weapons. In 1994, Congress banned these assault weapons, but the ban expired a decade later due to strong opposition from gun enthusiasts. Today, at least 16 million such weapons are in circulation. In response, some states, especially those with large urban populations, have enacted their own bans, which lower courts have mostly upheld."
+   },
+   {
+    "title": "Senate Democrats pick Schumer for majority leader : NPR",
+    "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "Van Hollen, 67, argued that the midterm elections showed that voters are hungry for change, which he said extended to a desire ... Schumer, 76, enjoyed more public endorsements heading into the leadership election, which was conducted via secret ballot."
+   }
+  ],
+  "text": "[1] Schumer wins Senate leadership battle and Jensen Huang testifies to House — live updates (cbsnews.com)\nIn his opening statement, Huang told lawmakers that he did not believe Alice Huang, a former executive at the firm Megaspeed with whom he had an affair, was a Chinese intelligence asset. He also denied sharing sensitive information with her. - Lawmakers\n\n[2] Schumer wins Senate Democratic majority leader, beating Van Hollen | AP News (apnews.com)\nChris Van Hollen that was fueled by calls for change after the party’s massive wins in November’s election. - The Senate ... While the two men align on most issues, Van Hollen said Democrats needed a new face after Schumer’s decade-long tenure as leader.\n\n[3] Politics & Policy - Axios (axios.com)\n## House Dems face 11th-hour standoff before taking ... Top House Democrats beseeched their members in a closed-door meeting Tuesday morning: Even if you support the Senate's energy permitting bill, do not help Republicans get it to the House floor.\n\n[4] The 7 things to know for Tuesday, December 1 - The Washington Post (washingtonpost.com)\n# Catch up quickly: Fort Hood shooter; Supreme Court; holiday price gouging Today’s seven most important and interesting stories. Today at 6:15 a.m. EST By Jamie Ross and Izin Akhabau ## 1 A federal judge halted the Fort Hood shooter’s execution.\n\n[5] Trump withdraws judge nomination after outgoing Texas Sen. John Cornyn objected (apnews.com)\nPresident Donald Trump withdrew the nomination of a top Justice Department official to be a federal judge after outgoing Texas Republican Sen. John Cornyn objected. The White House announced late Monday that it was pulling the nomination of Elliot Gaiser, who leads the Justice Department's Office of Legal Counsel, after Cornyn effectively blocked his nomination, saying Gaiser wasn't from Texas and hadn't been vetted for the lifetime appointment. The president has now instead nominated Stephen Fahey, whom Cornyn has backed, for the Dallas-based federal district judgeship. It's the second time …\n\n[6] Morning Edition for December 1, 2026 : NPR (npr.org)\n### Federal judge delays execution of Fort Hood shooter ... ### Trump's Board of Peace says Israel is delaying crucial steps in Gaza peace plan ... ### ... ### SCOTUS to decide whether a pilot's plane being confiscated over beer was excessive\n\n[7] Live updates: Chuck Schumer beats Chris Van Hollen to lead Senate Democrats in new Congress (thehill.com)\nThe Bipartisan American Affordability and Jobs Act (BAAJA) passed a procedural test on Tuesday, clearing a rule vote in the House, 213-210. Bryan Bedford, head of the Federal Aviation Administration, testified in front of a House Transportation\n\n[8] Senate Leadership Vote, Jensen Huang On Capitol Hill, Lawmakers Question FAA Head : Up First from NPR : NPR (npr.org)\nCongress begins a week of hearings on Nvidia, with lawmakers seeking answers about the company’s chip sales and the national security concerns surrounding CEO Jensen Huang. The head of the Federal Aviation Administration faces lawmakers for the first time\n\n[9] Up First briefing: Schumer and Van Hollen; Jensen Huang; FAA; SCOTUS : NPR (npr.org)\nThe Supreme Court is set to hear arguments this week on states' authority to regulate semi-automatic weapons. In 1994, Congress banned these assault weapons, but the ban expired a decade later due to strong opposition from gun enthusiasts. Today, at least 16 million such weapons are in circulation. In response, some states, especially those with large urban populations, have enacted their own bans, which lower courts have mostly upheld.\n\n[10] Senate Democrats pick Schumer for majority leader : NPR (npr.org)\nVan Hollen, 67, argued that the midterm elections showed that voters are hungry for change, which he said extended to a desire ... Schumer, 76, enjoyed more public endorsements heading into the leadership election, which was conducted via secret ballot.",
+  "hash": "8f031ca9911f7ac29e7746c774b29b0f69e0f153304d13c0050bd4e7d1d3423d",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 1, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-01T21:05:40+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Entertainment Archive for December 2026 - Page 1 | The Verge",
+    "url": "https://www.theverge.com/archives/entertainment/2026/12/1",
+    "source": "theverge.com",
+    "published": "",
+    "excerpt": "The award-winning show returns for ... More importantly, Apple revealed the killer lineup of new celebrity guest stars, including Madonna, Julia Garner, Michael Keaton, Donald Glover, Paul Rudd, Emma Stone, Danny McBride, A$AP Rocky, and Channing Tatum."
+   },
+   {
+    "title": "British film star Michael Caine has died : NPR",
+    "url": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "Caine's representative shared a statement that he died Tuesday morning, \"as he would have wished; at home, surrounded by his family — his beloved wife, Shakira, his children and grandchildren, all of whom he loved so very much.\" He was 93 years old."
+   },
+   {
+    "title": "December 1, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/01/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "### Stream It Or ... ### 11 best new movies on Netflix: December 2026's freshest films to watch By Maddy Casale • Dec. 1, 2026, 9:22 a.m. ... Brad Pitt, Cameron Diaz, Taraji P. Henson, and Elizabeth Debicki lead the way this December on Netflix."
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 1:51 p.m. EST | Features | rutlandherald.com",
+    "url": "https://www.rutlandherald.com/features/ap-entertainment/ap-entertainment-summarybrief-at-12-59-p-m-est/article_7692483a-d5f8-5bf1-8b38-112306a4a93d.html",
+    "source": "rutlandherald.com",
+    "published": "",
+    "excerpt": "'The Invite' and John Malkovich win at Gotham Awards, the first big bash of awards season NEW YORK (AP) — Olivia Wilde’s “The Invite” has been named best feature film and a pair of Oscar acting favorites have picked up awards at the 36th annual Gotham Awards, the unofficial kickoff to Hollywood’s long awards season. It was a muted finale to the first big bash of awards season: Neither Wilde nor any of the film’s cast were attendance at Monday's ceremony. Penélope Cruz also won for outstanding supporting performance. Best lead performance, a category of 10 nongendered nominees, was given to two Oscar front-runners: John Malkovich for Martin McDonagh’s “Wild Horse Nine” and Julianne Moore for Jesse Eisenberg’s “The Debut.” AP’s top songs of 2026: ‘Choosin' Texas,' 'Spend Dat,' 'Bby Wow' and more NEW YORK (AP) — The Associated Press has selected the 10 best songs of the year, showcasing a diverse range of artists and genres. It includes Ella Langley's “Choosin' Texas,” a simmering heartbreak song. There's also Olivia Rodrigo's “u + me = 3,” with its ’90s jangly guitar pop influences, the matured R&B romance of Ella Mai's “There Goes My Heart,” Iceage's haunted love song “Star,” Yung Miami's scammer single “Spend Dat” and more. Other picks include Karol G, Judeline and Rusowsky's “Bby Wow,” Lil Baby's “Dead Fresh,” Adéla's “Nicole Kidman,” Dalvin La Melodia's “Amnesia” and Lana Del Rey's “White Feather Hawk Tail Deer Hunter.” ... ROME (AP) — Netflix has been fined 420,000 euros by an Italian appeals court over a scene in the 2019 film \"6 Underground\" that allegedly denigrated Michelangelo's David. ... The ruling, issued in October, reduced damages from an earlier 1 million euro decision. ... Netflix plans to appeal, citing freedom of expression. ... AP’s top albums of 2026: Olivia Rodrigo, BTS, Tinashe, Jill Scott, Vince Staples and more NEW YORK (AP) — The Associated Press has announced its top 10 albums of the year, showcasing a diverse range of artists. The list includes Olivia Rodrigo’s third and best album to date, “You seem pretty sad for a girl so in love,” as well as Kacey Musgraves' “Middle of Nowhere,” Charli xcx's “Music, Fashion, Film” and K-pop supergroup BTS' comeback record, “ARIRANG.” Other selections include the endlessly influential Bay Area metal greats Neurosis' first new album in a decade, “An Undying Love for a Burning World,” rapper Vince Staples' rock-and-then-some record “Cry Baby,” Tinashe's “Popstar,” Jill Scott's “To Whom This May Concern,” Ca7riel & Paco Amoroso's “Free Spirits” and Nirosta Steel's “My Skyscraper.” ... NEW YORK (AP) — Ava DuVernay's new documentary, “14th,” explores the 14th Amendment amid ongoing debates about birthright citizenship. The film opened in theaters last Friday and will stream on Netflix starting this Friday. DuVernay's work arrives as the amendment's ... soil. ... NEW YORK (AP) — Ella Langley's “Choosin’ Texas” has topped Apple Music’s global song chart in 2026. The giant music streamer released year-end lists Monday and provided listeners with data on their own most-listened-to tunes. Langley is followed by Olivia Dean’s “Man I Need” and Drake’s “Janice STFU.” Last year’s Oscar-winning smash “Golden” from “KPop Demon Hunters” is in fourth and Taylor Swift’s “The Fate of Ophelia” rounds out the top five. Also available Monday is Replay. That is Apple’s alternative to Spotify’s Wrapped playlist."
+   },
+   {
+    "title": "Entertainment news roundup 1 December 2026 | SVCZZ",
+    "url": "https://svczz.com/articles/entertainment-news-roundup-1-december-2026",
+    "source": "svczz.com",
+    "published": "",
+    "excerpt": "## Trailers and first looks Voltron shows its first images, trailer lands today. Amazon MGM Studios released six first-look images from its live-action Voltron on Monday 30 November 2026, with Henry Cavill as King Alrin, Sterling K. Brown as Zarkon III and Rita Ora as Haggar. The images also introduce the five new Lion pilots: Daniel Quinn-Toye as Macallan Bryce, Alba Baptista as Ava, John Harlan Kim as Nox, Tharanya Tharan as Tiki and Samson Kayo as Dako. Rawson Marshall Thurber directs, working from the 1980s animated series rather than the Netflix revival, and the first trailer debuts on IGN on Tuesday 1 December 2026 ahead of a spring 2027 streaming debut on Prime Video. Makkal Kaavalan trailer lands ahead of a Friday release. K. Manikandan stars in the film, written and directed by Santhosh Kumar, and the official trailer is out now. Ananya Birla, Pa. Ranjith, Aditi Anand and Priti Shanani produce, with music by Nivas K Prasanna, and the film reaches cinemas worldwide on Friday 4 December 2026. Moonwalk trailer reunites Prabhu Deva and A.R. Rahman. The official trailer arrived on Friday 27 November 2026, with Prabhu Deva as Babootty and Rahman making his acting debut as an angry film director alongside composing the music. Manoj N.S. directs, Yogi Babu, Aju Varghese and Arjun Ashokan co-star, and the film opens in cinemas worldwide on Thursday 24 December 2026 in Tamil, Telugu and Hindi. Guru The Mentor trailer follows 33 years away from direction. Suresh Chandra Menon returns to direction after a gap of 33 years, and the trailer for his Tamil film was unveiled on Monday 30 November 2026. It follows 20 youngsters from small towns across Tamil Nadu who move to Chennai under Brigadier Gurunath Sethupathi, who challenges them to earn Rs 1 crore each within two years by starting their own businesses instead of taking regular jobs. The film opens in theatres on Friday 11 December 2026."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4014620-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "The 83-year-old, famed for his role in the influential ‌comedy ... Oscar-winning director Brad Bird wanted to offer an alternative to the dystopian visions of the future often depicted in modern film storytelling with his new animated feature \"Ray Gunn\"."
+   },
+   {
+    "title": "Amanda Seyfried officially files to divorce Thomas Sadoski - Los Angeles Times",
+    "url": "https://www.latimes.com/entertainment-arts/story/2026-12-01/amanda-seyfried-files-divorce-husband-thomas-sadoski",
+    "source": "latimes.com",
+    "published": "",
+    "excerpt": "Seyfried, the Oscar-nominated star who recently appeared in the buzz-worthy documentary “You Can See Everything,” on Monday filed to divorce actor Sadoski after nine years of marriage, according to the New York County Supreme Court database. Seyfried, 40,"
+   },
+   {
+    "title": "SongsBrew Daily, Tuesday 1 December 2026",
+    "url": "https://songsbrew.com/daily/2026-12-01",
+    "source": "songsbrew.com",
+    "published": "",
+    "excerpt": "Sixteen additional musicians including The Chicks, Carl Craig, Franz Nicolay, and the estates of salsa bandleader Willie Colón and soul legend Sam Moore have joined the federal class-action lawsuit against Suno originally filed in August by Jason Isbell"
+   },
+   {
+    "title": "Pop culture news for readers: December 1, 2026 | For Readers | The Fussy Librarian",
+    "url": "https://www.thefussylibrarian.com/newswire/for-readers/2026/12/01/pop-culture-news-for-readers-december-1-2026",
+    "source": "thefussylibrarian.com",
+    "published": "",
+    "excerpt": "##### Movies - The world premiere of Dune: Part Three — based on the works of Frank Herbert — has been pushed back a day, to December 2, because of extreme weather affecting Hollywood (Deadline). - The Summer I Turned Pretty: The Movie — which concludes"
+   },
+   {
+    "title": "News 1 December 2026 - Archive Euronews",
+    "url": "https://www.euronews.com/2026/12/01",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "- Cinema For your consideration: Olivia Colman wants to be M in the new James Bond films The Oscar-winner wants to be the next M, and would be the second actress to play the role following Dame Judi Dench. Bond producers would be foolish not to take this"
+   }
+  ],
+  "text": "[1] Entertainment Archive for December 2026 - Page 1 | The Verge (theverge.com)\nThe award-winning show returns for ... More importantly, Apple revealed the killer lineup of new celebrity guest stars, including Madonna, Julia Garner, Michael Keaton, Donald Glover, Paul Rudd, Emma Stone, Danny McBride, A$AP Rocky, and Channing Tatum.\n\n[2] British film star Michael Caine has died : NPR (npr.org)\nCaine's representative shared a statement that he died Tuesday morning, \"as he would have wished; at home, surrounded by his family — his beloved wife, Shakira, his children and grandchildren, all of whom he loved so very much.\" He was 93 years old.\n\n[3] December 1, 2026 | News Headlines | Decider (decider.com)\n### Stream It Or ... ### 11 best new movies on Netflix: December 2026's freshest films to watch By Maddy Casale • Dec. 1, 2026, 9:22 a.m. ... Brad Pitt, Cameron Diaz, Taraji P. Henson, and Elizabeth Debicki lead the way this December on Netflix.\n\n[4] AP Entertainment SummaryBrief at 1:51 p.m. EST | Features | rutlandherald.com (rutlandherald.com)\n'The Invite' and John Malkovich win at Gotham Awards, the first big bash of awards season NEW YORK (AP) — Olivia Wilde’s “The Invite” has been named best feature film and a pair of Oscar acting favorites have picked up awards at the 36th annual Gotham Awards, the unofficial kickoff to Hollywood’s long awards season. It was a muted finale to the first big bash of awards season: Neither Wilde nor any of the film’s cast were attendance at Monday's ceremony. Penélope Cruz also won for outstanding supporting performance. Best lead performance, a category of 10 nongendered nominees, was given to …\n\n[5] Entertainment news roundup 1 December 2026 | SVCZZ (svczz.com)\n## Trailers and first looks Voltron shows its first images, trailer lands today. Amazon MGM Studios released six first-look images from its live-action Voltron on Monday 30 November 2026, with Henry Cavill as King Alrin, Sterling K. Brown as Zarkon III and Rita Ora as Haggar. The images also introduce the five new Lion pilots: Daniel Quinn-Toye as Macallan Bryce, Alba Baptista as Ava, John Harlan Kim as Nox, Tharanya Tharan as Tiki and Samson Kayo as Dako. Rawson Marshall Thurber directs, working from the 1980s animated series rather than the Netflix revival, and the first trailer debuts on …\n\n[6] Reuters Entertainment News Summary | International (devdiscourse.com)\nThe 83-year-old, famed for his role in the influential ‌comedy ... Oscar-winning director Brad Bird wanted to offer an alternative to the dystopian visions of the future often depicted in modern film storytelling with his new animated feature \"Ray Gunn\".\n\n[7] Amanda Seyfried officially files to divorce Thomas Sadoski - Los Angeles Times (latimes.com)\nSeyfried, the Oscar-nominated star who recently appeared in the buzz-worthy documentary “You Can See Everything,” on Monday filed to divorce actor Sadoski after nine years of marriage, according to the New York County Supreme Court database. Seyfried, 40,\n\n[8] SongsBrew Daily, Tuesday 1 December 2026 (songsbrew.com)\nSixteen additional musicians including The Chicks, Carl Craig, Franz Nicolay, and the estates of salsa bandleader Willie Colón and soul legend Sam Moore have joined the federal class-action lawsuit against Suno originally filed in August by Jason Isbell\n\n[9] Pop culture news for readers: December 1, 2026 | For Readers | The Fussy Librarian (thefussylibrarian.com)\n##### Movies - The world premiere of Dune: Part Three — based on the works of Frank Herbert — has been pushed back a day, to December 2, because of extreme weather affecting Hollywood (Deadline). - The Summer I Turned Pretty: The Movie — which concludes\n\n[10] News 1 December 2026 - Archive Euronews (euronews.com)\n- Cinema For your consideration: Olivia Colman wants to be M in the new James Bond films The Oscar-winner wants to be the next M, and would be the second actress to play the role following Dame Judi Dench. Bond producers would be foolish not to take this",
+  "hash": "4be6537b0fcf6c533185b9f575d51259aaae77a304bc27a838c74bd72e6fa8ca",
+  "notes": []
+ }
+}
