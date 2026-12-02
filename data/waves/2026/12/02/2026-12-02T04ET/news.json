@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-02T09:04:23+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 2, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-02T09:04:23+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Briefing: Dec. 2, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-2-2026/4144775",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Here’s a rundown of all the news you need to start your Wednesday, including Israeli occupiers setting fire to a church in the occupied West Bank, Israeli Prime Minister-designate Gadi Eisenkot announcing coalition agreements with all Change Bloc parties ahead of the government’s formation, Saudi Arabia and Qatar signing a defense cooperation agreement, US President Donald Trump saying that Türkiye will get F-35 jets, and a UN human rights report finding reasonable grounds to believe that Israel committed war crimes in Lebanon this year. Israeli occupiers set fire to a church and Palestinian vehicles in attacks on two towns in the central West Bank amid a sharp rise in violence against Palestinians and their property. Local sources told Anadolu that groups of occupiers attacked the towns of Taybeh and Aboud in the Ramallah governorate at roughly the same time. ... - Israel's Eisenkot announces coalition agreements with all Change Bloc parties ahead of government formation Israeli Prime Minister-designate Gadi Eisenkot, who is also head of the Yashar party, announced that all parties in the opposition-led Change Bloc had reached agreements on the terms of their coalition partnerships, paving the way for the formation of a new government. “I'm happy to report that we have reached coalition agreements with all the parties for change and reform,” Eisenkot wrote on the US social media platform X. “The Change Bloc is ready and coordinated for the next and most important stage: forming Israel's 38th government,” he added. Eisenkot said he intended to work swiftly with his political allies to present a new government to the Knesset, Israel's parliament, for approval. ... - UN report finds ‘reasonable grounds’ to believe Israel committed war crimes in Lebanon since March 2026 A UN human rights report found reasonable grounds to believe that Israel committed war crimes in Lebanon since March 2026, saying some of its actions may also have amounted to crimes against humanity. The 188-page assessment by the UN Human Rights Office examines violations committed during the conflict between March and June 2026. The report documented cases of civilians killed by Israeli forces, including clearly identifiable paramedics hit in drone strikes. It said there were reasonable grounds to believe that Israeli forces deliberately killed the rescue workers. It also documented Israeli airstrikes on more than 100 locations within 10 minutes on April 8. At least 370 people were killed in the attacks, according to Lebanese authorities."
+   },
+   {
+    "title": "The Hindu Morning Digest: December 2, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-1-2026/article71766633.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Warren Buffett, investing titan who appealed to the masses, dies at 96 Warren Buffett, who built Berkshire Hathaway into ... extraordinarily successful conglomerate from a middle America perch far from Wall Street, while becoming perhaps the world’s"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 2-Xinhua",
+    "url": "https://english.news.cn/20261202/cd611d7cdde64b8db23d6cb37598c613/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "The death toll from a Houthi missile attack on a military base housing Yemeni government forces in southwestern Saudi Arabia late Monday has risen to 31, with more than 100 others wounded, a Yemeni military source told Xinhua on Tuesday. ... source, spea"
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 2",
+    "url": "https://english.kyodonews.net/articles/-/93208",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "TOKYO - Japan's parliament on Wednesday enacted a law to help companies secure crude oil via routes other than the Strait of Hormuz by providing subsidies. The enactment of the law, which was approved by the Senate, the upper house of parliament, comes as"
+   },
+   {
+    "title": "News in 90 Seconds December 2",
+    "url": "https://www.1news.co.nz/2026/12/02/news-in-90-seconds-december-2/",
+    "source": "1news.co.nz",
+    "published": "",
+    "excerpt": "National leader Christopher Luxon says coalition talks are progressing well and he expects ... Nvidia's reinstated chief executive Jensen Huang is telling US lawmakers that he did not believe the Chinese woman with whom he had a relationship was a spy."
+   },
+   {
+    "title": "Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian",
+    "url": "https://www.theguardian.com/theguardian/2026/dec/02",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Wednesday ... ## UK news - ### Young disabled people could lose hundreds a month under benefits overhaul, modelling shows Charities warn Milburn proposals to scrap disability benefits for most under-25s risk deepening poverty and harming job prospects"
+   },
+   {
+    "title": "Yonhap News Summary | Yonhap News Agency",
+    "url": "https://en.yna.co.kr/view/AEN20261202009700315",
+    "source": "en.yna.co.kr",
+    "published": "",
+    "excerpt": "SEOUL -- North Korean leader Kim Jong-un and Chinese President Xi Jinping have reached a consensus on jointly defending their countries' sovereignty and security through close strategic communication during their summit in Beijing, Pyongyang's state media"
+   },
+   {
+    "title": "World news digest for December 2, 2026 | World Watch",
+    "url": "https://worldwatch.media/en/digest/2026-12-02",
+    "source": "worldwatch.media",
+    "published": "",
+    "excerpt": "Iran's widening attacks on shipping in the Strait of Hormuz, which now include tugboats that help large vessels ... Iran's Revolutionary Guards said three tankers hit mines in the strait, and Brent crude rose nearly 4 percent to about $93 a barrel.⁠ 3"
+   },
+   {
+    "title": "World in 24 Hours: Warren Buffett Dies at 96, Churches Burned in West Bank, Schumer Keeps Senate Post | Globe TV",
+    "url": "https://globetv.app/news/world-news-24-hours-december-2-2026",
+    "source": "globetv.app",
+    "published": "",
+    "excerpt": "## Asia: Kim arrives in Beijing for first state visit ... Nvidia chief executive Jensen Huang faced hours of closed-door questioning by two House ... Huang has denied sharing sensitive information with a woman suspected of being a Chinese spy."
+   },
+   {
+    "title": "Xinhua world news summary at 0030 GMT, Dec. 2-Xinhua",
+    "url": "https://english.news.cn/20261202/9f4b44c74b9a49ee8e45b1cb3eba2477/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "NOUAKCHOTT -- About 120 migrants remain unaccounted for, and three others were confirmed dead after a boat carrying migrants from Senegal reached the Mauritanian port city of Nouadhibou, according to preliminary figures provided Tuesday by El Hadji Kebe"
+   }
+  ],
+  "text": "[1] Morning Briefing: Dec. 2, 2026 (aa.com.tr)\nHere’s a rundown of all the news you need to start your Wednesday, including Israeli occupiers setting fire to a church in the occupied West Bank, Israeli Prime Minister-designate Gadi Eisenkot announcing coalition agreements with all Change Bloc parties ahead of the government’s formation, Saudi Arabia and Qatar signing a defense cooperation agreement, US President Donald Trump saying that Türkiye will get F-35 jets, and a UN human rights report finding reasonable grounds to believe that Israel committed war crimes in Lebanon this year. Israeli occupiers set fire to a church and Palestinian …\n\n[2] The Hindu Morning Digest: December 2, 2026 - The Hindu (thehindu.com)\n#### Warren Buffett, investing titan who appealed to the masses, dies at 96 Warren Buffett, who built Berkshire Hathaway into ... extraordinarily successful conglomerate from a middle America perch far from Wall Street, while becoming perhaps the world’s\n\n[3] Daily World Briefing, Dec. 2-Xinhua (english.news.cn)\nThe death toll from a Houthi missile attack on a military base housing Yemeni government forces in southwestern Saudi Arabia late Monday has risen to 31, with more than 100 others wounded, a Yemeni military source told Xinhua on Tuesday. ... source, spea\n\n[4] Kyodo News Digest: Dec. 2 (english.kyodonews.net)\nTOKYO - Japan's parliament on Wednesday enacted a law to help companies secure crude oil via routes other than the Strait of Hormuz by providing subsidies. The enactment of the law, which was approved by the Senate, the upper house of parliament, comes as\n\n[5] News in 90 Seconds December 2 (1news.co.nz)\nNational leader Christopher Luxon says coalition talks are progressing well and he expects ... Nvidia's reinstated chief executive Jensen Huang is telling US lawmakers that he did not believe the Chinese woman with whom he had a relationship was a spy.\n\n[6] Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian (theguardian.com)\nWednesday ... ## UK news - ### Young disabled people could lose hundreds a month under benefits overhaul, modelling shows Charities warn Milburn proposals to scrap disability benefits for most under-25s risk deepening poverty and harming job prospects\n\n[7] Yonhap News Summary | Yonhap News Agency (en.yna.co.kr)\nSEOUL -- North Korean leader Kim Jong-un and Chinese President Xi Jinping have reached a consensus on jointly defending their countries' sovereignty and security through close strategic communication during their summit in Beijing, Pyongyang's state media\n\n[8] World news digest for December 2, 2026 | World Watch (worldwatch.media)\nIran's widening attacks on shipping in the Strait of Hormuz, which now include tugboats that help large vessels ... Iran's Revolutionary Guards said three tankers hit mines in the strait, and Brent crude rose nearly 4 percent to about $93 a barrel.⁠ 3\n\n[9] World in 24 Hours: Warren Buffett Dies at 96, Churches Burned in West Bank, Schumer Keeps Senate Post | Globe TV (globetv.app)\n## Asia: Kim arrives in Beijing for first state visit ... Nvidia chief executive Jensen Huang faced hours of closed-door questioning by two House ... Huang has denied sharing sensitive information with a woman suspected of being a Chinese spy.\n\n[10] Xinhua world news summary at 0030 GMT, Dec. 2-Xinhua (english.news.cn)\nNOUAKCHOTT -- About 120 migrants remain unaccounted for, and three others were confirmed dead after a boat carrying migrants from Senegal reached the Mauritanian port city of Nouadhibou, according to preliminary figures provided Tuesday by El Hadji Kebe",
+  "hash": "8d2abca3382bfa1eb814f67f9ffdb3b7fa396750d56f66ea88e997b54794641a",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 2, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-02T09:04:38+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "The US economy portrays strength with the labour market only seeming to gain traction",
+    "url": "https://www.fxstreet.com/analysis/the-us-economy-portrays-strength-with-the-labour-market-only-seeming-to-gain-traction-202612020733",
+    "source": "fxstreet.com",
+    "published": "",
+    "excerpt": "The ... Details showed new order growth accelerating (55.5 to 56.9) which is the second fastest pace since February 2022. Production growth slowed (54.8 from 59), but it’s been since 2022 as well that manufacturing has been scrambling to hire new people."
+   },
+   {
+    "title": "US economy feels pressure as Iran war drives up fuel, food and inflation costs - [İLKHA] Ilke News Agency",
+    "url": "https://ilkha.com/english/world/us-economy-feels-pressure-as-iran-war-drives-up-fuel-food-and-inflation-costs-538102",
+    "source": "ilkha.com",
+    "published": "",
+    "excerpt": "Wednesday, December 2, 2026 ... The inflationary impact has expanded beyond fuel. The US Department of Commerce reported a 5.5% rise in energy prices in its latest Personal Consumption Expenditures (PCE) index, a key Federal Reserve inflation measure."
+   },
+   {
+    "title": "US consumer prices rise briskly for third straight month | Reuters",
+    "url": "https://www.reuters.com/5f374b32b07b/world/us/us-consumer-prices-rise-above-expectations-october-2026-11-10/",
+    "source": "reuters.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Nov 10 (Reuters) - US consumer prices increased more than expected in October amid higher costs for food and accommodation, cementing expectations that the Federal Reserve will raise interest rates next month. The Consumer Price Index report from the Labor Department on Tuesday also showed ​a strong buildup of underlying inflation pressures for a third straight month. It followed data last week showing the labor market regained momentum in October. Inflation is being driven by the US-Israeli war with Iran, which has boosted oil ‌prices, the Trump administration's import tariffs, resilient consumer spending and aggressive business investment in artificial intelligence technology. ... Fed Governor Christopher Waller said on Tuesday the US central bank should raise rates next month, adding that \"a stronger policy move may be needed.\" Waller also raised the prospect of an aggressive 50-basis-point hike. \"The Fed seems to be falling behind the curve on inflation, and the"
+   },
+   {
+    "title": "Austan Goolsbee Calls Inflation 'Borderline Disturbing', Fed Official Says - TellingPointy",
+    "url": "https://tellingpointy.com/business/austan-goolsbee-calls-inflation-borderline-disturbing-fed-official-says/",
+    "source": "tellingpointy.com",
+    "published": "",
+    "excerpt": "That brought three straight months of high price increases and led Chicago Federal Reserve President Austan Goolsbee to call the reading “borderline disturbing.” ... Goolsbee told PBS NewsHour that price pressures have developed into a genuine problem"
+   },
+   {
+    "title": "US Economy Grew 4.3% in Q3 as GDP Revised Higher and Core Inflation Runs Hot - US News Pulse",
+    "url": "https://usnewspulse.com/business/us-economy-grew-43-in-q3-as-gdp-revised-higher-and-core-inflation-runs-hot",
+    "source": "usnewspulse.com",
+    "published": "",
+    "excerpt": "The US economy grew 4.3% in the third quarter of 2026, far faster than first estimated, while the Federal Reserve's ... The twin releases, published by the Bureau of Economic Analysis on Wednesday, November 25, hand the central bank a difficult pair of signals two weeks before its December meeting: growth is strong, but price pressures are not fading. The Bureau of Economic Analysis revised third-quarter real GDP up by nine-tenths of a point from its 3.4% advance estimate, well above the 3.5% economists expected. October core PCE inflation rose to 3.3% year on year, up from 3.1% in September and above the 3.2% forecast, while weekly jobless claims fell to 189,000. ... The second estimate of third-quarter GDP, released at 8:30 a.m. ET on Wednesday, November 25, rewrote the picture of the summer economy. Real GDP grew at a 4.3% annual rate in the July-to-September quarter, after 2.2% in the second quarter, with the revision driven by stronger investment — particularly software and intellectual property — and consumer spending. Other measures were equally strong. Real final sales to private domestic purchasers rose 5.8%, revised up from 4.9%, while real gross domestic income rose 4.4% and current-dollar GDP rose 6.2%. Corporate profits from current production rose $206.0 billion in the third quarter, less than the $384.0 billion gain in the second quarter, suggesting profit growth is cooling even as the wider economy accelerates. The October inflation figures told a less comfortable story. The PCE price index rose 0.3% on the month and 3.8% from a year earlier, up from 3.6% in September. Core PCE also rose 0.3% on the month and 3.3% on the year, up from 3.1% and above the 3.2% forecast, leaving core inflation 1.3 points above the Fed's 2% target. Personal income rose 0.7%, beating the 0.4% expected, spending rose 0.3% and the saving rate stood at 4.1%. Initial jobless claims fell to 189,000 in the week ending November 21, from 203,000, and continuing claims fell to 1.697 million. One soft spot: durable goods orders rose just 0.2%, against 0.7% expected."
+   },
+   {
+    "title": "美10月CPI回升增强升息预期爽报 12月02日最新消息_YesDaily.com!",
+    "url": "https://www.yesdaily.com/xinwen_61196.html",
+    "source": "yesdaily.com",
+    "published": "",
+    "excerpt": "美国10月消费者物价上升，结束2个月的下降趋势，因医疗保健和其他服务成本上升。这一通胀上升跡象，进一步支持外界观点，即美联储（FED）下月將升息。 週二公佈的其他数据显示，製造业產出在连续2个月下降后，10月稳步上升，也点亮了经济前景。 「今天没有可以打乱美联储12月加息的数据。通胀开始好转，製造业產出仍保持韧劲，」渣打银行驻纽约分析师科斯特格（Thomas Costerg）表示。 劳工部週二称，上月消费者物价指数（CPI）增长0.2%，逆转9月下降0.2%的跌势。10月CPI较上年同期亦上升0.2%"
+   },
+   {
+    "title": "Federal Reserve and Treasury Monitor Persistent Inflation and Labor Resilience Ahead of Interest Rate Decisions - WashingTone",
+    "url": "https://washingtone.com/nznpvm-federal-reserve-and-treasury-monitor-persistent-inflation-and-labor-resilience-ahead-of-interest-rate-decisions",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "Wednesday, Dec 02, 2026 WashingTone ... Senior officials at the Board of Governors of the Federal Reserve System and the United States Department of the Treasury continue to analyze mixed economic indicators showing sticky inflation metrics and resilient"
+   },
+   {
+    "title": "Hotter US Inflation Strengthens The Case For A December Fed Hike",
+    "url": "https://coinsinsight.com/1111943248/Hotter-US-Inflation-Strengthens-The-Case-For-A-December-Fed-Hike",
+    "source": "coinsinsight.com",
+    "published": "",
+    "excerpt": "Following on from Fed Governor Chris Waller's comments earlier today that he backs a 25bp hike in December and could even opt for a 50bp hike, Treasury yields have pushed higher, with the 10Y and 2Y up 6bp and 13bp, respectively. Markets are now fully"
+   },
+   {
+    "title": "Wall Street Sells Off as October Consumer Prices Exceed Forecasts - Time News",
+    "url": "https://time.news/wall-street-sells-off-as-october-consumer-prices-exceed-forecasts/",
+    "source": "time.news",
+    "published": "",
+    "excerpt": "U.S. consumer prices rose 0.4 percent in October, exceeding economists’ forecasts and triggering a sharp sell-off across Wall Street. The consumer price index increased 0.4 percent from September to October, according to data published by the Labor"
+   },
+   {
+    "title": "美国11月PPI升幅高于预期爽报 12月02日最新消息_YesDaily.com!",
+    "url": "https://www.yesdaily.com/xinwen_15760.html",
+    "source": "yesdaily.com",
+    "published": "",
+    "excerpt": "# ... 发布时间：2026-12-02 爽报 YesDaily.COM 217 美国劳工部公布，美国11月最终需求生产物价指数(PPI)按月上升0.4%，高于市场预期的0.3%，而10月为上升0.4%；按年则上升3.1%，预期为上升2.9%。 期内，扣除食品和能源的最终需求PPI，按月上升0.3%，升幅高过预期的0.2%，但较10月0.4%的升幅略为放缓；按年则上升2.4%，升幅高过预期的2.3%。 另外，扣除食品、能源和贸易的最终需求PPI按月上升0.4%，按年上升2.4%。"
+   }
+  ],
+  "text": "[1] The US economy portrays strength with the labour market only seeming to gain traction (fxstreet.com)\nThe ... Details showed new order growth accelerating (55.5 to 56.9) which is the second fastest pace since February 2022. Production growth slowed (54.8 from 59), but it’s been since 2022 as well that manufacturing has been scrambling to hire new people.\n\n[2] US economy feels pressure as Iran war drives up fuel, food and inflation costs - [İLKHA] Ilke News Agency (ilkha.com)\nWednesday, December 2, 2026 ... The inflationary impact has expanded beyond fuel. The US Department of Commerce reported a 5.5% rise in energy prices in its latest Personal Consumption Expenditures (PCE) index, a key Federal Reserve inflation measure.\n\n[3] US consumer prices rise briskly for third straight month | Reuters (reuters.com)\nWASHINGTON, Nov 10 (Reuters) - US consumer prices increased more than expected in October amid higher costs for food and accommodation, cementing expectations that the Federal Reserve will raise interest rates next month. The Consumer Price Index report from the Labor Department on Tuesday also showed ​a strong buildup of underlying inflation pressures for a third straight month. It followed data last week showing the labor market regained momentum in October. Inflation is being driven by the US-Israeli war with Iran, which has boosted oil ‌prices, the Trump administration's import tariffs, …\n\n[4] Austan Goolsbee Calls Inflation 'Borderline Disturbing', Fed Official Says - TellingPointy (tellingpointy.com)\nThat brought three straight months of high price increases and led Chicago Federal Reserve President Austan Goolsbee to call the reading “borderline disturbing.” ... Goolsbee told PBS NewsHour that price pressures have developed into a genuine problem\n\n[5] US Economy Grew 4.3% in Q3 as GDP Revised Higher and Core Inflation Runs Hot - US News Pulse (usnewspulse.com)\nThe US economy grew 4.3% in the third quarter of 2026, far faster than first estimated, while the Federal Reserve's ... The twin releases, published by the Bureau of Economic Analysis on Wednesday, November 25, hand the central bank a difficult pair of signals two weeks before its December meeting: growth is strong, but price pressures are not fading. The Bureau of Economic Analysis revised third-quarter real GDP up by nine-tenths of a point from its 3.4% advance estimate, well above the 3.5% economists expected. October core PCE inflation rose to 3.3% year on year, up from 3.1% in September …\n\n[6] 美10月CPI回升增强升息预期爽报 12月02日最新消息_YesDaily.com! (yesdaily.com)\n美国10月消费者物价上升，结束2个月的下降趋势，因医疗保健和其他服务成本上升。这一通胀上升跡象，进一步支持外界观点，即美联储（FED）下月將升息。 週二公佈的其他数据显示，製造业產出在连续2个月下降后，10月稳步上升，也点亮了经济前景。 「今天没有可以打乱美联储12月加息的数据。通胀开始好转，製造业產出仍保持韧劲，」渣打银行驻纽约分析师科斯特格（Thomas Costerg）表示。 劳工部週二称，上月消费者物价指数（CPI）增长0.2%，逆转9月下降0.2%的跌势。10月CPI较上年同期亦上升0.2%\n\n[7] Federal Reserve and Treasury Monitor Persistent Inflation and Labor Resilience Ahead of Interest Rate Decisions - WashingTone (washingtone.com)\nWednesday, Dec 02, 2026 WashingTone ... Senior officials at the Board of Governors of the Federal Reserve System and the United States Department of the Treasury continue to analyze mixed economic indicators showing sticky inflation metrics and resilient\n\n[8] Hotter US Inflation Strengthens The Case For A December Fed Hike (coinsinsight.com)\nFollowing on from Fed Governor Chris Waller's comments earlier today that he backs a 25bp hike in December and could even opt for a 50bp hike, Treasury yields have pushed higher, with the 10Y and 2Y up 6bp and 13bp, respectively. Markets are now fully\n\n[9] Wall Street Sells Off as October Consumer Prices Exceed Forecasts - Time News (time.news)\nU.S. consumer prices rose 0.4 percent in October, exceeding economists’ forecasts and triggering a sharp sell-off across Wall Street. The consumer price index increased 0.4 percent from September to October, according to data published by the Labor\n\n[10] 美国11月PPI升幅高于预期爽报 12月02日最新消息_YesDaily.com! (yesdaily.com)\n# ... 发布时间：2026-12-02 爽报 YesDaily.COM 217 美国劳工部公布，美国11月最终需求生产物价指数(PPI)按月上升0.4%，高于市场预期的0.3%，而10月为上升0.4%；按年则上升3.1%，预期为上升2.9%。 期内，扣除食品和能源的最终需求PPI，按月上升0.3%，升幅高过预期的0.2%，但较10月0.4%的升幅略为放缓；按年则上升2.4%，升幅高过预期的2.3%。 另外，扣除食品、能源和贸易的最终需求PPI按月上升0.4%，按年上升2.4%。",
+  "hash": "c03acba66fba6b62d8f98bff4c6636b0c667cf6b82e0180efc2c92c6920b56af",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 2, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-02T09:04:52+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Jensen Huang's House testimony draws criticism; Schumer wins Senate leadership battle",
+    "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
+    "source": "cbsnews.com",
+    "published": "",
+    "excerpt": "- Sen. ... - The 38-12 vote by secret ballot gives Schumer another term at the top of the Democratic caucus that he has led since 2017. Democrats will control 56 seats starting in January following their wins in the midterms. ... - Elsewhere on"
+   },
+   {
+    "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – as it happened | US Congress | The Guardian",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates?page=with%3Ablock-6b0ef0b58f08665adaa7492d",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Robert Mackey, Shrai Popat, Lucy Campbell and Tom Ambrose Tue 1 Dec 2026 22.02 EST First published on Tue 1 Dec 2026 06.16 EST ... “Megaspeed did not divert chips to China, to the best of my knowledge; and I do not believe that I ever provided"
+   },
+   {
+    "title": "Today's Headlines: Key GOP lawmakers skeptical of Huang's explanations",
+    "url": "https://www.washingtontimes.com/newsletters/alternate-morning-edition/",
+    "source": "washingtontimes.com",
+    "published": "",
+    "excerpt": "By Tom Howell Jr. and George Caldwell # Senate Democrats elect Schumer as next majority leader over Van Hollen ... # House passes second Epstein bill to ... # House clears bipartisan permitting overhaul, sending bill to Trump to sign into law"
+   },
+   {
+    "title": "Democratic leaders in Congress easily crush progressive rebellions",
+    "url": "https://www.axios.com/2026/12/02/jeffries-schumer-house-senate-democrat-leadership",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "The movement to stop Rep. ... - Democrats' progressive wing had hoped an influx of younger, more populist-coded lawmakers elected last month would at least help to fuel stiff challenges. Many ultimately came around to the ... Connecticut Sen."
+   },
+   {
+    "title": "Senate Democrats move to curb Iran war funds as oil slips past blockade",
+    "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Published Wed, Dec 2 2026 1:38 AM EST Updated 2 Hours Ago ... A group of Senate Democrats proposed cutting off the funding for U.S. offensive operations against Iran without congressional approval, as Iranian exports continued trickling through the Strait of Hormuz despite Washington's naval blockade. Sens. Tammy Duckworth, D-Ill., Tim Kaine, D-Va., and Jeff Merkley, D-Ore., drafted an amendment that would block Pentagon funding for any use of force against Iran without congressional authorization. The senators are seeking to attach the measure to a stopgap spending bill as lawmakers try to avert a government shutdown after the Dec. 11 deadline. The proposal explicitly includes enforcement of a naval blockade in its definition of the use of force, while allowing the U.S. to defend against attacks on its personnel and facilities abroad. The Pentagon would have to notify congressional committees within three days of spending money under those exceptions. The U.S. naval blockade of Iranian ports, aimed at choking off Tehran's oil revenue, is being tested by cargoes that continued to slip out. The Wall Street Journal reported Wednesday that shipping data firm Kpler tracked more than 180 cargoes of Iranian exports, including liquefied petroleum gas, refined products and petrochemicals. The cargoes were worth an estimated $1 billion, according to the report. The cost of the war in Iran had ballooned to more than $47 billion through late October, Reuters reported, citing Pentagon data, with a further projected cost of more than $29 billion to replenish munitions. The U.S. military first imposed the blockade in April, deploying Navy ships and other assets in the region to prevent Iranian vessels from entering or leaving the country's ports. It lifted the blockade in June after reaching a preliminary understanding with Iran, but reimposed it weeks later when the agreement collapsed. ... Meanwhile, President Donald Trump sought to downplay the prospects of any imminent deal with Iran, saying Washington was seeking a lasting end to the war. \"We don't think we need an agreement any longer,\" Trump told reporters Tuesday, adding that the U.S. was not \"looking for an agreement in any way, shape, or form.\" Trump said replacing Iran's government was not his objective, though he said it would be \"fine\" if it happened."
+   },
+   {
+    "title": "White House says Lutnick will testify before Congress on Nvidia after GOP chair threatens subpoena",
+    "url": "https://apnews.com/article/nvidia-lutnick-jensen-huang-congress-subpoena-b198d4b37821cf50c874e6e0cdc87da9",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Tim Scott said in a ... “His refusal to appear next week is troubling and potentially telling,” Scott said, warning he was “prepared to compel\" Lutnick to appear. ... The official spoke on the condition of anonymity to discuss the testimony. ... Sen."
+   },
+   {
+    "title": "Chuck Schumer sees off Van Hollen challenge to retain US Senate leadership - ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-02/senator-chuck-schumer-wins-us-democratic-leadership-contest/107449752",
+    "source": "abc.net.au",
+    "published": "",
+    "excerpt": "New York's Chuck Schumer has been re-elected as US Senate Democratic leader in the first contested race for the top job in decades. Senate Democrats met behind closed doors on Tuesday morning local time, to vote on whether to re-elect Mr Schumer as their leader. Mr Schumer fended off an insurgent challenge from Maryland senator Chris Van Hollen, who had launched a weeks-long campaign calling for Mr Schumer's removal. Appearing with Mr Van Hollen at a press conference after the ballot, Mr Schumer said he was \"humbled\" by the support, and promised that a \"unified\" party would focus on tackling \"costs, chaos and corruption\". \"If we work together and get some things done, the dark cloud of Trumpism will vanish. We will do some really good things and America will become once again an optimistic country,\" he said. Mr Van Hollen said that despite mounting the first challenge on a Democratic Senate leader since 1994, he now wanted to \"work together\" to \"advance a populist agenda\". \"We need to work hard to make sure that those voices from around the country are heard within the halls of this Congress,\" he said. The secret ballot came less than a month after the Democrats stormed to victory in both chambers of Congress in the midterm elections and captured their biggest incoming Senate majority in nearly 20 years. Mr Schumer's allies credited Mr Schumer's campaign strategy with the party's midterm results, while also pointing to Mr Schumer's experience dealing with President Donald Trump and incoming House Speaker Hakeem Jeffries as an asset in the role. Mr Schumer went into the secret ballot as the favourite, with more than 15 publicly committed votes to Mr Van Hollen's six. Mr Van Hollen had publicly argued the caucus needed fresh ideas, a new face and more aggressive approach. ... His campaign has triggered internal debate over whether to reward Mr Schumer for his role in the party's electoral success or overhaul the status quo to reflect voters' clamour for change. Senate Democrats had been mostly united through the first two years of US President Donald Trump's term, but will now have to figure out how to come together in the majority again. The role of Senate Democratic leader was the only unresolved position among Congress's top leadership posts. House Democrats have already nominated Mr Jeffries to be speaker, John Thune will continue to lead Senate Republicans and Representative Jim Jordan of Ohio will succeed Speaker Mike Johnson as the top House Republican."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/02",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "Why it matters: Two Republican committee chairs emerged questioning Huang's understanding of national-security risks after the Nvidia leader offered assurances about his company's export practices in prepared remarks. - The executive, who resigned after"
+   },
+   {
+    "title": "AP News Summary at 1:54 a.m. EST | National | guardonline.com",
+    "url": "https://www.guardonline.com/news/national/ap-news-summary-at-1-54-a-m-est/article_892f80ce-3871-5d67-ba60-b956941179a4.html",
+    "source": "guardonline.com",
+    "published": "",
+    "excerpt": "— The House has overwhelmingly passed a bill that would allow state attorneys general and victims of Jeffrey Epstein to sue the government for withholding Epstein-related records. The vote Tuesday was 419-4. It is the second time in more than a year that"
+   },
+   {
+    "title": "Congress Passes First of Two Funding Deals, Avoids Weekend Shutdown",
+    "url": "https://www.fedweek.com/fedweek/task-big-time-short-for-heading-off-agency-funding-lapses/",
+    "source": "fedweek.com",
+    "published": "",
+    "excerpt": "Congress again narrowly avoided a partial government ... Congressional negotiators in recent days unveiled a plan for full year funding in the form of two package deals. The House passed the first on Wednesday 339 – 85, with Speaker Mike Johnson."
+   }
+  ],
+  "text": "[1] Jensen Huang's House testimony draws criticism; Schumer wins Senate leadership battle (cbsnews.com)\n- Sen. ... - The 38-12 vote by secret ballot gives Schumer another term at the top of the Democratic caucus that he has led since 2017. Democrats will control 56 seats starting in January following their wins in the midterms. ... - Elsewhere on\n\n[2] Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – as it happened | US Congress | The Guardian (theguardian.com)\nRobert Mackey, Shrai Popat, Lucy Campbell and Tom Ambrose Tue 1 Dec 2026 22.02 EST First published on Tue 1 Dec 2026 06.16 EST ... “Megaspeed did not divert chips to China, to the best of my knowledge; and I do not believe that I ever provided\n\n[3] Today's Headlines: Key GOP lawmakers skeptical of Huang's explanations (washingtontimes.com)\nBy Tom Howell Jr. and George Caldwell # Senate Democrats elect Schumer as next majority leader over Van Hollen ... # House passes second Epstein bill to ... # House clears bipartisan permitting overhaul, sending bill to Trump to sign into law\n\n[4] Democratic leaders in Congress easily crush progressive rebellions (axios.com)\nThe movement to stop Rep. ... - Democrats' progressive wing had hoped an influx of younger, more populist-coded lawmakers elected last month would at least help to fuel stiff challenges. Many ultimately came around to the ... Connecticut Sen.\n\n[5] Senate Democrats move to curb Iran war funds as oil slips past blockade (cnbc.com)\nPublished Wed, Dec 2 2026 1:38 AM EST Updated 2 Hours Ago ... A group of Senate Democrats proposed cutting off the funding for U.S. offensive operations against Iran without congressional approval, as Iranian exports continued trickling through the Strait of Hormuz despite Washington's naval blockade. Sens. Tammy Duckworth, D-Ill., Tim Kaine, D-Va., and Jeff Merkley, D-Ore., drafted an amendment that would block Pentagon funding for any use of force against Iran without congressional authorization. The senators are seeking to attach the measure to a stopgap spending bill as lawmakers try to …\n\n[6] White House says Lutnick will testify before Congress on Nvidia after GOP chair threatens subpoena (apnews.com)\nTim Scott said in a ... “His refusal to appear next week is troubling and potentially telling,” Scott said, warning he was “prepared to compel\" Lutnick to appear. ... The official spoke on the condition of anonymity to discuss the testimony. ... Sen.\n\n[7] Chuck Schumer sees off Van Hollen challenge to retain US Senate leadership - ABC News (abc.net.au)\nNew York's Chuck Schumer has been re-elected as US Senate Democratic leader in the first contested race for the top job in decades. Senate Democrats met behind closed doors on Tuesday morning local time, to vote on whether to re-elect Mr Schumer as their leader. Mr Schumer fended off an insurgent challenge from Maryland senator Chris Van Hollen, who had launched a weeks-long campaign calling for Mr Schumer's removal. Appearing with Mr Van Hollen at a press conference after the ballot, Mr Schumer said he was \"humbled\" by the support, and promised that a \"unified\" party would focus on tackling …\n\n[8] Politics & Policy - Axios (axios.com)\nWhy it matters: Two Republican committee chairs emerged questioning Huang's understanding of national-security risks after the Nvidia leader offered assurances about his company's export practices in prepared remarks. - The executive, who resigned after\n\n[9] AP News Summary at 1:54 a.m. EST | National | guardonline.com (guardonline.com)\n— The House has overwhelmingly passed a bill that would allow state attorneys general and victims of Jeffrey Epstein to sue the government for withholding Epstein-related records. The vote Tuesday was 419-4. It is the second time in more than a year that\n\n[10] Congress Passes First of Two Funding Deals, Avoids Weekend Shutdown (fedweek.com)\nCongress again narrowly avoided a partial government ... Congressional negotiators in recent days unveiled a plan for full year funding in the form of two package deals. The House passed the first on Wednesday 339 – 85, with Speaker Mike Johnson.",
+  "hash": "9bd64fc2bfa4e19da93c32c4910da5a005d888371e2b9f5fb304deff3e8d86cd",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 2, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-02T09:05:08+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Watch 2 Chainz Team Up With Mary J. Blige for 'Special' on 'Fallon'",
+    "url": "https://www.rollingstone.com/music/music-news/2-chainz-mary-j-blige-special-performance-fallon-1235667879/",
+    "source": "rollingstone.com",
+    "published": "",
+    "excerpt": "Mary J. Blige made a surprise appearance on The Tonight Show, joining 2 Chainz for a rendition of his song “Special.” The duo, clad in matching fur coats, took the stage alongside a DJ and backup singers, sharing vocals for the second half of the track. Blige wasn’t previously announced for the performance, leading to cheers from the late-night show’s crowd. “Special” comes off 2 Chainz’s upcoming 18-track album, Playaz Only Live Once, out Dec. 4. The album was produced by Statik Selektah and features appearances by Blige, T.I., Cash Cobain, Young Nudy, Big Sean, Erykah Badu, Ronald Isley, The-Dream, Macy Gray, Muni Long, CeeLo Green and more. It marks the 10th full-length release from 2 Chainz."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4014990-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Michael Palin, of 'Monty Python' fame, gets lifetime ... British actor and broadcaster Sir Michael Palin received the Rose d'Or lifetime achievement award on Monday, for a career spanning groundbreaking comedy and globe-trotting travel documentaries."
+   },
+   {
+    "title": "Entertainment News Live Updates December 2 | Ramayana Box Office Collection Day 27 | Ramayana Worldwide Collection ₹1,865 Cr | Yeh Prem Mol Liya Day 5 Collection | Gunmaaster G9 Box Office Collection | Hrithik Roshan Jailer 2 BTS Photos - Filmibeat",
+    "url": "https://www.filmibeat.com/bollywood/news/2026/entertainment-news-live-ramayana-nears-1866-cr-worldwide-hrithik-roshan-shares-jailer-2-bts-pictures-539961.html",
+    "source": "filmibeat.com",
+    "published": "",
+    "excerpt": "Updated: Wednesday, December 2, 2026, 12:39 [IST] Entertainment News Live Updates Today, December 2: Wednesday brings fresh updates from the entertainment industry, with box office performances and celebrity posts drawing attention. Ranbir Kapoor and Yash's Ramayana continues its theatrical run, with its worldwide gross collection reaching ₹1,865.75 crore by Day 27, according to Sacnilk. According to Sacnilk, Yeh Prem Mol Liya collected ₹1.90 crore India net on Day 5, taking its cumulative India net to ₹18.25 crore and worldwide gross to ₹33.48 crore. Gunmaaster G9 earned ₹2.35 crore India net on the same day, taking its total India net collection to ₹17.50 crore and worldwide gross to ₹21.95 crore. Meanwhile, Hrithik Roshan has shared behind-the-scenes pictures from the sets of Jailer 2, reflecting on his experience of playing Roddy and working with Rajinikanth and director Nelson Dilipkumar."
+   },
+   {
+    "title": "What To Watch On TV And Streaming Wednesday, December 2, 2026",
+    "url": "https://www.tvline.com/2328896/what-to-watch-december-2-2026-tv-shows-movies-streaming/",
+    "source": "tvline.com",
+    "published": "",
+    "excerpt": "### All's Fair ... ### Bad Monkey Apple TV Season 2 premiere: Andrew Yancy is back on the beat when another case filled with colorful locals drops in his lap. ### In a Holidaze Netflix Movie Premiere After making a romantic mistake of epic"
+   },
+   {
+    "title": "Alex Macqueen’s Master Returns to Face the Eleventh Doctor | Movieversalfilm",
+    "url": "https://www.movieversalfilm.online/morning-news-2-december-2026/",
+    "source": "movieversalfilm.online",
+    "published": "",
+    "excerpt": "### Alex Macqueen’s Master returns to face the Eleventh Doctor in Big Finish’s Into the Shadows ... - What’s new: Big Finish has announced that Alex Macqueen is back as the Master in Doctor Who: The Eleventh Doctor Adventures: Into the Shadows, a full-cast audio box set of three episodes. Miles Taylor plays the Doctor, with Jasmine Bayes as his new companion, Eleanor Fong - The story: The Doctor and Eleanor find the Master posing as a holistic healer. It is the first time Macqueen’s incarnation of the Time Lord has met a Doctor from after the Time War - Cover and cast: Big Finish revealed the cover artwork, story details and cast on Tuesday 1 December, and pre-orders are open now - UK availability: Out from Big Finish in January 2027; exact release day not yet confirmed ### Ahsoka season 2 first look reveals a young Ahsoka on a covert mission with Anakin ... - What’s new: Esquire has the exclusive first look at Ahsoka season 2. The premiere includes a Clone Wars flashback in which the young Ahsoka (Ariana Greenblatt) goes on a covert mission with Anakin Skywalker, with Hayden Christensen back as her mentor - What Rosario Dawson said: Dawson describes the flashback as a story about a loss of innocence and a strengthening of resolve. “It was so nice to see that Snips and Sky Guy energy there,” she said - Filmed in Britain: The snowy night-time scene was shot in a wild corner of Windsor Great Park, west of London, standing in for a far-off planet. - Dave Filoni on season 2: “It’s a journey of faith as much as anything,” the showrunner says - UK availability: Ahsoka season 2 premieres on Disney+ in the UK on Wednesday 20 January 2027; season 1 is streaming there now ### Update: The Star Wars: Starfighter teaser is now Lucasfilm’s most-viewed trailer ... - What’s new: The first teaser for Shawn Levy’s Star Wars: Starfighter, released on Monday, drew 126 million views across platforms in its first 24 hours, according to Disney insiders quoted by The Hollywood Reporter. That makes it the most-viewed Lucasfilm and Star Wars trailer ever - The record it broke: The previous best was The Last Jedi in 2017, with 120 million views, ahead of this year’s The Mandalorian and Grogu (119 million), The Rise of Skywalker (112 million) and The Force Awakens (112 million) - Online buzz: The trailer had 167,000 social mentions on its first day, and Star Wars was the top trend on X for six hours - UK availability: Star Wars: Starfighter, starring Ryan Gosling, opens in UK cinemas on Friday 28 May 2027 ... ### Tony Gilroy hits out after the Oscars rule Behemoth!’s score ineligible ... - What’s new: The Academy’s music branch has ruled that the score for Tony Gilroy’s Behemoth! is not eligible for Best Original Score at the 99th Oscars, as first reported by Variety and confirmed by IndieWire - What Gilroy said: The Andor creator called it “a very territorial, fear-based, anti-imaginative, anticreative, anti-community verdict” and asked whether any film has ever celebrated film composers the way his does. He says he is speaking for himself, not for Searchlight or the composers - The music: The score was written by nine film composers. The original song “Your God Is Sleeping” by Lukas Frank is still eligible - UK availability: Behemoth!, starring Pedro Pascal as a cellist, opens in UK and Irish cinemas on Friday 4 December"
+   },
+   {
+    "title": "Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian",
+    "url": "https://www.theguardian.com/theguardian/2026/dec/02",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "### Ian McKellen returns to the stage and faces his own mortality in the magnificent Lear 5 out of 5 ... The actor is back performing Shakespeare after his 2024 accident and combines the tragic monarch with a profoundly personal journey through theatre"
+   },
+   {
+    "title": "All the Celebrities & Performers Appearing at Christmas in Rockefeller Center 2026",
+    "url": "https://www.nbc.com/nbc-insider/celebrities-performers-appearing-christmas-in-rockefeller-center-2026",
+    "source": "nbc.com",
+    "published": "",
+    "excerpt": "- The 94th annual Christmas in Rockefeller Center special airs live on Wednesday, December 2, 2026, at 8 p.m. ET on NBC and Peacock, featuring the lighting of a 76-foot-tall Norway spruce in New York City. - The star-studded performance lineup includes"
+   },
+   {
+    "title": "tripleS's Seo Da-hyun sings a romance that transcends time and space… OST 'Like You' from \"Love Wi-Fi Palace\" released today (the 2nd) | STARNEWS",
+    "url": "https://www.starnewskorea.com/en/music/2026/12/02/2026120216034393039",
+    "source": "starnewskorea.com",
+    "published": "",
+    "excerpt": "Seo Da-hyun of the group tripleS is set to sing for a movie soundtrack. According to Danal Entertainment on the 2nd, 'Like You,' the OST Part.1 from the film \"Love Wi-Fi Palace,\" in which Seo Da-hyun participated as the vocalist, will be released at 6 p.m. today on various online music platforms both domestically and internationally via the global music platform AURORA. 'Like You' is a ballad that unfolds the overwhelming emotions of two people living in different eras, who have nurtured feelings for each other and finally reach the moment when their true hearts are conveyed, through warm melodies."
+   },
+   {
+    "title": "December 2, 2026 - Media Solutions in BlackNewss Diversity",
+    "url": "https://www.blacknewss.com/2026/12/02/",
+    "source": "blacknewss.com",
+    "published": "",
+    "excerpt": "- ## Chaka ... *Chaka Khan, Boyz II Men and Charlie Puth will help ring in 2027 on “Dick Clark’s New Year’s Rockin’ Eve with Ryan Seacrest 2027.” The celebration begins Thursday, Dec. 31, at 8/7c on ABC and Disney+, with next-day streaming on Hulu."
+   },
+   {
+    "title": "News und Meldungen aus der Popkulturwelt",
+    "url": "https://www.schweizheute.ch/kultur/news-und-meldungen-aus-der-popkulturwelt-ld.4270751",
+    "source": "schweizheute.ch",
+    "published": "",
+    "excerpt": "### Mariah Carey äussert sich über Gerüchte zur Gesundheit Der Auftritt Mitte November schockierte Fans: Stocksteif stakste Mariah Carey Mitte November ... Fans machten sich Sorgen um die Sängerin. ... Doch die Sängerin wehrte sich gegen die Gerüchte."
+   }
+  ],
+  "text": "[1] Watch 2 Chainz Team Up With Mary J. Blige for 'Special' on 'Fallon' (rollingstone.com)\nMary J. Blige made a surprise appearance on The Tonight Show, joining 2 Chainz for a rendition of his song “Special.” The duo, clad in matching fur coats, took the stage alongside a DJ and backup singers, sharing vocals for the second half of the track. Blige wasn’t previously announced for the performance, leading to cheers from the late-night show’s crowd. “Special” comes off 2 Chainz’s upcoming 18-track album, Playaz Only Live Once, out Dec. 4. The album was produced by Statik Selektah and features appearances by Blige, T.I., Cash Cobain, Young Nudy, Big Sean, Erykah Badu, Ronald Isley, …\n\n[2] Reuters Entertainment News Summary | International (devdiscourse.com)\nMichael Palin, of 'Monty Python' fame, gets lifetime ... British actor and broadcaster Sir Michael Palin received the Rose d'Or lifetime achievement award on Monday, for a career spanning groundbreaking comedy and globe-trotting travel documentaries.\n\n[3] Entertainment News Live Updates December 2 | Ramayana Box Office Collection Day 27 | Ramayana Worldwide Collection ₹1,865 Cr | Yeh Prem Mol Liya Day 5 Collection | Gunmaaster G9 Box Office Collection | Hrithik Roshan Jailer 2 BTS Photos - Filmibeat (filmibeat.com)\nUpdated: Wednesday, December 2, 2026, 12:39 [IST] Entertainment News Live Updates Today, December 2: Wednesday brings fresh updates from the entertainment industry, with box office performances and celebrity posts drawing attention. Ranbir Kapoor and Yash's Ramayana continues its theatrical run, with its worldwide gross collection reaching ₹1,865.75 crore by Day 27, according to Sacnilk. According to Sacnilk, Yeh Prem Mol Liya collected ₹1.90 crore India net on Day 5, taking its cumulative India net to ₹18.25 crore and worldwide gross to ₹33.48 crore. Gunmaaster G9 earned ₹2.35 crore India …\n\n[4] What To Watch On TV And Streaming Wednesday, December 2, 2026 (tvline.com)\n### All's Fair ... ### Bad Monkey Apple TV Season 2 premiere: Andrew Yancy is back on the beat when another case filled with colorful locals drops in his lap. ### In a Holidaze Netflix Movie Premiere After making a romantic mistake of epic\n\n[5] Alex Macqueen’s Master Returns to Face the Eleventh Doctor | Movieversalfilm (movieversalfilm.online)\n### Alex Macqueen’s Master returns to face the Eleventh Doctor in Big Finish’s Into the Shadows ... - What’s new: Big Finish has announced that Alex Macqueen is back as the Master in Doctor Who: The Eleventh Doctor Adventures: Into the Shadows, a full-cast audio box set of three episodes. Miles Taylor plays the Doctor, with Jasmine Bayes as his new companion, Eleanor Fong - The story: The Doctor and Eleanor find the Master posing as a holistic healer. It is the first time Macqueen’s incarnation of the Time Lord has met a Doctor from after the Time War - Cover and cast: Big Finish revealed the …\n\n[6] Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian (theguardian.com)\n### Ian McKellen returns to the stage and faces his own mortality in the magnificent Lear 5 out of 5 ... The actor is back performing Shakespeare after his 2024 accident and combines the tragic monarch with a profoundly personal journey through theatre\n\n[7] All the Celebrities & Performers Appearing at Christmas in Rockefeller Center 2026 (nbc.com)\n- The 94th annual Christmas in Rockefeller Center special airs live on Wednesday, December 2, 2026, at 8 p.m. ET on NBC and Peacock, featuring the lighting of a 76-foot-tall Norway spruce in New York City. - The star-studded performance lineup includes\n\n[8] tripleS's Seo Da-hyun sings a romance that transcends time and space… OST 'Like You' from \"Love Wi-Fi Palace\" released today (the 2nd) | STARNEWS (starnewskorea.com)\nSeo Da-hyun of the group tripleS is set to sing for a movie soundtrack. According to Danal Entertainment on the 2nd, 'Like You,' the OST Part.1 from the film \"Love Wi-Fi Palace,\" in which Seo Da-hyun participated as the vocalist, will be released at 6 p.m. today on various online music platforms both domestically and internationally via the global music platform AURORA. 'Like You' is a ballad that unfolds the overwhelming emotions of two people living in different eras, who have nurtured feelings for each other and finally reach the moment when their true hearts are conveyed, through warm …\n\n[9] December 2, 2026 - Media Solutions in BlackNewss Diversity (blacknewss.com)\n- ## Chaka ... *Chaka Khan, Boyz II Men and Charlie Puth will help ring in 2027 on “Dick Clark’s New Year’s Rockin’ Eve with Ryan Seacrest 2027.” The celebration begins Thursday, Dec. 31, at 8/7c on ABC and Disney+, with next-day streaming on Hulu.\n\n[10] News und Meldungen aus der Popkulturwelt (schweizheute.ch)\n### Mariah Carey äussert sich über Gerüchte zur Gesundheit Der Auftritt Mitte November schockierte Fans: Stocksteif stakste Mariah Carey Mitte November ... Fans machten sich Sorgen um die Sängerin. ... Doch die Sängerin wehrte sich gegen die Gerüchte.",
+  "hash": "88be118d16e385cb427b65cf68e00ddb0dec2d6f4ae5e52a3dc17e21ce077769",
+  "notes": []
+ }
+}
