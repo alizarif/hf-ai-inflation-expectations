@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-03T09:04:34+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 3, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-03T09:04:34+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Briefing: Dec. 3, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "- Trump declares Syria eligible to ... US President Donald Trump has formally declared Syria eligible to receive American military assistance, defense equipment and services, marking a further step in Washington's evolving relations with Damascus."
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 3",
+    "url": "https://english.kyodonews.net/articles/-/93328",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "The funds will be used to acquire mining equipment and develop the infrastructure needed to tap the deposits, as Japan seeks to secure a stable domestic supply of rare earths, which are essential to high-tech manufacturing, and reduce its reliance on"
+   },
+   {
+    "title": "HT morning brief Dec 3: Hasina defers Bangladesh return; 24 killed in Ukraine; buzz over Hegseth's exit and more | India News",
+    "url": "https://www.hindustantimes.com/india-news/ht-morning-news-brief-december-3-sheikh-hasina-bangladesh-return-pete-hegseth-ukraine-russia-conflict-sp-congress-jensen-huang-101796265827886.html",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "Former Bangladesh prime minister Sheikh Hasina, who has been living in self-exile in India for more than two years, has postponed her planned return on December 16, saying ... “I tried to book flight tickets for December 16 but was unable to secure them."
+   },
+   {
+    "title": "The Hindu Morning Digest: December 3, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-3-2026/article71770620.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "Against the backdrop of chill in bilateral relations, Bangladesh and India started the Sixth India-Bangladesh Joint Boundary Conference (JBC), which will discuss multiple issues, including the demarcation of border posts in riverine territory between the"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 3-Xinhua",
+    "url": "https://english.news.cn/20261203/e3c889415bba4a58a15ecdf8bc5b005e/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "migrants ... More than 20,000 tents sheltering displaced Palestinians across the Gaza Strip have been flooded or damaged, as a storm swept through the coastal enclave, according to a statement by Gaza's government ... dire humanitarian conditions"
+   },
+   {
+    "title": "Yonhap News Summary | Yonhap News Agency",
+    "url": "https://en.yna.co.kr/view/AEN20261203006100320",
+    "source": "en.yna.co.kr",
+    "published": "",
+    "excerpt": "■ (LEAD) Top court ... SEOUL -- The Supreme Court on Thursday confirmed a five-year prison sentence for former first lady Kim Keon Hee for taking luxury gifts in exchange for job appointments and other favors. The top court confirmed an appellate"
+   },
+   {
+    "title": "World News Live Updates: 25 killed, German embassy damaged in Russian airstrikes in Ukraine | World News - The Indian Express",
+    "url": "https://indianexpress.com/article/world/world-news-live-updates-ukraine-russia-war-israel-government-iran-war-usa-10989256/",
+    "source": "indianexpress.com",
+    "published": "",
+    "excerpt": "At ... Ukrainian president Volodymyr Zelensky described the attack as “absolutely deliberate, brazen and vile Russian terror”. Germany said the embassy’s facade was damaged, but no-one was injured. Apart from ... killed, and dozens suffered injuries."
+   },
+   {
+    "title": "10 Things Global News - 3rd December 2026",
+    "url": "https://www.10things.news/p/10-things-global-news-3rd-december-48b",
+    "source": "10things.news",
+    "published": "",
+    "excerpt": "Stephen Wolfe - 10 Things News Dec 03, 2026 1. US Warns Of Growing Risk Of Wider Ukraine War (Conflict) 2. Russian Strikes Damage Another European Embassy (Conflict) 3. Russian Petrol Output Falls 24% As Shortages Worsen (Russia) 4. UAE Withdraws From Sudan Peace Group (Africa) 5. Iran Vows To Break US Blockade As Economic Crisis Deepens (Middle East) 6. UN Warns Of Famine Risk Across Three African Nations (Africa) 7. China Conducts Air Patrols As Tensions With Japan Rise (Asia) 8. Papua New Guinea Rejects Bougainville Independence Bid (Australasia) 9. Pentagon Confirms Chinese Space Weapons Test (China) 10. US Proposes First Definition Of Ultra-Processed Foods (US) US Secretary of State Marco Rubio warned on Wednesday that Russia’s war against Ukraine increasingly risked spreading to other countries, citing incursions into NATO territory and suspected Russian sabotage. The warning came as NATO foreign ministers met in Brussels following Russian missiles landing in Poland last month and a subsequent Ukrainian attack on a Russian warship in Libya. Ministers discussed a Polish backed Ukrainian proposal allowing NATO members to intercept missiles and drones threatening alliance territory while still over Ukraine. Rubio expressed openness to the proposal, subject to coordination with Kyiv, although Germany remained reluctant to support military action outside alliance territory. NATO Secretary General Mark Rutte confirmed that there was no consensus, leaving individual countries largely responsible for responding to such threats. The discussions exposed the difficulty of reconciling the alliance’s commitment to territorial defence with concerns that military responses could draw additional countries into the conflict. ... Russia’s bombardment of Ukraine has damaged another European diplomatic mission, with the German embassy in Kyiv hit on Wednesday, a day after the British ambassador’s residence sustained damage. Ukrainian officials reported at least 25 deaths and more than 90 injuries nationwide, including at least 10 fatalities in Kyiv. The capital’s National Opera House was also damaged, forcing it to suspend performances. ... The United Arab Emirates announced its immediate withdrawal from the US-led Quad seeking to end Sudan’s civil war on Wednesday, citing disagreements over a ceasefire and transition to civilian government. The group also includes Saudi Arabia and Egypt, both of which support Sudan’s military. UN experts and human rights groups have documented Emirati military and financial support for the paramilitary Rapid Support Forces (RSF), allegations Abu Dhabi denies. The UAE’s withdrawal comes amid high-level defections from the RSF that have shifted the conflict in the military’s favour. Sudan’s government welcomed the decision, calling for practical steps to end Emirati interference. ... UN Secretary-General Antonio Guterres warned on Wednesday of escalating famine risks in Sudan, South Sudan and Somalia, as armed conflicts, climate shocks exacerbated by El Niño and rising food prices compound a regional humanitarian crisis. More than 19 million people face acute food insecurity in Sudan, where fighting has displaced approximately 14 million people. Rising fuel prices are increasing the cost of food production, transportation and humanitarian aid delivery, while the cost of a basic diet has risen by 130% since February. In South Sudan, more than half the population faces crisis levels of hunger or worse, while 1.5 million people in Somalia face emergency levels of hunger."
+   },
+   {
+    "title": "World news digest for December 3, 2026 | World Watch",
+    "url": "https://worldwatch.media/en/digest/2026-12-03",
+    "source": "worldwatch.media",
+    "published": "",
+    "excerpt": "In the Democratic Republic of the Congo, the first participants in a trial of an experimental Ebola vaccine were vaccinated on Monday in Bunia, Ituri Province, where the outbreak has killed more than 6,000 people.⁠ 4 Globally, data from the EU's"
+   },
+   {
+    "title": "Xinhua world news summary at 0030 GMT, Dec. 3-Xinhua",
+    "url": "https://english.news.cn/20261203/79a73fad1e4e49d28605bf6be912c2c4/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "GAZA/RAMALLAH -- More than 20,000 tents sheltering displaced Palestinians across the Gaza Strip have been ... The statement said the storm affected over 1.5 million displaced Palestinians, worsening the already dire humanitarian conditions. ... ents"
+   }
+  ],
+  "text": "[1] Morning Briefing: Dec. 3, 2026 (aa.com.tr)\n- Trump declares Syria eligible to ... US President Donald Trump has formally declared Syria eligible to receive American military assistance, defense equipment and services, marking a further step in Washington's evolving relations with Damascus.\n\n[2] Kyodo News Digest: Dec. 3 (english.kyodonews.net)\nThe funds will be used to acquire mining equipment and develop the infrastructure needed to tap the deposits, as Japan seeks to secure a stable domestic supply of rare earths, which are essential to high-tech manufacturing, and reduce its reliance on\n\n[3] HT morning brief Dec 3: Hasina defers Bangladesh return; 24 killed in Ukraine; buzz over Hegseth's exit and more | India News (hindustantimes.com)\nFormer Bangladesh prime minister Sheikh Hasina, who has been living in self-exile in India for more than two years, has postponed her planned return on December 16, saying ... “I tried to book flight tickets for December 16 but was unable to secure them.\n\n[4] The Hindu Morning Digest: December 3, 2026 - The Hindu (thehindu.com)\nAgainst the backdrop of chill in bilateral relations, Bangladesh and India started the Sixth India-Bangladesh Joint Boundary Conference (JBC), which will discuss multiple issues, including the demarcation of border posts in riverine territory between the\n\n[5] Daily World Briefing, Dec. 3-Xinhua (english.news.cn)\nmigrants ... More than 20,000 tents sheltering displaced Palestinians across the Gaza Strip have been flooded or damaged, as a storm swept through the coastal enclave, according to a statement by Gaza's government ... dire humanitarian conditions\n\n[6] Yonhap News Summary | Yonhap News Agency (en.yna.co.kr)\n■ (LEAD) Top court ... SEOUL -- The Supreme Court on Thursday confirmed a five-year prison sentence for former first lady Kim Keon Hee for taking luxury gifts in exchange for job appointments and other favors. The top court confirmed an appellate\n\n[7] World News Live Updates: 25 killed, German embassy damaged in Russian airstrikes in Ukraine | World News - The Indian Express (indianexpress.com)\nAt ... Ukrainian president Volodymyr Zelensky described the attack as “absolutely deliberate, brazen and vile Russian terror”. Germany said the embassy’s facade was damaged, but no-one was injured. Apart from ... killed, and dozens suffered injuries.\n\n[8] 10 Things Global News - 3rd December 2026 (10things.news)\nStephen Wolfe - 10 Things News Dec 03, 2026 1. US Warns Of Growing Risk Of Wider Ukraine War (Conflict) 2. Russian Strikes Damage Another European Embassy (Conflict) 3. Russian Petrol Output Falls 24% As Shortages Worsen (Russia) 4. UAE Withdraws From Sudan Peace Group (Africa) 5. Iran Vows To Break US Blockade As Economic Crisis Deepens (Middle East) 6. UN Warns Of Famine Risk Across Three African Nations (Africa) 7. China Conducts Air Patrols As Tensions With Japan Rise (Asia) 8. Papua New Guinea Rejects Bougainville Independence Bid (Australasia) 9. Pentagon Confirms Chinese Space Weapons …\n\n[9] World news digest for December 3, 2026 | World Watch (worldwatch.media)\nIn the Democratic Republic of the Congo, the first participants in a trial of an experimental Ebola vaccine were vaccinated on Monday in Bunia, Ituri Province, where the outbreak has killed more than 6,000 people.⁠ 4 Globally, data from the EU's\n\n[10] Xinhua world news summary at 0030 GMT, Dec. 3-Xinhua (english.news.cn)\nGAZA/RAMALLAH -- More than 20,000 tents sheltering displaced Palestinians across the Gaza Strip have been ... The statement said the storm affected over 1.5 million displaced Palestinians, worsening the already dire humanitarian conditions. ... ents",
+  "hash": "bee629535405fba59109dc1e3f89e93c5bc1175ee3704a000ea3a4b49f3a31b4",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 3, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-03T09:04:46+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Dollar rallies on U.S. growth, interest rate bets",
+    "url": "https://www.cnbc.com/2026/12/03/dollar-rallies-on-us-growth-interest-rate-bets.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Th ... Private employment data on Wednesday showed a moderate increase in US jobs last month of 76,000, which was a little short of market expectations, but not much, and left traders continuing to push up expectations for US rate rises in coming months."
+   },
+   {
+    "title": "Why Underlying Inflation Is Stuck Above the Fed’s Target | Investing.com",
+    "url": "https://www.investing.com/analysis/stuck-in-place-why-underlying-inflation-remains-above-the-feds-2-target-200692803",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "By this metric, underlying inflation has been running in a relatively narrow band from 2.3 to 2.7% for the past two years. Directionally, it’s been stuck in place and somewhat above target. Bringing broad-middle inflation down can’t rely on waning energy,"
+   },
+   {
+    "title": "Strong U.S. Growth, 3.8% Year-Over-Year PCE Inflation Weaken Hopes for Large January 2027 Fed Cut | EconoTimes",
+    "url": "https://econotimes.com/Strong-U-S-Growth-3-8-Year-Over-Year-PCE-Inflation-Weaken-Hopes-for-Large-January-2027-Fed-Cut-1782825",
+    "source": "econotimes.com",
+    "published": "",
+    "excerpt": "U.S. real gross domestic product posted a 4.3% annualized expansion in the third quarter, up from 2.2% in the preceding quarter. ... More support has gone to holding rates steady or raising them, however, and the shift reflects market expectations"
+   },
+   {
+    "title": "US inflation rose slightly last month after 2 years of steady cooling but remained low",
+    "url": "https://www.wbrz.com/videos/us-inflation-rose-slightly-last-month-after-2-years-of-steady-cooling-but-remained-low/",
+    "source": "wbrz.com",
+    "published": "",
+    "excerpt": "Excluding volatile food and energy costs, “core” prices rose 3.3% from a year earlier, the ... From September to October, core prices rose 0.3% for a third straight month. Over the long run, core inflation at that pace would exceed the Fed’s 2% target."
+   },
+   {
+    "title": "Watch Biden's economic adviser on inflation, possible recession | PBS News Hour | PBS SoCal",
+    "url": "https://www.pbssocal.org/shows/newshour/clip/biden-agenda-1675205976",
+    "source": "pbssocal.org",
+    "published": "",
+    "excerpt": "We're learning more this week about the strength of the economy and whether high inflation ... The Federal Reserve is expected to raise interest rates by another quarter of a point and the next labor report will show whether job growth is still slowing."
+   },
+   {
+    "title": "Oil rises for a third day as Gulf shipping attacks increase supply worries",
+    "url": "https://www.cnbc.com/2026/12/03/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Oil prices inched up, rising for a third day on Thursday, as Iranian attacks on tankers in the Gulf increased concerns about supply from the crucial Middle East producing region. Brent crude futures for February Add To Watchlist climbed 4 cents to $95.37 a barrel as of 0357 GMT. US West Texas Intermediate crude futures Add To Watchlist for January were up 7 cents, or 0.1%, to $87.06 a barrel. Both contracts have risen every day in December. Prices this week have climbed even as crude oil flows last month through the Strait of Hormuz, the key waterway for most Middle East oil and fuel exports, returned to more than 80% of the pre-war levels. However, shipping attacks in the area around the strait in November were near October’s record, raising questions about whether the supply flow can be maintained. The higher costs involved in the more complex system to move oil through Hormuz as a result of the US-Israeli war with Iran are also creating a higher floor for prices."
+   },
+   {
+    "title": "US CPI +0.4% in October, core +0.3% for a third month: the numbers behind December hike bets · findailys",
+    "url": "https://findailys.com/en/news/us-cpi-0-4-in-october-core-0-3-for-a-third-month-the-numbers-behind-december-hik-110939",
+    "source": "findailys.com",
+    "published": "",
+    "excerpt": "The monthly detail shows where the pressure sat. Housing prices rose 0.3% from September and ... [1] Food rose 0.5%, with food at home up 0.4% and meals away from home also up 0.5%. Energy increased 0.7%, down sharply from September's 5.2% jump. ... ."
+   },
+   {
+    "title": "Personal Income and Outlays, October 2026 | U.S. Bureau of Economic Analysis (BEA)",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+    "source": "bea.gov",
+    "published": "",
+    "excerpt": "EMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, November 25, 2026 # Personal Income and Outlays, October 2026 Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays—the sum of PCE, personal interest payments, and personal current transfer payments—increased $69.3 billion in October. Personal saving was $1.00 trillion, and the personal saving rate—personal saving as a percentage of DPI—was 4.1 percent. The increase in current-dollar personal income in October primarily reflected increases in compensation, government social benefits, and personal income receipts on assets. The $63.8 billion increase in current-dollar PCE in October reflected increases of $11.8 billion in spending on goods and $52.1 billion in spending on services. Real PCE decreased $5.8 billion (less than 0.1 percent at a monthly rate) in October. From the preceding month, the PCE price index for October increased 0.3 percent. Excluding food and energy, the PCE price index also increased 0.3 percent. From the same month one year ago, the PCE price index for October increased 3.8 percent. Excluding food and energy, the PCE price index increased 3.3 percent from one year ago. | Personal Income and Related Measures [Percent change from preceding month] | | | | --- | --- | --- | | | September | October | | Current-dollar personal income | 0.3 | 0.7 | | Current-dollar DPI | 0.3 | 0.8 | ... | PCE price index | 0.5 | 0.3 |"
+   },
+   {
+    "title": "PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8%",
+    "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Inflation moved further away from the Federal Reserve’s target in October, reinforcing expectations that another interest rate hike is in the cards for December and raising questions about how much more work the central bank will have to do in 2027. The personal consumption expenditures price index, the Fed’s preferred inflation gauge, showed a seasonally adjusted 3.8% annual inflation rate, in line with the Dow Jones consensus estimate and nearly twice the central bank’s goal. The reading was 0.1 percentage point higher than September. Excluding food and energy, core PCE was 3.3%, the Commerce Department reported Wednesday. That was 0.1 percentage point above the forecast. While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends. A separate report also showed much stronger economic growth for the third quarter, with gross domestic product rising at a 4.3% annualized rate, according to a revised Commerce Department estimate. The strong top-line gain for the economy adds further fuel to the notion that Fed monetary policy is not restricting economic activity. Consumer spending rose 0.3% for the month, which matched the pace of price increases but was 0.1 percentage point lower than forecast. Income, on the other hand, surged 0.7%, much more than the 0.4% estimate. The personal saving rate rose to 4.1%. Stock market futures added to losses following the release, while Treasury yields also were sharply lower. Even with the higher-than-expected core inflation figure, expectations eased a bit for Fed rate hikes in 2027. Traders continued to price in two more increases but lowered odds for a third hike to about 1-in-3, compared to 50-50 on Tuesday, according to the CME Group’s FedWatch. “Inflation is too hot and it will not be brought under control as long as economic demand is also too hot,” said Chris Rupkey, chief economist at Fwdbonds. The report comes with the market fully pricing in a quarter percentage point interest rate hike when the Fed meets Dec. 8-9. Less certain is how much more rates will need to increase to get inflation back down to the Fed’s 2% target. Inflation has been running above target for some 5½ years. Inflation had been drifting lower but spiked again following the late-February attacks on Iran led by the U.S. and Israel. Tariffs also have continued to exert pressure, as has strong demand associated with the artificial intelligence buildout. The White House on Wednesday announced a fresh round of tariffs on 14 trading partners including China, the European Union and Japan. Policymakers generally consider factors such as tariffs and supply shocks to be temporary, but some fear the impact has begun spreading through the economy and could become embedded."
+   },
+   {
+    "title": "Personal Consumption Expenditures Price Index | U.S. Bureau of Economic Analysis (BEA)",
+    "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
+    "source": "bea.gov",
+    "published": "",
+    "excerpt": "| Change From Month One Year Ago | | | --- | --- | | October 2026 | +3.8% | | September 2026 | +3.7% | | August 2026 | +3.5% | | July 2026 | +3.4% | The PCE price index, released each month in the Personal Income and Outlays report, reflects changes in"
+   }
+  ],
+  "text": "[1] Dollar rallies on U.S. growth, interest rate bets (cnbc.com)\nTh ... Private employment data on Wednesday showed a moderate increase in US jobs last month of 76,000, which was a little short of market expectations, but not much, and left traders continuing to push up expectations for US rate rises in coming months.\n\n[2] Why Underlying Inflation Is Stuck Above the Fed’s Target | Investing.com (investing.com)\nBy this metric, underlying inflation has been running in a relatively narrow band from 2.3 to 2.7% for the past two years. Directionally, it’s been stuck in place and somewhat above target. Bringing broad-middle inflation down can’t rely on waning energy,\n\n[3] Strong U.S. Growth, 3.8% Year-Over-Year PCE Inflation Weaken Hopes for Large January 2027 Fed Cut | EconoTimes (econotimes.com)\nU.S. real gross domestic product posted a 4.3% annualized expansion in the third quarter, up from 2.2% in the preceding quarter. ... More support has gone to holding rates steady or raising them, however, and the shift reflects market expectations\n\n[4] US inflation rose slightly last month after 2 years of steady cooling but remained low (wbrz.com)\nExcluding volatile food and energy costs, “core” prices rose 3.3% from a year earlier, the ... From September to October, core prices rose 0.3% for a third straight month. Over the long run, core inflation at that pace would exceed the Fed’s 2% target.\n\n[5] Watch Biden's economic adviser on inflation, possible recession | PBS News Hour | PBS SoCal (pbssocal.org)\nWe're learning more this week about the strength of the economy and whether high inflation ... The Federal Reserve is expected to raise interest rates by another quarter of a point and the next labor report will show whether job growth is still slowing.\n\n[6] Oil rises for a third day as Gulf shipping attacks increase supply worries (cnbc.com)\nOil prices inched up, rising for a third day on Thursday, as Iranian attacks on tankers in the Gulf increased concerns about supply from the crucial Middle East producing region. Brent crude futures for February Add To Watchlist climbed 4 cents to $95.37 a barrel as of 0357 GMT. US West Texas Intermediate crude futures Add To Watchlist for January were up 7 cents, or 0.1%, to $87.06 a barrel. Both contracts have risen every day in December. Prices this week have climbed even as crude oil flows last month through the Strait of Hormuz, the key waterway for most Middle East oil and fuel exports, …\n\n[7] US CPI +0.4% in October, core +0.3% for a third month: the numbers behind December hike bets · findailys (findailys.com)\nThe monthly detail shows where the pressure sat. Housing prices rose 0.3% from September and ... [1] Food rose 0.5%, with food at home up 0.4% and meals away from home also up 0.5%. Energy increased 0.7%, down sharply from September's 5.2% jump. ... .\n\n[8] Personal Income and Outlays, October 2026 | U.S. Bureau of Economic Analysis (BEA) (bea.gov)\nEMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, November 25, 2026 # Personal Income and Outlays, October 2026 Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays—the sum of PCE, personal interest payments, and personal current transfer payments—increased …\n\n[9] PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8% (cnbc.com)\nInflation moved further away from the Federal Reserve’s target in October, reinforcing expectations that another interest rate hike is in the cards for December and raising questions about how much more work the central bank will have to do in 2027. The personal consumption expenditures price index, the Fed’s preferred inflation gauge, showed a seasonally adjusted 3.8% annual inflation rate, in line with the Dow Jones consensus estimate and nearly twice the central bank’s goal. The reading was 0.1 percentage point higher than September. Excluding food and energy, core PCE was 3.3%, the …\n\n[10] Personal Consumption Expenditures Price Index | U.S. Bureau of Economic Analysis (BEA) (bea.gov)\n| Change From Month One Year Ago | | | --- | --- | | October 2026 | +3.8% | | September 2026 | +3.7% | | August 2026 | +3.5% | | July 2026 | +3.4% | The PCE price index, released each month in the Personal Income and Outlays report, reflects changes in",
+  "hash": "8649e515a9fb8340828e9a0a1b08e09b6f55f2de6a34a96ef1b21b1d45eebaf1",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 3, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-03T09:05:01+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Energy developers, lawmakers find common ground on permitting changes after years of failed efforts",
+    "url": "https://apnews.com/article/energy-permitting-power-grid-trump-environment-830611425541bbeb24a71aff2e244df4",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "The bipartisan legislation capped years of failed ... While it faced opposition from environmental groups, the nearly 500-page bill brought together an unusual coalition of supporters at a time when bipartisan agreement on major legislation has been difficult to achieve."
+   },
+   {
+    "title": "Jeffries says Democrats, Republicans in talks to avert government shutdown as deadline nears",
+    "url": "https://www.aa.com.tr/en/americas/jeffries-says-democrats-republicans-in-talks-to-avert-government-shutdown-as-deadline-nears/4146039",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "US House Minority Leader Hakeem Jeffries said Wednesday that Democrats are actively negotiating with Republicans to reach a government funding agreement ahead of a Dec. 11 deadline while emphasizing that any deal must address the needs of American families and reflect Democratic priorities. Speaking at a news conference, Jeffries said House Appropriations Committee ranking member Rosa DeLauro and Senate Democratic appropriator Patty Murray were working to reach an agreement with their Republican counterparts before the current continuing resolution expires. \"Democrats are actively negotiating with our Republican colleagues and counterparts, led by Rosa DeLauro, the top Democrat on the Appropriations Committee,\" Jeffries said. He added that Democrats remained committed to reaching an agreement, provided it addressed Americans' health, safety, national security and economic well-being. \"That's always the posture that we have taken in the past, and the one that we will continue to take as we move forward,\" he said. Jeffries noted that the current continuing resolution does not expire until Dec. 11, describing the remaining time as \"an eternity\" in congressional terms. He also said Democrats' position on government funding was tied to their opposition to the war in Iran, calling it a \"reckless and costly war of choice.\""
+   },
+   {
+    "title": "US government shutdown talks intensify as Democrats seek limits on Iran military action | Hindustan Times",
+    "url": "https://www.hindustantimes.com/world-news/us-news/us-government-shutdown-talks-intensify-as-democrats-seek-limits-on-iran-military-action-101796286518093.html",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "## Congressional negotiators are working toward a short-term funding deal before federal funds expire December 11. Published on: Dec 3, 2026, 14:02:48 IST Bloomberg (Bloomberg) -- Congressional talks aimed at averting a looming government shutdown intensified Wednesday as Democrats pressed for restrictions on US military action against Iran. Democrats press for Iran war restrictions as US funding deadline approaches. (AP) more Lawmakers are homing in on a three-month interim funding package extending into late March, and negotiations picked up after Senate Democrats settled a leadership challenge Tuesday by reelecting New York Senator Chuck Schumer to the party’s top position in the Senate. “We’re starting to have more productive conversations,” Senate Majority Leader John Thune said Wednesday. Federal funding expires after Dec. 11. The key stumbling block to extending that is how to handle the ongoing war in Iran, which is broadly unpopular in opinion polls and nearly all Democratic lawmakers have consistently opposed. The conflict has contributed to a spike in US energy prices. Republican and Democratic negotiators expressed optimism they would reach an agreement on how to address the conflict in time to avoid a lapse in funding for the US government. Yet details on what that might look like remain to be finalized. Senate Democrats as a whole haven’t yet reached a consensus on precisely how strict a limitation on military action against Iran would satisfy them, lawmakers said, while Republicans have shown a willingness to explore a deal that would trade adopting a restriction on purely offensive operations for new funding aimed at replacing munitions already used in the Iran conflict. One option, being pushed by a group of Senate Democrats led by Senator Tammy Duckworth of Illinois, would be to include in the spending package a provision banning any use of federal funds for “offensive” operations against Iran, with exceptions for acting in self-defense against direct Iranian attacks. Those Democrats insist that any funding approved by Congress include the restriction and won’t settle for a mere a vote on whether or not to include the limitation, said Virginia Senator Tim Kaine, who is part of the effort. Some in the GOP, like Missouri Senator Josh Hawley, have been openly critical of the war and welcome the opportunity to put some political distance from the unpopular policy. Many Republican political figures have argued that the Iran war contributed to the party’s midterm election losses. Yet any language on restrictions could put lawmakers in conflict with President Donald Trump, who ultimately must sign off on legislation and may view any restriction on US military action in the region as an unacceptable symbolic repudiation of his Iran policy. Some Republican lawmakers want to ensure any limitations in the spending package don’t preclude attacks against vessels or other targets the Trump administration decides are necessary to enforce its blockade against Iranian oil exports. Even if the president agrees to a restriction on military activity, it is not clear how binding it would be. Democratic Senator Chris Coons of Delaware said the president’s constitutional powers to defend the nation make it difficult to enforce any limitations Congress imposes. House Appropriations Committee Chairman Tom Cole, an Oklahoma Republican, said he would still like a spending package that runs through the Sept. 30 end of the federal fiscal year and wouldn’t agree to any funding restrictions Trump opposes. Lawmakers are also discussing whether the stopgap bill will contain an annual defense policy bill, a farm policy bill, emergency assistance to farmers and disaster victims and a delay in a pending ban on many hemp products set to take effect after Dec. 11. The spending package could also include a bevy of bipartisan tax breaks including one for domestic movie production. “Nobody wants a shutdown. We are all working very hard,” said Washington Senator Patty Murray, the top Democrat on the Senate’s spending panel."
+   },
+   {
+    "title": "State Department sees high-level departures before Democrats take control of Congress",
+    "url": "https://apnews.com/article/us-trump-state-department-rubio-diplomats-0a19b524e52b152ce46de920812a9f56",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Since mid-October, at least six senior officials, all but one of them appointed by President ... Most are not household names but have nonetheless occupied top positions in the department and played significant roles in policy decisions and implementation."
+   },
+   {
+    "title": "AP News Summary at 3:21 a.m. EST | National | guardonline.com",
+    "url": "https://www.guardonline.com/news/national/ap-news-summary-at-3-18-a-m-est/article_77c2927e-334c-5107-9ffa-830bfe614797.html",
+    "source": "guardonline.com",
+    "published": "",
+    "excerpt": "He's appearing Thursday before the Senate Banking Committee following a marathon closed-door interview earlier in the week that frustrated lawmakers. The hearing carries the potential for fresh insight into a saga that has reverberated across Wall Street,"
+   },
+   {
+    "title": "AP News Summary at 12:01 a.m. EST | National | dnronline.com",
+    "url": "https://www.dnronline.com/associated_press/national/ap-news-summary-at-12-01-a-m-est/article_d3185436-1fd3-5f10-b681-5e1de22aa8a9.html",
+    "source": "dnronline.com",
+    "published": "",
+    "excerpt": "WASHINGTON (AP) — The Supreme Court seems split on whether laws called assault weapons bans violate the Second Amendment as the justices weigh one of the country’s most contentious issues in firearms law. The justices on Wednesday heard arguments in"
+   },
+   {
+    "title": "US House votes to curb Trump’s war powers on Iran - [İLKHA] Ilke News Agency",
+    "url": "https://ilkha.com/english/world/us-house-votes-to-curb-trump-s-war-powers-on-iran-537172",
+    "source": "ilkha.com",
+    "published": "",
+    "excerpt": "The US House of Representatives voted 215-208 on Wednesday to curtail President Donald Trump's unilateral military campaign in Iran, highlighting growing alarm over an aggressive and costly war launched without clear congressional authorization. Four"
+   },
+   {
+    "title": "AP News Summary at 1:39 a.m. EST | National | guardonline.com",
+    "url": "https://www.guardonline.com/news/national/ap-news-summary-at-1-39-a-m-est/article_77c2927e-334c-5107-9ffa-830bfe614797.html",
+    "source": "guardonline.com",
+    "published": "",
+    "excerpt": "WASHINGTON (AP) — The Senate has passed a bill by voice vote to allow state attorneys general and victims of Jeffrey Epstein to sue the government for the ... The bill now goes to President Donald Trump for his signature. It’s unclear if he will sign it."
+   },
+   {
+    "title": "HT morning brief Dec 3: Hasina defers Bangladesh return; 24 killed in Ukraine; buzz over Hegseth's exit and more | India News",
+    "url": "https://www.hindustantimes.com/india-news/ht-morning-news-brief-december-3-sheikh-hasina-bangladesh-return-pete-hegseth-ukraine-russia-conflict-sp-congress-jensen-huang-101796265827886.html",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "President Donald Trump has sounded out aides and close associates about who could take over as US defense secretary if Pete Hegseth leaves the post, according to a report by The Washington Post. The discussions have included CIA Director ... Dan Sullivan."
+   },
+   {
+    "title": "Senate Confirms Trump Labor Secretary Pick and Advances Nicole Saphier Nomination - WashingTone",
+    "url": "https://washingtone.com/ntvbtk-senate-confirms-trump-labor-secretary-pick-and-advances-nicole-saphier-nomination",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "# Senate Confirms Trump Labor ... The Republican-controlled Senate confirmed President Donald Trump’s choice to lead the Labor Department and advanced Dr. Nicole Saphier’s nomination for surgeon general before lawmakers left Washington for recess."
+   }
+  ],
+  "text": "[1] Energy developers, lawmakers find common ground on permitting changes after years of failed efforts (apnews.com)\nThe bipartisan legislation capped years of failed ... While it faced opposition from environmental groups, the nearly 500-page bill brought together an unusual coalition of supporters at a time when bipartisan agreement on major legislation has been difficult to achieve.\n\n[2] Jeffries says Democrats, Republicans in talks to avert government shutdown as deadline nears (aa.com.tr)\nUS House Minority Leader Hakeem Jeffries said Wednesday that Democrats are actively negotiating with Republicans to reach a government funding agreement ahead of a Dec. 11 deadline while emphasizing that any deal must address the needs of American families and reflect Democratic priorities. Speaking at a news conference, Jeffries said House Appropriations Committee ranking member Rosa DeLauro and Senate Democratic appropriator Patty Murray were working to reach an agreement with their Republican counterparts before the current continuing resolution expires. \"Democrats are actively negotiating …\n\n[3] US government shutdown talks intensify as Democrats seek limits on Iran military action | Hindustan Times (hindustantimes.com)\n## Congressional negotiators are working toward a short-term funding deal before federal funds expire December 11. Published on: Dec 3, 2026, 14:02:48 IST Bloomberg (Bloomberg) -- Congressional talks aimed at averting a looming government shutdown intensified Wednesday as Democrats pressed for restrictions on US military action against Iran. Democrats press for Iran war restrictions as US funding deadline approaches. (AP) more Lawmakers are homing in on a three-month interim funding package extending into late March, and negotiations picked up after Senate Democrats settled a leadership …\n\n[4] State Department sees high-level departures before Democrats take control of Congress (apnews.com)\nSince mid-October, at least six senior officials, all but one of them appointed by President ... Most are not household names but have nonetheless occupied top positions in the department and played significant roles in policy decisions and implementation.\n\n[5] AP News Summary at 3:21 a.m. EST | National | guardonline.com (guardonline.com)\nHe's appearing Thursday before the Senate Banking Committee following a marathon closed-door interview earlier in the week that frustrated lawmakers. The hearing carries the potential for fresh insight into a saga that has reverberated across Wall Street,\n\n[6] AP News Summary at 12:01 a.m. EST | National | dnronline.com (dnronline.com)\nWASHINGTON (AP) — The Supreme Court seems split on whether laws called assault weapons bans violate the Second Amendment as the justices weigh one of the country’s most contentious issues in firearms law. The justices on Wednesday heard arguments in\n\n[7] US House votes to curb Trump’s war powers on Iran - [İLKHA] Ilke News Agency (ilkha.com)\nThe US House of Representatives voted 215-208 on Wednesday to curtail President Donald Trump's unilateral military campaign in Iran, highlighting growing alarm over an aggressive and costly war launched without clear congressional authorization. Four\n\n[8] AP News Summary at 1:39 a.m. EST | National | guardonline.com (guardonline.com)\nWASHINGTON (AP) — The Senate has passed a bill by voice vote to allow state attorneys general and victims of Jeffrey Epstein to sue the government for the ... The bill now goes to President Donald Trump for his signature. It’s unclear if he will sign it.\n\n[9] HT morning brief Dec 3: Hasina defers Bangladesh return; 24 killed in Ukraine; buzz over Hegseth's exit and more | India News (hindustantimes.com)\nPresident Donald Trump has sounded out aides and close associates about who could take over as US defense secretary if Pete Hegseth leaves the post, according to a report by The Washington Post. The discussions have included CIA Director ... Dan Sullivan.\n\n[10] Senate Confirms Trump Labor Secretary Pick and Advances Nicole Saphier Nomination - WashingTone (washingtone.com)\n# Senate Confirms Trump Labor ... The Republican-controlled Senate confirmed President Donald Trump’s choice to lead the Labor Department and advanced Dr. Nicole Saphier’s nomination for surgeon general before lawmakers left Washington for recess.",
+  "hash": "769f00ebf0b5ef159863cd2de0f43b6450449f0fbcecae85b2459a12cc3a7131",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 3, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-03T09:05:16+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4015666-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "A movie starring an AI-generated likeness of late actor Val Kilmer will be released next year, the ... Brothers Coerte and John Voorhees announced in March they were ​making the movie, called \"As Deep as the Grave,\" with the blessing of Kilmer's children."
+   },
+   {
+    "title": "Snoop Dogg Rings In Christmas With All-Star Special",
+    "url": "https://www.billboard.com/music/rb-hip-hop/snoop-dogg-christmas-all-star-special-1236393711/",
+    "source": "billboard.com",
+    "published": "",
+    "excerpt": "NBC's \"Christmas Music Snoop\" featured such music guests as Jamie Foxx, Kristin Chenoweth, October London, Nicole Scherzinger, Gwen Stefani and others. ... The Doggfather himself stars in his first holiday special, Christmas With Snoop, which aired Wednesday night on NBC, and featured spots from a glittering lineup of artists, from Jamie Foxx to Kristin Chenoweth, October London, Nicole Scherzinger, Gwen Stefani and others. Looking resplendent in a red dressing gown — think, Snoop Santa – the hip-hop legend inviting his famous friends into a plush hotel suite. Along the way, Jamie Foxx got behind a grand piano for a performance of “Little Drummer Boy,” while October London sang “What Christmas Means to Me,” snippets of which can be seen below. ... Ahead of the special, Snoop exclusively shared his all-time favorite Christmas songs with Billboard, a list that includes The Temptations’ “Silent Night,” James Brown’s “Santa Claus Go Straight to the Ghetto,” Charles Brown, “Please Come Home for Christmas,” and October London’s “No More Mistletoe.”"
+   },
+   {
+    "title": "Vin Diesel Remembers Michael Caine: 'You Remind Us of Our Humanity'",
+    "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/vin-diesel-michael-caine-tribute-the-last-witch-hunter-1235668888/",
+    "source": "rollingstone.com",
+    "published": "",
+    "excerpt": "Vin Diesel shared a moving tribute to Michael Caine following the British actor’s death ... In 2025, Lionsgate announced that Caine was ending his retirement from acting to appear in a sequel to The Last Witch Hunter, which Diesel confirmed took place."
+   },
+   {
+    "title": "Daily Music Headlines December 3rd, 2026 - Daily Music Headlines | Acast",
+    "url": "https://shows.acast.com/daily-music-headlines/episodes/daily-music-headlines-december-3rd-2026",
+    "source": "shows.acast.com",
+    "published": "",
+    "excerpt": "## Daily Music Headlines December 3rd, 2026 Thursday, December 3, 2026 Alicia Keys will headline the Super Bowl LXI opening ceremony on February 14, 2027, nine days after releasing Lovers Rose, her first collaborative album with husband Swizz Beatz. BTS topped Billboard’s October touring chart with $169.5 million and 852,000 tickets sold, bringing their ARIRANG World Tour’s total gross to $755.8 million. billboard.com Foo Fighters announced 19 additional North American dates for their 2027 Take Cover World Tour, featuring rotating guests including Garbage, Public Enemy and St. Vincent. billboard.com Slayyyter announced her biggest tour to date, the 39-city Wor$t Man in the World arena tour, supporting her upcoming album Wor$t Man in America. variety.com Legendary funk and soul saxophonist Maceo Parker, renowned for his work with James Brown, Parliament-Funkadelic and Prince, died December 1 at age 83. rollingstone.com British mobile network O2 apologized for technical problems during the Backstreet Boys’ ticket presale as overwhelming demand prompted the group to double its June 2027 London residency to eight shows. EBiDAN returned to No. 1 on the Billboard Japan Hot 100 with “Yes! Tokyo,” followed by Ayumu Imazu, ENHYPEN, Nearly Equal Joy and Vaundy."
+   },
+   {
+    "title": "Dune 3 First Reactions: Chalamet, Zendaya and Villeneuve Stun Critics",
+    "url": "https://variety.com/2026/film/news/dune-3-first-reactions-chalamet-zendaya-villeneuve-1236961067/",
+    "source": "variety.com",
+    "published": "",
+    "excerpt": "Denis Villeneuve‘s “ Dune: Part Three” has finally been unveiled to members of the film press, who are calling the trilogy-ending installment an “epic conclusion” that “brilliantly brings the story of all three films together.” Fandango correspondent Erik Davis wrote on X that “Dune: Part Three” was “phenomenal,” adding that it felt “very different from its predecessors,” but still ... “Dune: Part Three” pulls from Frank Herbert’s second “Dune” novel, “Dune Messiah,” and picks up nearly two decades after the events of the previous movie. Chalamet reprises the role of Paul “Muad’dib” Atreides, who is now the leader of the universe and must face the consequences of his deadly reign. The supporting cast includes franchise newcomers such as Robert Pattinson opposite returning players Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Charlotte Rampling, Anya Taylor-Joy and Javier Bardem."
+   },
+   {
+    "title": "Elle Fanning announces engagement to Gus Wenner - ABC News",
+    "url": "https://abcnews.com/GMA/Culture/elle-fanning-announces-engagement-gus-wenner/story?id=138620546",
+    "source": "abcnews.com",
+    "published": "",
+    "excerpt": "December 2, 2026, 11:43 PM Elle Fanning is getting married. The \"Margo's Got Money Problems\" star took to Instagram on Wednesday and announced that she is engaged to Rolling Stone executive chairman and entrepreneur Gus Wenner. Fanning shared a series of photos of her and Wenner with the caption, \"Forever.\""
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 2:22 a.m. EST | Features | rutlandherald.com",
+    "url": "https://www.rutlandherald.com/features/ap-entertainment/ap-entertainment-summarybrief-at-2-22-a-m-est/article_f14afdc3-2481-5d39-bc66-114aab5d6051.html",
+    "source": "rutlandherald.com",
+    "published": "",
+    "excerpt": "Maceo Parker, whose saxophone helped define James Brown's funk, dies at 83 LOS ANGELES (AP) — Maceo Parker, the saxophonist whose solos helped define James Brown’s sound, has died at 83. His death was announced Wednesday on his official social media pages. His son told The New York Times that Parker died in North Carolina. Parker joined Brown’s band in 1964 and played on hits like “Papa’s Got a Brand New Bag.” He also played with George Clinton and contributed to recordings by Deee-Lite and Living Colour. Parker later found solo success with “Roots Revisited,” which topped Billboard’s jazz chart. In a 1991 interview, he said listeners often recognized his sound before his name. Movie Review: ‘Behemoth!’ is a love letter to film scores and Pedro Pascal Pedro Pascal plays a talented cellist searching for meaning and catharsis in Tony Gilroy's “Behemoth!” The film features a unique compilation of film composers, who all contributed to various sections of the movie. In her review for The Associated Press, film writer Lindsey Bahr writes that it's a great showcase for Pascal and while “it might not crescendo with anything earth shattering, it’s a solid, smart and original film, a love letter to Los Angeles, to film scores and the session musicians that make them soar.” Rated R, “Behemoth!” is in theaters Friday. ... Spotify Wrapped 2026 is here: Bad Bunny makes history as its most-streamed artist for a fifth time NEW YORK (AP) — Spotify Wrapped's 2026 edition is here. Puerto Rican superstar Bad Bunny is the platform’s most-streamed artist for a record-breaking fifth time. He's followed by Drake, Taylor Swift, The Weeknd and BTS. Spotify unveiled its annual overview of individual listening trends as well as trends from around the world on Wednesday. Users can now access their top artists, songs, genres, albums and podcasts, as well as uncover which artists had the biggest year on the platform. There are new and revised Wrapped features as well. Those include the introduction of “Intro Track,” where users can revisit the first song they streamed this year, and “Top Playlists,” which showcases a user’s most-streamed playlists. ... Bassam Tariq's thriller “Your Mother Your Mother Your Mother” leads the Film Independent Spirit Awards nominations. The dementia drama “Queen at Sea” and Beth de Araújo’s “Josephine” follow closely. Nominees were announced Wednesday by Kate Berlant and John Early on Instagram. All three films are competing for best feature, alongside “Club Kid” and “The Invite.” Mahershala Ali, Juliette Binoche and Julianne Moore are among the lead acting nominees."
+   },
+   {
+    "title": "Chi McBride, actor in Pushing Daisies, House and Hawaii Five-O, dies aged 65 | Television | The Guardian",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/chi-mcbride-dies-aged-65-actor-in-pushing-daisies-house-and-hawaii-five-o",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Chi McBride, the US actor best known for his 30-year career in television including in Pushing Daisies, Hawaii Five-0 and Boston Public, has died aged 65. The actor’s ex-wife, Julissa Marquez, confirmed his death to People magazine on Wednesday. No cause"
+   },
+   {
+    "title": "What To Watch On TV And Streaming Thursday, December 3, 2026",
+    "url": "https://www.tvline.com/2328946/what-to-watch-december-3-2026-tv-shows-movies-streaming/",
+    "source": "tvline.com",
+    "published": "",
+    "excerpt": "### By Any Means Param ... ### Pride and Prejudice Netflix Six-Episode Binge Series premiere: Emma Corrin stars as Elizabeth Bennet in the latest adaptation of the Jane Austen classic, with Jack Lowden as Mr. Darcy and Olivia Colman as Mrs. Bennet."
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 2:22 a.m. EST | Entertainment | wvnews.com",
+    "url": "https://www.wvnews.com/newsfeed/entertainment/ap-entertainment-summarybrief-at-2-22-a-m-est/article_527d9256-0677-5e2c-8166-2d54a7806570.html",
+    "source": "wvnews.com",
+    "published": "",
+    "excerpt": "Puerto Rican superstar Bad Bunny is the platform’s most-streamed artist for a record-breaking fifth time. ... Bassam Tariq's thriller “Your Mother Your Mother Your Mother” leads the Film Independent Spirit Awards nominations. ... Nominees were announced"
+   }
+  ],
+  "text": "[1] Reuters Entertainment News Summary | International (devdiscourse.com)\nA movie starring an AI-generated likeness of late actor Val Kilmer will be released next year, the ... Brothers Coerte and John Voorhees announced in March they were ​making the movie, called \"As Deep as the Grave,\" with the blessing of Kilmer's children.\n\n[2] Snoop Dogg Rings In Christmas With All-Star Special (billboard.com)\nNBC's \"Christmas Music Snoop\" featured such music guests as Jamie Foxx, Kristin Chenoweth, October London, Nicole Scherzinger, Gwen Stefani and others. ... The Doggfather himself stars in his first holiday special, Christmas With Snoop, which aired Wednesday night on NBC, and featured spots from a glittering lineup of artists, from Jamie Foxx to Kristin Chenoweth, October London, Nicole Scherzinger, Gwen Stefani and others. Looking resplendent in a red dressing gown — think, Snoop Santa – the hip-hop legend inviting his famous friends into a plush hotel suite. Along the way, Jamie Foxx got …\n\n[3] Vin Diesel Remembers Michael Caine: 'You Remind Us of Our Humanity' (rollingstone.com)\nVin Diesel shared a moving tribute to Michael Caine following the British actor’s death ... In 2025, Lionsgate announced that Caine was ending his retirement from acting to appear in a sequel to The Last Witch Hunter, which Diesel confirmed took place.\n\n[4] Daily Music Headlines December 3rd, 2026 - Daily Music Headlines | Acast (shows.acast.com)\n## Daily Music Headlines December 3rd, 2026 Thursday, December 3, 2026 Alicia Keys will headline the Super Bowl LXI opening ceremony on February 14, 2027, nine days after releasing Lovers Rose, her first collaborative album with husband Swizz Beatz. BTS topped Billboard’s October touring chart with $169.5 million and 852,000 tickets sold, bringing their ARIRANG World Tour’s total gross to $755.8 million. billboard.com Foo Fighters announced 19 additional North American dates for their 2027 Take Cover World Tour, featuring rotating guests including Garbage, Public Enemy and St. Vincent. …\n\n[5] Dune 3 First Reactions: Chalamet, Zendaya and Villeneuve Stun Critics (variety.com)\nDenis Villeneuve‘s “ Dune: Part Three” has finally been unveiled to members of the film press, who are calling the trilogy-ending installment an “epic conclusion” that “brilliantly brings the story of all three films together.” Fandango correspondent Erik Davis wrote on X that “Dune: Part Three” was “phenomenal,” adding that it felt “very different from its predecessors,” but still ... “Dune: Part Three” pulls from Frank Herbert’s second “Dune” novel, “Dune Messiah,” and picks up nearly two decades after the events of the previous movie. Chalamet reprises the role of Paul “Muad’dib” Atreides, …\n\n[6] Elle Fanning announces engagement to Gus Wenner - ABC News (abcnews.com)\nDecember 2, 2026, 11:43 PM Elle Fanning is getting married. The \"Margo's Got Money Problems\" star took to Instagram on Wednesday and announced that she is engaged to Rolling Stone executive chairman and entrepreneur Gus Wenner. Fanning shared a series of photos of her and Wenner with the caption, \"Forever.\"\n\n[7] AP Entertainment SummaryBrief at 2:22 a.m. EST | Features | rutlandherald.com (rutlandherald.com)\nMaceo Parker, whose saxophone helped define James Brown's funk, dies at 83 LOS ANGELES (AP) — Maceo Parker, the saxophonist whose solos helped define James Brown’s sound, has died at 83. His death was announced Wednesday on his official social media pages. His son told The New York Times that Parker died in North Carolina. Parker joined Brown’s band in 1964 and played on hits like “Papa’s Got a Brand New Bag.” He also played with George Clinton and contributed to recordings by Deee-Lite and Living Colour. Parker later found solo success with “Roots Revisited,” which topped Billboard’s jazz …\n\n[8] Chi McBride, actor in Pushing Daisies, House and Hawaii Five-O, dies aged 65 | Television | The Guardian (theguardian.com)\nChi McBride, the US actor best known for his 30-year career in television including in Pushing Daisies, Hawaii Five-0 and Boston Public, has died aged 65. The actor’s ex-wife, Julissa Marquez, confirmed his death to People magazine on Wednesday. No cause\n\n[9] What To Watch On TV And Streaming Thursday, December 3, 2026 (tvline.com)\n### By Any Means Param ... ### Pride and Prejudice Netflix Six-Episode Binge Series premiere: Emma Corrin stars as Elizabeth Bennet in the latest adaptation of the Jane Austen classic, with Jack Lowden as Mr. Darcy and Olivia Colman as Mrs. Bennet.\n\n[10] AP Entertainment SummaryBrief at 2:22 a.m. EST | Entertainment | wvnews.com (wvnews.com)\nPuerto Rican superstar Bad Bunny is the platform’s most-streamed artist for a record-breaking fifth time. ... Bassam Tariq's thriller “Your Mother Your Mother Your Mother” leads the Film Independent Spirit Awards nominations. ... Nominees were announced",
+  "hash": "6033d559e23101794618aeda03ea6952e2682625ed193547665c52a2f21afe39",
+  "notes": []
+ }
+}
