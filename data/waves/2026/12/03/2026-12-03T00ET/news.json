@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-03T05:04:27+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 3, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-03T05:04:27+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Kyodo News Digest: Dec. 3",
+    "url": "https://english.kyodonews.net/articles/-/93328",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "KATHMANDU - Nepal's government said Wednesday it has officially recognized 3,915 deaths among the 5,285 people who had been declared missing after a devastating flash flood that struck the Himalayan nation in August. Of the ... hailing from 19 countries."
+   },
+   {
+    "title": "Daily World Briefing, Dec. 3-Xinhua",
+    "url": "https://english.news.cn/20261203/e3c889415bba4a58a15ecdf8bc5b005e/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Gaza storm floods over ... More than 20,000 tents sheltering displaced Palestinians across the Gaza Strip have been flooded or damaged, as a storm swept through the coastal enclave, according to a statement by Gaza's government media office on Wednesday."
+   },
+   {
+    "title": "The Hindu Morning Digest: December 3, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-3-2026/article71770620.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "Against the backdrop of chill in bilateral relations, Bangladesh and India started the Sixth India-Bangladesh Joint Boundary Conference (JBC), which will discuss multiple issues, including the demarcation of border posts in riverine territory between the"
+   },
+   {
+    "title": "Yonhap News Summary | Yonhap News Agency",
+    "url": "https://en.yna.co.kr/view/AEN20261203006100320",
+    "source": "en.yna.co.kr",
+    "published": "",
+    "excerpt": "SEOUL -- The ongoing absence of any public mention of denuclearization during the recent summit between North Korean leader Kim Jong-un and Chinese President Xi Jinping does not signal China's recognition of North Korea's long claimed status as a nuclear"
+   },
+   {
+    "title": "HT morning brief Dec 3: Hasina defers Bangladesh return; 24 killed in Ukraine; buzz over Hegseth's exit and more | India News",
+    "url": "https://www.hindustantimes.com/india-news/ht-morning-news-brief-december-3-sheikh-hasina-bangladesh-return-pete-hegseth-ukraine-russia-conflict-sp-congress-jensen-huang-101796265827886.html",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "## Hasina defers Bangladesh return to Dec 31 Former Bangladesh prime minister Sheikh Hasina, who has been living in self-exile in India for more than two years, has postponed her planned return on December 16, saying she will go back by December 31. “I tried to book flight tickets for December 16 but was unable to secure them. I will return to Bangladesh by December 31, hopefully,” she said in an audio message that was shared by her Bangladesh Awami League on its official Facebook page."
+   },
+   {
+    "title": "World news digest for December 3, 2026 | World Watch",
+    "url": "https://worldwatch.media/en/digest/2026-12-03",
+    "source": "worldwatch.media",
+    "published": "",
+    "excerpt": "Iran's Revolutionary Guards said ... In the Democratic Republic of the Congo, the first participants in a trial of an experimental Ebola vaccine were vaccinated on Monday in Bunia, Ituri Province, where the outbreak has killed more than 6,000 people.⁠ 4"
+   },
+   {
+    "title": "Xinhua world news summary at 0030 GMT, Dec. 3-Xinhua",
+    "url": "https://english.news.cn/20261203/79a73fad1e4e49d28605bf6be912c2c4/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "GAZA/RAMALLAH -- More than 20,000 tents sheltering displaced Palestinians across the Gaza Strip have been flooded or ... The statement said the storm affected over 1.5 million displaced Palestinians, worsening the already dire humanitarian conditions."
+   },
+   {
+    "title": "World in 24 Hours: Senate Passes Epstein Bill, Russian Strikes Kill 25 in Ukraine, Nvidia Lawyer Contradicts CEO | Globe TV",
+    "url": "https://globetv.app/news/world-news-24-hours-december-3-2026",
+    "source": "globetv.app",
+    "published": "",
+    "excerpt": "## United States: Senate passes Epstein bill, Nvidia lawyer contradicts CEO The US Senate unanimously approved the Epstein Files Transparency Act II on Wednesday, sending it to President Donald Trump for his signature. Under the bill, lawmakers, state prosecutors and Epstein's victims could take the Justice Department to court over records they say were withheld or redacted without lawful reason. The House passed the measure 419-9 on Tuesday. The White House said Trump had done more for Epstein's victims than anyone but did not say whether he would sign the bill. Nvidia's top lawyer Tim Teter testified behind closed doors on Wednesday and, according to lawmakers, contradicted CEO Jensen Huang's testimony from the previous day. Republican Brian Mast said Teter \"absolutely\" contradicted Huang on several points, while John Moolenaar criticised Teter's \"alarming cluelessness\" about Chinese espionage. Huang is scheduled to appear before the Senate Banking Committee on Thursday. The US Supreme Court heard oral arguments on Wednesday in a challenge to state bans on AR-15-style rifles. The nine justices appeared closely divided after more than two hours of arguments. Solicitor General John Sauer argued for the Trump administration in favour of striking down the bans, which exist in 11 states and the District of Columbia. ## Russia and Ukraine: Russian strikes kill 25, damage German embassy Russian drone and missile attacks across Ukraine killed at least 25 people on Wednesday, Ukrainian officials said. Ten died in Kyiv, where a drone damaged the German embassy's facade and struck the Ukrainian National Opera House, killing an 80-year-old orchestra member. Germany said no embassy staff were injured. Six people were killed and 34 injured in a strike on a bus terminal in Kharkiv. Four deaths were reported in Zaporizhzhia, three in Odesa, and one each in Poltava and Slovyansk. More than 90 people were injured nationwide. President Volodymyr Zelensky described the attacks as \"absolutely deliberate, brazen and vile Russian terror.\" US Secretary of State Marco Rubio warned at a NATO meeting in Brussels that Russia's war in Ukraine risks \"metastasising\" to other countries. He cited drones straying into neighbouring states, Russian missiles landing in Poland, and Ukrainian strikes on Russian tankers off Libya. Russia summoned the Albanian and Libyan ambassadors over the November 22 attack on Russian ships near Benghazi. ## Asia: China tests space weapon, Kim Jong Un wraps up state visit The Pentagon said China tested a space-based weapon system in late October in low-Earth orbit. Reuters reported it was a kinetic weapon capable of hitting a satellite. The Pentagon called space \"a warfighting domain\" and said the test threatens US national security interests. China's foreign ministry said it opposes any arms race in space. North Korean leader Kim Jong Un concluded his first state visit to China since 1982. Kim and President Xi Jinping agreed to deepen political and economic cooperation, with Xi pledging \"firm support\" for Kim's leadership. The visit included a military display and a tour of Tianjin. Xi is expected to meet Donald Trump in Florida later this month. China's military said its aircraft had flown combat readiness patrols above the East China Sea, describing them as an answer to recent Japanese \"provocations.\" The PLA Eastern Theatre Command gave no details of the Japanese actions. ... Heavy rain flooded more than 20,000 tents housing displaced Palestinians in Gaza, Hamas said. Muddy water swamped hospital wards and forced some schools to suspend classes."
+   },
+   {
+    "title": "Top Stories, World News, Breaking News and Headlines - 3 December 2026 | TAMRAH NEWS",
+    "url": "https://tamrahnews.com/daily-edition/top-stories-world-news-breaking-news-headlines-politics-war-updates-elections-business-sports-health-culture-crypto-technology-ai-3-december-2026/",
+    "source": "tamrahnews.com",
+    "published": "",
+    "excerpt": "the ... Abu Dhabi had advocated an immediate and unconditional ceasefire and a transition towards an independent, civilian-led government. Foreign Ministry spokesperson Afra Al Hameli said the UAE believed it could better support peace ... group"
+   },
+   {
+    "title": "03 December 2026 · Japan | The World in Summary",
+    "url": "https://worldinsummary.com/jp/en/editions/2026-12-03/",
+    "source": "worldinsummary.com",
+    "published": "",
+    "excerpt": "### At least 17 killed in violence in Indonesia’s Papua region, police say At least 17 people were killed as violence swept across Indonesia’s Papua region amid heightened tensions surrounding the anniversary of the region’s 1961 independence declaration,"
+   }
+  ],
+  "text": "[1] Kyodo News Digest: Dec. 3 (english.kyodonews.net)\nKATHMANDU - Nepal's government said Wednesday it has officially recognized 3,915 deaths among the 5,285 people who had been declared missing after a devastating flash flood that struck the Himalayan nation in August. Of the ... hailing from 19 countries.\n\n[2] Daily World Briefing, Dec. 3-Xinhua (english.news.cn)\nGaza storm floods over ... More than 20,000 tents sheltering displaced Palestinians across the Gaza Strip have been flooded or damaged, as a storm swept through the coastal enclave, according to a statement by Gaza's government media office on Wednesday.\n\n[3] The Hindu Morning Digest: December 3, 2026 - The Hindu (thehindu.com)\nAgainst the backdrop of chill in bilateral relations, Bangladesh and India started the Sixth India-Bangladesh Joint Boundary Conference (JBC), which will discuss multiple issues, including the demarcation of border posts in riverine territory between the\n\n[4] Yonhap News Summary | Yonhap News Agency (en.yna.co.kr)\nSEOUL -- The ongoing absence of any public mention of denuclearization during the recent summit between North Korean leader Kim Jong-un and Chinese President Xi Jinping does not signal China's recognition of North Korea's long claimed status as a nuclear\n\n[5] HT morning brief Dec 3: Hasina defers Bangladesh return; 24 killed in Ukraine; buzz over Hegseth's exit and more | India News (hindustantimes.com)\n## Hasina defers Bangladesh return to Dec 31 Former Bangladesh prime minister Sheikh Hasina, who has been living in self-exile in India for more than two years, has postponed her planned return on December 16, saying she will go back by December 31. “I tried to book flight tickets for December 16 but was unable to secure them. I will return to Bangladesh by December 31, hopefully,” she said in an audio message that was shared by her Bangladesh Awami League on its official Facebook page.\n\n[6] World news digest for December 3, 2026 | World Watch (worldwatch.media)\nIran's Revolutionary Guards said ... In the Democratic Republic of the Congo, the first participants in a trial of an experimental Ebola vaccine were vaccinated on Monday in Bunia, Ituri Province, where the outbreak has killed more than 6,000 people.⁠ 4\n\n[7] Xinhua world news summary at 0030 GMT, Dec. 3-Xinhua (english.news.cn)\nGAZA/RAMALLAH -- More than 20,000 tents sheltering displaced Palestinians across the Gaza Strip have been flooded or ... The statement said the storm affected over 1.5 million displaced Palestinians, worsening the already dire humanitarian conditions.\n\n[8] World in 24 Hours: Senate Passes Epstein Bill, Russian Strikes Kill 25 in Ukraine, Nvidia Lawyer Contradicts CEO | Globe TV (globetv.app)\n## United States: Senate passes Epstein bill, Nvidia lawyer contradicts CEO The US Senate unanimously approved the Epstein Files Transparency Act II on Wednesday, sending it to President Donald Trump for his signature. Under the bill, lawmakers, state prosecutors and Epstein's victims could take the Justice Department to court over records they say were withheld or redacted without lawful reason. The House passed the measure 419-9 on Tuesday. The White House said Trump had done more for Epstein's victims than anyone but did not say whether he would sign the bill. Nvidia's top lawyer Tim Teter …\n\n[9] Top Stories, World News, Breaking News and Headlines - 3 December 2026 | TAMRAH NEWS (tamrahnews.com)\nthe ... Abu Dhabi had advocated an immediate and unconditional ceasefire and a transition towards an independent, civilian-led government. Foreign Ministry spokesperson Afra Al Hameli said the UAE believed it could better support peace ... group\n\n[10] 03 December 2026 · Japan | The World in Summary (worldinsummary.com)\n### At least 17 killed in violence in Indonesia’s Papua region, police say At least 17 people were killed as violence swept across Indonesia’s Papua region amid heightened tensions surrounding the anniversary of the region’s 1961 independence declaration,",
+  "hash": "eb81a2dcfc35ea6bdff657ebc42409d5fd60c7473a910152061a9487264bdd6b",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 3, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-03T05:04:37+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Dollar rallies on US growth, interest rate bets By Reuters",
+    "url": "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "SINGAPORE, Dec 3 (Reuters) - The dollar swept to a 21-month high against major peers on Thursday as US inflation and growth propel expectations for Federal Reserve rate increases, ahead of jobs data on Friday that could cement a hawkish outlook. ... show"
+   },
+   {
+    "title": "Strong U.S. Growth, 3.8% Year-Over-Year PCE Inflation Weaken Hopes for Large January 2027 Fed Cut | EconoTimes",
+    "url": "https://econotimes.com/Strong-U-S-Growth-3-8-Year-Over-Year-PCE-Inflation-Weaken-Hopes-for-Large-January-2027-Fed-Cut-1782825",
+    "source": "econotimes.com",
+    "published": "",
+    "excerpt": "The reading supports expectations that interest rates will remain elevated and could strengthen the dollar’s appeal to investors seeking yield. ... More support has gone to holding rates steady or raising them, however, and the shift reflects market"
+   },
+   {
+    "title": "US CPI +0.4% in October, core +0.3% for a third month: the numbers behind December hike bets · findailys",
+    "url": "https://findailys.com/en/news/us-cpi-0-4-in-october-core-0-3-for-a-third-month-the-numbers-behind-december-hik-110939",
+    "source": "findailys.com",
+    "published": "",
+    "excerpt": "There is no official October CPI year-over-year rate for the United States, so the checkable figures are the seasonally adjusted monthly changes of +0.4% headline and +0.3% core. ... There is no official October CPI year-over-year rate for the United"
+   },
+   {
+    "title": "PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8%",
+    "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Key Points - The personal consumption expenditures price index rose by a seasonally adjusted 3.8% annual rate in October, nearly twice the Federal Reserve’s target. - Excluding food and energy, so-called core PCE was 3.3%, the Commerce Department said. - The headline number was in line with the Dow Jones consensus estimate, while core PCE was 0.1 percentage point above the forecast. Inflation moved further away from the Federal Reserve's target in October, reinforcing expectations that another interest rate hike is in the cards for December and raising questions about how much more work the central bank will have to do in 2027. The personal consumption expenditures price index, the Fed's preferred inflation gauge, showed a seasonally adjusted 3.8% annual inflation rate, in line with the Dow Jones consensus estimate and nearly twice the central bank's goal. The reading was 0.1 percentage point higher than September. Excluding food and energy, core PCE was 3.3%, the Commerce Department reported Wednesday. That was 0.1 percentage point above the forecast. While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends. A separate report also showed much stronger economic growth for the third quarter, with gross domestic product rising at a 4.3% annualized rate, according to a revised Commerce Department estimate. The strong top-line gain for the economy adds further fuel to the notion that Fed monetary policy is not restricting economic activity. Consumer spending rose 0.3% for the month, which matched the pace of price increases but was 0.1 percentage point lower than forecast. Income, on the other hand, surged 0.7%, much more than the 0.4% estimate. The personal saving rate rose to 4.1%. Stock market futures added to losses following the release, while Treasury yields also were sharply lower. Even with the higher-than-expected core inflation figure, expectations eased a bit for Fed rate hikes in 2027. Traders continued to price in two more increases but lowered odds for a third hike to about 1-in-3, compared to 50-50 on Tuesday, according to the CME Group's FedWatch. \"Inflation is too hot and it will not be brought under control as long as economic demand is also too hot,\" said Chris Rupkey, chief economist at Fwdbonds. The report comes with the market fully pricing in a quarter percentage point interest rate hike when the Fed meets Dec. 8-9. Less certain is how much more rates will need to increase to get inflation back down to the Fed's 2% target. Inflation has been running above target for some 5½ years. Inflation had been drifting lower but spiked again following the late-February attacks on Iran led by the U.S. and Israel. Tariffs also have continued to exert pressure, as has strong demand associated with the artificial intelligence buildout. The White House on Wednesday announced a fresh round of tariffs on 14 trading partners including China, the European Union and Japan. Policymakers generally consider factors such as tariffs and supply shocks to be temporary, but some fear the impact has begun spreading through the economy and could become embedded. \"America's inflation problem is bigger than an energy shock,\" said Heather Long, chief economist at Navy Federal Credit Union. The large upward increase in GDP came from revisions to investment as well as consumer and government spending. Consumer spending, which accounts for about two-thirds of all economic activity, rose 4.2% in the third quarter. A metric known as real final sales to private domestic purchasers, which Fed officials regard as a key indicator of underlying demand, jumped 5.8%, reflecting an upward revision of 0.9 percentage point."
+   },
+   {
+    "title": "US economy feels pressure as Iran war drives up fuel, food and inflation costs - [İLKHA] Ilke News Agency",
+    "url": "https://ilkha.com/english/world/us-economy-feels-pressure-as-iran-war-drives-up-fuel-food-and-inflation-costs-538102",
+    "source": "ilkha.com",
+    "published": "",
+    "excerpt": "Thursday, December 3, 2026 ... A hundred days into the ongoing US-Israel war ... Petrol prices reached an average of $4.22 per gallon for regular fuel, compared to $2.98 before the escalation, according to the American Automobile Association (AAA)."
+   },
+   {
+    "title": "Watch Biden's economic adviser on inflation, possible recession | PBS News Hour | PBS SoCal",
+    "url": "https://www.pbssocal.org/shows/newshour/clip/biden-agenda-1675205976",
+    "source": "pbssocal.org",
+    "published": "",
+    "excerpt": "We're learning more this week about the strength of the economy and whether high inflation ... The Federal Reserve is expected to raise interest rates by another quarter of a point and the next labor report will show whether job growth is still slowing."
+   },
+   {
+    "title": "Austan Goolsbee Calls Inflation 'Borderline Disturbing', Fed Official Says - TellingPointy",
+    "url": "https://tellingpointy.com/business/austan-goolsbee-calls-inflation-borderline-disturbing-fed-official-says/",
+    "source": "tellingpointy.com",
+    "published": "",
+    "excerpt": "call ... Goolsbee told PBS NewsHour that price pressures have developed into a genuine ... “We’ve got a real inflation issue on our hands that has been developing, and we’re going to have to deal with that,” Goolsbee said in the interview on Tuesday."
+   },
+   {
+    "title": "PCE Inflation at 3.8% as Tariffs Raise Rate-Hike Risk — Path & Pay",
+    "url": "https://pathandpay.com/articles/pce-inflation-hits-3-8-as-new-tariffs-push-fed-toward-back-to-back-hikes",
+    "source": "pathandpay.com",
+    "published": "",
+    "excerpt": "- Government consumption revised up to 5.7% from ... Alternative measures captured the same heat: the average of GDP to gross domestic income rose 4.4%, gross domestic purchases 7.4%, and core GDP, which excludes inventories, trade and government, 5.8%."
+   },
+   {
+    "title": "Personal Consumption Expenditures Price Index | U.S. Bureau of Economic Analysis (BEA)",
+    "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
+    "source": "bea.gov",
+    "published": "",
+    "excerpt": "| Change From Month One Year Ago | | | --- | --- | | October 2026 | +3.8% | | September 2026 | +3.7% | | August 2026 | +3.5% | | July 2026 | +3.4% | The PCE price index, released each month in the Personal Income and Outlays report, reflects changes in"
+   },
+   {
+    "title": "Wall Street Sells Off as October Consumer Prices Exceed Forecasts - Time News",
+    "url": "https://time.news/wall-street-sells-off-as-october-consumer-prices-exceed-forecasts/",
+    "source": "time.news",
+    "published": "",
+    "excerpt": "Analysts polled by Dow Jones had expected a 0.3 percent increase in the headline index. Energy prices continued to climb, rising 0.7 percent in October after a 5.2 percent jump in September, driven largely by higher costs stemming from the Iran war."
+   }
+  ],
+  "text": "[1] Dollar rallies on US growth, interest rate bets By Reuters (investing.com)\nSINGAPORE, Dec 3 (Reuters) - The dollar swept to a 21-month high against major peers on Thursday as US inflation and growth propel expectations for Federal Reserve rate increases, ahead of jobs data on Friday that could cement a hawkish outlook. ... show\n\n[2] Strong U.S. Growth, 3.8% Year-Over-Year PCE Inflation Weaken Hopes for Large January 2027 Fed Cut | EconoTimes (econotimes.com)\nThe reading supports expectations that interest rates will remain elevated and could strengthen the dollar’s appeal to investors seeking yield. ... More support has gone to holding rates steady or raising them, however, and the shift reflects market\n\n[3] US CPI +0.4% in October, core +0.3% for a third month: the numbers behind December hike bets · findailys (findailys.com)\nThere is no official October CPI year-over-year rate for the United States, so the checkable figures are the seasonally adjusted monthly changes of +0.4% headline and +0.3% core. ... There is no official October CPI year-over-year rate for the United\n\n[4] PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8% (cnbc.com)\nKey Points - The personal consumption expenditures price index rose by a seasonally adjusted 3.8% annual rate in October, nearly twice the Federal Reserve’s target. - Excluding food and energy, so-called core PCE was 3.3%, the Commerce Department said. - The headline number was in line with the Dow Jones consensus estimate, while core PCE was 0.1 percentage point above the forecast. Inflation moved further away from the Federal Reserve's target in October, reinforcing expectations that another interest rate hike is in the cards for December and raising questions about how much more work the …\n\n[5] US economy feels pressure as Iran war drives up fuel, food and inflation costs - [İLKHA] Ilke News Agency (ilkha.com)\nThursday, December 3, 2026 ... A hundred days into the ongoing US-Israel war ... Petrol prices reached an average of $4.22 per gallon for regular fuel, compared to $2.98 before the escalation, according to the American Automobile Association (AAA).\n\n[6] Watch Biden's economic adviser on inflation, possible recession | PBS News Hour | PBS SoCal (pbssocal.org)\nWe're learning more this week about the strength of the economy and whether high inflation ... The Federal Reserve is expected to raise interest rates by another quarter of a point and the next labor report will show whether job growth is still slowing.\n\n[7] Austan Goolsbee Calls Inflation 'Borderline Disturbing', Fed Official Says - TellingPointy (tellingpointy.com)\ncall ... Goolsbee told PBS NewsHour that price pressures have developed into a genuine ... “We’ve got a real inflation issue on our hands that has been developing, and we’re going to have to deal with that,” Goolsbee said in the interview on Tuesday.\n\n[8] PCE Inflation at 3.8% as Tariffs Raise Rate-Hike Risk — Path & Pay (pathandpay.com)\n- Government consumption revised up to 5.7% from ... Alternative measures captured the same heat: the average of GDP to gross domestic income rose 4.4%, gross domestic purchases 7.4%, and core GDP, which excludes inventories, trade and government, 5.8%.\n\n[9] Personal Consumption Expenditures Price Index | U.S. Bureau of Economic Analysis (BEA) (bea.gov)\n| Change From Month One Year Ago | | | --- | --- | | October 2026 | +3.8% | | September 2026 | +3.7% | | August 2026 | +3.5% | | July 2026 | +3.4% | The PCE price index, released each month in the Personal Income and Outlays report, reflects changes in\n\n[10] Wall Street Sells Off as October Consumer Prices Exceed Forecasts - Time News (time.news)\nAnalysts polled by Dow Jones had expected a 0.3 percent increase in the headline index. Energy prices continued to climb, rising 0.7 percent in October after a 5.2 percent jump in September, driven largely by higher costs stemming from the Iran war.",
+  "hash": "87bc816e2da28a3f30177361c8cd255d47d016dc48eebb4c02134533b098cdd7",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 3, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-03T05:04:48+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "US Congress sends bill to force release of more Epstein files to Trump after it's passed in the Senate | Euronews",
+    "url": "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "By Emma De Ruiter Published on 3 December 2026 - 5:12 GMT+1 ## The Senate approved the Epstein Files Transparency Act II by unanimous consent, with no recorded vote, a day after it cleared the House of Representatives by an overwhelming 419-4 vote. It now goes to Trump, who has not said whether he will sign it. The Senate passed a bill by voice vote Wednesday to allow state attorneys general and victims of Jeffrey Epstein to sue the government for the release of records related to the disgraced financier. The bill, which was approved by the House on Tuesday, now goes to President Donald Trump. The White House did not directly answer when asked whether the president intends to sign the bill, but noted that he had signed earlier Epstein legislation and the Justice Department had released millions of files to Congress. The department has criticised the new legislation as deeply flawed. “President Trump has done more for Epstein’s victims than anyone before him,” White House spokeswoman Lauren Bis said in a statement. It’s the second time in just over a year that the House has voted to release Epstein files over the objections of Republican leadership. It’s also the second time the Senate cleared Epstein legislation without a single objection. The Epstein scandal has been a rare political vulnerability for the president, triggering one of the first serious rifts with his fiercely loyal MAGA movement. Once friends with Epstein, Trump is mentioned thousands of times in records already released, although many references are in news clippings and US authorities have not accused him of participating in Epstein's crimes. The legislation is designed to strengthen a law passed last year requiring the release of government records concerning Epstein, the disgraced financier who died in a New York jail in 2019 while awaiting trial on sex-trafficking charges. That law lacked an explicit mechanism allowing victims and lawmakers to force compliance through the courts. \"The victims deserve justice that they're not getting,\" Republican Representative Thomas Massie, a leading architect of both measures, said during Tuesday's House debate. Massie has accused the Justice Department of failing to comply with the original legislation, despite releasing millions of pages of investigative records. Lawmakers and survivors have accused the department of excessive redactions and withholding records that could shed light on Epstein's powerful associates and the handling of earlier investigations. The bill's passage marks another unusual bipartisan challenge to Trump, who initially opposed last year's Epstein transparency law before reversing course as congressional support became overwhelming."
+   },
+   {
+    "title": "State Department sees high-level departures before Democrats take control of Congress",
+    "url": "https://apnews.com/article/us-trump-state-department-rubio-diplomats-0a19b524e52b152ce46de920812a9f56",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "WASHINGTON (AP) — A number of high-level State Department officials have left the agency in recent months, choosing to retire or resign or having been asked to leave as the Trump administration gears up for what are expected to be multiple congressional"
+   },
+   {
+    "title": "Investigation into border czar Tom Homan closed for 'resource or other reasons': Emails - ABC News",
+    "url": "https://abcnews.com/Politics/investigation-border-czar-tom-homan-closed-resource-reasons/story?id=138615381",
+    "source": "abcnews.com",
+    "published": "",
+    "excerpt": "The ... Homan had been recorded allegedly accepting cash from FBI agents posing as business executives, multiple sources familiar with the matter told ABC News in September 2025 when the probe first came to light. Homan has denied any wrongdoing."
+   },
+   {
+    "title": "Judge grills DOJ official over misconduct claims in failed case against ICE protesters",
+    "url": "https://www.nbcnews.com/politics/justice-department/judge-grills-doj-official-misconduct-claims-failed-caseagainst-ice-pro-rcna612401",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "CHICAGO — A top federal prosecutor faced tough questions Wednesday from a judge over whether he’d been honest with the court about his communications with Trump administration officials in a botched case against ICE protesters, including Democratic political figures. U.S. Attorney for the Northern District of Illinois Andrew Boutros appeared at an unusual hearing before U.S. District Judge April Perry, who is considering whether to appoint outside counsel to pursue criminal contempt charges against federal prosecutors. Boutros insisted he received no direction about the case from Justice Department leadership, even though he acknowledged talking with them about the case. “I never intended to mislead this court, defraud this court,” Boutros told Perry, later adding that there was “zero, zero, zero intention to deceive you, or trick you.” Last fall, federal officials arrested protesters who were accused of blocking vehicles during a demonstration at an ICE detention center in Broadview, Illinois. ... The case, marred by accusations of prosecutorial misconduct, eventually collapsed and all felony charges have been dismissed. The Justice"
+   },
+   {
+    "title": "AP News Summary at 10:38 p.m. EST | National News | mankatofreepress.com",
+    "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-7-48-p-m-est/article_22689643-5110-5662-b75f-c9f381a3167e.html",
+    "source": "mankatofreepress.com",
+    "published": "",
+    "excerpt": "WASHINGTON (AP) — The Supreme Court seems ... The justices on Wednesday heard arguments in challenges to laws banning semiautomatic rifles like the AR-15 in Connecticut and the Chicago area, with implications for about a dozen states and multiple cities."
+   },
+   {
+    "title": "Jensen Huang's House testimony draws criticism; Schumer wins Senate leadership battle",
+    "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
+    "source": "cbsnews.com",
+    "published": "",
+    "excerpt": "- Sen. Chuck Schumer of New York emerged victorious in Senate Democrats' leadership election on Tuesday, defeating a challenge from the left by Maryland Sen. Chris Van Hollen. - The ... Schumer called the vote \"one of the greatest honors of my life.\""
+   },
+   {
+    "title": "HT morning brief Dec 3: Hasina defers Bangladesh return; 24 killed in Ukraine; buzz over Hegseth's exit and more | India News",
+    "url": "https://www.hindustantimes.com/india-news/ht-morning-news-brief-december-3-sheikh-hasina-bangladesh-return-pete-hegseth-ukraine-russia-conflict-sp-congress-jensen-huang-101796265827886.html",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "President Donald Trump has sounded out aides and close associates about who could take over as US defense secretary if Pete Hegseth leaves the post, according to a report by The Washington Post. The discussions have included CIA Director John Ratcliffe,"
+   },
+   {
+    "title": "Senate Confirms Trump Labor Secretary Pick and Advances Nicole Saphier Nomination - WashingTone",
+    "url": "https://washingtone.com/ntvbtk-senate-confirms-trump-labor-secretary-pick-and-advances-nicole-saphier-nomination",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "# Senate Confirms Trump Labor ... The Republican-controlled Senate confirmed President Donald Trump’s choice to lead the Labor Department and advanced Dr. Nicole Saphier’s nomination for surgeon general before lawmakers left Washington for recess."
+   },
+   {
+    "title": "Supreme Court Permits Trump Administration to Temporarily Resume Migrant Deportations to Third Countries - WashingTone",
+    "url": "https://washingtone.com/nzekmm-supreme-court-permits-trump-administration-to-temporarily-resume-migrant-deportations-to-third-countries",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "Thursday, Dec 03, 2026 WashingTone # Supreme Court Permits Trump Administration to Temporarily Resume Migrant Deportations to Third Countries A deeply divided Supreme Court granted an emergency request from the Department of Justice allowing federal immigration authorities to restart a controversial policy of deporting asylum seekers to third countries where they have no prior connections. The ruling provides the Trump administration with a significant, albeit temporary, victory in its efforts to dramatically curtail undocumented border crossings."
+   },
+   {
+    "title": "Democrats prepare for investigation into ICE hiring practices",
+    "url": "https://www.ms.now/news/democrats-prepare-investigation-ice-hiring-practices-maggie-hassan",
+    "source": "ms.now",
+    "published": "",
+    "excerpt": "Maggie ... In a letter reviewed by MS NOW, Hassan calls on the acting head of ICE, David Venturella, to share information about “agents who reportedly were hired without basic vetting, and who may pose serious risks to public safety, law enforcement, and"
+   }
+  ],
+  "text": "[1] US Congress sends bill to force release of more Epstein files to Trump after it's passed in the Senate | Euronews (euronews.com)\nBy Emma De Ruiter Published on 3 December 2026 - 5:12 GMT+1 ## The Senate approved the Epstein Files Transparency Act II by unanimous consent, with no recorded vote, a day after it cleared the House of Representatives by an overwhelming 419-4 vote. It now goes to Trump, who has not said whether he will sign it. The Senate passed a bill by voice vote Wednesday to allow state attorneys general and victims of Jeffrey Epstein to sue the government for the release of records related to the disgraced financier. The bill, which was approved by the House on Tuesday, now goes to President Donald …\n\n[2] State Department sees high-level departures before Democrats take control of Congress (apnews.com)\nWASHINGTON (AP) — A number of high-level State Department officials have left the agency in recent months, choosing to retire or resign or having been asked to leave as the Trump administration gears up for what are expected to be multiple congressional\n\n[3] Investigation into border czar Tom Homan closed for 'resource or other reasons': Emails - ABC News (abcnews.com)\nThe ... Homan had been recorded allegedly accepting cash from FBI agents posing as business executives, multiple sources familiar with the matter told ABC News in September 2025 when the probe first came to light. Homan has denied any wrongdoing.\n\n[4] Judge grills DOJ official over misconduct claims in failed case against ICE protesters (nbcnews.com)\nCHICAGO — A top federal prosecutor faced tough questions Wednesday from a judge over whether he’d been honest with the court about his communications with Trump administration officials in a botched case against ICE protesters, including Democratic political figures. U.S. Attorney for the Northern District of Illinois Andrew Boutros appeared at an unusual hearing before U.S. District Judge April Perry, who is considering whether to appoint outside counsel to pursue criminal contempt charges against federal prosecutors. Boutros insisted he received no direction about the case from Justice …\n\n[5] AP News Summary at 10:38 p.m. EST | National News | mankatofreepress.com (mankatofreepress.com)\nWASHINGTON (AP) — The Supreme Court seems ... The justices on Wednesday heard arguments in challenges to laws banning semiautomatic rifles like the AR-15 in Connecticut and the Chicago area, with implications for about a dozen states and multiple cities.\n\n[6] Jensen Huang's House testimony draws criticism; Schumer wins Senate leadership battle (cbsnews.com)\n- Sen. Chuck Schumer of New York emerged victorious in Senate Democrats' leadership election on Tuesday, defeating a challenge from the left by Maryland Sen. Chris Van Hollen. - The ... Schumer called the vote \"one of the greatest honors of my life.\"\n\n[7] HT morning brief Dec 3: Hasina defers Bangladesh return; 24 killed in Ukraine; buzz over Hegseth's exit and more | India News (hindustantimes.com)\nPresident Donald Trump has sounded out aides and close associates about who could take over as US defense secretary if Pete Hegseth leaves the post, according to a report by The Washington Post. The discussions have included CIA Director John Ratcliffe,\n\n[8] Senate Confirms Trump Labor Secretary Pick and Advances Nicole Saphier Nomination - WashingTone (washingtone.com)\n# Senate Confirms Trump Labor ... The Republican-controlled Senate confirmed President Donald Trump’s choice to lead the Labor Department and advanced Dr. Nicole Saphier’s nomination for surgeon general before lawmakers left Washington for recess.\n\n[9] Supreme Court Permits Trump Administration to Temporarily Resume Migrant Deportations to Third Countries - WashingTone (washingtone.com)\nThursday, Dec 03, 2026 WashingTone # Supreme Court Permits Trump Administration to Temporarily Resume Migrant Deportations to Third Countries A deeply divided Supreme Court granted an emergency request from the Department of Justice allowing federal immigration authorities to restart a controversial policy of deporting asylum seekers to third countries where they have no prior connections. The ruling provides the Trump administration with a significant, albeit temporary, victory in its efforts to dramatically curtail undocumented border crossings.\n\n[10] Democrats prepare for investigation into ICE hiring practices (ms.now)\nMaggie ... In a letter reviewed by MS NOW, Hassan calls on the acting head of ICE, David Venturella, to share information about “agents who reportedly were hired without basic vetting, and who may pose serious risks to public safety, law enforcement, and",
+  "hash": "68fe4f9806665358a0ca578b9a9c4c9c97519da797764ee1a2c08bddfce339cd",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 3, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-03T05:04:59+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4015522-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Ugandan musician Jose Chameleone, a pioneer of the country's modern music industry whose songs about hardship, love and everyday life resonated across East and Central Africa, has died at 47, drawing tributes from across the continent. The death of"
+   },
+   {
+    "title": "Elle Fanning announces engagement to Gus Wenner - Good Morning America",
+    "url": "https://www.goodmorningamerica.com/culture/story/elle-fanning-announces-engagement-gus-wenner-138620546",
+    "source": "goodmorningamerica.com",
+    "published": "",
+    "excerpt": "December 03, 2026, 4:43 AM Elle Fanning is getting married. The \"Margo's Got Money Problems\" star took to Instagram on Wednesday and announced that she is engaged to Rolling Stone executive chairman and entrepreneur Gus Wenner. Fanning shared a series of photos of her and Wenner with the caption, \"Forever.\""
+   },
+   {
+    "title": "Music: news and new releases - la Repubblica.it",
+    "url": "https://www.repubblica.it/en/entertainment/music/",
+    "source": "repubblica.it",
+    "published": "",
+    "excerpt": "## Pinguini Tattici Nucleari, life in a ‘Replay’: ‘A band teaches you more about how to live in the world than military service’ On the new album, 12 songs explore the past, present and future, navigating between hope and melancholy. “It must be turning 30,” confesses frontman and new father Riccardo Zanotti. “Sanremo? A detour from the indie path: we might go back for the adrenaline rush it gives” by Patrizio Ruviglioni 03 December 2026 ## We have had a sneak preview of the new Mina album. She sings about cinema and pays tribute to Ornella Vanoni On her new mini-album, due for release on 11 December, the great artist presents three previously unreleased tracks and a new rendition of “Settembre”: all songs chosen by Özpetek for his new film “In Joy and in Sorrow” by Gino Castaldo 03 December 2026 ## Marco Mengoni: “After my bereavement, I feared I wouldn’t make it; therapy saved me” A chat with the singer-songwriter who released ‘Felice sì, ma tutto sbagliato’ on 11 December, three years on from his last album. The loss of his mother, his journey to come to terms with the trauma. His reflections on current affairs. “The future lies with the young people who take to the streets… by Alessandra Vitali 03 December 2026"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 10:32 p.m. EST | Features | rutlandherald.com",
+    "url": "https://www.rutlandherald.com/features/ap-entertainment/ap-entertainment-summarybrief-at-10-32-p-m-est/article_888770fe-101e-5edf-9249-0cc2fb37553b.html",
+    "source": "rutlandherald.com",
+    "published": "",
+    "excerpt": "NEW YORK (AP) — Spotify Wrapped's 2026 edition is here. Puerto Rican superstar Bad Bunny is the platform’s most-streamed artist for a record-breaking fifth time. ... Spotify unveiled its annual overview of individual listening trends as well as trends from"
+   },
+   {
+    "title": "Elle Fanning Engaged to Gus Wenner of Rolling Stone After Dating 3 Years",
+    "url": "https://www.eonline.com/news/1438566/elle-fanning-engaged-to-gus-wenner-of-rolling-stone-after-dating-3-years",
+    "source": "eonline.com",
+    "published": "",
+    "excerpt": "Dec 03, 2026 12:45 AM Tags ... The Hunger Games: Sunrise on the Reaping star revealed that she's engaged to magazine exec Gus Wenner after more than three years of dating, sharing photos of his romantic wintery proposal on Instagram Dec. 2. ... congrat"
+   },
+   {
+    "title": "Dune Part Three World Premiere Photos: Zendaya, Timothée Chalamet Stun",
+    "url": "https://variety.com/gallery/dune-three-premiere-photos-zendaya-timothee-chalamet/",
+    "source": "variety.com",
+    "published": "",
+    "excerpt": "1, but was postponed to the following day due to severe storm warnings. ... announcing the date change read, “Due to the forecast for severe weather in Los Angeles and in ... The safety of our guests, talent and those working on the event is our priority.”"
+   },
+   {
+    "title": "Denis Villeneuve Was Manifesting Robert Pattinson Collab Before Dune, Bond",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-robert-pattinson-collab-dune-james-bond-1236766601/",
+    "source": "hollywoodreporter.com",
+    "published": "",
+    "excerpt": "At the Dune: Part Three premiere ... “Zendaya loved working with Robert, but the idea of working with Robert for that part [in Dune: Part Three], I learned that after the fact, because personally, he was my first choice for Scytale,” Villeneuve shared."
+   },
+   {
+    "title": "Song Hye-kyo Says Third Project With Noh Hee-kyung Still Difficult",
+    "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/03/R3SV6PGX4NHGXH2AWEZHGVBIAA/",
+    "source": "chosun.com",
+    "published": "",
+    "excerpt": "By Sports Chosun 입력 2026.12.03. 13:11 Actor Song Hye-kyo said, \"This is my third project with writer Noh Hee-kyung, and it's still difficult.\" On the morning of the 3rd, a production presentation for the Netflix series \"Tantara\" (written by Noh Hee-kyung, directed by Lee Yoon-jung) was held at the Fairmont Ambassador Seoul in Yeongdeungpo-gu, Seoul. The event was attended by Song Hye-kyo, who plays Min-ja, a fearless manager who overcomes childhood adversity to enter the music industry; Gong Yoo, who plays Dong-gu, Min-ja's friend and fellow manager who acts boldly to protect her; Kim Seol-hyun, who plays Min-hee, a rookie singer Min-ja and Dong-gu are devoted to; Cha Seung-won, who plays Seok Gil-yeo, a top composer who turns rookies into stars; Kim Jung-woo, who plays Jae-gwan, a radio producer and childhood friend of Min-ja and Dong-gu; as well as writer Noh Hee-kyung and director Lee Yoon-jung. Song, who is working with Noh Hee-kyung for the third time, said, \"I'm always in touch with writer Noh, so I didn't realize so much time had passed. I was lucky to work on three projects, and as expected, it was very difficult and challenging, but there was a sense of fulfillment in the process of creating it. Now, regardless of the outcome, I'm grateful and happy just to have been part of this project. Even after three projects with writer Noh Hee-kyung, it's still difficult,\" Song joked. \"Tantara\" is set in the Korean entertainment industry of the 1960s to 1980s, an era rife with brutality and violence, and tells the coming-of-age story of people who had nothing but threw themselves into the industry in pursuit of dazzling success. The cast includes Song Hye-kyo, Gong Yoo, Kim Seol-hyun, Cha Seung-won, and Lee Ha-nee. The script is by Noh Hee-kyung, known for \"Worlds Within,\" \"That Winter, the Wind Blows,\" \"It's Okay, That's Love,\" and \"Our Blues,\" and the series is directed by Lee Yoon-jung, whose credits include \"Coffee Prince,\" \"Golden Time,\" \"Cheese in the Trap,\" and \"Summer Strike.\" The series will be released worldwide on Netflix on the 11th."
+   },
+   {
+    "title": "[2026.12.03] “2026년도 가장 태연다운 앨범”…고음 대신 온도로 말하다 [SS뮤직] 외 | Hanteo News",
+    "url": "https://www.hanteonews.com/ko/article/94242",
+    "source": "hanteonews.com",
+    "published": "",
+    "excerpt": "# [2026.12.03] “2026년도 가장 태연다운 앨범”…고음 대신 온도로 말하다 [SS뮤직] 외 · 2026년 12월 3일 💙니쥬 - 니쥬, 첫 홀리데이 송 '졸리 졸리'…박진영·다현 뮤비 출연 https://m.entertain.naver.com/now/article/003/0014359816 ... - 웬디, 글로벌 차트 삼켰다…아이튠즈 16개 지역 정상"
+   },
+   {
+    "title": "Timef - Minimalist News Time Flow",
+    "url": "https://timef.com/source/rollingstone.com/",
+    "source": "timef.com",
+    "published": "",
+    "excerpt": "- Britney Spears Says Long-Awaited Debut of Her Jewelry Line Is ... - Troye Sivan and Role Model Switch Places in Spotify Wrapped Video Troll rollingstone.com 2026-12-03 00:10:46 The artists' top fans got a surprise message from the streaming platform"
+   }
+  ],
+  "text": "[1] Reuters Entertainment News Summary | International (devdiscourse.com)\nUgandan musician Jose Chameleone, a pioneer of the country's modern music industry whose songs about hardship, love and everyday life resonated across East and Central Africa, has died at 47, drawing tributes from across the continent. The death of\n\n[2] Elle Fanning announces engagement to Gus Wenner - Good Morning America (goodmorningamerica.com)\nDecember 03, 2026, 4:43 AM Elle Fanning is getting married. The \"Margo's Got Money Problems\" star took to Instagram on Wednesday and announced that she is engaged to Rolling Stone executive chairman and entrepreneur Gus Wenner. Fanning shared a series of photos of her and Wenner with the caption, \"Forever.\"\n\n[3] Music: news and new releases - la Repubblica.it (repubblica.it)\n## Pinguini Tattici Nucleari, life in a ‘Replay’: ‘A band teaches you more about how to live in the world than military service’ On the new album, 12 songs explore the past, present and future, navigating between hope and melancholy. “It must be turning 30,” confesses frontman and new father Riccardo Zanotti. “Sanremo? A detour from the indie path: we might go back for the adrenaline rush it gives” by Patrizio Ruviglioni 03 December 2026 ## We have had a sneak preview of the new Mina album. She sings about cinema and pays tribute to Ornella Vanoni On her new mini-album, due for release on 11 …\n\n[4] AP Entertainment SummaryBrief at 10:32 p.m. EST | Features | rutlandherald.com (rutlandherald.com)\nNEW YORK (AP) — Spotify Wrapped's 2026 edition is here. Puerto Rican superstar Bad Bunny is the platform’s most-streamed artist for a record-breaking fifth time. ... Spotify unveiled its annual overview of individual listening trends as well as trends from\n\n[5] Elle Fanning Engaged to Gus Wenner of Rolling Stone After Dating 3 Years (eonline.com)\nDec 03, 2026 12:45 AM Tags ... The Hunger Games: Sunrise on the Reaping star revealed that she's engaged to magazine exec Gus Wenner after more than three years of dating, sharing photos of his romantic wintery proposal on Instagram Dec. 2. ... congrat\n\n[6] Dune Part Three World Premiere Photos: Zendaya, Timothée Chalamet Stun (variety.com)\n1, but was postponed to the following day due to severe storm warnings. ... announcing the date change read, “Due to the forecast for severe weather in Los Angeles and in ... The safety of our guests, talent and those working on the event is our priority.”\n\n[7] Denis Villeneuve Was Manifesting Robert Pattinson Collab Before Dune, Bond (hollywoodreporter.com)\nAt the Dune: Part Three premiere ... “Zendaya loved working with Robert, but the idea of working with Robert for that part [in Dune: Part Three], I learned that after the fact, because personally, he was my first choice for Scytale,” Villeneuve shared.\n\n[8] Song Hye-kyo Says Third Project With Noh Hee-kyung Still Difficult (chosun.com)\nBy Sports Chosun 입력 2026.12.03. 13:11 Actor Song Hye-kyo said, \"This is my third project with writer Noh Hee-kyung, and it's still difficult.\" On the morning of the 3rd, a production presentation for the Netflix series \"Tantara\" (written by Noh Hee-kyung, directed by Lee Yoon-jung) was held at the Fairmont Ambassador Seoul in Yeongdeungpo-gu, Seoul. The event was attended by Song Hye-kyo, who plays Min-ja, a fearless manager who overcomes childhood adversity to enter the music industry; Gong Yoo, who plays Dong-gu, Min-ja's friend and fellow manager who acts boldly to protect her; Kim …\n\n[9] [2026.12.03] “2026년도 가장 태연다운 앨범”…고음 대신 온도로 말하다 [SS뮤직] 외 | Hanteo News (hanteonews.com)\n# [2026.12.03] “2026년도 가장 태연다운 앨범”…고음 대신 온도로 말하다 [SS뮤직] 외 · 2026년 12월 3일 💙니쥬 - 니쥬, 첫 홀리데이 송 '졸리 졸리'…박진영·다현 뮤비 출연 https://m.entertain.naver.com/now/article/003/0014359816 ... - 웬디, 글로벌 차트 삼켰다…아이튠즈 16개 지역 정상\n\n[10] Timef - Minimalist News Time Flow (timef.com)\n- Britney Spears Says Long-Awaited Debut of Her Jewelry Line Is ... - Troye Sivan and Role Model Switch Places in Spotify Wrapped Video Troll rollingstone.com 2026-12-03 00:10:46 The artists' top fans got a surprise message from the streaming platform",
+  "hash": "3bd2331aab81cda8ff91d6ab1c05660455a643a335581a5fa005eddc615136a5",
+  "notes": []
+ }
+}
