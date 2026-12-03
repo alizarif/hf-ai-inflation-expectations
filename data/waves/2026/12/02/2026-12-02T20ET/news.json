@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-03T01:04:29+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 2, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-03T01:04:29+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Edition for December 2, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6044315/morning-edition-for-december-2-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Massive storm brings flooding and debris flows to Southern California by Leila Fadel, Vanessa Romo ... ### Senate Democrats select Chuck Schumer to serve as majority leader ... ### Lawmakers describe closed-door testimony by Nvidia's Jensen Huang"
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/12/02/nx-s1-6047122/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "December 2, 2026 4:44 AM ET Heard on Morning Edition ... Michel ... Lawmakers say Jensen Huang's closed-door testimony raises concerns about the CEO's behavior, massive storm triggers flooding in Southern California, investor Warren Buffett dies at 96."
+   },
+   {
+    "title": "Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian",
+    "url": "https://www.theguardian.com/theguardian/2026/dec/02",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Wednesday ... ## UK news - ### Young disabled people could lose hundreds a month under benefits overhaul, modelling shows Charities warn Milburn proposals to scrap disability benefits for most under-25s risk deepening poverty and harming job prospects"
+   },
+   {
+    "title": "Morning Briefing: Dec. 2, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-2-2026/4144775",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Here’s a rundown of all the news you need to start your Wednesday, including Israeli occupiers setting fire to a church in the occupied West Bank, Israeli Prime Minister-designate Gadi Eisenkot announcing coalition agreements with all Change Bloc parties ahead of the government’s formation, Saudi Arabia and Qatar signing a defense cooperation agreement, US President Donald Trump saying that Türkiye will get F-35 jets, and a UN human rights report finding reasonable grounds to believe that Israel committed war crimes in Lebanon this year. ... The Saudi minister did not disclose the terms of the agreement. ... - UN report finds ‘reasonable grounds’ to believe Israel committed war crimes in Lebanon since March 2026 A UN human rights report found reasonable grounds to believe that Israel committed war crimes in Lebanon since March 2026, saying some of its actions may also have amounted to crimes against humanity. The 188-page assessment by the UN Human Rights Office examines violations committed during the conflict between March and June 2026. The report documented cases of civilians killed by Israeli forces, including clearly identifiable paramedics hit in drone strikes. It said there were reasonable grounds to believe that Israeli forces deliberately killed the rescue workers. It also documented Israeli airstrikes on more than 100 locations within 10 minutes on April 8. At least 370 people were killed in the attacks, according to Lebanese authorities."
+   },
+   {
+    "title": "Headlines for December 2, 2026 – Radio Free",
+    "url": "https://www.radiofree.org/2026/12/02/headlines-for-december-2-2026/",
+    "source": "radiofree.org",
+    "published": "",
+    "excerpt": "Senate Democrats Reelect New York York Senator Chuck Schumer as Majority Leader, Nvidia CEO Jensen Huang Testifies in Closed-Door Hearing Before Congress, U.S. House of Representatives Passes BAAJA Permitting Bill, House Passes Bill to Force Justice"
+   },
+   {
+    "title": "News 2 December 2026 - Archive Euronews",
+    "url": "https://www.euronews.com/2026/12/02",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "- Europe News Spanish frigate joins EU's first boarding of 'shadow fleet' tanker The Spanish frigate Santa María and an EU Operation Atalanta team inspected the tanker Soufia 1, suspected of belonging to Russia's shadow fleet used to evade sanctions."
+   },
+   {
+    "title": "Portal:Current events/2026 December 2 - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
+    "source": "en.wikipedia.org",
+    "published": "",
+    "excerpt": "- 2026 Iran war fuel crisis, German economic crisis - Germany's cabinet approves a three-month cap on petrol and diesel prices, scheduled to begin on January 1, 2027, replacing an expiring fuel tax reduction. (The News International)(Reuters) ... - The"
+   },
+   {
+    "title": "Early Edition: December 2, 2026",
+    "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/",
+    "source": "justsecurity.org",
+    "published": "",
+    "excerpt": "RUSSIA-UKRAINE WAR The Northeastern Ukrainian city Kharkiv’s Mayor Ihor Terekhov today said at least six people were killed and another 12 injured in a Russian strike on a bus station in the city. Ukraine’s Air Force said Russia attacked Ukraine with 77 drones overnight, and the force downed 57 of them. Hits were recorded at 12 locations and the debris from shot-down drones fell at four locations. Russia’s Ministry of Defense said its forces shot down 852 Ukrainian drones overnight over various Russian regions. AP News reports."
+   },
+   {
+    "title": "Top news of the day: Rohit Pawar quits NCP(SP), BJD to support Delimitation bills; and more - The Hindu",
+    "url": "https://www.thehindu.com/news/top-news-of-the-day-on-december-2-2026/article71769179.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "Odisha’s main opposition BJD on Wednesday (December 2, 2026) announced its support for the Constitution (132nd Amendment) Bill, 2026, providing for 33% reservation for women, as well as the delimitation bill, saying the Centre had agreed to its demand to"
+   },
+   {
+    "title": "News Archives for Latest - 2026-12-02 - DAWN.COM",
+    "url": "https://www.dawn.com/latest-news/2026-12-02",
+    "source": "dawn.com",
+    "published": "",
+    "excerpt": "## Bill for forcing release of more Epstein files heads to Trump's desk after US Senate passage New bill will allow state attorneys general, Epstein victims and members of Congress to challenge DOJ decisions to withhold records. Published 02 Dec, 2026"
+   }
+  ],
+  "text": "[1] Morning Edition for December 2, 2026 : NPR (npr.org)\n### Massive storm brings flooding and debris flows to Southern California by Leila Fadel, Vanessa Romo ... ### Senate Democrats select Chuck Schumer to serve as majority leader ... ### Lawmakers describe closed-door testimony by Nvidia's Jensen Huang\n\n[2] Morning news brief : NPR (npr.org)\nDecember 2, 2026 4:44 AM ET Heard on Morning Edition ... Michel ... Lawmakers say Jensen Huang's closed-door testimony raises concerns about the CEO's behavior, massive storm triggers flooding in Southern California, investor Warren Buffett dies at 96.\n\n[3] Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian (theguardian.com)\nWednesday ... ## UK news - ### Young disabled people could lose hundreds a month under benefits overhaul, modelling shows Charities warn Milburn proposals to scrap disability benefits for most under-25s risk deepening poverty and harming job prospects\n\n[4] Morning Briefing: Dec. 2, 2026 (aa.com.tr)\nHere’s a rundown of all the news you need to start your Wednesday, including Israeli occupiers setting fire to a church in the occupied West Bank, Israeli Prime Minister-designate Gadi Eisenkot announcing coalition agreements with all Change Bloc parties ahead of the government’s formation, Saudi Arabia and Qatar signing a defense cooperation agreement, US President Donald Trump saying that Türkiye will get F-35 jets, and a UN human rights report finding reasonable grounds to believe that Israel committed war crimes in Lebanon this year. ... The Saudi minister did not disclose the terms of …\n\n[5] Headlines for December 2, 2026 – Radio Free (radiofree.org)\nSenate Democrats Reelect New York York Senator Chuck Schumer as Majority Leader, Nvidia CEO Jensen Huang Testifies in Closed-Door Hearing Before Congress, U.S. House of Representatives Passes BAAJA Permitting Bill, House Passes Bill to Force Justice\n\n[6] News 2 December 2026 - Archive Euronews (euronews.com)\n- Europe News Spanish frigate joins EU's first boarding of 'shadow fleet' tanker The Spanish frigate Santa María and an EU Operation Atalanta team inspected the tanker Soufia 1, suspected of belonging to Russia's shadow fleet used to evade sanctions.\n\n[7] Portal:Current events/2026 December 2 - Wikipedia (en.wikipedia.org)\n- 2026 Iran war fuel crisis, German economic crisis - Germany's cabinet approves a three-month cap on petrol and diesel prices, scheduled to begin on January 1, 2027, replacing an expiring fuel tax reduction. (The News International)(Reuters) ... - The\n\n[8] Early Edition: December 2, 2026 (justsecurity.org)\nRUSSIA-UKRAINE WAR The Northeastern Ukrainian city Kharkiv’s Mayor Ihor Terekhov today said at least six people were killed and another 12 injured in a Russian strike on a bus station in the city. Ukraine’s Air Force said Russia attacked Ukraine with 77 drones overnight, and the force downed 57 of them. Hits were recorded at 12 locations and the debris from shot-down drones fell at four locations. Russia’s Ministry of Defense said its forces shot down 852 Ukrainian drones overnight over various Russian regions. AP News reports.\n\n[9] Top news of the day: Rohit Pawar quits NCP(SP), BJD to support Delimitation bills; and more - The Hindu (thehindu.com)\nOdisha’s main opposition BJD on Wednesday (December 2, 2026) announced its support for the Constitution (132nd Amendment) Bill, 2026, providing for 33% reservation for women, as well as the delimitation bill, saying the Centre had agreed to its demand to\n\n[10] News Archives for Latest - 2026-12-02 - DAWN.COM (dawn.com)\n## Bill for forcing release of more Epstein files heads to Trump's desk after US Senate passage New bill will allow state attorneys general, Epstein victims and members of Congress to challenge DOJ decisions to withhold records. Published 02 Dec, 2026",
+  "hash": "1f9ce04f44962b9dd967101bc864a579d9bcd0109d0d1c5ff9ae601e0f40be7e",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 2, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-03T01:04:39+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Fed to raise interest rates this month and again early next year By Reuters",
+    "url": "https://www.investing.com/news/economy-news/fed-to-raise-interest-rates-this-month-and-again-early-next-year-5061281",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "BENGALURU, Dec 2 (Reuters) - The Federal Reserve will raise its key interest rate on December 9 and again in the first quarter of next year, taking it higher than expected last month, according to a majority of economists polled by Reuters. Even after that, the economists said the risk was tilted toward further hikes. Inflation is nearly twice the Fed’s 2% target and core price pressures are at their highest in around three years in an economy growing at a faster pace than initially estimated with low unemployment. So the pressure is on policymakers to raise rates after a pause in October. Republican President Donald Trump’s trade tariffs and elevated energy costs from the US-Israeli war with Iran have led to higher living costs, a decisive issue in the midterm elections that delivered strong Democratic majorities in both houses of Congress. Markets are fully pricing in three quarter-point hikes by mid-2027 but are mostly dismissing the suggestion from Fed Governor Christopher Waller of a 50-basis-point increase, partly because of the recent selloff in AI stocks, even though they have stabilised. All 93 economists in the November 30 to December 2 Reuters poll predicted the Federal Open Market Committee would lift the federal funds rate for the second time this year to a 4.00% to 4.25% range next week. ... Nearly 60% of economists, 52 of 93, expect an additional rate increase after December, with most saying by the end of March. Just a month ago, a similar proportion predicted a December move would be the final one."
+   },
+   {
+    "title": "As wage growth lags behind price growth, consumers feel blue",
+    "url": "https://www.marketplace.org/story/2026/12/01/as-wage-growth-lags-behind-price-growth-consumers-feel-blue",
+    "source": "marketplace.org",
+    "published": "",
+    "excerpt": "Still, wages continue to be a spot of worry in this stuck labor market. ... Kathryn Anne Edwards: Short answer is: not good. ... What matters is the pace of growth. We want wages to be growing fast, and we want them to be growing faster than prices. And"
+   },
+   {
+    "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check",
+    "url": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "The price for a barrel of Brent crude added 0.6% to $95.33. More expensive oil worsens inflation, and expectations are high that the Federal Reserve will resume its hikes to interest rates next week to get the fast increases for the cost of living under"
+   },
+   {
+    "title": "10-year Treasury yield holds above 5%",
+    "url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "The 10-year ... 8 ... Dow ... Payrolls processing firm ADP reported Wednesday that jobs at private companies increased by 76,000 in November. That was up from the downwardly revised 67,000 in October and 1,000 more than the consensus forecast."
+   },
+   {
+    "title": "PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8%",
+    "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "The reading was 0.1 percentage point higher than September. Excluding food and energy, core PCE was 3.3%, the Commerce Department reported Wednesday. That was 0.1 percentage point above the forecast. While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends. A separate report also showed much stronger economic growth for the third quarter, with gross domestic product rising at a 4.3% annualized rate, according to a revised Commerce Department estimate. The strong top-line gain for the economy adds further fuel to the notion that Fed monetary policy is not restricting economic activity. Consumer spending rose 0.3% for the month, which matched the pace of price increases but was 0.1 percentage point lower than forecast. Income, on the other hand, surged 0.7%, much more than the 0.4% estimate. The personal saving rate rose to 4.1%. Stock market futures added to ... Even with the higher-than-expected core inflation figure, expectations eased a bit for Fed rate hikes in 2027. Traders continued to price in two more increases but lowered odds for a third hike to about 1-in-3, compared to 50-50 on Tuesday, according to the CME Group's FedWatch. \"Inflation is too hot and it will not be brought under control as long as economic demand is also too hot,\" said Chris Rupkey, chief economist at Fwdbonds. The report comes with the market fully pricing in a quarter percentage point interest rate hike when the Fed meets Dec. 8-9. Less certain is how much more rates will need to increase to get inflation back down to the Fed's 2% target. Inflation has been running above target for some 5½ years. Inflation had been drifting lower but spiked again following the late-February attacks on Iran led by the U.S. and Israel. Tariffs also have continued to exert pressure, as has strong demand associated with the artificial intelligence buildout. The White House on Wednesday announced a fresh round of tariffs on 14 trading partners including China, the European Union and Japan. Policymakers generally consider factors such as tariffs and supply shocks to be temporary, but some fear the impact has begun spreading through the economy and could become embedded. \"America's inflation problem is bigger than an energy shock,\" said Heather Long, chief economist at Navy Federal Credit Union."
+   },
+   {
+    "title": "Groceries Up 1.8%, Gasoline Up 34%: Where Is Inflation? | Trefis",
+    "url": "https://www.trefis.com/stock/spy/articles/629926/groceries-up-1-8-gasoline-up-34-where-is-inflation/2026-12-02",
+    "source": "trefis.com",
+    "published": "",
+    "excerpt": "Mostly the gas tank, then services. Gasoline is up ... crude oil to $114.58 a barrel on Apr 7. Services outside energy are 60.7% of the basket, led by housing, and they are up 3.1%. Goods outside food and energy are 19.2% of the basket and up only 0.7%."
+   },
+   {
+    "title": "Personal Income and Outlays, October 2026 | U.S. Bureau of Economic Analysis (BEA)",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+    "source": "bea.gov",
+    "published": "",
+    "excerpt": "EMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, November 25, 2026 # Personal Income and Outlays, October 2026 Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays—the sum of PCE, personal interest payments, and personal current transfer payments—increased $69.3 billion in October. Personal saving was $1.00 trillion, and the personal saving rate—personal saving as a percentage of DPI—was 4.1 percent. The increase in current-dollar personal income in October primarily reflected increases in compensation, government social benefits, and personal income receipts on assets. The $63.8 billion increase in current-dollar PCE in October reflected increases of $11.8 billion in spending on goods and $52.1 billion in spending on services. Real PCE decreased $5.8 billion (less than 0.1 percent at a monthly rate) in October. From the preceding month, the PCE price index for October increased 0.3 percent. Excluding food and energy, the PCE price index also increased 0.3 percent. From the same month one year ago, the PCE price index for October increased 3.8 percent. Excluding food and energy, the PCE price index increased 3.3 percent from one year ago. | Personal Income and Related Measures [Percent change from preceding month] | | | | --- | --- | --- | | | September | October | | Current-dollar personal income | 0.3 | 0.7 | | Current-dollar DPI | 0.3 | 0.8 | | Real DPI | -0.2 | 0.5 | | Current-dollar PCE | 0.6 | 0.3 |"
+   },
+   {
+    "title": "Dollar gains on Fed expectations, yen eyed for intervention By Reuters",
+    "url": "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-yen-faces-rising-intervention-risk-5060214",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "The recent jump in crude prices, along with economic data this week that showed a US labor market that may be picking up some momentum, ... cemented expectations for a rate hike next week from the Fed, with markets now pricing in a nearly 10% chance of an"
+   },
+   {
+    "title": "Core PCE Inflation Climbs to 3.3% in October as U.S. Q3 GDP Surges to 4.3%, Sealing December Fed Rate Hike | CampbellStocks",
+    "url": "https://campbellstocks.com/news/global/core-pce-inflation-climbs-to-3-3-in-october-as-u-s-q3-gdp-surges-to-4-3-sealing-december-fed-rate-hike",
+    "source": "campbellstocks.com",
+    "published": "",
+    "excerpt": "According to data released Wednesday, November 25, 2026, by the Bureau of Economic Analysis (BEA), the core Personal Consumption Expenditures (PCE) price index, which excludes volatile food and energy costs, rose 3.3% year-over-year. ... Within the"
+   },
+   {
+    "title": "October 2026 PCE Report: Inflation Rises to 3.8%, Core 3.3%",
+    "url": "https://www.yxinsights.com/p/october-2026-pce-report",
+    "source": "yxinsights.com",
+    "published": "",
+    "excerpt": "| Measure | September 2026, revised | October 2026 | ... | PCE Price ... | Core PCE Price Index, year on year | 3.1% | 3.3% | ... Headline inflation counts every item in the basket. Core inflation leaves out food and energy, whose prices swing more."
+   }
+  ],
+  "text": "[1] Fed to raise interest rates this month and again early next year By Reuters (investing.com)\nBENGALURU, Dec 2 (Reuters) - The Federal Reserve will raise its key interest rate on December 9 and again in the first quarter of next year, taking it higher than expected last month, according to a majority of economists polled by Reuters. Even after that, the economists said the risk was tilted toward further hikes. Inflation is nearly twice the Fed’s 2% target and core price pressures are at their highest in around three years in an economy growing at a faster pace than initially estimated with low unemployment. So the pressure is on policymakers to raise rates after a pause in October. …\n\n[2] As wage growth lags behind price growth, consumers feel blue (marketplace.org)\nStill, wages continue to be a spot of worry in this stuck labor market. ... Kathryn Anne Edwards: Short answer is: not good. ... What matters is the pace of growth. We want wages to be growing fast, and we want them to be growing faster than prices. And\n\n[3] Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check (apnews.com)\nThe price for a barrel of Brent crude added 0.6% to $95.33. More expensive oil worsens inflation, and expectations are high that the Federal Reserve will resume its hikes to interest rates next week to get the fast increases for the cost of living under\n\n[4] 10-year Treasury yield holds above 5% (cnbc.com)\nThe 10-year ... 8 ... Dow ... Payrolls processing firm ADP reported Wednesday that jobs at private companies increased by 76,000 in November. That was up from the downwardly revised 67,000 in October and 1,000 more than the consensus forecast.\n\n[5] PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8% (cnbc.com)\nThe reading was 0.1 percentage point higher than September. Excluding food and energy, core PCE was 3.3%, the Commerce Department reported Wednesday. That was 0.1 percentage point above the forecast. While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends. A separate report also showed much stronger economic growth for the third quarter, with gross domestic product rising at a 4.3% annualized rate, according to a revised Commerce Department estimate. The strong top-line gain for the economy adds further fuel …\n\n[6] Groceries Up 1.8%, Gasoline Up 34%: Where Is Inflation? | Trefis (trefis.com)\nMostly the gas tank, then services. Gasoline is up ... crude oil to $114.58 a barrel on Apr 7. Services outside energy are 60.7% of the basket, led by housing, and they are up 3.1%. Goods outside food and energy are 19.2% of the basket and up only 0.7%.\n\n[7] Personal Income and Outlays, October 2026 | U.S. Bureau of Economic Analysis (BEA) (bea.gov)\nEMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, November 25, 2026 # Personal Income and Outlays, October 2026 Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays—the sum of PCE, personal interest payments, and personal current transfer payments—increased …\n\n[8] Dollar gains on Fed expectations, yen eyed for intervention By Reuters (investing.com)\nThe recent jump in crude prices, along with economic data this week that showed a US labor market that may be picking up some momentum, ... cemented expectations for a rate hike next week from the Fed, with markets now pricing in a nearly 10% chance of an\n\n[9] Core PCE Inflation Climbs to 3.3% in October as U.S. Q3 GDP Surges to 4.3%, Sealing December Fed Rate Hike | CampbellStocks (campbellstocks.com)\nAccording to data released Wednesday, November 25, 2026, by the Bureau of Economic Analysis (BEA), the core Personal Consumption Expenditures (PCE) price index, which excludes volatile food and energy costs, rose 3.3% year-over-year. ... Within the\n\n[10] October 2026 PCE Report: Inflation Rises to 3.8%, Core 3.3% (yxinsights.com)\n| Measure | September 2026, revised | October 2026 | ... | PCE Price ... | Core PCE Price Index, year on year | 3.1% | 3.3% | ... Headline inflation counts every item in the basket. Core inflation leaves out food and energy, whose prices swing more.",
+  "hash": "880c38681283e671778a791a5527dc6850d28470100b8623ece0120f7f0490c5",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 2, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-03T01:04:51+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "The Latest: Senate swiftly sends Epstein disclosure bill to Trump",
+    "url": "https://apnews.com/article/trump-democrats-congress-epstein-huang-supreme-41df241a65648a3757b325502ce51dba",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Secretary of State Marco Rubio is urging caution as Poland seeks military help in shooting down any Russian missiles and drones over Ukraine before they enter NATO airspace. ... The findings by the ... Immigration and Customs Enforcement officers."
+   },
+   {
+    "title": "Live updates: Jensen Huang makes unannounced stop at Nvidia event ahead of testimony | AP News",
+    "url": "https://apnews.com/live/trump-congress-politics-news-updates-12-2-2026?nbsp%3B%3Cbr%3ELive=",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Nvidia CEO Jensen Huang made an ... Updated 5:29 PM MST, December 2, 2026 Here’s what we’re following: - Nvidia CEO Jensen Huang to testify Thursday on Capitol Hill as livid lawmakers continue to demand answers. The evening before his testimony, Huang made a surprise appearance at Nvidia’s largest conference. Huang frustrated lawmakers Tuesday by repeatedly denying knowledge of advanced chip sales to China. - The Senate swiftly followed the House in approving a bill to enable state attorneys general to compel the release of unredacted Jeffrey Epstein records, under pressure from his victims. Senators sent the measure Wednesday to the desk of"
+   },
+   {
+    "title": "Morning Edition for December 2, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6044315/morning-edition-for-december-2-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### House sends legislation that aims to cut red tape for energy projects to Trump's desk ... ### Senate Democrats select Chuck Schumer to serve as majority leader by Sam Gringlas, Michel Martin ... ### Israel likely committed war crimes in Lebanon,"
+   },
+   {
+    "title": "Trump calls Schumer to congratulate him on election as Senate majority leader - The Washington Post",
+    "url": "https://www.washingtonpost.com/politics/2026/12/02/trump-calls-schumer-congratulate-him-election-senate-majority-leader/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Schumer also raised concerns about Immigration and Customs Enforcement’s tactics and outlined ... Those priorities include strengthening Medicaid and Medicare, shoring up collective bargaining rights and revising the tax code to help the middle class."
+   },
+   {
+    "title": "Live updates: Supreme Court scrutinizes AR-15 bans; Sean Duffy testifies in Senate panel",
+    "url": "https://thehill.com/homenews/administration/6253019-live-updates-trump-supreme-court-congress/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "Transportation Secretary Sean Duffy testified Wednesday morning before a ... air traffic control system. Duffy acknowledged a lack of federal oversight contributed to the failed router installation behind the nationwide ground stop last month."
+   },
+   {
+    "title": "The 7 things to know for Wednesday, December 2 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/02/7-things-know-wednesday-december-2/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: Warren Buffett; Trump’s library; Pearl Harbor telegram Today’s seven most important and interesting stories. Today at 6:15 a.m. EST By Jamie ... Izin Akhabau ## 1 Billionaire investor and philanthropist Warren Buffett has died."
+   },
+   {
+    "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – live | Trump administration | The Guardian",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates?page=with%3Ablock-6b0ffd928f084d03aad57640",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "The records reveal that US Immigration and Customs Enforcement (ICE) held the detainees for at least six weeks on average – with devastating consequences, ... Previously, pregnant immigrants were rarely confined for longer than a week on average."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/02",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "House Republicans' push to punish members who buck leadership on procedural rule votes fell flat Wednesday after the group spearheading the changes, the Republican Main Street Caucus, backed down. Why it matters: The effort's failure defuses what"
+   },
+   {
+    "title": "Wednesday, December 2, 2026 - U.S. Senate Daily Press",
+    "url": "https://www.dailypress.senate.gov/wednesday-december-2-2026/",
+    "source": "dailypress.senate.gov",
+    "published": "",
+    "excerpt": "Senators Sullivan and Markey spoke about the Young Fishermen’s Development Program Reauthorization Act. Senator Sullivan asked unanimous consent to pass S. ... By unanimous consent, the Senate passed the following bills en bloc: 1. ... 2357 – Young"
+   },
+   {
+    "title": "Tracking Trump: Gas below $3.50; Trump eyes Fairfax County; Jack Smith's book; and more",
+    "url": "https://www.washingtonpost.com/the-seven-trump/2026/12/02/tracking-trump-gas-below-350-trump-eyes-fairfax-county-jack-smiths-book-more/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "**The Treasury Department said its pressure campaign against Iran is working.** **Gas prices fell below $3.50.** ... **Tru ... **Jack Smith said he is writing a book about prosecuting Trump.** **China tested a space weapon, according to the Pentagon.**"
+   }
+  ],
+  "text": "[1] The Latest: Senate swiftly sends Epstein disclosure bill to Trump (apnews.com)\nSecretary of State Marco Rubio is urging caution as Poland seeks military help in shooting down any Russian missiles and drones over Ukraine before they enter NATO airspace. ... The findings by the ... Immigration and Customs Enforcement officers.\n\n[2] Live updates: Jensen Huang makes unannounced stop at Nvidia event ahead of testimony | AP News (apnews.com)\nNvidia CEO Jensen Huang made an ... Updated 5:29 PM MST, December 2, 2026 Here’s what we’re following: - Nvidia CEO Jensen Huang to testify Thursday on Capitol Hill as livid lawmakers continue to demand answers. The evening before his testimony, Huang made a surprise appearance at Nvidia’s largest conference. Huang frustrated lawmakers Tuesday by repeatedly denying knowledge of advanced chip sales to China. - The Senate swiftly followed the House in approving a bill to enable state attorneys general to compel the release of unredacted Jeffrey Epstein records, under pressure from his victims. …\n\n[3] Morning Edition for December 2, 2026 : NPR (npr.org)\n### House sends legislation that aims to cut red tape for energy projects to Trump's desk ... ### Senate Democrats select Chuck Schumer to serve as majority leader by Sam Gringlas, Michel Martin ... ### Israel likely committed war crimes in Lebanon,\n\n[4] Trump calls Schumer to congratulate him on election as Senate majority leader - The Washington Post (washingtonpost.com)\nSchumer also raised concerns about Immigration and Customs Enforcement’s tactics and outlined ... Those priorities include strengthening Medicaid and Medicare, shoring up collective bargaining rights and revising the tax code to help the middle class.\n\n[5] Live updates: Supreme Court scrutinizes AR-15 bans; Sean Duffy testifies in Senate panel (thehill.com)\nTransportation Secretary Sean Duffy testified Wednesday morning before a ... air traffic control system. Duffy acknowledged a lack of federal oversight contributed to the failed router installation behind the nationwide ground stop last month.\n\n[6] The 7 things to know for Wednesday, December 2 - The Washington Post (washingtonpost.com)\n# Catch up quickly: Warren Buffett; Trump’s library; Pearl Harbor telegram Today’s seven most important and interesting stories. Today at 6:15 a.m. EST By Jamie ... Izin Akhabau ## 1 Billionaire investor and philanthropist Warren Buffett has died.\n\n[7] Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – live | Trump administration | The Guardian (theguardian.com)\nThe records reveal that US Immigration and Customs Enforcement (ICE) held the detainees for at least six weeks on average – with devastating consequences, ... Previously, pregnant immigrants were rarely confined for longer than a week on average.\n\n[8] Politics & Policy - Axios (axios.com)\nHouse Republicans' push to punish members who buck leadership on procedural rule votes fell flat Wednesday after the group spearheading the changes, the Republican Main Street Caucus, backed down. Why it matters: The effort's failure defuses what\n\n[9] Wednesday, December 2, 2026 - U.S. Senate Daily Press (dailypress.senate.gov)\nSenators Sullivan and Markey spoke about the Young Fishermen’s Development Program Reauthorization Act. Senator Sullivan asked unanimous consent to pass S. ... By unanimous consent, the Senate passed the following bills en bloc: 1. ... 2357 – Young\n\n[10] Tracking Trump: Gas below $3.50; Trump eyes Fairfax County; Jack Smith's book; and more (washingtonpost.com)\n**The Treasury Department said its pressure campaign against Iran is working.** **Gas prices fell below $3.50.** ... **Tru ... **Jack Smith said he is writing a book about prosecuting Trump.** **China tested a space weapon, according to the Pentagon.**",
+  "hash": "89cbfe02e52fec32d1bd92fa240ab76366a78849281991c66e19240624ce24c9",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 2, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-03T01:05:02+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Taylor Swift Dazzles at Gala and More Top Us Stories",
+    "url": "https://www.usmagazine.com/celebrity-news/news/taylor-swift-dazzles-at-gala-and-more-top-us-stories/",
+    "source": "usmagazine.com",
+    "published": "",
+    "excerpt": "Swift was honored with the Sherry Lansing Leadership Award for reclaiming her master recordings and setting new terms for the artists who follow her. • Skeet Ulrich and Matthew Lillard reflected on playing the original Ghostface killers 30 years ago in a"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 5:02 p.m. EST | Features | rutlandherald.com",
+    "url": "https://www.rutlandherald.com/features/ap-entertainment/ap-entertainment-summarybrief-at-4-50-p-m-est/article_888770fe-101e-5edf-9249-0cc2fb37553b.html",
+    "source": "rutlandherald.com",
+    "published": "",
+    "excerpt": "Maceo Parker, whose saxophone helped define James Brown's funk, dies at 83 LOS ANGELES (AP) — Maceo Parker, the saxophonist whose solos helped define James Brown’s sound, has died at 83. His death was announced Wednesday on his official social media pages. His son told The New York Times that Parker died in North Carolina. Parker joined Brown’s band in 1964 and played on hits like “Papa’s Got a Brand New Bag.” He also played with George Clinton and contributed to recordings by Deee-Lite and Living Colour. Parker later found solo success with “Roots Revisited,” which topped Billboard’s jazz chart. In a 1991 interview, he said listeners often recognized his sound before his name. Movie Review: ‘Behemoth!’ is a love letter to film scores and Pedro Pascal Pedro Pascal plays a talented cellist searching for meaning and catharsis in Tony Gilroy's “Behemoth!” The film features a unique compilation of film composers, who all contributed to various sections of the movie. In her review for The Associated Press, film writer Lindsey Bahr writes that it's a great showcase for Pascal and while “it might not crescendo with anything earth shattering, it’s a solid, smart and original film, a love letter to Los Angeles, to film scores and the session musicians that make them soar.” Rated R, “Behemoth!” is in theaters Friday. Spotify Wrapped 2026 is here: Bad Bunny makes history as its most-streamed artist for a fifth time NEW YORK (AP) — Spotify Wrapped's 2026 edition is here. Puerto Rican superstar Bad Bunny is the platform’s most-streamed artist for a record-breaking fifth time. He's followed by Drake, Taylor Swift, The Weeknd and BTS. Spotify unveiled its annual overview of individual listening trends as well as trends from around the world on Wednesday. Users can now access their top artists, songs, genres, albums and podcasts, as well as uncover which artists had the biggest year on the platform. There are new and revised Wrapped features as well. Those include the introduction of “Intro Track,” where users can revisit the first song they streamed this year, and “Top Playlists,” which showcases a user’s most-streamed playlists. 'Your Mother Your Mother Your Mother' leads Independent Spirit Award nominations Bassam Tariq's thriller “Your Mother Your Mother Your Mother” leads the Film Independent Spirit Awards nominations. The dementia drama “Queen at Sea” and Beth de Araújo’s “Josephine” follow closely. Nominees were announced Wednesday by Kate Berlant and John Early on Instagram. All three films are competing for best feature, alongside “Club Kid” and “The Invite.” Mahershala Ali, Juliette Binoche and Julianne Moore are among the lead acting nominees. The awards, limited to films with budgets under $30 million, will be held on March 6. The Spirit Awards sometimes overlap with Oscar contenders. ... LOS ANGELES (AP) — Katori Hall is preparing to end her acclaimed series “P-Valley” on Starz. ... The series has been Starz’s best-performing original, ... Alphonse Nicholson have found new opportunities thanks to the show. ... Mike Leigh believes 'Tender Loving Care' is his last movie. If so, it's some capstone NEW YORK (AP) — For more than 50 years, Mike Leigh has been making movies about human dramas and working-class lives, daily pains and abiding affections. Years tick on. Life keeps going. But Leigh’s latest film may be his last. The 83-year-old director’s myositis, which affects muscular movement, has made filmmaking too difficult. If that proves to be the case, it’s a remarkable capstone for one of cinema’s great humanists. The title alone sums up much of what Leigh’s films have always been about: “Tender Loving Care.” The film, which opens in theaters Friday, has been hailed as an equal to Leigh’s already rich filmography. Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, dies at 93 Michael Caine, who rose from poverty in London to become a prolific, Oscar-winning actor with memorable roles in “Alfie,” “Educating Rita” and dozens of other films, has died at 93. His family said in a statement that Caine died Tuesday morning at his London home. Caine sustained a long film career through a constant work habit, sometimes appearing in three or four movies a year. He made so many films that comedian Dennis Miller once joked that he was sure he saw Caine in someone’s wedding video. Caine won Oscars for best supporting actor in “Hannah and Her Sisters” and “The Cider House Rules.” LeBron James mourns his dear friend of almost two decades Warren Buffett PHILADELPHIA (AP) — LeBron James is mourning the death of Warren Buffett, who passed away Tuesday at 96. Buffett, a billionaire philanthropist and longtime Berkshire Hathaway leader, was a mentor to James. Their friendship began in 2007 over lunch in Omaha, Nebraska. Buffett even traveled to Cleveland to watch James play. James, who now plays for the Philadelphia 76ers, praised Buffett's influence on his financial success. Buffett was known as the \"Oracle of Omaha\" for his investment prowess and philanthropy. James, who is the NBA's career scoring leader, credits Buffett with helping him build a lasting financial legacy."
+   },
+   {
+    "title": "News 2 December 2026 - Archive Euronews",
+    "url": "https://www.euronews.com/2026/12/02",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "- Culture news Maceo Parker, funk saxophonist for James Brown, dies aged 83 American saxophonist Maceo Parker has died at the age of 83. A key figure in funk, he played with James Brown and George Clinton before a solo career famed for its infectious"
+   },
+   {
+    "title": "December 2, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/02/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "### Stream It Or Skip It: 'The ... ### Stream It or Skip It: 'The Man with the Bag' on Prime Video, with Arnold Schwarzenegger as Santa ... ### Netflix’s ‘In a Holidaze’ cameo left “everyone speechless,” says Maddie Ziegler ... 2, 2026, 2:00 p.m."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4015296-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Sweden introduces ... Swedish music rights organisation Stim and IFPI Sweden on Wednesday launched ⁠what ​they described as the world's first collective licence allowing podcasters to clear rights to songs and recordings through a single agreement."
+   },
+   {
+    "title": "What to watch tonight: 63 new shows and movies just added to Netflix, Prime Video and more — including a Christmas film with Arnold Schwarzenegger and ‘Reacher’ star (Dec. 2) | Tom's Guide",
+    "url": "https://www.tomsguide.com/entertainment/streaming/what-to-watch-tonight-63-new-shows-and-movies-just-added-to-netflix-prime-video-and-more-including-a-christmas-film-with-arnold-schwarzenegger-and-reacher-star-dec-2",
+    "source": "tomsguide.com",
+    "published": "",
+    "excerpt": "## ‘The Man with the Bag’ (2026) (Prime Video) ... What it's about: \"The Man with the Bag\" sees Santa Claus (Arnold Schwarzenegger) facing a Christmas catastrophe when his iconic red sack of presents is stolen by a disgruntled elf (Awkwafina). With"
+   },
+   {
+    "title": "Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian",
+    "url": "https://www.theguardian.com/theguardian/2026/dec/02",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "### Ian McKellen returns to the stage and faces his own mortality in the magnificent Lear ... The actor is back performing Shakespeare after his 2024 accident and ... - ### Italian court fines Netflix over movie joke about Michelangelo’s David’s penis"
+   },
+   {
+    "title": "Music News Today — December 2, 2026 — MusicNewsletter.com",
+    "url": "https://musicnewsletter.com/news/daily-signal-20261202",
+    "source": "musicnewsletter.com",
+    "published": "",
+    "excerpt": "The entertainment industry is buzzing with exciting collaborations and tributes. In a heartwarming moment, 2 Chainz recently joined forces with music legend Mary J. Blige to perform their song 'Special' on The Tonight Show Starring Jimmy Fallon. This comes"
+   },
+   {
+    "title": "Amelia's Bits & Bytes 12/2: President Announces More US Dates, Bon Jovi At Nationals Park, Star Fighter & Voltron Trailers, RIP Michael Caine & Warren Buffet, Baltimore Gets A Pro Basketball Team And More Pop Culture News | 98 Rock Online",
+    "url": "https://www.98online.com/amelias-bits-bytes-12-2-president-announces-more-us-dates-bon-jovi-at-nationals-park-star-fighter-voltron-trailers-rip-michael-caine-warren-buffet-baltimore-gets-a-pro-basketball-team-and",
+    "source": "98online.com",
+    "published": "",
+    "excerpt": "Bon Jovi adds stadium dates including Nationals Park. ZZ Top’s Billy Gibbons announces more dates for next year. Screaming Trees Mark Lannegan will get an all star tribute concert in Seattle. ... Voltron live action movie for Prime releases a trailer."
+   },
+   {
+    "title": "Africa Entertainment News Archive: December 2, 2026 | AfricaFrontPage",
+    "url": "https://www.africafrontpage.com/archive/2026-12-02/entertainment",
+    "source": "africafrontpage.com",
+    "published": "",
+    "excerpt": "# Africa Entertainment News Archive: December 2, 2026 555 headlines from Africa Entertainment on December 2, 2026, each linking to the original publisher. Times are GMT. Africa Entertainment News Archive » ... - Grammy-winning songwriter Kamille to"
+   }
+  ],
+  "text": "[1] Taylor Swift Dazzles at Gala and More Top Us Stories (usmagazine.com)\nSwift was honored with the Sherry Lansing Leadership Award for reclaiming her master recordings and setting new terms for the artists who follow her. • Skeet Ulrich and Matthew Lillard reflected on playing the original Ghostface killers 30 years ago in a\n\n[2] AP Entertainment SummaryBrief at 5:02 p.m. EST | Features | rutlandherald.com (rutlandherald.com)\nMaceo Parker, whose saxophone helped define James Brown's funk, dies at 83 LOS ANGELES (AP) — Maceo Parker, the saxophonist whose solos helped define James Brown’s sound, has died at 83. His death was announced Wednesday on his official social media pages. His son told The New York Times that Parker died in North Carolina. Parker joined Brown’s band in 1964 and played on hits like “Papa’s Got a Brand New Bag.” He also played with George Clinton and contributed to recordings by Deee-Lite and Living Colour. Parker later found solo success with “Roots Revisited,” which topped Billboard’s jazz …\n\n[3] News 2 December 2026 - Archive Euronews (euronews.com)\n- Culture news Maceo Parker, funk saxophonist for James Brown, dies aged 83 American saxophonist Maceo Parker has died at the age of 83. A key figure in funk, he played with James Brown and George Clinton before a solo career famed for its infectious\n\n[4] December 2, 2026 | News Headlines | Decider (decider.com)\n### Stream It Or Skip It: 'The ... ### Stream It or Skip It: 'The Man with the Bag' on Prime Video, with Arnold Schwarzenegger as Santa ... ### Netflix’s ‘In a Holidaze’ cameo left “everyone speechless,” says Maddie Ziegler ... 2, 2026, 2:00 p.m.\n\n[5] Reuters Entertainment News Summary | International (devdiscourse.com)\nSweden introduces ... Swedish music rights organisation Stim and IFPI Sweden on Wednesday launched ⁠what ​they described as the world's first collective licence allowing podcasters to clear rights to songs and recordings through a single agreement.\n\n[6] What to watch tonight: 63 new shows and movies just added to Netflix, Prime Video and more — including a Christmas film with Arnold Schwarzenegger and ‘Reacher’ star (Dec. 2) | Tom's Guide (tomsguide.com)\n## ‘The Man with the Bag’ (2026) (Prime Video) ... What it's about: \"The Man with the Bag\" sees Santa Claus (Arnold Schwarzenegger) facing a Christmas catastrophe when his iconic red sack of presents is stolen by a disgruntled elf (Awkwafina). With\n\n[7] Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian (theguardian.com)\n### Ian McKellen returns to the stage and faces his own mortality in the magnificent Lear ... The actor is back performing Shakespeare after his 2024 accident and ... - ### Italian court fines Netflix over movie joke about Michelangelo’s David’s penis\n\n[8] Music News Today — December 2, 2026 — MusicNewsletter.com (musicnewsletter.com)\nThe entertainment industry is buzzing with exciting collaborations and tributes. In a heartwarming moment, 2 Chainz recently joined forces with music legend Mary J. Blige to perform their song 'Special' on The Tonight Show Starring Jimmy Fallon. This comes\n\n[9] Amelia's Bits & Bytes 12/2: President Announces More US Dates, Bon Jovi At Nationals Park, Star Fighter & Voltron Trailers, RIP Michael Caine & Warren Buffet, Baltimore Gets A Pro Basketball Team And More Pop Culture News | 98 Rock Online (98online.com)\nBon Jovi adds stadium dates including Nationals Park. ZZ Top’s Billy Gibbons announces more dates for next year. Screaming Trees Mark Lannegan will get an all star tribute concert in Seattle. ... Voltron live action movie for Prime releases a trailer.\n\n[10] Africa Entertainment News Archive: December 2, 2026 | AfricaFrontPage (africafrontpage.com)\n# Africa Entertainment News Archive: December 2, 2026 555 headlines from Africa Entertainment on December 2, 2026, each linking to the original publisher. Times are GMT. Africa Entertainment News Archive » ... - Grammy-winning songwriter Kamille to",
+  "hash": "6e73c866d58729505410fcb4aae0d682f8ae52541d01ab070b2439aa47839e41",
+  "notes": []
+ }
+}
