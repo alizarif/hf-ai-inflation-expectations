@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-04T05:04:10+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 4, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-04T05:04:10+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian",
+    "url": "https://www.theguardian.com/theguardian/2026/dec/04",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Friday 4 December 2026 - ### Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Lawmakers argue Nvidia CEO lied and endangered US national security in affair with alleged Chinese spy ... - ### Russia strikes shopping centre as"
+   },
+   {
+    "title": "The Hindu Morning Digest: December 4, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-4-2026/article71774471.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "Student representatives from various youth outfits, including the Revolutionary Workers’ Party of India (RWPI) and Krantikari Yuva Sangathan (KYS), continued their protest against the Delimitation Bill in central Delhi for the second consecutive day on"
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 4",
+    "url": "https://english.kyodonews.net/articles/-/93475",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "Japan vows action against excessive yen moves: Katayama after U.S. ... TOKYO - Japan will take decisive action against excessive currency movements, Finance Minister Satsuki Katayama said Thursday following an ... Treasury Secretary Scott Bessent."
+   },
+   {
+    "title": "Xinhua world news summary at 0030 GMT, Dec. 4-Xinhua",
+    "url": "https://english.news.cn/20261204/f9f65a7baab645b89fc1792d34ee213c/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "UNITED NATIONS -- UN Secretary-General Antonio Guterres is alarmed by the devastating impact of heavy rains, strong winds and flooding in Gaza, which compound the suffering of Palestinians, said his spokesman on Thursday. The bad weather conditions"
+   },
+   {
+    "title": "World news digest for December 4, 2026 | World Watch",
+    "url": "https://worldwatch.media/en/digest/2026-12-04",
+    "source": "worldwatch.media",
+    "published": "",
+    "excerpt": "According to the New York Times, Iran has struck at least 15 commercial ships in recent weeks and downed several US drones, while Tehran has threatened to leave no energy infrastructure in the region untouched.⁠ 2 US Central Command said it has turned 163"
+   },
+   {
+    "title": "India News Today's Live Updates, 4 December 2026: Latest Breaking News From India, Delhi, Mumbai & Around the World | India News - The Indian Express",
+    "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-4-december-2026-indian-seafarer-un-security-council-congress-india-bloc-rbi-mpc-spicejet-rahul-gandhi-uppcs-narendra-modi-delimitation-10990897/",
+    "source": "indianexpress.com",
+    "published": "",
+    "excerpt": "Youth Congress ... The BRS condemned both incidents, accused Congress leaders and workers of political intimidation and violence instead of democratic conduct, questioned the ruling Congress party’s actions, and demanded an end to political aggression."
+   },
+   {
+    "title": "School Assembly Headlines for December 4: Top national, international, sports and business updates - The Economic Times",
+    "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-4-top-national-international-sports-and-business-updates/articleshow/136417915.cms",
+    "source": "economictimes.indiatimes.com",
+    "published": "",
+    "excerpt": "Four tigers, including a tigress and her two cubs, were found dead within two days at Maharashtra’s Umred-Pauni-Karhandla Wildlife Sanctuary near Nagpur. ... The Rajya Sabha has passed the Delimitation and Women’s Reservation Bills, with 177 MPs voting"
+   },
+   {
+    "title": "News | The Guardian",
+    "url": "https://www.theguardian.com/news/2026/dec/04/all",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Rodrigo Duterte, the 81-year-old former president of the Philippines, is facing charges of crimes against humanity at the international criminal court for his brutal ‘war on drugs’. Aurora Almendral reports on his legacy and the victims seeking justice."
+   },
+   {
+    "title": "VOA 한국어 12월 4일 주요 뉴스",
+    "url": "https://www.voakorea.com/a/8230762.html",
+    "source": "voakorea.com",
+    "published": "",
+    "excerpt": "VOA 한국어 12월 4일 주요 뉴스 # VOA 한국어 12월 4일 주요 뉴스 2026.12.4 No media source currently available 1. 젠슨 황 CEO, 미 상원 첫 공개 증언 2. 유엔 군축대표 “북한 추가 핵실험 배제 못해” 3. 한국 원폭 피해자, 유엔 지원 기금 포함 촉구 4. 러시아, 사흘 연속 주간 공습…키이우 4명 사망 5. 미 빅테크 공동성명…“AI 위협 맞서 암호화 강화 지지”"
+   },
+   {
+    "title": "News Summary",
+    "url": "https://www.nst.com.my/newssummary/1507905?summary=",
+    "source": "nst.com.my",
+    "published": "",
+    "excerpt": "Wall Street ends mixed after US senators grill Nvidia CEO 04 December 2026, 8:14am - US stocks ended mixed, with cybersecurity companies rallying on encryption concerns, while Nvidia shares fell. - Cybersecurity firms surged after tech companies urged"
+   }
+  ],
+  "text": "[1] Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian (theguardian.com)\nFriday 4 December 2026 - ### Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Lawmakers argue Nvidia CEO lied and endangered US national security in affair with alleged Chinese spy ... - ### Russia strikes shopping centre as\n\n[2] The Hindu Morning Digest: December 4, 2026 - The Hindu (thehindu.com)\nStudent representatives from various youth outfits, including the Revolutionary Workers’ Party of India (RWPI) and Krantikari Yuva Sangathan (KYS), continued their protest against the Delimitation Bill in central Delhi for the second consecutive day on\n\n[3] Kyodo News Digest: Dec. 4 (english.kyodonews.net)\nJapan vows action against excessive yen moves: Katayama after U.S. ... TOKYO - Japan will take decisive action against excessive currency movements, Finance Minister Satsuki Katayama said Thursday following an ... Treasury Secretary Scott Bessent.\n\n[4] Xinhua world news summary at 0030 GMT, Dec. 4-Xinhua (english.news.cn)\nUNITED NATIONS -- UN Secretary-General Antonio Guterres is alarmed by the devastating impact of heavy rains, strong winds and flooding in Gaza, which compound the suffering of Palestinians, said his spokesman on Thursday. The bad weather conditions\n\n[5] World news digest for December 4, 2026 | World Watch (worldwatch.media)\nAccording to the New York Times, Iran has struck at least 15 commercial ships in recent weeks and downed several US drones, while Tehran has threatened to leave no energy infrastructure in the region untouched.⁠ 2 US Central Command said it has turned 163\n\n[6] India News Today's Live Updates, 4 December 2026: Latest Breaking News From India, Delhi, Mumbai & Around the World | India News - The Indian Express (indianexpress.com)\nYouth Congress ... The BRS condemned both incidents, accused Congress leaders and workers of political intimidation and violence instead of democratic conduct, questioned the ruling Congress party’s actions, and demanded an end to political aggression.\n\n[7] School Assembly Headlines for December 4: Top national, international, sports and business updates - The Economic Times (economictimes.indiatimes.com)\nFour tigers, including a tigress and her two cubs, were found dead within two days at Maharashtra’s Umred-Pauni-Karhandla Wildlife Sanctuary near Nagpur. ... The Rajya Sabha has passed the Delimitation and Women’s Reservation Bills, with 177 MPs voting\n\n[8] News | The Guardian (theguardian.com)\nRodrigo Duterte, the 81-year-old former president of the Philippines, is facing charges of crimes against humanity at the international criminal court for his brutal ‘war on drugs’. Aurora Almendral reports on his legacy and the victims seeking justice.\n\n[9] VOA 한국어 12월 4일 주요 뉴스 (voakorea.com)\nVOA 한국어 12월 4일 주요 뉴스 # VOA 한국어 12월 4일 주요 뉴스 2026.12.4 No media source currently available 1. 젠슨 황 CEO, 미 상원 첫 공개 증언 2. 유엔 군축대표 “북한 추가 핵실험 배제 못해” 3. 한국 원폭 피해자, 유엔 지원 기금 포함 촉구 4. 러시아, 사흘 연속 주간 공습…키이우 4명 사망 5. 미 빅테크 공동성명…“AI 위협 맞서 암호화 강화 지지”\n\n[10] News Summary (nst.com.my)\nWall Street ends mixed after US senators grill Nvidia CEO 04 December 2026, 8:14am - US stocks ended mixed, with cybersecurity companies rallying on encryption concerns, while Nvidia shares fell. - Cybersecurity firms surged after tech companies urged",
+  "hash": "9a531f69efc2e92c8b89b502205cbd755e180123fcaab231a10c0cb08a51834a",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 4, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-04T05:04:20+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel - MarketWatch",
+    "url": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc",
+    "source": "marketwatch.com",
+    "published": "",
+    "excerpt": "The largest part of the U.S. economy grew in November at the fastest pace in nine months due to a flush of new orders, but the high cost of supplies and scattered shortages acted as a brake on growth and hiring. The Institute for Supply Management said"
+   },
+   {
+    "title": "Strong U.S. Growth, 3.8% Year-Over-Year PCE Inflation Weaken Hopes for Large January 2027 Fed Cut | EconoTimes",
+    "url": "https://econotimes.com/Strong-U-S-Growth-3-8-Year-Over-Year-PCE-Inflation-Weaken-Hopes-for-Large-January-2027-Fed-Cut-1782825",
+    "source": "econotimes.com",
+    "published": "",
+    "excerpt": "Prediction-market activity suggests that a January 2027 rate cut of at least 50 basis ... More support has gone to holding rates steady or raising them, however, and the shift reflects market expectations rather than an announced Federal Reserve decision."
+   },
+   {
+    "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow By Reuters",
+    "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "The greenback and Treasury yields received boosts this week as a ... Markets have fully priced in a rate increase of at least 25 basis points by the Fed at its meeting next week, according to CME FedWatch, with an 8.7% chance for an outsized rise of 50"
+   },
+   {
+    "title": "US economy feels pressure as Iran war drives up fuel, food and inflation costs - [İLKHA] Ilke News Agency",
+    "url": "https://ilkha.com/english/world/us-economy-feels-pressure-as-iran-war-drives-up-fuel-food-and-inflation-costs-538102",
+    "source": "ilkha.com",
+    "published": "",
+    "excerpt": "Friday, December 4, 2026 ... The inflationary impact has expanded beyond fuel. The US Department of Commerce reported a 5.5% rise in energy prices in its latest Personal Consumption Expenditures (PCE) index, a key Federal Reserve inflation measure."
+   },
+   {
+    "title": "US services sector activity rises in November as orders jump to near five-year high By Reuters",
+    "url": "https://www.investing.com/news/economy-news/us-services-sector-activity-rises-in-november-as-orders-jump-to-nearly-fiveyear-high-5064910",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "The Institute for Supply Management said on Thursday its nonmanufacturing Purchasing Managers’ Index increased to 55.8 last month from 54.5 in October. A reading above 50 indicates growth in the services sector, which accounts for more than two-thirds of US economic activity. Economists polled by Reuters had forecast the PMI unchanged at 54.5. ... The ISM survey’s measure of new orders received by services businesses jumped to 61.9 in November, the highest reading since December 2021, from 55.9 in October. The increase in orders was also likely driven by businesses replenishing ... Export orders also rose in November, the ISM survey showed. Despite the surge in orders, delivery performance by suppliers improved last month, which helped to slow the pace of increase in input prices. Still, supply chains remain strained by the ongoing US-Israeli war with Iran and tariffs on imports. The survey’s measure of supplier deliveries eased to 52.9 from 56.7 in October. A reading above 50 indicates slower deliveries. Deliveries have slowed for 24 consecutive months, keeping input prices elevated. The survey’s measure of prices paid by businesses for inputs slipped to a still-high 68.5 last month from 73.0 in October."
+   },
+   {
+    "title": "US recession gauges show no signals as of Dec. 3 | EconoTimes",
+    "url": "https://econotimes.com/US-recession-gauges-show-no-signals-as-of-Dec-3-1783104",
+    "source": "econotimes.com",
+    "published": "",
+    "excerpt": "The Sahm rule stood at 0.00, below its recession signal of more than 0.5 percentage point. The rule compares the three-month average unemployment rate with its lowest such average in ... The unemployment rate was 4.1%, unchanged from its one-year low."
+   },
+   {
+    "title": "Personal Consumption Expenditures Price Index | U.S. Bureau of Economic Analysis (BEA)",
+    "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
+    "source": "bea.gov",
+    "published": "",
+    "excerpt": "| Change From Month One Year Ago | | | --- | --- | | October 2026 | +3.8% | | September 2026 | +3.7% | | August 2026 | +3.5% | | July 2026 | +3.4% | The PCE price index, released each month in the Personal Income and Outlays report, reflects changes in"
+   },
+   {
+    "title": "U.S. consumer prices rise 0.4% month-over-month in October, firmer than expected By Investing.com",
+    "url": "https://www.investing.com/news/economic-indicators/us-consumer-prices-rise-04-monthovermonth-in-october-5015577",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "The consumer-price index eased to 0.4%, compared to an increase of 0.6% in September and economists’ expectations for a rise of 0.3%. A jump in shelter costs accounted for more than 30% of the monthly increase in the overall CPI figure, the Labor Department said in a statement. Crucially, the year-over-year CPI measure was not published on Tuesday because of a federal government shutdown last year that kept inflation data from being collected in October 2025. Gains in energy prices slowed to 0.7%, down from a steep 5.2% spike in September. Elevated energy costs have been among the foremost drivers of inflation this year, due largely to the impact of the Iran war, which has disrupted oil supply flows out of the Middle East. Gasoline prices, in particular, rose by 1%, decelerating from a sharp 9.1% surge previously. In the 12 months until October, gas costs have soared by 37.4%, the Labor Department said."
+   },
+   {
+    "title": "Core PCE Inflation Climbs to Highest Since 2023 as Real Spending Slips",
+    "url": "https://pro.thestreet.com/market-commentary/core-pce-inflation-climbs-to-highest-since-2023-as-real-spending-slips",
+    "source": "pro.thestreet.com",
+    "published": "",
+    "excerpt": "- October core PCE prices rose 0.293% month-over-month, in line with the 0.3% estimate and a third straight 0.3% rounded ... Headline prices rose 0.32%, in line, lifting the year-over-year to 3.845%, the highest since May 2023, from a revised 3.67%."
+   },
+   {
+    "title": "US inflation rises to 3.8 pc in October as spending stalls",
+    "url": "https://www.newkerala.com/news/a/us-inflation-rises-38-pc-as-spending-stalls-604.htm",
+    "source": "newkerala.com",
+    "published": "",
+    "excerpt": "Excluding food and energy, prices ... Consumer spending increased 0.3 per cent before adjustment for inflation, slowing from September's revised 0.6 per cent rise. After accounting for higher prices, spending edged down by less than 0.1 per cent."
+   }
+  ],
+  "text": "[1] The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel - MarketWatch (marketwatch.com)\nThe largest part of the U.S. economy grew in November at the fastest pace in nine months due to a flush of new orders, but the high cost of supplies and scattered shortages acted as a brake on growth and hiring. The Institute for Supply Management said\n\n[2] Strong U.S. Growth, 3.8% Year-Over-Year PCE Inflation Weaken Hopes for Large January 2027 Fed Cut | EconoTimes (econotimes.com)\nPrediction-market activity suggests that a January 2027 rate cut of at least 50 basis ... More support has gone to holding rates steady or raising them, however, and the shift reflects market expectations rather than an announced Federal Reserve decision.\n\n[3] Dollar heads for sixth weekly gain as bets on Fed tightening grow By Reuters (investing.com)\nThe greenback and Treasury yields received boosts this week as a ... Markets have fully priced in a rate increase of at least 25 basis points by the Fed at its meeting next week, according to CME FedWatch, with an 8.7% chance for an outsized rise of 50\n\n[4] US economy feels pressure as Iran war drives up fuel, food and inflation costs - [İLKHA] Ilke News Agency (ilkha.com)\nFriday, December 4, 2026 ... The inflationary impact has expanded beyond fuel. The US Department of Commerce reported a 5.5% rise in energy prices in its latest Personal Consumption Expenditures (PCE) index, a key Federal Reserve inflation measure.\n\n[5] US services sector activity rises in November as orders jump to near five-year high By Reuters (investing.com)\nThe Institute for Supply Management said on Thursday its nonmanufacturing Purchasing Managers’ Index increased to 55.8 last month from 54.5 in October. A reading above 50 indicates growth in the services sector, which accounts for more than two-thirds of US economic activity. Economists polled by Reuters had forecast the PMI unchanged at 54.5. ... The ISM survey’s measure of new orders received by services businesses jumped to 61.9 in November, the highest reading since December 2021, from 55.9 in October. The increase in orders was also likely driven by businesses replenishing ... Export …\n\n[6] US recession gauges show no signals as of Dec. 3 | EconoTimes (econotimes.com)\nThe Sahm rule stood at 0.00, below its recession signal of more than 0.5 percentage point. The rule compares the three-month average unemployment rate with its lowest such average in ... The unemployment rate was 4.1%, unchanged from its one-year low.\n\n[7] Personal Consumption Expenditures Price Index | U.S. Bureau of Economic Analysis (BEA) (bea.gov)\n| Change From Month One Year Ago | | | --- | --- | | October 2026 | +3.8% | | September 2026 | +3.7% | | August 2026 | +3.5% | | July 2026 | +3.4% | The PCE price index, released each month in the Personal Income and Outlays report, reflects changes in\n\n[8] U.S. consumer prices rise 0.4% month-over-month in October, firmer than expected By Investing.com (investing.com)\nThe consumer-price index eased to 0.4%, compared to an increase of 0.6% in September and economists’ expectations for a rise of 0.3%. A jump in shelter costs accounted for more than 30% of the monthly increase in the overall CPI figure, the Labor Department said in a statement. Crucially, the year-over-year CPI measure was not published on Tuesday because of a federal government shutdown last year that kept inflation data from being collected in October 2025. Gains in energy prices slowed to 0.7%, down from a steep 5.2% spike in September. Elevated energy costs have been among the foremost …\n\n[9] Core PCE Inflation Climbs to Highest Since 2023 as Real Spending Slips (pro.thestreet.com)\n- October core PCE prices rose 0.293% month-over-month, in line with the 0.3% estimate and a third straight 0.3% rounded ... Headline prices rose 0.32%, in line, lifting the year-over-year to 3.845%, the highest since May 2023, from a revised 3.67%.\n\n[10] US inflation rises to 3.8 pc in October as spending stalls (newkerala.com)\nExcluding food and energy, prices ... Consumer spending increased 0.3 per cent before adjustment for inflation, slowing from September's revised 0.6 per cent rise. After accounting for higher prices, spending edged down by less than 0.1 per cent.",
+  "hash": "d8b1b8c419212cb26b2b8bb05aa1fab9ac3e348c12f7bb0407f36fd25c3c9d94",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 4, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-04T05:04:33+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Democrat Jake Johnson wins Minnesota US House district following recount, flipping GOP-held seat",
+    "url": "https://apnews.com/article/minnesota-house-recount-finstad-johnson-82cf2d0c9ab5acfe11a800e54cb0e369",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "WASHINGTON (AP) — Democrat Jake Johnson was elected to the U.S. House from Minnesota, narrowly defeating Republican Rep. Brad Finstad following a recount requested by Finstad. Johnson’s victory in southern Minnesota’s 1st District further pads Democrats’ House majority, their largest since 1990. Democrats will now have 260 seats with two races in Louisiana going to runoffs on Dec. 12. The Minnesota"
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/04",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "Nvidia CEO Jensen Huang told Congress Thursday that he continued his affair with a suspected Chinese spy for months after Nvidia stopped ... - After grilling Huang over what he disclosed to Nvidia's company's board, Sen. Pete Ricketts (R-Neb.) proposed subpoenaing the board members to testify. The Senate Banking Committee's chairman and its ranking Democrat member said they would consider issuing the subpoenas, a sign that Congress plans to continue investigating Nvidia."
+   },
+   {
+    "title": "US State Department’s top lawyer Brock Dahl resigns amid wave of exits | Donald Trump News | Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits",
+    "source": "aljazeera.com",
+    "published": "",
+    "excerpt": "Published On 4 Dec 2026 4 Dec 2026 Weeks before Congress is set to change hands, the US State Department’s top lawyer Brock Dahl has abruptly resigned, a spokesperson said. Thursday’s announcement of Dahl’s resignation after less than six months in the role comes ahead of expected congressional investigations into the Trump administration’s foreign policy as Democrats are set to take control of Congress on January 3. Dahl’s deputy Sean Mirski is also set to leave the department before the end of the year, a State Department spokesperson said. “We thank Legal Adviser Brock Dahl for his service ⁠at the State Department and dedication to our America First Foreign Policy Agenda” the spokesperson said. On Mirski, the spokesperson added, “We are grateful for his dedication to promoting the Trump Administration policy these past two years and wish him well in this new chapter.” The department did not provide the reasons for the latest departures by senior US officials. The legal adviser is the top lawyer at the State Department and ⁠plays a key role in responding to investigations. The role also advises on policies such as the US-Israeli war on Iran and deadly strikes on boats in the Caribbean and eastern Pacific. Congressional Democrats have signalled their intention to launch investigations into the ⁠Trump administration’s actions overseas, as well as the shuttering of the US Agency for International Development (USAID). Dahl was nominated by President Donald Trump for the role and confirmed by the US Senate in June. Filling his position before Democrats take control of Congress ⁠will be challenging. A series of senior officials have resigned from the State Department ahead of the Democrats taking control, including policy planning chief Jeremy Lewin, Darren Beattie, who held several roles including envoy to Brazil, and the former ambassador to Greece, Kimberly Guilfoyle. The latter was ensnarled in a series of allegations of misconduct. Several top prosecutors from the Justice Department have also resigned in advance of Democrat-led investigations."
+   },
+   {
+    "title": "Jeffries forms Democratic task force on corruption - The Washington Post",
+    "url": "https://www.washingtonpost.com/politics/2026/12/03/jeffries-forms-democratic-task-force-corruption/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "House Minority Leader Hakeem Jeffries (D-New York), who is all but certain to be the next House speaker, announced Thursday the creation of a Democratic task force on corruption, accountability and litigation. Jeffries said the group will be in charge of coordinating the numerous investigations into the Trump administration that Democrats plan to undertake when they reclaim the majority next year. One of Jeffries’s closest allies, Rep. Joe Neguse (D-Colorado), who will serve as assistant speaker, will chair the task force. Neguse, who served as an impeachment manager during President Donald Trump’s second impeachment, said in a statement that the"
+   },
+   {
+    "title": "Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian",
+    "url": "https://www.theguardian.com/theguardian/2026/dec/04",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "## Front page Friday 4 December 2026 - ### Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Lawmakers argue Nvidia CEO lied and endangered US national security in affair with alleged Chinese spy Jensen Huang accused of"
+   },
+   {
+    "title": "Justice Department opposes unsealing more records in Ilhan Omar probe",
+    "url": "https://www.startribune.com/justice-department-opposes-unsealing-more-records-in-ilhan-omar-probe/601933576",
+    "source": "startribune.com",
+    "published": "",
+    "excerpt": ". ... The heavily redacted records, released Nov. 23, did not reveal the scope of the investigation that prompted the search of Omar’s house nor possible laws the congresswoman is being investigated for. The records did reveal that the case ... denied"
+   },
+   {
+    "title": "Obama-appointed Omar judge treated case against Trump differently than probe: DOJ | Fox News",
+    "url": "https://www.foxnews.com/politics/doj-accuses-obama-appointed-judge-treating-ilhan-omar-case-differently-than-high-profile-case-against-trump",
+    "source": "foxnews.com",
+    "published": "",
+    "excerpt": "The Justice Department on Thursday argued the Obama-appointed judge assigned to the immigration fraud probe into Rep. Ilhan Omar, D-Minn, deviated from his ruling in a high-profile case in which President Donald Trump was the criminal target when it"
+   },
+   {
+    "title": "Senate Democrats and Republicans demand Pentagon probe into Elon Musk’s communications regarding Ukrainian satellite access - WashingTone",
+    "url": "https://washingtone.com/ntkmev-senate-democrats-and-republicans-demand-pentagon-probe-into-elon-musk-s-communications-regarding-ukrainian",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "Senators Thom Tillis and Jeanne Shaheen have formally requested that the Department of Defense Inspector General investigate reports that Elon Musk proposed restricting Ukrainian military access to Starshield satellite speeds to President Donald Trump."
+   },
+   {
+    "title": "Xinhua world news summary at 0030 GMT, Dec. 4-Xinhua",
+    "url": "https://english.news.cn/20261204/f9f65a7baab645b89fc1792d34ee213c/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "policy. ... President Donald Trump on Thursday denied a report that he had asked aides and allies about potential replacements for Defense Secretary Pete Hegseth, who is expected to face impeachment proceedings over the U.S.-Israeli war against Iran after Democrats take control of Congress in January."
+   },
+   {
+    "title": "",
+    "url": "https://links.morningconsult.com/s/vb/H9VqqpO0sfqQyt1ovlS_2kbaGuHzariFlQ83-wBf1dlAX09h31bkl115M5W-mS6RiFIfWQw4GgyC0I5shzvAFVDHJZlBCSsPeKVUyq31NjyGLSkhLzkn-I06RKBPdqXTRVL8auZMwESQgdGfeUcCbucEBhVHXbtBQ5lYnw/rE8q0i3l8UNe9fVFNBYhWAnMQEbCAfot/26",
+    "source": "links.morningconsult.com",
+    "published": "",
+    "excerpt": "Two in 3 Americans would blame the Trump administration for tariff-related price increases amid news of his proposed levies on goods from China, Canada and Mexico, according to a new analysis of fresh data from our global political analysts Jason McMann and Sonnet Frisbie, and the Morning Consult Economic Intelligence team. In a flurry of action yesterday, President Donald Trump agreed to pause tariffs on Canada and Mexico for 30 days after they pledged to boost border enforcement, though his 10% tariffs on China are still set to go into effect today. ... Voters are still more likely to approve than disapprove of Trump’s job performance (49% to 47%), but since last week, his approval rating fell 3 percentage points alongside an identical increase in the share who disapprove. At the same time, his favorability rating has fallen underwater and the kind of information voters took away from him in the news slumped to its lowest point in our tracking since he was re-elected."
+   }
+  ],
+  "text": "[1] Democrat Jake Johnson wins Minnesota US House district following recount, flipping GOP-held seat (apnews.com)\nWASHINGTON (AP) — Democrat Jake Johnson was elected to the U.S. House from Minnesota, narrowly defeating Republican Rep. Brad Finstad following a recount requested by Finstad. Johnson’s victory in southern Minnesota’s 1st District further pads Democrats’ House majority, their largest since 1990. Democrats will now have 260 seats with two races in Louisiana going to runoffs on Dec. 12. The Minnesota\n\n[2] Politics & Policy - Axios (axios.com)\nNvidia CEO Jensen Huang told Congress Thursday that he continued his affair with a suspected Chinese spy for months after Nvidia stopped ... - After grilling Huang over what he disclosed to Nvidia's company's board, Sen. Pete Ricketts (R-Neb.) proposed subpoenaing the board members to testify. The Senate Banking Committee's chairman and its ranking Democrat member said they would consider issuing the subpoenas, a sign that Congress plans to continue investigating Nvidia.\n\n[3] US State Department’s top lawyer Brock Dahl resigns amid wave of exits | Donald Trump News | Al Jazeera (aljazeera.com)\nPublished On 4 Dec 2026 4 Dec 2026 Weeks before Congress is set to change hands, the US State Department’s top lawyer Brock Dahl has abruptly resigned, a spokesperson said. Thursday’s announcement of Dahl’s resignation after less than six months in the role comes ahead of expected congressional investigations into the Trump administration’s foreign policy as Democrats are set to take control of Congress on January 3. Dahl’s deputy Sean Mirski is also set to leave the department before the end of the year, a State Department spokesperson said. “We thank Legal Adviser Brock Dahl for his service …\n\n[4] Jeffries forms Democratic task force on corruption - The Washington Post (washingtonpost.com)\nHouse Minority Leader Hakeem Jeffries (D-New York), who is all but certain to be the next House speaker, announced Thursday the creation of a Democratic task force on corruption, accountability and litigation. Jeffries said the group will be in charge of coordinating the numerous investigations into the Trump administration that Democrats plan to undertake when they reclaim the majority next year. One of Jeffries’s closest allies, Rep. Joe Neguse (D-Colorado), who will serve as assistant speaker, will chair the task force. Neguse, who served as an impeachment manager during President Donald …\n\n[5] Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian (theguardian.com)\n## Front page Friday 4 December 2026 - ### Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Lawmakers argue Nvidia CEO lied and endangered US national security in affair with alleged Chinese spy Jensen Huang accused of\n\n[6] Justice Department opposes unsealing more records in Ilhan Omar probe (startribune.com)\n. ... The heavily redacted records, released Nov. 23, did not reveal the scope of the investigation that prompted the search of Omar’s house nor possible laws the congresswoman is being investigated for. The records did reveal that the case ... denied\n\n[7] Obama-appointed Omar judge treated case against Trump differently than probe: DOJ | Fox News (foxnews.com)\nThe Justice Department on Thursday argued the Obama-appointed judge assigned to the immigration fraud probe into Rep. Ilhan Omar, D-Minn, deviated from his ruling in a high-profile case in which President Donald Trump was the criminal target when it\n\n[8] Senate Democrats and Republicans demand Pentagon probe into Elon Musk’s communications regarding Ukrainian satellite access - WashingTone (washingtone.com)\nSenators Thom Tillis and Jeanne Shaheen have formally requested that the Department of Defense Inspector General investigate reports that Elon Musk proposed restricting Ukrainian military access to Starshield satellite speeds to President Donald Trump.\n\n[9] Xinhua world news summary at 0030 GMT, Dec. 4-Xinhua (english.news.cn)\npolicy. ... President Donald Trump on Thursday denied a report that he had asked aides and allies about potential replacements for Defense Secretary Pete Hegseth, who is expected to face impeachment proceedings over the U.S.-Israeli war against Iran after Democrats take control of Congress in January.\n\n[10]  (links.morningconsult.com)\nTwo in 3 Americans would blame the Trump administration for tariff-related price increases amid news of his proposed levies on goods from China, Canada and Mexico, according to a new analysis of fresh data from our global political analysts Jason McMann and Sonnet Frisbie, and the Morning Consult Economic Intelligence team. In a flurry of action yesterday, President Donald Trump agreed to pause tariffs on Canada and Mexico for 30 days after they pledged to boost border enforcement, though his 10% tariffs on China are still set to go into effect today. ... Voters are still more likely to …",
+  "hash": "0a9ad259ce9f17703b9d35afa9f4f8382727f81a27f5a88bf4a6845347eaa919",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 4, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-04T05:04:43+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4016295-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Taylor Swift received a Hollywood award honoring female entertainment trailblazers on Wednesday as the 14-time Grammy winner pursues another career first: an Oscar nomination for a song she ⁠co-wrote for Disney's \"Toy Story 5.\" Swift, 36, received the"
+   },
+   {
+    "title": "Entertainment News Today (Dec 4): The Distillers, Critical Role among new entertainment",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "# ... Today in Entertainment (Friday, December 4, 2026): The Distillers, Critical Role among new entertainment. Also: The Distillers announce their first album in 24 years with new single; Critical Role adapts Exandria universe into live-action film."
+   },
+   {
+    "title": "Exclusive | John Legend absent as 'Imitation of Life' musical struggles against delays: sources",
+    "url": "https://pagesix.com/2026/12/03/entertainment/john-legend-absent-as-imitation-of-life-musical-struggles-against-delays-sources/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "Insiders say the show has been plagued with difficulty, confusion and delays, in part because the EGOT-holder has been busy promoting his new album, “Muse,” during the critical final stages of the production and has been reluctant to cut songs from the"
+   },
+   {
+    "title": "New Music Friday: Slayyyter, Ariana Grande, Lana Del Rey and More",
+    "url": "https://inmusicblog.com/new-music/new-music-friday-december-4-2026/",
+    "source": "inmusicblog.com",
+    "published": "",
+    "excerpt": "December 4 brings a diverse batch of new music, with several major artists arriving with projects that extend ongoing creative eras. Slayyyter leads the latest New Music Friday with Worst Man in America, while Ariana Grande offers a preview of her upcoming live album. Lana Del Rey and LISA embrace the holiday season with original songs, and Don Toliver returns with his second full-length release of 2026. Slayyyter’s Worst Man in America is a nine-track companion to her March 2026 album Worst Girl in America. Released through Columbia and RECORDS, the project approaches its predecessor from an inverted perspective, revisiting its electroclash-influenced pop and grungy Midwest Americana while expanding on themes introduced earlier this year. Some songs directly mirror tracks from the original album, while others develop the same ideas in different directions. Previously released material includes “ brand new chanel$,” which made its debut on the Billboard Hot 100, and “ crank 2,” alongside later previews “ i think he’s got a girl” and “ hey boyyy.” Ariana Grande also gives fans a look at her Eternal Sunshine Tour live album with “ hate that i made you love me (live from the eternal sunshine tour).” The original song, co-written by Max Martin and Ilya, appeared on her eighth studio album, Petal, released in July 2026. Its live counterpart arrives ahead of the full 23-track the eternal sunshine tour live album, scheduled for December 12. Lana Del Rey enters the holiday season with “ Calico Christmas,” her first original Christmas song. Track follows a preview shared on Instagram and marks a new addition to a relatively small seasonal catalogue. Her previous Christmas recording was a 2019 rendition of “ I’ll Be Home for Christmas” with Kacey Musgraves. Del Rey also used the announcement to reveal that her long-anticipated next albums, tentatively titled Stove and its companion project Spyda, are finished, promising further news soon. LISA adds another original holiday release with “ Christmas Came Early,” issued through her LLOUD imprint in partnership with RCA. The BLACKPINK member first introduced the festive pop track as a surprise encore during the closing night of her Viva La Lisa Las Vegas residency at the Colosseum at Caesars Palace. Don Toliver rounds out the week’s major releases with Nitrous, his sixth studio album and second project of 2026. Following the Billboard 200 success of Octane, the Houston rapper takes a more self-contained approach, having recorded, produced and engineered the entire new album himself. Released through Cactus Jack, Donnway & Co., and Atlantic Records, the project features the previously released single “ Party with the Boys.” Its arrival also comes just ahead of Toliver’s Saturday Night Live debut on December 5. Noteworthy releases also come from Sienna Spiro, Karol G & La Obsesion, Ethel Cain, Freya Skye, and more."
+   },
+   {
+    "title": "Breaking News | TheFutonCritic.com - The Web's Best Television Resource",
+    "url": "http://www.thefutoncritic.com/news/2026/12/04/",
+    "source": "thefutoncritic.com",
+    "published": "",
+    "excerpt": "| [12/03/26 - 09:15 AM] FOX Creator Studios and Critical Role Forge New Partnership to Bring an Original Feature Film Set in the World of Exandria to the Screen FCS will finance the film, with FOX Entertainment Studios producing and Critical Role serving"
+   },
+   {
+    "title": "New Cinema Releases 4 December 2026: Violent Night 2, Behemoth!",
+    "url": "https://www.movieversalfilm.online/weekly-cinema-pack-us-uk-releases-4-december-2026/",
+    "source": "movieversalfilm.online",
+    "published": "",
+    "excerpt": "### Violent Night 2 (2026) ... - UK release: In cinemas nationwide from Friday 4 December - US release: In ... ### Behemoth! (2026) ... - UK release: In cinemas from Friday 4 December - US release: In cinemas nationwide from Friday 4 December"
+   },
+   {
+    "title": "Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian",
+    "url": "https://www.theguardian.com/theguardian/2026/dec/04",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Friday 4 December 2026 ... ## UK news - ### Only Fools and Horses actor David Jason denies online claims of sexual misconduct Jason, 86, says he is ‘not a sexual predator’ and that ‘gossip’ has left his career in tatters Only Fools and Horses actor"
+   },
+   {
+    "title": "BTS top Billboard's year-end group ranking and make all three Spotify lists: December 4 news briefing — 노놀 매거진",
+    "url": "https://mag.nonol.co.kr/en/article/20261204-e1e858",
+    "source": "mag.nonol.co.kr",
+    "published": "",
+    "excerpt": "### 1. BTS near the top of both Billboard's and Spotify's year-end lists In Billboard's 2026 year-end charts, BTS ranked No. 18 among all Top Artists and No. 1 in the duo/group category. Stray Kids were No. 6 in that category, and on the album sales artists chart, Stray Kids came first and BTS second. In Spotify's 2026 Wrapped lists, released late on the 2nd (KST), BTS were the No. 5 artist worldwide, 'ARIRANG' was the No. 2 album and 'Swim' the No. 5 song. Only four acts appear on all three top 10 lists: BTS, Bad Bunny, Taylor Swift and Michael Jackson. ... was reported on the ... Sources: Billboard year-end (Duo/Group) · Billboard year-end (Album Sales Artists) · Spotify Newsroom · Star News (Hearts2Hearts) ### 2. BTS tour tickets reach $755.8 million through October; BIGBANG fourth for October According to Billboard Boxscore figures released on the 2nd (local time), BTS's 'ARIRANG' world tour sold 3.8 million tickets from April to October and grossed $755.8 million. In October, 14 shows in five cities (Bogotá, Lima, Santiago, Buenos Aires and São Paulo) brought in $169.5 million, topping that month's Top Tours chart. On the same chart, BIGBANG were fourth with $59 million from six shows and 217,000 fans, and LE SSERAFIM were 22nd. Sources: Financial News · News1 ... After meomuru's win, the TV shows explain their rules After meomuru's 'The Adult I Dreamed Of' won SBS Inkigayo on November 29, the networks explained how their charts work. An Inkigayo official said on the 1st that the chart covers songs officially released on Korean music sites, so \"the production team cannot exclude a particular song.\" KBS Music Bank only lists songs that have passed KBS's music review, and on the 3rd, Music Bank's chief producer told Edaily that \"no review application was submitted to KBS for the song.\" ... On the 3rd, ZEROBASEONE announced the '2027 ZEROBASEONE WORLD TOUR [INTO THE V]'. It opens with three Seoul shows on February 5 to 7, then goes to Kaohsiung, Singapore, Tokyo and six North American cities from Seattle to New York, for 14 shows in 10 places so far, with more to be added. A new album is due in January."
+   },
+   {
+    "title": "Movies Coming Out December 4, 2026",
+    "url": "https://www.movieinsider.com/movies/december/2026/4",
+    "source": "movieinsider.com",
+    "published": "",
+    "excerpt": "### Spider-Man: [Brand New] Brand New Day PG-13 Four years have passed since the events of No Way Home, and Peter is now an adult living entirely alone, having voluntarily erased himself from the lives and memories of those he loves. ... Zendaya, Sadie"
+   },
+   {
+    "title": "Timef - Minimalist News Time Flow",
+    "url": "https://www.timef.com/source/deadline.com/2026/12-04.html",
+    "source": "timef.com",
+    "published": "",
+    "excerpt": "- Gwyneth Paltrow Says “Nobody’s Asked Me Yet” To Reprise ‘Glee’ Role, Despite Marriage To Co-Creator Brad Falchuk deadline.com 2026-12-04 01:40:24 As the Glee-boot takes shape, McKinley High’s favorite substitute teacher has yet to get her invitation to"
+   }
+  ],
+  "text": "[1] Reuters Entertainment News Summary | International (devdiscourse.com)\nTaylor Swift received a Hollywood award honoring female entertainment trailblazers on Wednesday as the 14-time Grammy winner pursues another career first: an Oscar nomination for a song she ⁠co-wrote for Disney's \"Toy Story 5.\" Swift, 36, received the\n\n[2] Entertainment News Today (Dec 4): The Distillers, Critical Role among new entertainment (todayin.email)\n# ... Today in Entertainment (Friday, December 4, 2026): The Distillers, Critical Role among new entertainment. Also: The Distillers announce their first album in 24 years with new single; Critical Role adapts Exandria universe into live-action film.\n\n[3] Exclusive | John Legend absent as 'Imitation of Life' musical struggles against delays: sources (pagesix.com)\nInsiders say the show has been plagued with difficulty, confusion and delays, in part because the EGOT-holder has been busy promoting his new album, “Muse,” during the critical final stages of the production and has been reluctant to cut songs from the\n\n[4] New Music Friday: Slayyyter, Ariana Grande, Lana Del Rey and More (inmusicblog.com)\nDecember 4 brings a diverse batch of new music, with several major artists arriving with projects that extend ongoing creative eras. Slayyyter leads the latest New Music Friday with Worst Man in America, while Ariana Grande offers a preview of her upcoming live album. Lana Del Rey and LISA embrace the holiday season with original songs, and Don Toliver returns with his second full-length release of 2026. Slayyyter’s Worst Man in America is a nine-track companion to her March 2026 album Worst Girl in America. Released through Columbia and RECORDS, the project approaches its predecessor from an …\n\n[5] Breaking News | TheFutonCritic.com - The Web's Best Television Resource (thefutoncritic.com)\n| [12/03/26 - 09:15 AM] FOX Creator Studios and Critical Role Forge New Partnership to Bring an Original Feature Film Set in the World of Exandria to the Screen FCS will finance the film, with FOX Entertainment Studios producing and Critical Role serving\n\n[6] New Cinema Releases 4 December 2026: Violent Night 2, Behemoth! (movieversalfilm.online)\n### Violent Night 2 (2026) ... - UK release: In cinemas nationwide from Friday 4 December - US release: In ... ### Behemoth! (2026) ... - UK release: In cinemas from Friday 4 December - US release: In cinemas nationwide from Friday 4 December\n\n[7] Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian (theguardian.com)\nFriday 4 December 2026 ... ## UK news - ### Only Fools and Horses actor David Jason denies online claims of sexual misconduct Jason, 86, says he is ‘not a sexual predator’ and that ‘gossip’ has left his career in tatters Only Fools and Horses actor\n\n[8] BTS top Billboard's year-end group ranking and make all three Spotify lists: December 4 news briefing — 노놀 매거진 (mag.nonol.co.kr)\n### 1. BTS near the top of both Billboard's and Spotify's year-end lists In Billboard's 2026 year-end charts, BTS ranked No. 18 among all Top Artists and No. 1 in the duo/group category. Stray Kids were No. 6 in that category, and on the album sales artists chart, Stray Kids came first and BTS second. In Spotify's 2026 Wrapped lists, released late on the 2nd (KST), BTS were the No. 5 artist worldwide, 'ARIRANG' was the No. 2 album and 'Swim' the No. 5 song. Only four acts appear on all three top 10 lists: BTS, Bad Bunny, Taylor Swift and Michael Jackson. ... was reported on the ... Sources: …\n\n[9] Movies Coming Out December 4, 2026 (movieinsider.com)\n### Spider-Man: [Brand New] Brand New Day PG-13 Four years have passed since the events of No Way Home, and Peter is now an adult living entirely alone, having voluntarily erased himself from the lives and memories of those he loves. ... Zendaya, Sadie\n\n[10] Timef - Minimalist News Time Flow (timef.com)\n- Gwyneth Paltrow Says “Nobody’s Asked Me Yet” To Reprise ‘Glee’ Role, Despite Marriage To Co-Creator Brad Falchuk deadline.com 2026-12-04 01:40:24 As the Glee-boot takes shape, McKinley High’s favorite substitute teacher has yet to get her invitation to",
+  "hash": "f989912914132cc944c35e1da41a2bf6a2bef7b1411ff38dc12072f8f27cf78e",
+  "notes": []
+ }
+}
