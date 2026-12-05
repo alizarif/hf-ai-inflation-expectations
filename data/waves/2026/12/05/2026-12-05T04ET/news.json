@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-05T09:03:54+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 5, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-05T09:03:54+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Briefing: Dec. 5, 2026",
+    "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Here's a rundown of all the news you need to know for Saturday, including a US F-16 pilot being rescued by a drone boat after the jet went down near the coast of Oman; former US National Security Adviser John Bolton being sentenced to six months in prison for retaining classified intelligence; and the US Supreme Court clearing the way for the first US military execution in 65 years. US President Donald Trump said Friday that an American F-16 fighter jet went down near the Strait of Hormuz and that its pilot had been rescued and was in good condition. \"He's in great shape. They have him one hundred percent. They went out and picked him up. Nobody knows exactly what happened with the plane, F-16, but he's in great shape,\" Trump told Fox News. US Central Command (CENTCOM) subsequently confirmed the rescue in a statement on US social media platform X. The Wall Street Journal earlier reported the pilot was rescued by an American drone vessel. - Ex-US security adviser John Bolton sentenced to 6 months for retaining classified intel Former US National Security Adviser John Bolton was sentenced to six months in prison and fined more than $2 million after pleading guilty to unlawfully retaining national defense information, US media reported. US District Judge Theodore Chuang said Bolton \"absolutely should have known better\" and that probation would not be adequate punishment, though he acknowledged Bolton had no intention of sharing the information with the public or foreign governments. US President Donald Trump called Bolton \"a total sleazebag\" on Truth Social, saying he \"did not serve our Country well.\" - US Supreme Court clears way for 1st military execution in 65 years The US Supreme Court denied former Army Maj. Nidal Hasan's last-minute application for a stay of execution, clearing the way for his firing squad execution at Fort Hood, Texas, which would be the first US military execution since 1961. Hasan asked the court to halt the execution so he could pursue a federal habeas corpus petition, and his lawyers alleged that anti-Muslim bias influenced the decision to carry out his sentence. The order gave no explanation and recorded no dissents. Human Rights Watch called the method \"barbaric,\" saying the US military would use it for the first time since World War II. It said the death penalty \"should be abolished once and for all.\" US President Donald Trump said Hasan, who killed 13 people and wounded 32 others in a shooting, \"will be executed by firing squad tomorrow.\""
+   },
+   {
+    "title": "The Hindu Morning Digest: December 5, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-5-2026/article71778640.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "Prime Minister Narendra Modi will visit Canada on December 11-12, the office of Canadian Prime Minister Mark Carney announced on Friday (December 4, 2026), where India and Canada ... expected to seal a trade deal and could announce plans for defence and"
+   },
+   {
+    "title": "HT morning brief Dec 5: 13 states to ratify expansion bill cleared by parliament; US F-16 crashes near Strait of Hormuz and more | India News",
+    "url": "https://www.hindustantimes.com/india-news/ht-morning-brief-december-5-delimitation-bill-us-f-16-plane-crash-strait-of-hormuz-china-tunnel-fire-india-sl-series-salman-khan-maatubhumi-101796441289586.html",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "At least 13 states are set to convene special sessions or advance their ongoing assembly sessions to ratify the Constitution (132nd Amendment) Bill, 2026, passed by Parliament to increase the size of Lok Sabha and state assemblies for implementing 33%"
+   },
+   {
+    "title": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage",
+    "url": "https://apnews.com/article/pakistan-mine-attack-balochistan-foreign-hostages-4ff3de6b25722bbe7c1442e28301a68b",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "ISLAMABAD (AP) — Four civilians and a member of Pakistan’s security forces were killed after gunmen attacked a camp at a copper and gold mining project in the southwestern Pakistani province of Balochistan, a top Pakistani government official said on Saturday. About two dozen people, including several foreign nationals, were still held hostage. The Australian government was the first to report that two of its citizens were among the hostages. In a post on X, Sarfraz Bugti, Balochistan’s top provincial official, said security forces rescued 950 people, including"
+   },
+   {
+    "title": "Highway tunnel fire in China kills 26, state media reports",
+    "url": "https://www.bbc.com/news/articles/cmg46g5657e6o",
+    "source": "bbc.com",
+    "published": "",
+    "excerpt": "At least 26 ​people have died after a lorry caught fire inside a highway ... The fire generated thick smoke, trapping vehicles and people behind the lorry inside the Jikeng Tunnel in Fujian province. Officials confirmed 22 people dead at the scene."
+   },
+   {
+    "title": "The Daily Edition, Saturday, 5 December 2026 — urgent.news",
+    "url": "https://urgent.news/daily/2026-12-05",
+    "source": "urgent.news",
+    "published": "",
+    "excerpt": "Nvidia CEO Jensen Huang is facing further questioning from US lawmakers over his relationship with a businesswoman suspected of spying for China and the ... Taiwan chip giant TSMC has pledged a fresh $100 billion investment, announced at a Trump event."
+   },
+   {
+    "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+    "url": "https://apnews.com/article/china-tunnel-fire-fujian-087df308d73958ecebf6ac71479e2f51",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "State broadcaster CCTV said 22 people died at the scene and four died later after being sent to hospital for treatment. Another 10 people were being treated at a hospital, mainly for inhalation injuries induced by the smoke, with two of them staying in the"
+   },
+   {
+    "title": "Hormuz jet crash, Pakistan mine hostages, tunnel fire: world news, December 5, 2026 | One Turn",
+    "url": "https://oneturn.news/day/2026-12-05/",
+    "source": "oneturn.news",
+    "published": "",
+    "excerpt": "A US F-16 fighter jet crashed near the Strait of Hormuz on Friday, and a US drone boat rescued the pilot off Oman's coast. ... He said it is unclear whether the jet was shot down or had a mechanical problem. A Pentagon view reported by Middle East Eye"
+   },
+   {
+    "title": "The Day's Top 10 Stories · December 5th · Storyflo",
+    "url": "https://www.storyflo.com/story/daily-brief-2026-12-05",
+    "source": "storyflo.com",
+    "published": "",
+    "excerpt": "A US military F-16 fighter jet went down near the Strait of Hormuz on Friday, but the pilot was ... \"He's in great shape. They have him 100 %. They went out and picked him up. Nobody knows exactly what happened with the plane,\" Trump told Fox News."
+   },
+   {
+    "title": "News Summary",
+    "url": "https://www.nst.com.my/newssummary/1552031",
+    "source": "nst.com.my",
+    "published": "",
+    "excerpt": "Indonesia's Mount Semeru erupts again, spews ash 1 km above summit 05 December 2026, 12:41pm - Indonesia's Mount Semeru erupted on Saturday, ejecting a 1,000-metre ash column. - The volcano's alert level remains at Level III, the second-highest. - A"
+   }
+  ],
+  "text": "[1] Morning Briefing: Dec. 5, 2026 (aa.com.tr)\nHere's a rundown of all the news you need to know for Saturday, including a US F-16 pilot being rescued by a drone boat after the jet went down near the coast of Oman; former US National Security Adviser John Bolton being sentenced to six months in prison for retaining classified intelligence; and the US Supreme Court clearing the way for the first US military execution in 65 years. US President Donald Trump said Friday that an American F-16 fighter jet went down near the Strait of Hormuz and that its pilot had been rescued and was in good condition. \"He's in great shape. They have him one …\n\n[2] The Hindu Morning Digest: December 5, 2026 - The Hindu (thehindu.com)\nPrime Minister Narendra Modi will visit Canada on December 11-12, the office of Canadian Prime Minister Mark Carney announced on Friday (December 4, 2026), where India and Canada ... expected to seal a trade deal and could announce plans for defence and\n\n[3] HT morning brief Dec 5: 13 states to ratify expansion bill cleared by parliament; US F-16 crashes near Strait of Hormuz and more | India News (hindustantimes.com)\nAt least 13 states are set to convene special sessions or advance their ongoing assembly sessions to ratify the Constitution (132nd Amendment) Bill, 2026, passed by Parliament to increase the size of Lok Sabha and state assemblies for implementing 33%\n\n[4] Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage (apnews.com)\nISLAMABAD (AP) — Four civilians and a member of Pakistan’s security forces were killed after gunmen attacked a camp at a copper and gold mining project in the southwestern Pakistani province of Balochistan, a top Pakistani government official said on Saturday. About two dozen people, including several foreign nationals, were still held hostage. The Australian government was the first to report that two of its citizens were among the hostages. In a post on X, Sarfraz Bugti, Balochistan’s top provincial official, said security forces rescued 950 people, including\n\n[5] Highway tunnel fire in China kills 26, state media reports (bbc.com)\nAt least 26 ​people have died after a lorry caught fire inside a highway ... The fire generated thick smoke, trapping vehicles and people behind the lorry inside the Jikeng Tunnel in Fujian province. Officials confirmed 22 people dead at the scene.\n\n[6] The Daily Edition, Saturday, 5 December 2026 — urgent.news (urgent.news)\nNvidia CEO Jensen Huang is facing further questioning from US lawmakers over his relationship with a businesswoman suspected of spying for China and the ... Taiwan chip giant TSMC has pledged a fresh $100 billion investment, announced at a Trump event.\n\n[7] Fire breaks out in Chinese traffic tunnel, killing 26 (apnews.com)\nState broadcaster CCTV said 22 people died at the scene and four died later after being sent to hospital for treatment. Another 10 people were being treated at a hospital, mainly for inhalation injuries induced by the smoke, with two of them staying in the\n\n[8] Hormuz jet crash, Pakistan mine hostages, tunnel fire: world news, December 5, 2026 | One Turn (oneturn.news)\nA US F-16 fighter jet crashed near the Strait of Hormuz on Friday, and a US drone boat rescued the pilot off Oman's coast. ... He said it is unclear whether the jet was shot down or had a mechanical problem. A Pentagon view reported by Middle East Eye\n\n[9] The Day's Top 10 Stories · December 5th · Storyflo (storyflo.com)\nA US military F-16 fighter jet went down near the Strait of Hormuz on Friday, but the pilot was ... \"He's in great shape. They have him 100 %. They went out and picked him up. Nobody knows exactly what happened with the plane,\" Trump told Fox News.\n\n[10] News Summary (nst.com.my)\nIndonesia's Mount Semeru erupts again, spews ash 1 km above summit 05 December 2026, 12:41pm - Indonesia's Mount Semeru erupted on Saturday, ejecting a 1,000-metre ash column. - The volcano's alert level remains at Level III, the second-highest. - A",
+  "hash": "e72544fc0cb35a27a4024089d3dfd419d5961234a45039e9e7472b5029c764fb",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 5, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-05T09:04:07+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "US consumer sentiment hits 10-month high as cost pressures persist - CHOSUNBIZ",
+    "url": "https://biz.chosun.com/en/en-international/2026/12/05/4LZ2XI2R7VF4LF2BATCQ4NIITQ/",
+    "source": "biz.chosun.com",
+    "published": "",
+    "excerpt": "U.S. consumer sentiment reached its highest level in 10 months as expectations for the economy improved, though rising prices continued to strain household budgets. The University of Michigan said on the 4th that its preliminary consumer sentiment index for December rose 4.2 points, or 8.2%, to 55.7 from 51.5 the previous month. It exceeded the market forecast of 52.5 compiled by Dow Jones and was the highest reading since February. The index of current economic conditions, which measures consumers' assessment of the present economy, rose 1.4 points, or 2.8%, from the previous month to 50.8. The index of consumer expectations, which reflects the outlook for the economy, rose 5.9 points, or 11.2%, to 58.8, a record high for nearly 2 years. Consumer sentiment, however, remains low by historical standards. It was still below levels seen in January and February, before the outbreak of the Iran war earlier this year. Joanne Hsu, director of the University of Michigan's Surveys of Consumers, said, \"Persistent complaints about the cost of living led to a slight deterioration in assessments of current household finances, but expectations improved across several aspects of the economy.\" Concerns about rising prices eased somewhat. Consumers' inflation expectations for the year ahead fell 0.2 percentage points to 3.5% from 3.7% the previous month. Long-term inflation expectations also fell, from 3.3% to 3.2%. Hsu said that although inflation expectations had fallen slightly, most consumers expected rising prices to cause more hardship than unemployment over the next 1 to 2 years. The survey was conducted from the 17th of last month through the 1st of"
+   },
+   {
+    "title": "US economy feels pressure as Iran war drives up fuel, food and inflation costs - [İLKHA] Ilke News Agency",
+    "url": "https://ilkha.com/english/world/us-economy-feels-pressure-as-iran-war-drives-up-fuel-food-and-inflation-costs-538102",
+    "source": "ilkha.com",
+    "published": "",
+    "excerpt": "Energy costs have surged since the conflict began. Petrol prices reached an average of $4.22 per gallon for regular fuel, compared to $2.98 before the escalation, according to the American Automobile Association (AAA). Analysts link the spike to regional"
+   },
+   {
+    "title": "Washington's growth upgrade meets sticky 3.8% inflation ahead of Fed decision — PrismaNews",
+    "url": "https://prismanews.com/en/briefing/core-pce-at-3-3-sharpens-the-fed-s-december-rate-decision-1d5b6846-ee624038",
+    "source": "prismanews.com",
+    "published": "",
+    "excerpt": "Consumer spending rose 4.2 per cent in the quarter and business investment 16.1 per cent, lifted by equipment and intellectual-property products such as software, with data-centre construction for artificial intelligence a recurring driver; government"
+   },
+   {
+    "title": "U.S. consumer sentiment rises for second straight month in December-Xinhua",
+    "url": "https://english.news.cn/northamerica/20261205/aa6dfde0301d42b99d24ccd3c344ecb4/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "NEW YORK, Dec. 4 ... Consumers' year-ahead inflation expectations declined to 3.5 percent in December from 3.7 percent in November, while long-run inflation expectations fell to 3.2 percent from 3.3 percent over the same period, according to the survey."
+   },
+   {
+    "title": "US Economy Grew 4.3% in Q3 as GDP Revised Higher and Core Inflation Runs Hot - US News Pulse",
+    "url": "https://usnewspulse.com/business/us-economy-grew-43-in-q3-as-gdp-revised-higher-and-core-inflation-runs-hot",
+    "source": "usnewspulse.com",
+    "published": "",
+    "excerpt": "Real final sales to private domestic purchasers rose 5.8%, revised up from 4.9%, while real gross domestic income rose 4.4% and current-dollar GDP rose 6.2%. ... Initial jobless claims fell to 189,000 in the week ending November 21, from 203,000, and"
+   },
+   {
+    "title": "PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8%",
+    "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "- Excluding food and energy, so-called core PCE was 3.3%, the Commerce Department said. - The headline number was in line with the Dow Jones consensus estimate, while core PCE was 0.1 percentage point above the forecast. Inflation moved further away from the Federal Reserve's target in October, reinforcing expectations that another interest rate hike is in the cards for December and raising questions about how much more work the central bank will have to do in 2027. The personal consumption expenditures price index, the Fed's preferred inflation gauge, showed a seasonally adjusted 3.8% annual inflation rate, in line with the Dow Jones consensus estimate and nearly twice the central bank's goal. The reading was 0.1 percentage point higher than September. Excluding food and energy, core PCE was 3.3%, the Commerce Department reported Wednesday. That was 0.1 percentage point above the forecast. While the Fed officially follows the headline figure, policymakers consider core to be a more reliable longer-term gauge of inflation trends. A separate report also showed much stronger economic growth for the third quarter, with gross domestic product rising at a 4.3% annualized rate, according to a revised Commerce Department estimate. The strong top-line gain for the economy adds further fuel to the notion that Fed monetary policy is not restricting economic activity. Consumer spending rose 0.3% for the month, which matched the pace of price increases but was 0.1 percentage point lower than forecast. Income, on the other hand, surged 0.7%, much more than the 0.4% estimate. The personal saving rate rose to 4.1%. Stock market futures added to losses following the release, while Treasury yields also were sharply lower. Even with the higher-than-expected core inflation figure, expectations eased a bit for Fed rate hikes in 2027. Traders continued to price in two more increases but lowered odds for a third hike to about 1-in-3, compared to 50-50 on Tuesday, according to the CME Group's FedWatch. \"Inflation is too hot and it will not be brought under control as long as economic demand is also too hot,\" said Chris Rupkey, chief economist at Fwdbonds. The report comes with the market fully pricing in a quarter percentage point interest rate hike when the Fed meets Dec. 8-9. Less certain is how much more rates will need to increase to get inflation back down to the Fed's 2% target. Inflation has been running above target for some 5½ years. Inflation had been drifting lower but spiked again following the late-February attacks on Iran led by the U.S. and Israel. Tariffs also have continued to exert pressure, as has strong demand associated with the artificial intelligence buildout. The White House on Wednesday announced a fresh round of tariffs on 14 trading partners including China, the European Union and Japan. Policymakers generally consider factors such as tariffs and supply shocks to be temporary, but some fear the impact has begun spreading through the economy and could become embedded."
+   },
+   {
+    "title": "Personal Income and Outlays, October 2026",
+    "url": "https://bea.gov/sites/default/files/2026-11/pi1026.pdf",
+    "source": "bea.gov",
+    "published": "",
+    "excerpt": "## Personal Income and Outlays, October 2026 Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). ... The $63.8 billion increase in current-dollar PCE in October reflected increases of $11.8 billion in spending on goods and $52.1 billion in spending on services. Real PCE decreased $5.8 billion (less than 0.1 percent at a monthly rate) in October. From the preceding month, the PCE price index for October increased 0.3 percent. Excluding food and energy, the PCE price index also increased 0.3 percent. From the same month one year ago, the PCE price index for October increased 3.8 percent. Excluding food and energy, the PCE price index increased 3.3 percent from one year ago."
+   },
+   {
+    "title": "Hot Inflation Pushes The 10-Year Yield To 5%",
+    "url": "https://coinsinsight.com/1111945858/Hot-Inflation-Pushes-The-10-Year-Yield-To-5",
+    "source": "coinsinsight.com",
+    "published": "",
+    "excerpt": "Core services rose 0.34% and core goods 0.39%, according to Wolf Street's ... Housing costs, the biggest piece of the index, kept rising too: owners' equivalent rent was up 0.32%, though actual rents rose a softer 0.20%. Food at home climbed 0.44%."
+   },
+   {
+    "title": "Fed Faces Fresh Rate Hike As Inflation And US Growth Defy Expectations",
+    "url": "https://coinsinsight.com/1112028761/Fed-Faces-Fresh-Rate-Hike-As-Inflation-And-US-Growth-Defy-Expectations",
+    "source": "coinsinsight.com",
+    "published": "",
+    "excerpt": "More troublingly, core PCE, which ... Both headline and core prices increased 0.3% during the month. Higher petrol prices can lift headline inflation temporarily, but rising core inflation suggests price pressures remain embedded across the economy."
+   },
+   {
+    "title": "Personal Consumption Expenditures Price Index | U.S. Bureau of Economic Analysis (BEA)",
+    "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
+    "source": "bea.gov",
+    "published": "",
+    "excerpt": "## Personal Consumption Expenditures Price Index | Change From Month One Year Ago | | | --- | --- | | October 2026 | +3.8% | | September 2026 | +3.7% | | August 2026 | +3.5% | | July 2026 | +3.4% | The PCE price index, released each month in the"
+   }
+  ],
+  "text": "[1] US consumer sentiment hits 10-month high as cost pressures persist - CHOSUNBIZ (biz.chosun.com)\nU.S. consumer sentiment reached its highest level in 10 months as expectations for the economy improved, though rising prices continued to strain household budgets. The University of Michigan said on the 4th that its preliminary consumer sentiment index for December rose 4.2 points, or 8.2%, to 55.7 from 51.5 the previous month. It exceeded the market forecast of 52.5 compiled by Dow Jones and was the highest reading since February. The index of current economic conditions, which measures consumers' assessment of the present economy, rose 1.4 points, or 2.8%, from the previous month to 50.8. …\n\n[2] US economy feels pressure as Iran war drives up fuel, food and inflation costs - [İLKHA] Ilke News Agency (ilkha.com)\nEnergy costs have surged since the conflict began. Petrol prices reached an average of $4.22 per gallon for regular fuel, compared to $2.98 before the escalation, according to the American Automobile Association (AAA). Analysts link the spike to regional\n\n[3] Washington's growth upgrade meets sticky 3.8% inflation ahead of Fed decision — PrismaNews (prismanews.com)\nConsumer spending rose 4.2 per cent in the quarter and business investment 16.1 per cent, lifted by equipment and intellectual-property products such as software, with data-centre construction for artificial intelligence a recurring driver; government\n\n[4] U.S. consumer sentiment rises for second straight month in December-Xinhua (english.news.cn)\nNEW YORK, Dec. 4 ... Consumers' year-ahead inflation expectations declined to 3.5 percent in December from 3.7 percent in November, while long-run inflation expectations fell to 3.2 percent from 3.3 percent over the same period, according to the survey.\n\n[5] US Economy Grew 4.3% in Q3 as GDP Revised Higher and Core Inflation Runs Hot - US News Pulse (usnewspulse.com)\nReal final sales to private domestic purchasers rose 5.8%, revised up from 4.9%, while real gross domestic income rose 4.4% and current-dollar GDP rose 6.2%. ... Initial jobless claims fell to 189,000 in the week ending November 21, from 203,000, and\n\n[6] PCE inflation report October 2026: Fed’s preferred inflation gauge accelerated to 3.8% (cnbc.com)\n- Excluding food and energy, so-called core PCE was 3.3%, the Commerce Department said. - The headline number was in line with the Dow Jones consensus estimate, while core PCE was 0.1 percentage point above the forecast. Inflation moved further away from the Federal Reserve's target in October, reinforcing expectations that another interest rate hike is in the cards for December and raising questions about how much more work the central bank will have to do in 2027. The personal consumption expenditures price index, the Fed's preferred inflation gauge, showed a seasonally adjusted 3.8% annual …\n\n[7] Personal Income and Outlays, October 2026 (bea.gov)\n## Personal Income and Outlays, October 2026 Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). ... The $63.8 billion increase in current-dollar PCE in October reflected increases of $11.8 billion in spending on goods and $52.1 billion in spending on services. Real PCE decreased …\n\n[8] Hot Inflation Pushes The 10-Year Yield To 5% (coinsinsight.com)\nCore services rose 0.34% and core goods 0.39%, according to Wolf Street's ... Housing costs, the biggest piece of the index, kept rising too: owners' equivalent rent was up 0.32%, though actual rents rose a softer 0.20%. Food at home climbed 0.44%.\n\n[9] Fed Faces Fresh Rate Hike As Inflation And US Growth Defy Expectations (coinsinsight.com)\nMore troublingly, core PCE, which ... Both headline and core prices increased 0.3% during the month. Higher petrol prices can lift headline inflation temporarily, but rising core inflation suggests price pressures remain embedded across the economy.\n\n[10] Personal Consumption Expenditures Price Index | U.S. Bureau of Economic Analysis (BEA) (bea.gov)\n## Personal Consumption Expenditures Price Index | Change From Month One Year Ago | | | --- | --- | | October 2026 | +3.8% | | September 2026 | +3.7% | | August 2026 | +3.5% | | July 2026 | +3.4% | The PCE price index, released each month in the",
+  "hash": "bbb54f42ae027e2e516960922e4492b03aebebb7926f1702a50c8a69e7a0a6ee",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 5, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-05T09:04:15+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/05",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "Why it matters: China's reported development of a satellite-based missile interceptor increases the threat of space warfare and raises the stakes in the U.S. government's ongoing national security space race. - The test also comes as President Donald Trump's administration faces funding pushback on his sprawling Golden Dome missile defense system — the cornerstone of which is space-based missile interceptors. - News of the incident and the Chinese satellite"
+   },
+   {
+    "title": "Trump names Michael Waltz as White House press secretary",
+    "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "\"Michael Waltz, our distinguished ... He will start on Jan. 1, Trump said. Waltz was previously national security advisor under Trump, leaving the post in May 2025 after a controversy in which he created a Signal messaging-app chat that discussed U.S."
+   },
+   {
+    "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary : NPR",
+    "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "President Donald Trump said United Nations Ambassador Mike Waltz, who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary. Trump made the announcement on social media Friday night, saying \"Mike is Highly Respected by all, and has done a FANTASTIC job in every capacity.\" Waltz is slated to start Jan. 1, Trump said. His move to leave the U.N. to become the most visible representative of the administration after Trump is a sign that Waltz has recovered his standing in the president's inner circle. Though the diplomatic post at the U.N. ... But Waltz's tenure was derailed by a security scandal when he added the editor-in-chief of The Atlantic to a group chat with Defense Secretary Pete Hegseth, Vice President JD Vance, Secretary of State Marco Rubio and Tulsi Gabbard, who was then Trump's director of national intelligence. Trump didn't fire Waltz, but moved him to the United Nations, where he has defended Trump's military operation in Venezuela that captured leader Nicolás Maduro, insisted U.S. strikes on Iran were lawful, and fought with Cuban diplomats."
+   },
+   {
+    "title": "BREAKING: Trump formally declassifies Russia documents over objections of FBI | Just The News",
+    "url": "https://justthenews.com/video/breaking-trump-formally-declassifies-russia-documents-over-objections-fbi-0",
+    "source": "justthenews.com",
+    "published": "",
+    "excerpt": "# BREAKING: Trump formally declassifies Russia documents over objections of FBI Updated: December 5, 2026 - 12:01am Trump says he approved materials in a foot-tall binder of FBI documents \"be declassified to the maximum extent possible.\" Story by:"
+   },
+   {
+    "title": "Lawmakers scramble for year-end health package",
+    "url": "https://thehill.com/newsletters/healthcare/6260829-lawmakers-scramble-for-year-end-health-package/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "Negotiations are ongoing in the House and Senate as several ... Among the bills is the INSULIN Act championed by Sens. ... and Susan Collins (R-Maine, which would cap the cost of insulin for people with private insurance. ... Vern Buchanan (R-Fla.)"
+   },
+   {
+    "title": "Trump orders Justice Department to investigate Democrats over impeachment threats - [İLKHA] Ilke News Agency",
+    "url": "https://ilkha.com/english/world/trump-orders-justice-department-to-investigate-democrats-over-impeachment-threats-574472",
+    "source": "ilkha.com",
+    "published": "",
+    "excerpt": "Saturday, December 5, 2026 ... US President Donald Trump on Saturday directed the Justice Department to investigate Democrats, accusing them of threatening individuals with impeachment and other forms of punishment, without providing evidence to support his allegations. In a social media post, Trump described the Democrats' actions as a potential \"criminal act,\" accusing them of sending \"threatening letters to many people, all innocent.\" The move comes after Democratic candidates scored major victories in Tuesday's midterm elections, securing control of Congress from January. Democratic leaders have pledged to intensify congressional oversight of the executive branch through hearings and investigations into the Trump administration's actions. Democratic lawmakers have recently released copies of letters requesting documents and information on several issues, including donations from technology companies toward a large ballroom Trump is constructing at the White House. Trump's post also singled out Democratic Senator Elissa Slotkin of Michigan, who said last month that Congress should investigate individuals who have enabled the president's policies. Speaking at the University of Chicago, Slotkin argued that people considering working for the Trump administration should be aware of potential legal and political consequences. She said she wanted young people to consider whether joining the administration could expose them to serious problems, describing the message as a deterrent against participating in policies that could later face scrutiny. Her remarks drew criticism from Republicans. Senator Mike Lee of Utah accused Slotkin of threatening young people seeking careers in public service. Slotkin rejected the accusation, saying Lee had misrepresented her comments and describing the criticism as \"manufactured outrage.\" The Justice Department has previously investigated Slotkin, a former CIA analyst, alongside other Democratic lawmakers with national security backgrounds. The investigation followed the lawmakers' release of a video urging members of the military and intelligence community to refuse illegal orders from the Trump administration. However, a grand jury rejected the effort to indict the lawmakers, dealing a setback to the investigation."
+   },
+   {
+    "title": "Government funding plan collapses as Trump makes new demands days before shutdown",
+    "url": "https://www.wbrz.com/videos/government-funding-plan-collapses-as-trump-makes-new-demands-days-before-shutdown/",
+    "source": "wbrz.com",
+    "published": "",
+    "excerpt": "WASHINGTON (AP) — President-elect Donald Trump abruptly rejected a bipartisan plan Wednesday to prevent a Christmastime government shutdown, instead telling House Speaker Mike Johnson and Republicans to essentially renegotiate — days before a deadline"
+   },
+   {
+    "title": "US Senate Passes Russia and Iran Sanctions Bill With Tariff Powers of Up to 100% - WashingTone",
+    "url": "https://washingtone.com/vbmrep-us-senate-passes-russia-and-iran-sanctions-bill-with-tariff-powers-of-up-to-100",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "The Senate overwhelmingly approved legislation authorizing the president to impose tariffs of up to 100% on countries helping Russia evade energy sanctions, setting up a major test in the narrowly divided House over the scope of executive trade powers."
+   },
+   {
+    "title": "White House Counsel Directs All Federal Agencies to Obtain White House Approval Prior to Congressional Testimony - WashingTone",
+    "url": "https://washingtone.com/nnmbpm-white-house-counsel-directs-all-federal-agencies-to-obtain-white-house-approval-prior-to-congressional-testimony",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "White House Counsel Will Scharf issued a sweeping new memorandum requiring all federal executive branch agencies to secure formal clearance from the White House before providing testimony or briefings to congressional committees, tightening executive"
+   },
+   {
+    "title": "Senate Republicans ramp up resistance to Donald Trump after midterms",
+    "url": "https://thehill.com/homenews/senate/6258368-senate-republican-opposition-trump/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "Republican lawmakers are reevaluating their relationship with President Trump after a “disastrous” midterm election and are more forcefully resisting him on multiple fronts, including his handling of the Nvidia scandal, the war with Iran and his more"
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\nWhy it matters: China's reported development of a satellite-based missile interceptor increases the threat of space warfare and raises the stakes in the U.S. government's ongoing national security space race. - The test also comes as President Donald Trump's administration faces funding pushback on his sprawling Golden Dome missile defense system — the cornerstone of which is space-based missile interceptors. - News of the incident and the Chinese satellite\n\n[2] Trump names Michael Waltz as White House press secretary (cnbc.com)\n\"Michael Waltz, our distinguished ... He will start on Jan. 1, Trump said. Waltz was previously national security advisor under Trump, leaving the post in May 2025 after a controversy in which he created a Signal messaging-app chat that discussed U.S.\n\n[3] Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary : NPR (npr.org)\nPresident Donald Trump said United Nations Ambassador Mike Waltz, who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary. Trump made the announcement on social media Friday night, saying \"Mike is Highly Respected by all, and has done a FANTASTIC job in every capacity.\" Waltz is slated to start Jan. 1, Trump said. His move to leave the U.N. to become the most visible representative of the administration after Trump is a sign that Waltz has recovered his …\n\n[4] BREAKING: Trump formally declassifies Russia documents over objections of FBI | Just The News (justthenews.com)\n# BREAKING: Trump formally declassifies Russia documents over objections of FBI Updated: December 5, 2026 - 12:01am Trump says he approved materials in a foot-tall binder of FBI documents \"be declassified to the maximum extent possible.\" Story by:\n\n[5] Lawmakers scramble for year-end health package (thehill.com)\nNegotiations are ongoing in the House and Senate as several ... Among the bills is the INSULIN Act championed by Sens. ... and Susan Collins (R-Maine, which would cap the cost of insulin for people with private insurance. ... Vern Buchanan (R-Fla.)\n\n[6] Trump orders Justice Department to investigate Democrats over impeachment threats - [İLKHA] Ilke News Agency (ilkha.com)\nSaturday, December 5, 2026 ... US President Donald Trump on Saturday directed the Justice Department to investigate Democrats, accusing them of threatening individuals with impeachment and other forms of punishment, without providing evidence to support his allegations. In a social media post, Trump described the Democrats' actions as a potential \"criminal act,\" accusing them of sending \"threatening letters to many people, all innocent.\" The move comes after Democratic candidates scored major victories in Tuesday's midterm elections, securing control of Congress from January. Democratic …\n\n[7] Government funding plan collapses as Trump makes new demands days before shutdown (wbrz.com)\nWASHINGTON (AP) — President-elect Donald Trump abruptly rejected a bipartisan plan Wednesday to prevent a Christmastime government shutdown, instead telling House Speaker Mike Johnson and Republicans to essentially renegotiate — days before a deadline\n\n[8] US Senate Passes Russia and Iran Sanctions Bill With Tariff Powers of Up to 100% - WashingTone (washingtone.com)\nThe Senate overwhelmingly approved legislation authorizing the president to impose tariffs of up to 100% on countries helping Russia evade energy sanctions, setting up a major test in the narrowly divided House over the scope of executive trade powers.\n\n[9] White House Counsel Directs All Federal Agencies to Obtain White House Approval Prior to Congressional Testimony - WashingTone (washingtone.com)\nWhite House Counsel Will Scharf issued a sweeping new memorandum requiring all federal executive branch agencies to secure formal clearance from the White House before providing testimony or briefings to congressional committees, tightening executive\n\n[10] Senate Republicans ramp up resistance to Donald Trump after midterms (thehill.com)\nRepublican lawmakers are reevaluating their relationship with President Trump after a “disastrous” midterm election and are more forcefully resisting him on multiple fronts, including his handling of the Nvidia scandal, the war with Iran and his more",
+  "hash": "cd868d17d1f0d4092af10cbedad4432a89bdbbe2cb8df367ebdc59e675ab5a61",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 5, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-05T09:04:27+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "December 5, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/05/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "# December 5, 2026 ### Drake’s lawyer argues Kendrick Lamar’s ‘Not Like Us’ crossed a line December 5, 2026 | 3:32am The pair had traded a series of vitriolic tracks before Lamar unleashed “Not Like Us,” which implied that Drake was a pedophile."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4016933-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "s path from ... beneficiary to friend of King Charles is chronicled in the documentary film 'The Trust', which premiered in London on Thursday with both men in attendance. The Netflix film, which starts streaming on December 26, ⁠marks ​the 50th"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 2:55 a.m. EST | Entertainment | wvnews.com",
+    "url": "https://www.wvnews.com/newsfeed/entertainment/ap-entertainment-summarybrief-at-2-55-a-m-est/article_b9e84aa1-a864-5b55-919c-a7c8c3ae1414.html",
+    "source": "wvnews.com",
+    "published": "",
+    "excerpt": "- Dec 5, 2026 ... Movie Review: Brad Bird's film noir with flying cars doesn't achieve liftoff Brad Bird's \"Ray Gunn\" is an affectionate homage to noir, set in a retro-futuristic world. The film blends classic detective tropes with a sci-fi twist, featuring a city called Metropia with art deco skyscrapers and rocket-boosted elevators. The story centers on Ray Gunn, a private eye voiced by Sam Rockwell, who lacks the charisma needed for the role. Despite its vibrant setting and clever references, the film struggles with a lifeless protagonist. Highlights include Tom Waits as Eye-Ra, a one-eyed alien investigator, and Scarlett Johansson as pop star Venus Nova. \"Ray Gunn\" is colorful and clever but misses something at its core. NEW YORK (AP) — A lawyer for rap superstar Drake says that even though nasty insults are a bedrock feature of rap battles, Kendrick Lamar’s 2024 diss track “Not Like Us” crossed a line. Drake’s legal team was in court in New York on Friday trying to revive his defamation lawsuit against Universal Music Group for putting out and promoting the withering takedown that implies Drake is a pedophile. A lower-court judge tossed out Drake’s lawsuit last year. The judge ruled that a reasonable listener would not have thought the song was conveying true facts about the Canadian superstar. ... WASHINGTON (AP) — President Donald Trump has granted a posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction in Pennsylvania. Holiday is broadly viewed as one of America’s greatest jazz and swing artists of the 20th century, but she also struggled with drug addiction. The Justice Department said Friday on its pardons website that the pardon was related to a 1947 case in the Eastern Pennsylvania district for which Holiday was sentenced to one year and a day. Holiday was one of 63 pardons and commutations that Trump signed earlier this week. ... Associated Press film critics Jake Coyle and Lindsey Bahr have named their top films of 2026. The Elizabeth Holmes documentary “You Can See Everything” tops Coyle's list. Christopher Nolan's Homer epic “The Odyssey” is Bahr's No. 1. The critics both singled out the documentary “Once Upon a Time in Harlem” and the French-Italian coming-of-age drama “La Gradiva.” Other picks include Pawel Pawlikowski's “Fatherland,” the John Wilson documentary “The History of Concrete,” the investigative documentary “NAZA” and the Martin McDonagh dark comedy “Wild Horse Nine.”"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4016854-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Taylor Swift received a Hollywood award honoring female entertainment trailblazers ... Swift, 36, received the Sherry Lansing Leadership Award, named for the first woman to head a Hollywood studio, at the Hollywood Reporter's Women in Entertainment gala."
+   },
+   {
+    "title": "SNL: Amanda Seyfried on How She's Feeling About This Weekend's Gig",
+    "url": "https://bleedingcool.com/tv/snl-host-amanda-seyfried-on-how-shes-feeling-about-this-weekends-gig/",
+    "source": "bleedingcool.com",
+    "published": "",
+    "excerpt": "In the second segment, Mississippi's first black senator Hiram Revels (**Kam Patterson**) discusses the 2026 midterm election and Scott Colom's historic Senate win in Mississippi – and gets a little clarification on how things are different these days"
+   },
+   {
+    "title": "News und Meldungen aus der Popkulturwelt",
+    "url": "https://www.schweizheute.ch/kultur/news-und-meldungen-aus-der-popkulturwelt-ld.4270751",
+    "source": "schweizheute.ch",
+    "published": "",
+    "excerpt": "### Spiegelkleid trifft auf pinken Rucksack: Die Stars feiern «Dune»-Weltpremiere Zendaya wusste bei der Weltpremiere des dritten Teils von «Dune» aufzufallen: Erst trat die Schauspielerin in einem mit Spiegeln bestückten Kleid vor die Kameras, später"
+   },
+   {
+    "title": "Who Is SNL’s December 5 Musical Guest? Don Toliver Songs",
+    "url": "https://www.nbc.com/nbc-insider/who-is-snl-musical-guest-this-week-december-5-don-toliver",
+    "source": "nbc.com",
+    "published": "",
+    "excerpt": "- Houston-based hip-hop artist Don Toliver will make his Saturday Night Live debut on December 5, 2026, alongside host Amanda Seyfried, one day after releasing his sixth studio album, Nitrous. - Known for blending hip-hop, R&B, and psychedelic trap,"
+   },
+   {
+    "title": "Saturday Night Live to Host Amanda Seyfried, Robert De Niro and Timothée Chalamet in December",
+    "url": "https://www.broadwayworld.com/bwwtv/article/Saturday-Night-Live-to-Host-Amanda-Seyfried-Robert-De-Niro-and-Timothe-Chalamet-in-December-20261204",
+    "source": "broadwayworld.com",
+    "published": "",
+    "excerpt": "and Musical Guests Dec. 5 - Amanda Seyfried / Don Toliver ... 9 - Timothee ... The Emmy Award winner appears in the documentary 'You Can See Everything,' currently in theaters, and joins the voice cast for 'Ted: The Animated Series,' premiering Dec."
+   },
+   {
+    "title": "Who’s Hosting SNL This Week on December 5? A Movie Star Debut",
+    "url": "https://www.nbc.com/nbc-insider/who-is-hosting-snl-this-week-december-5-amanda-seyfried",
+    "source": "nbc.com",
+    "published": "",
+    "excerpt": "- Amanda Seyfried will make her Saturday Night Live hosting debut on December 5, 2026, as the show returns from a three-week hiatus. - Rapper and singer Don Toliver will join Seyfried as the musical guest for Season 52, Episode 7. - Seyfried is best known"
+   },
+   {
+    "title": "Amanda Seyfried to Host 'SNL' on Dec. 5, Don Toliver as Musical Guest",
+    "url": "https://variety.com/2026/tv/news/amanda-seyfried-snl-host-debut-december-don-toliver-1236947942/",
+    "source": "variety.com",
+    "published": "",
+    "excerpt": "Seyfried is center stage in one of the year’s most talked-about movies, the Elizabeth Holmes documentary “You Can See Everything.” The episode’s musical guest will be rapper Don Toliver. ... 14 episode, hosted by John Mulaney. Seyfried has a big role"
+   }
+  ],
+  "text": "[1] December 5, 2026 | News Headlines | Page Six (pagesix.com)\n# December 5, 2026 ### Drake’s lawyer argues Kendrick Lamar’s ‘Not Like Us’ crossed a line December 5, 2026 | 3:32am The pair had traded a series of vitriolic tracks before Lamar unleashed “Not Like Us,” which implied that Drake was a pedophile.\n\n[2] Reuters Entertainment News Summary | International (devdiscourse.com)\ns path from ... beneficiary to friend of King Charles is chronicled in the documentary film 'The Trust', which premiered in London on Thursday with both men in attendance. The Netflix film, which starts streaming on December 26, ⁠marks ​the 50th\n\n[3] AP Entertainment SummaryBrief at 2:55 a.m. EST | Entertainment | wvnews.com (wvnews.com)\n- Dec 5, 2026 ... Movie Review: Brad Bird's film noir with flying cars doesn't achieve liftoff Brad Bird's \"Ray Gunn\" is an affectionate homage to noir, set in a retro-futuristic world. The film blends classic detective tropes with a sci-fi twist, featuring a city called Metropia with art deco skyscrapers and rocket-boosted elevators. The story centers on Ray Gunn, a private eye voiced by Sam Rockwell, who lacks the charisma needed for the role. Despite its vibrant setting and clever references, the film struggles with a lifeless protagonist. Highlights include Tom Waits as Eye-Ra, a one-eyed …\n\n[4] Reuters Entertainment News Summary | International (devdiscourse.com)\nTaylor Swift received a Hollywood award honoring female entertainment trailblazers ... Swift, 36, received the Sherry Lansing Leadership Award, named for the first woman to head a Hollywood studio, at the Hollywood Reporter's Women in Entertainment gala.\n\n[5] SNL: Amanda Seyfried on How She's Feeling About This Weekend's Gig (bleedingcool.com)\nIn the second segment, Mississippi's first black senator Hiram Revels (**Kam Patterson**) discusses the 2026 midterm election and Scott Colom's historic Senate win in Mississippi – and gets a little clarification on how things are different these days\n\n[6] News und Meldungen aus der Popkulturwelt (schweizheute.ch)\n### Spiegelkleid trifft auf pinken Rucksack: Die Stars feiern «Dune»-Weltpremiere Zendaya wusste bei der Weltpremiere des dritten Teils von «Dune» aufzufallen: Erst trat die Schauspielerin in einem mit Spiegeln bestückten Kleid vor die Kameras, später\n\n[7] Who Is SNL’s December 5 Musical Guest? Don Toliver Songs (nbc.com)\n- Houston-based hip-hop artist Don Toliver will make his Saturday Night Live debut on December 5, 2026, alongside host Amanda Seyfried, one day after releasing his sixth studio album, Nitrous. - Known for blending hip-hop, R&B, and psychedelic trap,\n\n[8] Saturday Night Live to Host Amanda Seyfried, Robert De Niro and Timothée Chalamet in December (broadwayworld.com)\nand Musical Guests Dec. 5 - Amanda Seyfried / Don Toliver ... 9 - Timothee ... The Emmy Award winner appears in the documentary 'You Can See Everything,' currently in theaters, and joins the voice cast for 'Ted: The Animated Series,' premiering Dec.\n\n[9] Who’s Hosting SNL This Week on December 5? A Movie Star Debut (nbc.com)\n- Amanda Seyfried will make her Saturday Night Live hosting debut on December 5, 2026, as the show returns from a three-week hiatus. - Rapper and singer Don Toliver will join Seyfried as the musical guest for Season 52, Episode 7. - Seyfried is best known\n\n[10] Amanda Seyfried to Host 'SNL' on Dec. 5, Don Toliver as Musical Guest (variety.com)\nSeyfried is center stage in one of the year’s most talked-about movies, the Elizabeth Holmes documentary “You Can See Everything.” The episode’s musical guest will be rapper Don Toliver. ... 14 episode, hosted by John Mulaney. Seyfried has a big role",
+  "hash": "d2e9564ddaeeeba00ea151b9ffac4c08be9ebd94e703b7b7293ceccbef9d79cc",
+  "notes": []
+ }
+}
