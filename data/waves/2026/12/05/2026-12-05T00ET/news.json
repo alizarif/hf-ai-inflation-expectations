@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-05T05:04:26+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 5, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-05T05:04:26+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Daily World Briefing, Dec. 5-Xinhua",
+    "url": "https://english.news.cn/20261205/8ea3364f78e142f986a99d25006bcd49/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Global economic growth is projected to reach 3.2 percent ... In its latest Economic Outlook, the OECD said the 2026 growth projection was 0.3 percentage points higher than the 2.9 percent forecast in its Interim Economic Outlook released in September."
+   },
+   {
+    "title": "World - Axios",
+    "url": "https://www.axios.com/world/2026/12/05",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "A U.S. Air Force F-16 went down Friday near the Strait of Hormuz, and the pilot was ... The big picture: The military is now looking into whether the Lockheed Martin-made warplane was hit by an Iranian surface-to-air missile, according to an official."
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 5",
+    "url": "https://english.kyodonews.net/articles/-/93596",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "NEW YORK - Countries belonging to a nuclear weapons ban treaty declared on Friday that the total elimination of such weapons is \"the only absolute guarantee\" against their use or threatened use, as they wrapped up the pact's first review meeting in New"
+   },
+   {
+    "title": "Breaking News Live Updates, December 5: US F-16 jet crashes near Strait of Hormuz, pilot rescued - The Times of India",
+    "url": "https://timesofindia.indiatimes.com/india/latest-india-world-news-live-updates-today-breaking-news-december-5/liveblog/136464788.cms",
+    "source": "timesofindia.indiatimes.com",
+    "published": "",
+    "excerpt": "A truck caught fire inside a tunnel in southeastern China, trapping several vehicles and killing 22 people, ... The fire broke out late Friday in a tunnel in Ningde city, Fujian province, initially trapping 26 people, state broadcaster CCTV reported."
+   },
+   {
+    "title": "HT morning brief Dec 5: 13 states to ratify expansion bill cleared by parliament; US F-16 crashes near Strait of Hormuz and more | India News",
+    "url": "https://www.hindustantimes.com/india-news/ht-morning-brief-december-5-delimitation-bill-us-f-16-plane-crash-strait-of-hormuz-china-tunnel-fire-india-sl-series-salman-khan-maatubhumi-101796441289586.html",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "## UP, Andhra, Bihar, Rajasthan among 13 states set to call sessions to ratify expansion bill cleared by Parliament At least 13 states are set to convene special sessions or advance their ongoing assembly sessions to ratify the Constitution (132nd Amendment) Bill, 2026, passed by Parliament to increase the size of Lok Sabha and state assemblies for implementing 33% reservation for women. The constitutional amendment requires ratification by at least 14 of the 28 state legislatures before it can be sent to the President for assent. Read more ## Trump says missing US pilot rescued after F-16 crash near Strait of Hormuz An F-16 fighter jet crashed near the Strait of Hormuz, on Friday, US President Donald Trump said adding that the pilot was “fine” and in “great shape”. The pilot safely ejected from the single-seat fighter and was rescued in an operation involving an American drone boat and a US Air Force search-and-rescue team. Read more ## 26 killed in China as massive blaze inside expressway tunnel traps vehicles The toll in the China expressway tunnel fire has risen to 26. Several people were trapped inside the tunnel when a truck reportedly caught fire in a tunnel in east China late on Friday, Chinese state media reported. The incident took place in a traffic tunnel in the city of Ningde in Fujian. Read more"
+   },
+   {
+    "title": "World news digest for December 5, 2026 | World Watch",
+    "url": "https://worldwatch.media/en/digest/2026-12-05",
+    "source": "worldwatch.media",
+    "published": "",
+    "excerpt": "Iranian President Masoud Pezeshkian said Tehran is ready for dialogue with Washington but set preconditions, including guarantees that attacks will not be repeated and compensation for damage, while Mohsen Rezaei, secretary of the Supreme National"
+   },
+   {
+    "title": "The Hindu Morning Digest: December 5, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-5-2026/article71778640.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "Prime Minister Narendra Modi will visit Canada on December 11-12, the office of Canadian Prime Minister Mark Carney announced on Friday (December 4, 2026), where India and Canada are expected to seal a trade deal and could announce plans for defence and"
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 5, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-5-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "The previously unreported details reveal Beijing launched a missile from Earth and attempted to intercept it mid-flight with a projectile fired from space, the people said, a startling demonstration of China’s advances in its race with the United States"
+   },
+   {
+    "title": "World News Today: US Jet Downed, Bolton Sentenced | Globe TV",
+    "url": "https://globetv.app/news/world-news-24-hours-december-5-2026",
+    "source": "globetv.app",
+    "published": "",
+    "excerpt": "Two days of riots linked to the Papua independence movement killed 64 people and displaced thousands across multiple Indonesian cities, police said. Violence erupted after a university residence for Papuan students in Kendari was attacked, leaving one"
+   },
+   {
+    "title": "05 December 2026 · Australia | The World in Summary",
+    "url": "https://worldinsummary.com/au/editions/2026-12-05/",
+    "source": "worldinsummary.com",
+    "published": "",
+    "excerpt": "### US unexpectedly lost 6,000 jobs in November as earlier employment figures were revised down ... ### US F-16 crashes near Strait of Hormuz; cause remains unclear ... ### 23 migrants, including four children, found dead after boat sinks off Tunisia"
+   }
+  ],
+  "text": "[1] Daily World Briefing, Dec. 5-Xinhua (english.news.cn)\nGlobal economic growth is projected to reach 3.2 percent ... In its latest Economic Outlook, the OECD said the 2026 growth projection was 0.3 percentage points higher than the 2.9 percent forecast in its Interim Economic Outlook released in September.\n\n[2] World - Axios (axios.com)\nA U.S. Air Force F-16 went down Friday near the Strait of Hormuz, and the pilot was ... The big picture: The military is now looking into whether the Lockheed Martin-made warplane was hit by an Iranian surface-to-air missile, according to an official.\n\n[3] Kyodo News Digest: Dec. 5 (english.kyodonews.net)\nNEW YORK - Countries belonging to a nuclear weapons ban treaty declared on Friday that the total elimination of such weapons is \"the only absolute guarantee\" against their use or threatened use, as they wrapped up the pact's first review meeting in New\n\n[4] Breaking News Live Updates, December 5: US F-16 jet crashes near Strait of Hormuz, pilot rescued - The Times of India (timesofindia.indiatimes.com)\nA truck caught fire inside a tunnel in southeastern China, trapping several vehicles and killing 22 people, ... The fire broke out late Friday in a tunnel in Ningde city, Fujian province, initially trapping 26 people, state broadcaster CCTV reported.\n\n[5] HT morning brief Dec 5: 13 states to ratify expansion bill cleared by parliament; US F-16 crashes near Strait of Hormuz and more | India News (hindustantimes.com)\n## UP, Andhra, Bihar, Rajasthan among 13 states set to call sessions to ratify expansion bill cleared by Parliament At least 13 states are set to convene special sessions or advance their ongoing assembly sessions to ratify the Constitution (132nd Amendment) Bill, 2026, passed by Parliament to increase the size of Lok Sabha and state assemblies for implementing 33% reservation for women. The constitutional amendment requires ratification by at least 14 of the 28 state legislatures before it can be sent to the President for assent. Read more ## Trump says missing US pilot rescued after F-16 …\n\n[6] World news digest for December 5, 2026 | World Watch (worldwatch.media)\nIranian President Masoud Pezeshkian said Tehran is ready for dialogue with Washington but set preconditions, including guarantees that attacks will not be repeated and compensation for damage, while Mohsen Rezaei, secretary of the Supreme National\n\n[7] The Hindu Morning Digest: December 5, 2026 - The Hindu (thehindu.com)\nPrime Minister Narendra Modi will visit Canada on December 11-12, the office of Canadian Prime Minister Mark Carney announced on Friday (December 4, 2026), where India and Canada are expected to seal a trade deal and could announce plans for defence and\n\n[8] While You Were Sleeping: 5 stories you might have missed, Dec 5, 2026 | The Straits Times (straitstimes.com)\nThe previously unreported details reveal Beijing launched a missile from Earth and attempted to intercept it mid-flight with a projectile fired from space, the people said, a startling demonstration of China’s advances in its race with the United States\n\n[9] World News Today: US Jet Downed, Bolton Sentenced | Globe TV (globetv.app)\nTwo days of riots linked to the Papua independence movement killed 64 people and displaced thousands across multiple Indonesian cities, police said. Violence erupted after a university residence for Papuan students in Kendari was attacked, leaving one\n\n[10] 05 December 2026 · Australia | The World in Summary (worldinsummary.com)\n### US unexpectedly lost 6,000 jobs in November as earlier employment figures were revised down ... ### US F-16 crashes near Strait of Hormuz; cause remains unclear ... ### 23 migrants, including four children, found dead after boat sinks off Tunisia",
+  "hash": "b6fcf2f4b5e911499b31009df80571a6616dc81e53336c94157fb3fb0b13254f",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 5, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-05T05:04:39+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Jobs miss complicates Fed path ahead of next week’s rate decision By Investing.com",
+    "url": "https://ph.investing.com/news/stock-market-news/jobs-miss-complicates-fed-path-ahead-of-next-weeks-rate-decision-93CH-2736593",
+    "source": "ph.investing.com",
+    "published": "",
+    "excerpt": "Investing.com -- The week’s message: growth looked solid, inflation stayed sticky, and Friday’s jobs report cracked the confidence. Fed tightening is still expected next week, but the path for 2027 looks softer. Data below are as of Dec 4, 2026, from the economic calendar. ## Activity held up - Manufacturing: S&P 500 (US500) context aside, ISM Manufacturing PMI came in at 55.4 versus 55.0 expected (Dec 1). Chicago PMI jumped to 57.4 against 54.2 expected (Nov 30). Read more - Services: ISM Non-Manufacturing PMI was 55.8 versus 54.6 expected, and new orders were 61.9. The S&P Global Services PMI was softer at 53.8, below the 54.7 forecast (Dec 3). Read more - Growth tracker: Atlanta Fed GDPNow for Q4 was 3.1% (Dec 1). - Labor openings: JOLTS job openings were 7.739M versus 7.44M expected. Initial jobless claims were 181K versus 192K expected. ## Inflation cooled only slightly ISM Manufacturing Prices eased to 70.2 from 75.2. Non-Manufacturing Prices eased to 68.5 from 73.0. Both are still very elevated. The Michigan 1-year inflation expectation slipped to 3.5% from 3.7%. Reuters-sourced coverage put October’s inflation by the Fed’s targeted measure at 3.8%, with core at 3.3%, as fuel prices rose amid the Middle East conflict. Read more ## The Friday jobs report | Jobs data (Nov) | Actual | Forecast | | --- | --- | --- | | Nonfarm payrolls | -6K | 92K | | Unemployment rate | 4.0% | 4.1% | | Avg hourly earnings (y/y) | 3.0% | 3.0% | | Private payrolls | 6K | 86K | October was revised down to 144K, and total revisions came to -78K. The unemployment rate fell only because the labor force shrank faster than jobs did. Natixis’ Christopher Hodge pointed to a 3-month average of 47K and said the report \"should take the air out of\" the case for a 50bp hike. Read more Leading indicators had pointed the other way. ADP was 76K and ISM services employment fell to 48.9. Read more ... - Next week: A 25bp hike is still expected. Traders had priced about 80bps of tightening for 2027 before the data, and bets on further increases were trimmed afterward."
+   },
+   {
+    "title": "US economy feels pressure as Iran war drives up fuel, food and inflation costs - [İLKHA] Ilke News Agency",
+    "url": "https://ilkha.com/english/world/us-economy-feels-pressure-as-iran-war-drives-up-fuel-food-and-inflation-costs-538102",
+    "source": "ilkha.com",
+    "published": "",
+    "excerpt": "Saturday, December 5, 2026 ... Energy costs have surged since the conflict began. Petrol prices reached an average of $4.22 per gallon for regular fuel, compared to $2.98 before the escalation, according to the American Automobile Association (AAA)."
+   },
+   {
+    "title": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel - MarketWatch",
+    "url": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc",
+    "source": "marketwatch.com",
+    "published": "",
+    "excerpt": "The largest part of the U.S. economy grew in November at the fastest pace in nine months due to a flush of new orders, but the high cost of supplies and scattered shortages acted as a brake on growth and hiring. The Institute for Supply Management said"
+   },
+   {
+    "title": "Slower jobs growth won't thwart the Federal Reserve's interest rate plans",
+    "url": "https://www.axios.com/2026/12/04/payrolls-fed-rates-inflation-immigration",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "Revi ... - The number of unemployed Americans fell by 200,000, while 384,000 fewer people were working part-time for economic reasons. - Still, unemployment fell largely because the labor force shrank by 178,000. Household employment rose by just 22,000."
+   },
+   {
+    "title": "US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market",
+    "url": "https://apnews.com/article/jobs-unemployment-artificial-intelligence-trump-inflation-960e9cbeb042b9d0ef9607ade6684ae9",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "The Labor Department also reported Friday that revisions had shaved ... They had expected to see a solid 90,000 new jobs in November. The unemployment rate dipped to 4% — the lowest since January 2025 — while 178,000 people dropped out of the workforce."
+   },
+   {
+    "title": "Dollar drops after jobs report - Markets - Business Recorder",
+    "url": "https://www.brecorder.com/news/40452179/dollar-drops-after-jobs-report",
+    "source": "brecorder.com",
+    "published": "",
+    "excerpt": "The Labor Department said nonfarm payrolls dropped by 6,000 jobs last month, well short of a Reuters poll forecast for a gain of 90,000, and it also revised down October’s increase to 144,000. While market expectations for a rate hike of at least 25 basis"
+   },
+   {
+    "title": "US Economy Grew 4.3% in Q3 as GDP Revised Higher and Core Inflation Runs Hot - US News Pulse",
+    "url": "https://usnewspulse.com/business/us-economy-grew-43-in-q3-as-gdp-revised-higher-and-core-inflation-runs-hot",
+    "source": "usnewspulse.com",
+    "published": "",
+    "excerpt": "The twin releases, published by the Bureau of Economic Analysis on Wednesday, November 25, hand the central bank a difficult pair of signals two weeks before its December meeting: growth is strong, but price pressures are not fading. The Bureau of Economic Analysis revised third-quarter real GDP up by nine-tenths of a point from its 3.4% advance estimate, well above the 3.5% economists expected. ... The second estimate of third-quarter GDP, released at 8:30 a.m. ET on Wednesday, November 25, rewrote the picture of the summer economy. Real GDP grew at a 4.3% annual rate in the July-to-September quarter, after 2.2% in the second quarter, with the revision driven by stronger investment — particularly software and intellectual property — and consumer spending. Other measures were equally strong. Real final sales to private domestic purchasers rose 5.8%, revised up from 4.9%, while real gross domestic income rose 4.4% and current-dollar GDP rose 6.2%. Corporate profits from current production rose $206.0 billion in the third quarter, less than the $384.0 billion gain in the second quarter, suggesting profit growth is cooling even as the wider economy accelerates. The October inflation figures told a less comfortable story. The PCE price index rose 0.3% on the month and 3.8% from a year earlier, up from 3.6% in September. Core PCE also rose 0.3% on the month and 3.3% on the year, up from 3.1% and above the 3.2% forecast, leaving core inflation 1.3 points above the Fed's 2% target. Personal income rose 0.7%, beating the 0.4% expected, spending rose 0.3% and the saving rate stood at 4.1%. Initial jobless claims fell to 189,000 in the week ending November 21, from 203,000, and continuing claims fell to 1.697 million. One soft spot: durable goods orders rose just 0.2%, against 0.7% expected."
+   },
+   {
+    "title": "TAIWAN SEMICONDUCTOR MANUFACTURING | Live Markets: Hot inflation, rising price hike intentions: Two-fer Tuesday has the Iran war written all over it",
+    "url": "https://www.stockopedia.com/share-prices/taiwan-semiconductor-manufacturing-NYQ:TSM/news/live-markets-hot-inflation-rising-price-hike-intentions-two-fer-tuesday-has-the-iran-war-written-all-over-it-019e6a24-a3b0-734b-b6c9-32ca0930f0c8/",
+    "source": "stockopedia.com",
+    "published": "",
+    "excerpt": "The Labor Department's Consumer Price ... Core CPI, which strips out volatile food and energy prices and is often referred to as \"underlying inflation,\" also landed north of estimates, printing at 0.4% and 2.8% on monthly and annual bases, respectively."
+   },
+   {
+    "title": "Hotter US Inflation Strengthens The Case For A December Fed Hike",
+    "url": "https://coinsinsight.com/1111943248/Hotter-US-Inflation-Strengthens-The-Case-For-A-December-Fed-Hike",
+    "source": "coinsinsight.com",
+    "published": "",
+    "excerpt": "Markets are now fully pricing in a 25bp hike at the December Fed meeting, in line ... Nonetheless, hopes of a Middle East de-escalation are pulling energy costs lower, with retail gasoline prices now below $4/gallon for the first time since mid-July."
+   },
+   {
+    "title": "Wall Street Sells Off as October Consumer Prices Exceed Forecasts - Time News",
+    "url": "https://time.news/wall-street-sells-off-as-october-consumer-prices-exceed-forecasts/",
+    "source": "time.news",
+    "published": "",
+    "excerpt": "Analysts polled by Dow Jones had expected a 0.3 percent increase in the headline index. Energy prices continued to climb, rising 0.7 percent in October after a 5.2 percent jump in September, driven largely by higher costs stemming from the Iran war."
+   }
+  ],
+  "text": "[1] Jobs miss complicates Fed path ahead of next week’s rate decision By Investing.com (ph.investing.com)\nInvesting.com -- The week’s message: growth looked solid, inflation stayed sticky, and Friday’s jobs report cracked the confidence. Fed tightening is still expected next week, but the path for 2027 looks softer. Data below are as of Dec 4, 2026, from the economic calendar. ## Activity held up - Manufacturing: S&P 500 (US500) context aside, ISM Manufacturing PMI came in at 55.4 versus 55.0 expected (Dec 1). Chicago PMI jumped to 57.4 against 54.2 expected (Nov 30). Read more - Services: ISM Non-Manufacturing PMI was 55.8 versus 54.6 expected, and new orders were 61.9. The S&P Global Services …\n\n[2] US economy feels pressure as Iran war drives up fuel, food and inflation costs - [İLKHA] Ilke News Agency (ilkha.com)\nSaturday, December 5, 2026 ... Energy costs have surged since the conflict began. Petrol prices reached an average of $4.22 per gallon for regular fuel, compared to $2.98 before the escalation, according to the American Automobile Association (AAA).\n\n[3] The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel - MarketWatch (marketwatch.com)\nThe largest part of the U.S. economy grew in November at the fastest pace in nine months due to a flush of new orders, but the high cost of supplies and scattered shortages acted as a brake on growth and hiring. The Institute for Supply Management said\n\n[4] Slower jobs growth won't thwart the Federal Reserve's interest rate plans (axios.com)\nRevi ... - The number of unemployed Americans fell by 200,000, while 384,000 fewer people were working part-time for economic reasons. - Still, unemployment fell largely because the labor force shrank by 178,000. Household employment rose by just 22,000.\n\n[5] US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market (apnews.com)\nThe Labor Department also reported Friday that revisions had shaved ... They had expected to see a solid 90,000 new jobs in November. The unemployment rate dipped to 4% — the lowest since January 2025 — while 178,000 people dropped out of the workforce.\n\n[6] Dollar drops after jobs report - Markets - Business Recorder (brecorder.com)\nThe Labor Department said nonfarm payrolls dropped by 6,000 jobs last month, well short of a Reuters poll forecast for a gain of 90,000, and it also revised down October’s increase to 144,000. While market expectations for a rate hike of at least 25 basis\n\n[7] US Economy Grew 4.3% in Q3 as GDP Revised Higher and Core Inflation Runs Hot - US News Pulse (usnewspulse.com)\nThe twin releases, published by the Bureau of Economic Analysis on Wednesday, November 25, hand the central bank a difficult pair of signals two weeks before its December meeting: growth is strong, but price pressures are not fading. The Bureau of Economic Analysis revised third-quarter real GDP up by nine-tenths of a point from its 3.4% advance estimate, well above the 3.5% economists expected. ... The second estimate of third-quarter GDP, released at 8:30 a.m. ET on Wednesday, November 25, rewrote the picture of the summer economy. Real GDP grew at a 4.3% annual rate in the …\n\n[8] TAIWAN SEMICONDUCTOR MANUFACTURING | Live Markets: Hot inflation, rising price hike intentions: Two-fer Tuesday has the Iran war written all over it (stockopedia.com)\nThe Labor Department's Consumer Price ... Core CPI, which strips out volatile food and energy prices and is often referred to as \"underlying inflation,\" also landed north of estimates, printing at 0.4% and 2.8% on monthly and annual bases, respectively.\n\n[9] Hotter US Inflation Strengthens The Case For A December Fed Hike (coinsinsight.com)\nMarkets are now fully pricing in a 25bp hike at the December Fed meeting, in line ... Nonetheless, hopes of a Middle East de-escalation are pulling energy costs lower, with retail gasoline prices now below $4/gallon for the first time since mid-July.\n\n[10] Wall Street Sells Off as October Consumer Prices Exceed Forecasts - Time News (time.news)\nAnalysts polled by Dow Jones had expected a 0.3 percent increase in the headline index. Energy prices continued to climb, rising 0.7 percent in October after a 5.2 percent jump in September, driven largely by higher costs stemming from the Iran war.",
+  "hash": "c945789d070afde75fa64a909a31c0e23f6506c540fb15cc6de29f571d5e88b8",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 5, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-05T05:04:50+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+    "url": "https://apnews.com/article/trump-press-secretary-un-mike-waltz-65505a7128b82541f350eb46179e995c",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "WASHINGTON (AP) — President Donald Trump said United Nations Ambassador Mike Waltz, who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi ... 1, Trump said."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/05",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "China reportedly fired a space weapon at an Earth-launched ... pursues similar defense tech. Why it matters: China's reported development of a satellite-based missile interceptor increases the threat of space warfare and raises the stakes in the U.S."
+   },
+   {
+    "title": "Trump orders Justice Department to investigate Democrats over impeachment threats - [İLKHA] Ilke News Agency",
+    "url": "https://ilkha.com/english/world/trump-orders-justice-department-to-investigate-democrats-over-impeachment-threats-574472",
+    "source": "ilkha.com",
+    "published": "",
+    "excerpt": "US President Donald Trump on Saturday directed the Justice Department to investigate Democrats, accusing them of threatening individuals with impeachment and other forms of punishment, without providing evidence to support his allegations. In a social media post, Trump described the Democrats' actions as a potential \"criminal act,\" accusing them of sending \"threatening letters to many people, all innocent.\" The move comes after Democratic candidates scored major victories in Tuesday's midterm elections, securing control of Congress from January. Democratic leaders have pledged to intensify congressional oversight of the executive branch through hearings and investigations into the Trump administration's actions. Democratic lawmakers have recently released copies of letters requesting documents and information on several issues, including donations from technology companies toward a large ballroom Trump is constructing at the White House. Trump's post also singled out Democratic Senator Elissa Slotkin of Michigan, who said last month that Congress should investigate individuals who have enabled the president's policies. ... Her remarks drew criticism from Republicans. Senator Mike Lee of Utah accused Slotkin of threatening young people seeking careers in public service. Slotkin rejected the accusation, saying Lee had misrepresented her comments and describing the criticism as \"manufactured outrage.\""
+   },
+   {
+    "title": "US Democrats reach 260 House seats after midterm elections - CNA",
+    "url": "https://www.channelnewsasia.com/world/us-democrats-midterms-elections-house-seats-6605841",
+    "source": "channelnewsasia.com",
+    "published": "",
+    "excerpt": "The result follows a Democratic wave in November's midterms, when the party wrested control of both chambers of Congress from Donald Trump's Republicans amid discontent over the cost of living and the ... Republicans are favoured to win both districts."
+   },
+   {
+    "title": "Democratic Lawmakers Press House Speaker to Challenge Trump's Proposed National Mall Monuments - WashingTone",
+    "url": "https://washingtone.com/nevrkk-democratic-lawmakers-press-house-speaker-to-challenge-trump-s-proposed-national-mall-monuments",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "# Democratic Lawmakers Press House ... A senior House Democrat urged Speaker Mike Johnson to take legal action against plans for a triumphal arch and large George Washington statue, arguing that the White House cannot bypass congressional approval."
+   },
+   {
+    "title": "December 5, 2026 – Para Briefing",
+    "url": "https://parabriefing.com/2026/12/05/",
+    "source": "parabriefing.com",
+    "published": "",
+    "excerpt": "#### WATCH: Elizabeth Warren snubs Nvidia CEO Jensen Huang in awkward encounter after heated Senate hearing ... Elizabeth Warren, D-Mass., gave the cold shoulder to Nvidia CEO Jensen Huang after the tech titan’s tense public congressional testimony"
+   },
+   {
+    "title": "White House Counsel Directs Federal Agencies to Secure Prior Approval Before Testifying Before Congress - WashingTone",
+    "url": "https://washingtone.com/nnmevp-white-house-counsel-directs-federal-agencies-to-secure-prior-approval-before-testifying-before-congress",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "White House Counsel Will Scharf has issued a memorandum requiring all federal agencies and executive branch officials to secure explicit White House clearance prior to testifying before congressional committees. The directive seeks to centralize executive"
+   },
+   {
+    "title": "Republican Leaders and White House Negotiate Border Security and Spending Deal - WashingTone",
+    "url": "https://washingtone.com/ntmemb-republican-leaders-and-white-house-negotiate-border-security-and-spending-deal",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "# Republican Leaders and White ... Senior Republican lawmakers and White House officials are negotiating a large border enforcement and federal spending package that could reshape asylum processing and agency budgets ahead of upcoming funding deadlines."
+   },
+   {
+    "title": "World - Axios",
+    "url": "https://www.axios.com/world/2026/12/05",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "Air Force F-16 went down Friday near the Strait of Hormuz, and the pilot was rescued ... The big picture: The military is now looking into whether the Lockheed Martin-made warplane was hit by an Iranian surface-to-air missile, according to an official."
+   },
+   {
+    "title": "White House Requests Five Billion Dollars for Golden Dome Missile Defense and Battleship Exemptions in Next Spending Stopgap - WashingTone",
+    "url": "https://washingtone.com/nbvmnr-white-house-requests-five-billion-dollars-for-golden-dome-missile-defense-and-battleship-exemptions-in-next-spending",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "The White House sent Congress an emergency anomalies list requesting nearly two dozen defense funding exemptions in the upcoming federal spending stopgap, including five billion United States dollars in annualized funding for the Golden Dome homeland"
+   }
+  ],
+  "text": "[1] Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary (apnews.com)\nWASHINGTON (AP) — President Donald Trump said United Nations Ambassador Mike Waltz, who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi ... 1, Trump said.\n\n[2] Politics & Policy - Axios (axios.com)\nChina reportedly fired a space weapon at an Earth-launched ... pursues similar defense tech. Why it matters: China's reported development of a satellite-based missile interceptor increases the threat of space warfare and raises the stakes in the U.S.\n\n[3] Trump orders Justice Department to investigate Democrats over impeachment threats - [İLKHA] Ilke News Agency (ilkha.com)\nUS President Donald Trump on Saturday directed the Justice Department to investigate Democrats, accusing them of threatening individuals with impeachment and other forms of punishment, without providing evidence to support his allegations. In a social media post, Trump described the Democrats' actions as a potential \"criminal act,\" accusing them of sending \"threatening letters to many people, all innocent.\" The move comes after Democratic candidates scored major victories in Tuesday's midterm elections, securing control of Congress from January. Democratic leaders have pledged to intensify …\n\n[4] US Democrats reach 260 House seats after midterm elections - CNA (channelnewsasia.com)\nThe result follows a Democratic wave in November's midterms, when the party wrested control of both chambers of Congress from Donald Trump's Republicans amid discontent over the cost of living and the ... Republicans are favoured to win both districts.\n\n[5] Democratic Lawmakers Press House Speaker to Challenge Trump's Proposed National Mall Monuments - WashingTone (washingtone.com)\n# Democratic Lawmakers Press House ... A senior House Democrat urged Speaker Mike Johnson to take legal action against plans for a triumphal arch and large George Washington statue, arguing that the White House cannot bypass congressional approval.\n\n[6] December 5, 2026 – Para Briefing (parabriefing.com)\n#### WATCH: Elizabeth Warren snubs Nvidia CEO Jensen Huang in awkward encounter after heated Senate hearing ... Elizabeth Warren, D-Mass., gave the cold shoulder to Nvidia CEO Jensen Huang after the tech titan’s tense public congressional testimony\n\n[7] White House Counsel Directs Federal Agencies to Secure Prior Approval Before Testifying Before Congress - WashingTone (washingtone.com)\nWhite House Counsel Will Scharf has issued a memorandum requiring all federal agencies and executive branch officials to secure explicit White House clearance prior to testifying before congressional committees. The directive seeks to centralize executive\n\n[8] Republican Leaders and White House Negotiate Border Security and Spending Deal - WashingTone (washingtone.com)\n# Republican Leaders and White ... Senior Republican lawmakers and White House officials are negotiating a large border enforcement and federal spending package that could reshape asylum processing and agency budgets ahead of upcoming funding deadlines.\n\n[9] World - Axios (axios.com)\nAir Force F-16 went down Friday near the Strait of Hormuz, and the pilot was rescued ... The big picture: The military is now looking into whether the Lockheed Martin-made warplane was hit by an Iranian surface-to-air missile, according to an official.\n\n[10] White House Requests Five Billion Dollars for Golden Dome Missile Defense and Battleship Exemptions in Next Spending Stopgap - WashingTone (washingtone.com)\nThe White House sent Congress an emergency anomalies list requesting nearly two dozen defense funding exemptions in the upcoming federal spending stopgap, including five billion United States dollars in annualized funding for the Golden Dome homeland",
+  "hash": "6c9134986d76ed9d086301dde471304e2288cdccf0ab9d6830c0dcb03eadce6a",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 5, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-05T05:05:00+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4016854-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Taylor Swift received a Hollywood award honoring female entertainment trailblazers ⁠on ​Wednesday as the 14-time Grammy winner pursues another career first: an Oscar nomination for a song she co-wrote for Disney's \"Toy Story 5.\" Swift, 36, received the"
+   },
+   {
+    "title": "December 2026 – Deadline",
+    "url": "https://deadline.com/2026/12/",
+    "source": "deadline.com",
+    "published": "",
+    "excerpt": "### Billy Ray Cyrus & Jason Earles To Headline Music-Themed Sitcom ‘Clyde’, Reuniting With ‘Hannah Montana’ Co-Creator Barry O’Brien With Hannah Montana back in the zeitgeist following the success of the 20th Anniversary Special earlier this year, four"
+   },
+   {
+    "title": "Phoebe Bridgers on Her 'Primetime' Song, 'On Video,' and Acting Debut",
+    "url": "https://variety.com/2026/music/news/phoebe-bridgers-primetime-song-on-video-film-acting-debut-1236966342/",
+    "source": "variety.com",
+    "published": "",
+    "excerpt": "Be ... She had a natural reluctance about both, but first playing a supporting role and then being asked to also a closing song, which turned out to be “On Video,” both felt fulfilling, once director Lance Oppenheim got past her hesitations on both counts."
+   },
+   {
+    "title": "Cynthia Erivo Wants to Do Robert Pattinson’s Bond Song",
+    "url": "https://www.vulture.com/article/cynthia-erivo-bond-song.html",
+    "source": "vulture.com",
+    "published": "",
+    "excerpt": "“I ... I know that people have put that out there. I don’t want to. I’m not interested.” She would love to do the them tune, however: “I’m not interested in playing Bond. I just want to sing the title track. I want to make a title track for a Bond movie.”"
+   },
+   {
+    "title": "News from Saturday 5 December 2026 - Verilumia",
+    "url": "https://verilumia.com/archive/2026/12/05",
+    "source": "verilumia.com",
+    "published": "",
+    "excerpt": "144 Verilumia stories published on Saturday 5 December 2026. ... - Disney reworked about 80% of Hexed before its release Entertainment · 02:59 UTC ... - Céline Dion to headline two London concerts in 2027 Entertainment · 02:23 UTC ... - Cynthia"
+   },
+   {
+    "title": "Rosalía Teases New Film Role, Why She Can't Make Music for Fun",
+    "url": "https://www.billboard.com/music/music-news/rosalia-film-role-wet-1236395455/",
+    "source": "billboard.com",
+    "published": "",
+    "excerpt": "After a luminous 2026, Rosalía caught up with Variety to discuss what’s next for her after Lux — and why it won’t involve hanging aimlessly around the studio. In the Q&A published Friday (Dec. 4), the Spanish musical superstar teased, for starters, that she’s not done acting after appearing in the third season of Euphoria earlier this year. “As much as I love music, it’s not an end in itself — it’s one way,” she told the outlet. “There’s maybe [a film project] in the future, but I don’t know if I can say.” Rosalía made her acting debut as Magick in Euphoria‘s final installment, which premiered in April. A few weeks prior to the Variety interview, it was announced that she’ll star next in Wet, a film that also includes cast members Connor Storrie, Odessa A’zion, Javier Bardem and Rebecca Ferguson."
+   },
+   {
+    "title": "'The Debut' Releases First Single 'This City May Have Chewed Me Up' By Jesse Eisenberg,",
+    "url": "https://variety.com/2026/artisans/news/the-debut-song-jesse-eisenberg-julianne-moore-1236965697/",
+    "source": "variety.com",
+    "published": "",
+    "excerpt": "# ‘The Debut’ Releases First Single ‘This City May Have Chewed Me Up (But It Hasn’t Spit Me Out)’ by Jesse Eisenberg, Performed by Julianne Moore ... A24 Music has released the single “This City May Have Chewed Me Up (But It Hasn’t Spit Me Out),” performed by Julianne Moore, from “ The Debut.” The film is set in the world of a local community theater. Moore plays Mona Friedman, a meek housewife who auditions for a local production. She meets Paul Giamatti, who plays the imperious director who reveres theater and helps Mona transform for the stage. The song serves as an anthem for Moore’s character. The soundtrack titled “Nosy Neighbors” features seven original songs, with all music and lyrics by the film’s writer-director Jesse Eisenberg. The soundtrack album’s musical numbers are all part of the fictitious musical-within-the-film."
+   },
+   {
+    "title": "Quickreads: Get quick information on latest, top breaking news | Hindustan Times",
+    "url": "https://www.hindustantimes.com/quick-read/bollywood/shahid-kapoor-asks-mira-rajput-aawaz-aa-rahi-hai-as-she-says-hello-with-new-picture-101639793017038-quickread.html",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "Sunidhi Chauhan says ... artists sometimes adapt disputed words, while she keeps her focus on music. Her comments follow scrutiny of Diljit Dosanjh’s tour, including a Bengaluru notice over alleged alcohol- and opium-promoting songs; Diljit cited Coldplay."
+   },
+   {
+    "title": "Who’s Hosting SNL This Week on December 5? A Movie Star Debut",
+    "url": "https://www.nbc.com/nbc-insider/who-is-hosting-snl-this-week-december-5-amanda-seyfried",
+    "source": "nbc.com",
+    "published": "",
+    "excerpt": "- Amanda Seyfried will make her Saturday Night Live hosting debut on December 5, 2026, as the show returns from a three-week hiatus. - Rapper and singer Don Toliver will join Seyfried as the musical guest for Season 52, Episode 7. - Seyfried is best known for Mean Girls, Mamma Mia!, and her Emmy-winning performance in The Dropout, reviving the role in the documentary You Can See Everything."
+   },
+   {
+    "title": "The 4 best new shows and movies streaming this week on Netflix, Apple TV, Hulu, Prime Video, and more (December 5-6) | GamesRadar+",
+    "url": "https://www.gamesradar.com/entertainment/streaming-services/the-4-best-new-shows-and-movies-streaming-this-week-on-netflix-apple-tv-hulu-prime-video-and-more-december-5-6/",
+    "source": "gamesradar.com",
+    "published": "",
+    "excerpt": "## The Man with the Bag (Image credit: Prime Video) Available: US/UK Where to watch: Prime Video Directed by Adam Shankman from a screenplay by Allan Rice, The Man with the Bag follows none other than Santa Claus (Arnold Schwarzenegger) as he recruits a local criminal named Vance (Alan Ritchson) to help him save Christmas after all of his presents are stolen by a rogue elf named Swizzle (Awkwafina). The cast includes Liza Koshy, Ken Jeong, Murray Hill, and Jane Krakowski. The film not only marks Schwarzenegger's first Christmas movie in some 30 years, it also serves as a sort of spiritual sequel to 1997's Jingle All the Way, the actor's one and only other Christmas movie which sees him compete against another dad for the last remaining Turbo Man action figure in town. Both movies are streaming now on Prime, and make for quite the enjoyable double feature. ## Sense and Sensibility (Image credit: Netflix) Available: US Where to watch: Peacock Based on the 1811 Jane Austen novel of the same name, the film takes place in Georgian-era England where the wealthy Mr. Dashwood suddenly dies, leaving his second wife and three daughters impoverished. The girls move into a more modest living situation and find themselves adjusting to a brand-new life, navigating love, marriage, and societal expectations, on top of so much grief. Georgia Oakley (Blue Jean) directs from a script written by Diana Reid. Daisy Edgar-Jones and Esmé Creed-Miles star as Elinor and Marianne Dashwood, respectively. The cast includes Frank Dillane, Herbert Nordrum, George MacKay, and Fiona Shaw. ## Bad Monkey season 2 (Image credit: Apple TV+) Available: US/UK Where to watch: Apple TV Plus The black comedy stars Vince Vaughn as Andrew Yancy, as a former police detective who gets assigned to doing menial restaurant inspections in South Florida. When he finds a severed arm on what was otherwise an unremarkable night, Yancy is pulled into a whole world of greed and corruption that destroys both the land and environment in both Florida and the Bahamas. Bad Monkey season 1 is based on the 2013 novel of the same name by Carl Hiaasson. Rather than adapt the sequel next, Bad Monkey season 2 follows an original story in which Yancy witnesses the murder of one of Florida's top fixers, and has to team up with a reluctant 'forensic accountant.' ## By Any Means (Image credit: Paramount Pictures) Available: US Where to watch: Paramount Plus Directed by Elegance Bratton, the historical crime thriller follows a young Black FBI agent (Yahya Abdul-Mateen II) who teams up with former New York City mafia hitman and caporegime of the Colombo crime family, Greg Scarpa, to investigate the murders of civil rights leaders in Mississippi in 1966. The film is based on true events, with Mateen's character serving as a loose adaptation of real-life FBI agent Lindley DeVecchio, who worked alongside Scarpa and was later wrongfully convicted of using his GBI status to help DeVecchio carry out crimes. The cast includes Giancarlo Esposito, Ethan Embry, Josh Lucas, and Nicole Beharie."
+   }
+  ],
+  "text": "[1] Reuters Entertainment News Summary | International (devdiscourse.com)\nTaylor Swift received a Hollywood award honoring female entertainment trailblazers ⁠on ​Wednesday as the 14-time Grammy winner pursues another career first: an Oscar nomination for a song she co-wrote for Disney's \"Toy Story 5.\" Swift, 36, received the\n\n[2] December 2026 – Deadline (deadline.com)\n### Billy Ray Cyrus & Jason Earles To Headline Music-Themed Sitcom ‘Clyde’, Reuniting With ‘Hannah Montana’ Co-Creator Barry O’Brien With Hannah Montana back in the zeitgeist following the success of the 20th Anniversary Special earlier this year, four\n\n[3] Phoebe Bridgers on Her 'Primetime' Song, 'On Video,' and Acting Debut (variety.com)\nBe ... She had a natural reluctance about both, but first playing a supporting role and then being asked to also a closing song, which turned out to be “On Video,” both felt fulfilling, once director Lance Oppenheim got past her hesitations on both counts.\n\n[4] Cynthia Erivo Wants to Do Robert Pattinson’s Bond Song (vulture.com)\n“I ... I know that people have put that out there. I don’t want to. I’m not interested.” She would love to do the them tune, however: “I’m not interested in playing Bond. I just want to sing the title track. I want to make a title track for a Bond movie.”\n\n[5] News from Saturday 5 December 2026 - Verilumia (verilumia.com)\n144 Verilumia stories published on Saturday 5 December 2026. ... - Disney reworked about 80% of Hexed before its release Entertainment · 02:59 UTC ... - Céline Dion to headline two London concerts in 2027 Entertainment · 02:23 UTC ... - Cynthia\n\n[6] Rosalía Teases New Film Role, Why She Can't Make Music for Fun (billboard.com)\nAfter a luminous 2026, Rosalía caught up with Variety to discuss what’s next for her after Lux — and why it won’t involve hanging aimlessly around the studio. In the Q&A published Friday (Dec. 4), the Spanish musical superstar teased, for starters, that she’s not done acting after appearing in the third season of Euphoria earlier this year. “As much as I love music, it’s not an end in itself — it’s one way,” she told the outlet. “There’s maybe [a film project] in the future, but I don’t know if I can say.” Rosalía made her acting debut as Magick in Euphoria‘s final installment, which …\n\n[7] 'The Debut' Releases First Single 'This City May Have Chewed Me Up' By Jesse Eisenberg, (variety.com)\n# ‘The Debut’ Releases First Single ‘This City May Have Chewed Me Up (But It Hasn’t Spit Me Out)’ by Jesse Eisenberg, Performed by Julianne Moore ... A24 Music has released the single “This City May Have Chewed Me Up (But It Hasn’t Spit Me Out),” performed by Julianne Moore, from “ The Debut.” The film is set in the world of a local community theater. Moore plays Mona Friedman, a meek housewife who auditions for a local production. She meets Paul Giamatti, who plays the imperious director who reveres theater and helps Mona transform for the stage. The song serves as an anthem for Moore’s …\n\n[8] Quickreads: Get quick information on latest, top breaking news | Hindustan Times (hindustantimes.com)\nSunidhi Chauhan says ... artists sometimes adapt disputed words, while she keeps her focus on music. Her comments follow scrutiny of Diljit Dosanjh’s tour, including a Bengaluru notice over alleged alcohol- and opium-promoting songs; Diljit cited Coldplay.\n\n[9] Who’s Hosting SNL This Week on December 5? A Movie Star Debut (nbc.com)\n- Amanda Seyfried will make her Saturday Night Live hosting debut on December 5, 2026, as the show returns from a three-week hiatus. - Rapper and singer Don Toliver will join Seyfried as the musical guest for Season 52, Episode 7. - Seyfried is best known for Mean Girls, Mamma Mia!, and her Emmy-winning performance in The Dropout, reviving the role in the documentary You Can See Everything.\n\n[10] The 4 best new shows and movies streaming this week on Netflix, Apple TV, Hulu, Prime Video, and more (December 5-6) | GamesRadar+ (gamesradar.com)\n## The Man with the Bag (Image credit: Prime Video) Available: US/UK Where to watch: Prime Video Directed by Adam Shankman from a screenplay by Allan Rice, The Man with the Bag follows none other than Santa Claus (Arnold Schwarzenegger) as he recruits a local criminal named Vance (Alan Ritchson) to help him save Christmas after all of his presents are stolen by a rogue elf named Swizzle (Awkwafina). The cast includes Liza Koshy, Ken Jeong, Murray Hill, and Jane Krakowski. The film not only marks Schwarzenegger's first Christmas movie in some 30 years, it also serves as a sort of spiritual …",
+  "hash": "6a7407c9e05d19a026192c3e15554e56ee041212a306bf237bfafcab559964ff",
+  "notes": []
+ }
+}
