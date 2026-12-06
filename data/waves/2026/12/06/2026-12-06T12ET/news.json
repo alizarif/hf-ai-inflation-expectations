@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-06T17:04:06+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 6, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-06T17:04:06+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Briefing: Dec. 6, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-6-2026/4149256",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Here’s a rundown of all the news you need to start your Sunday, including the first US military execution in 65 years; a major political shift in Israel as six lawmakers join Gadi Eisenkot’s party; and Iran’s announcement that dialogue with Gulf states has begun on a new regional security framework. The US military executed former Army psychiatrist Nidal Hasan by firing squad at Fort Hood, Texas -- the country's first military execution since 1961, according to a US Army spokesperson. Hasan, 56, was sentenced to death in 2013 for killing 13 people and wounding 32 in a shooting at the military base on Nov. 5, 2009. He was pronounced dead at ... Six Israeli lawmakers who split with former Prime Minister Naftali Bennett have decided to join Gadi Eisenkot's Yashar Party, Israeli public broadcaster KAN reported. The move brings Yashar's representation in the Knesset to 27 seats, matching Prime Minister Benjamin Netanyahu's Likud Party, the Israel Hayom newspaper reported. The six lawmakers had already backed Eisenkot, leaving his bloc unchanged at 47 seats in the 120-member parliament. Foreign Minister Abbas Araghchi said Iran had begun a dialogue with Gulf Cooperation Council (GCC) countries and was ready to work with its neighbors on a new regional security framework. Speaking at the Doha Forum in Qatar, Araghchi said “some sort of dialogue” had begun with GCC members and other countries in the region. He said contacts would continue but did not provide details on which countries were involved or what the discussions covered. “We need to work with each other for a new security structure,” he said, arguing that a US-centered approach to regional security had failed. He added that Iran wanted a lasting end to the war and urged “new collective security arrangements” to prevent additional conflict."
+   },
+   {
+    "title": "Top news of the day December 6 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/top-news-of-the-day-december-6-2026/article71783854.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Congress ends BJP’s two-term rule in Leh hill council, independents lead in LAHDC Kargil The Congress on Sunday (December 6, 2026) staged a decisive comeback in the Ladakh Autonomous Hill Development Council (LAHDC), Leh, winning 19 of the 22 seats and ending the BJP’s two consecutive terms in power. In a major setback for the BJP, former MP and prominent party leader Jamyang Tsering Namgyal lost the Solar Colony seat of the hill council to Congress candidate Tundup Thinlas. ... #### Odisha hooch tragedy toll mounts to 41 as four more die during treatment Odisha’s hooch tragedy toll rose to 41 as four more people undergoing treatment at different hospitals in Balasore and Bhadrak districts died, police said on Sunday (December 6, 2026). While top sources in the police said the toll was 41, the state’s Information and Public Relations (I&PR) Department put it at 35."
+   },
+   {
+    "title": "The Hindu Morning Digest: December 6, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-6-2026/article71782119.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Pakistan says all attackers are dead in mining camp attack; eight hostages killed Pakistan said all attackers are dead following a mining camp attack in which eight hostages died. Gunmen attacked a camp at a copper and gold mining project in Pakistan’s southwestern province of Balochistan, killing three foreign employees and five Pakistani civilians and taking about two dozen people hostage, officials said on Saturday (December 5, 2026). A Pakistani soldier was killed in the ensuing firefight. #### Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood Former U.S. Army Maj. Nidal Malik Hasan was executed by firing squad on Saturday (December 5, 2026) by a 13-member volunteer firing squad at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 in retaliation for U.S.-led wars in Iraq and Afghanistan. An officer’s shout of “Ready, aim, fire” marked the first US military execution since 1961 and the only one by a firing squad since 1945. About 55 people watched, including relatives of the victims and some of the 30 or so people wounded in the attack."
+   },
+   {
+    "title": "Reuters World News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4017331-reuters-world-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "separatist ... Israeli military kills chief ... Israel's military said on Sunday it had killed the head of Hamas' armed wing in an overnight strike on Gaza that local residents and medics said had killed six people in total, including ‌two children."
+   },
+   {
+    "title": "Daily World Briefing, Dec. 6-Xinhua",
+    "url": "https://english.news.cn/20261206/bf0a4d5980594aa7b8fa2273a9700ff7/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Iran's main military command, Khatam al-Anbiya Central Headquarters, said on Saturday that the crash of a U.S. F-16 fighter aircraft in the Strait of Hormuz the previous day was caused by friendly fire. The aircraft crashed after being hit by a missile"
+   },
+   {
+    "title": "Hamas chief killed; Pakistan mine attack: world news, December 6, 2026 | One Turn",
+    "url": "https://oneturn.news/day/2026-12-06/",
+    "source": "oneturn.news",
+    "published": "",
+    "excerpt": "the ... Pakistan said all attackers were dead after an assault on the Reko Diq copper and gold mining camp in Balochistan. Eight hostages died: one Australian, two South Africans and five Pakistanis. ... Separatist militants carried out the ... an"
+   },
+   {
+    "title": "Morning Briefing, Dec. 6: Hasan Executed | TBR",
+    "url": "https://thebostonreport.com/2026/12/06/morning-briefing-december-6-2026/",
+    "source": "thebostonreport.com",
+    "published": "",
+    "excerpt": "- Ukraine. The EU paid Ukraine €1.79 billion ... politics - Bolton. A federal judge sentenced former national security adviser John Bolton to six months in prison for retaining classified information. Prosecutors had sought five years. ... - Markets."
+   },
+   {
+    "title": "World summary for December 6, 2026 · The End World",
+    "url": "https://theendworld.com/en/daily/2026-12-06",
+    "source": "theendworld.com",
+    "published": "",
+    "excerpt": "### Pope Leo ... ### WHO says escalating violence makes Ebola fight in DR Congo nearly impossible The WHO warns that violence in the DR Congo is making it nearly impossible to fight an Ebola outbreak lasting over six months with thousands of victims."
+   },
+   {
+    "title": "The Brief, 6 December 2026 | Kairos Reports",
+    "url": "https://kairosreports.com/brief/2026-12-06",
+    "source": "kairosreports.com",
+    "published": "",
+    "excerpt": "The BBC Health report said her failures contributed to multiple ... The Guardian, citing the BBC, reported the dismissal was reported rather than confirmed and that the investigation was carried out by Newcastle upon Tyne Hospitals NHS Foundation Trust."
+   },
+   {
+    "title": "World news digest for December 6, 2026 | World Watch",
+    "url": "https://worldwatch.media/en/digest/2026-12-06",
+    "source": "worldwatch.media",
+    "published": "",
+    "excerpt": "The pilot was rescued by a drone boat, and President Donald Trump said he was in great shape while acknowledging that nobody knows exactly what happened to the plane.⁠ 3 Iran's military says the jet was downed by friendly fire from another US aircraft,"
+   }
+  ],
+  "text": "[1] Morning Briefing: Dec. 6, 2026 (aa.com.tr)\nHere’s a rundown of all the news you need to start your Sunday, including the first US military execution in 65 years; a major political shift in Israel as six lawmakers join Gadi Eisenkot’s party; and Iran’s announcement that dialogue with Gulf states has begun on a new regional security framework. The US military executed former Army psychiatrist Nidal Hasan by firing squad at Fort Hood, Texas -- the country's first military execution since 1961, according to a US Army spokesperson. Hasan, 56, was sentenced to death in 2013 for killing 13 people and wounding 32 in a shooting at the military …\n\n[2] Top news of the day December 6 2026 - The Hindu (thehindu.com)\n#### Congress ends BJP’s two-term rule in Leh hill council, independents lead in LAHDC Kargil The Congress on Sunday (December 6, 2026) staged a decisive comeback in the Ladakh Autonomous Hill Development Council (LAHDC), Leh, winning 19 of the 22 seats and ending the BJP’s two consecutive terms in power. In a major setback for the BJP, former MP and prominent party leader Jamyang Tsering Namgyal lost the Solar Colony seat of the hill council to Congress candidate Tundup Thinlas. ... #### Odisha hooch tragedy toll mounts to 41 as four more die during treatment Odisha’s hooch tragedy toll rose …\n\n[3] The Hindu Morning Digest: December 6, 2026 - The Hindu (thehindu.com)\n#### Pakistan says all attackers are dead in mining camp attack; eight hostages killed Pakistan said all attackers are dead following a mining camp attack in which eight hostages died. Gunmen attacked a camp at a copper and gold mining project in Pakistan’s southwestern province of Balochistan, killing three foreign employees and five Pakistani civilians and taking about two dozen people hostage, officials said on Saturday (December 5, 2026). A Pakistani soldier was killed in the ensuing firefight. #### Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood Former U.S. Army …\n\n[4] Reuters World News Summary | International (devdiscourse.com)\nseparatist ... Israeli military kills chief ... Israel's military said on Sunday it had killed the head of Hamas' armed wing in an overnight strike on Gaza that local residents and medics said had killed six people in total, including ‌two children.\n\n[5] Daily World Briefing, Dec. 6-Xinhua (english.news.cn)\nIran's main military command, Khatam al-Anbiya Central Headquarters, said on Saturday that the crash of a U.S. F-16 fighter aircraft in the Strait of Hormuz the previous day was caused by friendly fire. The aircraft crashed after being hit by a missile\n\n[6] Hamas chief killed; Pakistan mine attack: world news, December 6, 2026 | One Turn (oneturn.news)\nthe ... Pakistan said all attackers were dead after an assault on the Reko Diq copper and gold mining camp in Balochistan. Eight hostages died: one Australian, two South Africans and five Pakistanis. ... Separatist militants carried out the ... an\n\n[7] Morning Briefing, Dec. 6: Hasan Executed | TBR (thebostonreport.com)\n- Ukraine. The EU paid Ukraine €1.79 billion ... politics - Bolton. A federal judge sentenced former national security adviser John Bolton to six months in prison for retaining classified information. Prosecutors had sought five years. ... - Markets.\n\n[8] World summary for December 6, 2026 · The End World (theendworld.com)\n### Pope Leo ... ### WHO says escalating violence makes Ebola fight in DR Congo nearly impossible The WHO warns that violence in the DR Congo is making it nearly impossible to fight an Ebola outbreak lasting over six months with thousands of victims.\n\n[9] The Brief, 6 December 2026 | Kairos Reports (kairosreports.com)\nThe BBC Health report said her failures contributed to multiple ... The Guardian, citing the BBC, reported the dismissal was reported rather than confirmed and that the investigation was carried out by Newcastle upon Tyne Hospitals NHS Foundation Trust.\n\n[10] World news digest for December 6, 2026 | World Watch (worldwatch.media)\nThe pilot was rescued by a drone boat, and President Donald Trump said he was in great shape while acknowledging that nobody knows exactly what happened to the plane.⁠ 3 Iran's military says the jet was downed by friendly fire from another US aircraft,",
+  "hash": "5ce207325f2a19b623eca500e5485a05c0b5d69790d0d5ada1c0d8068740aae2",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 6, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-06T17:04:15+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "U.S. Inflation Data Show Prices Rising Ahead of January 2027 Fed Meeting | EconoTimes",
+    "url": "https://econotimes.com/U-S-Inflation-Data-Show-Prices-Rising-Ahead-of-January-2027-Fed-Meeting-1783944",
+    "source": "econotimes.com",
+    "published": "",
+    "excerpt": "Bureau of Labor Statistics said consumer prices increased 0.4% in October 2026 from September on a ... The U.S. Bureau of Economic Analysis reported that the Personal Consumption Expenditures (PCE) price index was 3.8% higher than a year earlier."
+   },
+   {
+    "title": "To curb price increases, Trump's Fed chief must defy Trump's wishes",
+    "url": "https://www.washingtonpost.com/business/2026/12/06/fed-expected-raise-rates-again-putting-warsh-odds-with-trump/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "A ... In June, Warsh said the Fed’s job was to make sure jumps in the price of oil and groceries “don’t broaden in the economy.” Fed officials now say price increases have spread into services and other parts of the economy that have little to do with oil."
+   },
+   {
+    "title": "US inflation stays stubbornly high, so Fed is tipped to raise rates next week | Malay Mail",
+    "url": "https://www.malaymail.com/news/money/2026/12/06/us-inflation-stays-stubbornly-high-so-fed-is-tipped-to-raise-rates-next-week/246157",
+    "source": "malaymail.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 6 — US Federal Reserve policymakers are set to meet next week with markets expecting them to resume raising interest rates to combat stubbornly high inflation, which hit another three-year high in October. The central bank’s Federal Open Market Committee (FOMC) will start a two-day meeting on Tuesday, with a rate decision to be announced at 2pm (7pm GMT) the following day. In October, the Fed chose to hold interest rates steady, after it raised them by 25 basis points to between 3.75 and 4.00 per cent the month before, the first hike in three years. US inflation has run higher than the Fed’s long-term two per cent target for almost six years, and Fed Chair Kevin Warsh has vowed to bring it back under control. In October, the Fed’s preferred inflation gauge came in at 3.8 per cent, a three-year high fuelled by high energy prices due to the Iran war, US President Donald Trump’s tariffs and a massive AI investment boom. The Fed has a dual mandate to keep inflation to its target while also ensuring maximum employment. The US labour market has been largely stable in the last nine months, although November’s jobs data showed an unexpected contraction in total jobs. Still, with the overall US labour force decreasing in size due to an ageing population and lower net immigration, the unemployment rate ticked down to 4.0 per cent. That is around the level considered close to maximum employment by most policymakers. ... While it succeeded in reining in inflation, Trump’s second term in office has seen prices rise once more, fuelled by a raft of new economic policies, including wide-ranging tariffs on trading partners around the world. In February, Trump launched a war on Iran, sending global energy prices skyrocketing due to Tehran’s retaliatory action. In recent months, Trump has unveiled a swathe of new tariffs to replace his original salvo, which was largely struck down by the US Supreme Court in February. In addition, an ongoing boom in AI technology that involves massive investments in data centres and electronics has also driven demand-side inflation. “The challenge for the Fed is that inflation is hitting not just from services but also from the goods sector, and so it’s really coming from both sides,” said Shoesmith. And while fuel prices have begun to come down at the pump for US consumers, higher oil prices are still having knock-on effects on overall inflation. “The giveback from cooling prices at the pump is great news, but it still is feeding through to consumer prices via the (goods) transportation costs,” he said."
+   },
+   {
+    "title": "US Unexpectedly Sheds 6,000 Jobs in November. Will the Fed Still Hike Rates Next Week?",
+    "url": "https://finance.yahoo.com/economy/policy/articles/us-unexpectedly-sheds-6-000-123005168.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "U.S. employers cut 6,000 jobs in November, sharply missing economists' expectations for a gain of 90,000, according to data released Friday by the Bureau of Labor Statistics. October's payroll gain was revised to 144,000 from the initially reported 165,000. September was also cut to 3,000 from 60,000, leaving employment in the two months combined 78,000 lower than previously reported. The unemployment rate fell to 4% in November, compared with expectations of 4.1% and October's 4.1% reading. ... Average hourly earnings rose 0.2% month-over-month and 3.0% year-over-year, versus forecasts of 0.3% and 3%, respectively."
+   },
+   {
+    "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom | Morningstar",
+    "url": "https://www.morningstar.com/news/marketwatch/202612065/us-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom",
+    "source": "morningstar.com",
+    "published": "",
+    "excerpt": "More surprisingly, Friday's weak nonfarm payrolls report showing a loss of 6,000 jobs in ... Now, with the Fed scheduled to meet Tuesday and Wednesday and the U.S. CPI report coming Thursday, the dollar could be positioned to continue strengthening."
+   },
+   {
+    "title": "Fed interest rate outlook set to test US stocks’ fragile rebound By Reuters",
+    "url": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "Inflation has consistently remained above the Fed’s 2% annual target. October’s reading of the core personal consumption expenditures price index rose 3.3% on a year-over-year basis. ... Another inflation gauge, the monthly consumer price index, will be"
+   },
+   {
+    "title": "US Fed expected to raise rates on Dec 9, with inflation and home sales data also due - The Business Times",
+    "url": "https://www.businesstimes.com.sg/international/us-fed-expected-raise-rates-dec-9-inflation-and-home-sales-data-also-due",
+    "source": "businesstimes.com.sg",
+    "published": "",
+    "excerpt": "## The holidays are here, and so is inflation Prices for food, utilities and rent have strained budgets in 2026, and that will likely intensify heading into the holiday shopping season. ... The US will release the consumer price index for November on"
+   },
+   {
+    "title": "November CPI Preview: Inflation Temporarily Cooling, Pressures Remain High | Seeking Alpha",
+    "url": "https://seekingalpha.com/article/4975084-november-cpi-preview-inflation-temporarily-cooling-pressures-remain-high",
+    "source": "seekingalpha.com",
+    "published": "",
+    "excerpt": "## Summary - November CPI likely cooled temporarily, mostly due to the falling energy prices. - Inflation pressures remain elevated; thus, the Fed still needs to hike, specifically to prevent the wage-price inflationary spiral. - However, inflation is a"
+   },
+   {
+    "title": "Hot Inflation Pushes The 10-Year Yield To 5%",
+    "url": "https://coinsinsight.com/1111945858/Hot-Inflation-Pushes-The-10-Year-Yield-To-5",
+    "source": "coinsinsight.com",
+    "published": "",
+    "excerpt": "But the worrying part was elsewhere. Core services rose 0.34% and core goods 0.39%, according to Wolf Street's breakdown of the BLS data, so prices are climbing across the economy, not only at the pump. Housing costs, the ... Food at home climbed 0.44%."
+   },
+   {
+    "title": "Hot US Inflation Lifts Odds Of A 50-Bps Fed Rate Hike In December",
+    "url": "https://coinsinsight.com/1111942784/Hot-US-Inflation-Lifts-Odds-Of-A-50-Bps-Fed-Rate-Hike-In-December",
+    "source": "coinsinsight.com",
+    "published": "",
+    "excerpt": "According to the US Bureau of Labor Statistics, the Consumer Price Index (CPI) rose 0.4% month over month in October, beating economists' forecast of 0.3%-though it was still a slowdown from September's 0.6% increase. Core CPI, which excludes food and"
+   }
+  ],
+  "text": "[1] U.S. Inflation Data Show Prices Rising Ahead of January 2027 Fed Meeting | EconoTimes (econotimes.com)\nBureau of Labor Statistics said consumer prices increased 0.4% in October 2026 from September on a ... The U.S. Bureau of Economic Analysis reported that the Personal Consumption Expenditures (PCE) price index was 3.8% higher than a year earlier.\n\n[2] To curb price increases, Trump's Fed chief must defy Trump's wishes (washingtonpost.com)\nA ... In June, Warsh said the Fed’s job was to make sure jumps in the price of oil and groceries “don’t broaden in the economy.” Fed officials now say price increases have spread into services and other parts of the economy that have little to do with oil.\n\n[3] US inflation stays stubbornly high, so Fed is tipped to raise rates next week | Malay Mail (malaymail.com)\nWASHINGTON, Dec 6 — US Federal Reserve policymakers are set to meet next week with markets expecting them to resume raising interest rates to combat stubbornly high inflation, which hit another three-year high in October. The central bank’s Federal Open Market Committee (FOMC) will start a two-day meeting on Tuesday, with a rate decision to be announced at 2pm (7pm GMT) the following day. In October, the Fed chose to hold interest rates steady, after it raised them by 25 basis points to between 3.75 and 4.00 per cent the month before, the first hike in three years. US inflation has run higher …\n\n[4] US Unexpectedly Sheds 6,000 Jobs in November. Will the Fed Still Hike Rates Next Week? (finance.yahoo.com)\nU.S. employers cut 6,000 jobs in November, sharply missing economists' expectations for a gain of 90,000, according to data released Friday by the Bureau of Labor Statistics. October's payroll gain was revised to 144,000 from the initially reported 165,000. September was also cut to 3,000 from 60,000, leaving employment in the two months combined 78,000 lower than previously reported. The unemployment rate fell to 4% in November, compared with expectations of 4.1% and October's 4.1% reading. ... Average hourly earnings rose 0.2% month-over-month and 3.0% year-over-year, versus forecasts of …\n\n[5] U.S. dollar rally faces a major test as the Fed and a key inflation report loom | Morningstar (morningstar.com)\nMore surprisingly, Friday's weak nonfarm payrolls report showing a loss of 6,000 jobs in ... Now, with the Fed scheduled to meet Tuesday and Wednesday and the U.S. CPI report coming Thursday, the dollar could be positioned to continue strengthening.\n\n[6] Fed interest rate outlook set to test US stocks’ fragile rebound By Reuters (investing.com)\nInflation has consistently remained above the Fed’s 2% annual target. October’s reading of the core personal consumption expenditures price index rose 3.3% on a year-over-year basis. ... Another inflation gauge, the monthly consumer price index, will be\n\n[7] US Fed expected to raise rates on Dec 9, with inflation and home sales data also due - The Business Times (businesstimes.com.sg)\n## The holidays are here, and so is inflation Prices for food, utilities and rent have strained budgets in 2026, and that will likely intensify heading into the holiday shopping season. ... The US will release the consumer price index for November on\n\n[8] November CPI Preview: Inflation Temporarily Cooling, Pressures Remain High | Seeking Alpha (seekingalpha.com)\n## Summary - November CPI likely cooled temporarily, mostly due to the falling energy prices. - Inflation pressures remain elevated; thus, the Fed still needs to hike, specifically to prevent the wage-price inflationary spiral. - However, inflation is a\n\n[9] Hot Inflation Pushes The 10-Year Yield To 5% (coinsinsight.com)\nBut the worrying part was elsewhere. Core services rose 0.34% and core goods 0.39%, according to Wolf Street's breakdown of the BLS data, so prices are climbing across the economy, not only at the pump. Housing costs, the ... Food at home climbed 0.44%.\n\n[10] Hot US Inflation Lifts Odds Of A 50-Bps Fed Rate Hike In December (coinsinsight.com)\nAccording to the US Bureau of Labor Statistics, the Consumer Price Index (CPI) rose 0.4% month over month in October, beating economists' forecast of 0.3%-though it was still a slowdown from September's 0.6% increase. Core CPI, which excludes food and",
+  "hash": "82124472716cad7b89bb7cc4f43351569a1626a93322303db729139155e2d805",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 6, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-06T17:04:27+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party",
+    "url": "https://apnews.com/article/schumer-retires-senate-4c278b5c35b94bc4aa6da82a6e9b6201",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "WASHINGTON (AP) — New York Sen. Chuck Schumer, after fending off a bid to oust him as the Democratic leader, said Sunday that he will not seek reelection in 2028, making way for generational change after his decades-long run as a dominant force in the party. “I'm not going to be a lifer,” Schumer told reporters at a news conference in New York. He said “this journey of a lifetime will draw to a close” and he is ready to yield power to the next generation now after the party’s massive wins in the November midterm elections. “We still have a"
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/06",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Scoop: White House warns Venezuela's Machado not to interfere with U.S.-backed oil deals ... officials tell Axios they're concerned that could threaten President Trump's \" biggest oil deal in world history,\" which he announced in August with"
+   },
+   {
+    "title": "Live updates: Chuck Schumer won't seek 2028 reelection; Government funding deadline looms",
+    "url": "https://thehill.com/homenews/administration/6261777-live-updates-schumer-wont-seek-2028-reelection-government-funding-deadline-looms/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "And as time runs out on the 119th Congress, a Dec. 11 deadline to avert a government shutdown nears. Democrats are expected to use the funding deadline to extract concessions from Republicans on the Iran war and defense funding. Lawmakers told The Hill"
+   },
+   {
+    "title": "Mike Waltz promises to be ‘fighter’ as White House press secretary - The Washington Post",
+    "url": "https://www.washingtonpost.com/politics/2026/12/06/mike-waltz-promises-be-fighter-white-house-press-secretary/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "“The president knows that he is going to need a blocker, tackler, fighter, in that position,” Waltz told the Reagan National Defense Forum on Saturday, a day after President Donald Trump announced his appointment. “And, you know, when the president of the"
+   },
+   {
+    "title": "Politics chat: Huang hearing, G20 summit, Schumer's last term : NPR",
+    "url": "https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "# Politics ... December 6, 2026 8:12 AM ET Heard on Weekend Edition Sunday By Ayesha Rascoe Deepa Shivaram It's looking to be a busy final few weeks of the 119th Congress, and the next two years will be the last for Sen. Chuck Schumer, D-N.Y."
+   },
+   {
+    "title": "What Schumer’s retirement could mean for legislation — and working with Trump - The Washington Post",
+    "url": "https://www.washingtonpost.com/politics/2026/12/06/what-schumers-retirement-could-mean-legislation-working-with-trump/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Schumer has vowed to fight Trump “tooth and nail” in the Senate, and ... But Schumer has shown a willingness to work with Trump, and Democrats are also eager to pass legislation on affordability and other topics that were central to the 2026 midterms."
+   },
+   {
+    "title": "BREAKING: Trump formally declassifies Russia documents over objections of FBI | Just The News",
+    "url": "https://justthenews.com/video/breaking-trump-formally-declassifies-russia-documents-over-objections-fbi-0",
+    "source": "justthenews.com",
+    "published": "",
+    "excerpt": "# BREAKING: Trump formally declassifies Russia documents over objections of FBI Updated: December 6, 2026 - 10:37am Trump says he approved materials in a foot-tall binder of FBI documents \"be declassified to the maximum extent possible.\" Story by:"
+   },
+   {
+    "title": "Morning Briefing, Dec. 6: Hasan Executed | TBR",
+    "url": "https://thebostonreport.com/2026/12/06/morning-briefing-december-6-2026/",
+    "source": "thebostonreport.com",
+    "published": "",
+    "excerpt": "- Bolton. A federal judge sentenced former national security adviser John Bolton to six months in prison for retaining classified information. Prosecutors had sought five years. Read the story. ... 3, speeding energy permits and making data centers pay"
+   },
+   {
+    "title": "Morning News Brief - The Center Voter",
+    "url": "https://centervoter.com/p/morning-news-brief-6eb",
+    "source": "centervoter.com",
+    "published": "",
+    "excerpt": "Defense Secretary Pete Hegseth urged Congress on Saturday to approve President Trump’s $1.5 trillion military budget request, calling the figure “a bare minimum” during a speech at the Reagan National Defense Forum in Simi Valley, California. Hegseth said"
+   },
+   {
+    "title": "Schumer’s exit puts AOC on the clock - POLITICO",
+    "url": "https://www.politico.com/newsletters/playbook/2026/12/06/schumers-exit-puts-aoc-on-the-clock-01195070",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "Schumer’s retirement effectively puts her on the clock to decide whether she will run to succeed ... At this weekend’s DGA meeting in Asheville, North Carolina, AOC’s decision hung over the proceedings, POLITICO’s Jonathan Martin writes in a new column."
+   }
+  ],
+  "text": "[1] Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party (apnews.com)\nWASHINGTON (AP) — New York Sen. Chuck Schumer, after fending off a bid to oust him as the Democratic leader, said Sunday that he will not seek reelection in 2028, making way for generational change after his decades-long run as a dominant force in the party. “I'm not going to be a lifer,” Schumer told reporters at a news conference in New York. He said “this journey of a lifetime will draw to a close” and he is ready to yield power to the next generation now after the party’s massive wins in the November midterm elections. “We still have a\n\n[2] Politics & Policy - Axios (axios.com)\n## Scoop: White House warns Venezuela's Machado not to interfere with U.S.-backed oil deals ... officials tell Axios they're concerned that could threaten President Trump's \" biggest oil deal in world history,\" which he announced in August with\n\n[3] Live updates: Chuck Schumer won't seek 2028 reelection; Government funding deadline looms (thehill.com)\nAnd as time runs out on the 119th Congress, a Dec. 11 deadline to avert a government shutdown nears. Democrats are expected to use the funding deadline to extract concessions from Republicans on the Iran war and defense funding. Lawmakers told The Hill\n\n[4] Mike Waltz promises to be ‘fighter’ as White House press secretary - The Washington Post (washingtonpost.com)\n“The president knows that he is going to need a blocker, tackler, fighter, in that position,” Waltz told the Reagan National Defense Forum on Saturday, a day after President Donald Trump announced his appointment. “And, you know, when the president of the\n\n[5] Politics chat: Huang hearing, G20 summit, Schumer's last term : NPR (npr.org)\n# Politics ... December 6, 2026 8:12 AM ET Heard on Weekend Edition Sunday By Ayesha Rascoe Deepa Shivaram It's looking to be a busy final few weeks of the 119th Congress, and the next two years will be the last for Sen. Chuck Schumer, D-N.Y.\n\n[6] What Schumer’s retirement could mean for legislation — and working with Trump - The Washington Post (washingtonpost.com)\nSchumer has vowed to fight Trump “tooth and nail” in the Senate, and ... But Schumer has shown a willingness to work with Trump, and Democrats are also eager to pass legislation on affordability and other topics that were central to the 2026 midterms.\n\n[7] BREAKING: Trump formally declassifies Russia documents over objections of FBI | Just The News (justthenews.com)\n# BREAKING: Trump formally declassifies Russia documents over objections of FBI Updated: December 6, 2026 - 10:37am Trump says he approved materials in a foot-tall binder of FBI documents \"be declassified to the maximum extent possible.\" Story by:\n\n[8] Morning Briefing, Dec. 6: Hasan Executed | TBR (thebostonreport.com)\n- Bolton. A federal judge sentenced former national security adviser John Bolton to six months in prison for retaining classified information. Prosecutors had sought five years. Read the story. ... 3, speeding energy permits and making data centers pay\n\n[9] Morning News Brief - The Center Voter (centervoter.com)\nDefense Secretary Pete Hegseth urged Congress on Saturday to approve President Trump’s $1.5 trillion military budget request, calling the figure “a bare minimum” during a speech at the Reagan National Defense Forum in Simi Valley, California. Hegseth said\n\n[10] Schumer’s exit puts AOC on the clock - POLITICO (politico.com)\nSchumer’s retirement effectively puts her on the clock to decide whether she will run to succeed ... At this weekend’s DGA meeting in Asheville, North Carolina, AOC’s decision hung over the proceedings, POLITICO’s Jonathan Martin writes in a new column.",
+  "hash": "b9ea18b7673ce08827a72dfb63fb560bf1dbed5c47538c45f56bf1e992a81a4b",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 6, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-06T17:04:39+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4017333-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Celine Dion, the Canadian superstar who is one of the best-selling music artists of all ‌time, will return to Britain next summer to play her first UK show for eight years, following her sell-out ‌Paris residency two months ago. Dion will headline two"
+   },
+   {
+    "title": "December 6, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/06/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### Tom Brady celebrates ... ### Marlyne Barrett’s ‘Chicago Med’ castmates pay tribute to late actress after her tragic death at 48 December 6, 2026 | 9:45am Barrett died on Saturday following a \"brief illness,\" her rep told People. She was 48."
+   },
+   {
+    "title": "Film News Today — December 6, 2026 — FilmNews.net",
+    "url": "https://filmnews.net/news/daily-signal-20261206",
+    "source": "filmnews.net",
+    "published": "",
+    "excerpt": "The Jogja-Netpac Asian Film Festival has just announced its winners, with 'A Girl Unknown' taking home the prestigious Golden Hanoman award, while 'Jani Be Good' snagged the Best Film prize at the Indonesian Screen Awards. Meanwhile, Sebastian Stan is"
+   },
+   {
+    "title": "First Day, First Show Newsletter | Latest Movies & Entertainment - The Hindu",
+    "url": "https://www.thehindu.com/newsletter/first-day-first-show/",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "Sunday | 06 December, 2026 ... Michael Caine, a superstar from the slums of London who smashed through the rotting British class system with a laconic charm that electrified the 1960s social revolution, has died, the Independent newspaper ... He was 93."
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 10:54 a.m. EST | Entertainment | santamariatimes.com",
+    "url": "https://santamariatimes.com/ap/entertainment/ap-entertainment-summarybrief-at-8-15-a-m-est/article_ac070d58-8d19-59e3-aa6d-2190b1864b6f.html",
+    "source": "santamariatimes.com",
+    "published": "",
+    "excerpt": "- AP - Dec 6, 2026 - Dec 6, 2026 Updated 2 mins ago How 10 AP Breakthrough Entertainers' lives and careers have changed The Associated Press is celebrating its 10th class of Breakthrough Entertainers this week. Since 2017, the list has recognized rising stars, many of whom have achieved significant success. Alumni include Oscar winners and Grammy recipients. The AP spoke with past honorees to learn how their lives have changed. Some, like child stars Millicent Simmonds and Brooklynn Prince, are pursuing directing. Awkwafina, Stephanie Hsu and Daryl McCormack say landing on the list gave them a feeling of legitimacy. Kane Brown and Tobe Nwigwe are still making hit music. Danielle Deadwyler and Zack Gottsagen are still acting. And Kris Bowers is pursuing a host of passions. VATICAN CITY (AP) — Jennifer Hudson has serenaded Pope Leo XIV with the songs “Respect” and “(You Make Me Feel Like) A Natural Woman” popularized by Aretha Franklin during a Christmas concert at the Vatican. Leo got into the act, mouthing the letters of “Respect” on Hudson’s command during the annual concert at the Vatican’s auditorium. The EGOT-winning entertainer was the headliner at the concert Saturday. Rome-area underprivileged people were invited for an evening of music with the pope and a dinner. Leo thanked Hudson in English for “so generously sharing your gift with all of us tonight.” Leo noted that Hudson’s repertoire included songs “drawn from the rich African American musical tradition.” ... Associated Press film critics Jake Coyle and Lindsey Bahr have named their top films of 2026. The Elizabeth Holmes documentary “You Can See Everything” tops Coyle's list. Christopher Nolan's Homer epic “The Odyssey” is Bahr's No. 1. The critics both singled out the documentary “Once Upon a Time in Harlem” and the French-Italian coming-of-age drama “La Gradiva.” Other picks include Pawel Pawlikowski's “Fatherland,” the John Wilson documentary “The History of Concrete,” the investigative documentary “NAZA” and the Martin McDonagh dark comedy “Wild Horse Nine.” ... Drake’s legal team was in court in New York on Friday trying to revive his defamation lawsuit against Universal Music Group for putting out and promoting the withering takedown that implies Drake is a pedophile. A lower-court judge tossed out Drake’s lawsuit last year."
+   },
+   {
+    "title": "Music News Today — December 6, 2026 — MusicNewsletter.com",
+    "url": "https://musicnewsletter.com/news/daily-signal-20261206",
+    "source": "musicnewsletter.com",
+    "published": "",
+    "excerpt": "The Oscars are also looming large, with Taylor Swift, Lady Gaga, and Phoebe Bridgers making a strong case for the Original Song category. As the Academy Music Branch delves into the original scores that are pushing the boundaries of sound and technique,"
+   },
+   {
+    "title": "Entertainment News | ArcaMax Publishing",
+    "url": "https://www.arcamax.com/entertainment/entertainmenttoday/",
+    "source": "arcamax.com",
+    "published": "",
+    "excerpt": "## Kate Hudson teases How To Lose A Guy In 10 Days sequel is 'cooking' Entertainment / Entertainment News / Dec 06, 2026 Kate Hudson has teased things are \"cooking\" with the How To Lose a Guy in 10 Days sequel. It was revealed back in August that a follow-up to the beloved 2003 romantic comedy is in the works, and the 47-year-old actress, who starred in the film alongside Matthew McConaughey, has revealed that progress is being made on the project. ## Jake Gyllenhaal teases Road House 2 will feature 'more fights, less clothes' Entertainment / Entertainment News / Dec 06, 2026 Jake Gyllenhaal has teased Road House 2 will be \"bigger and bolder\" with \"less clothes\" than the original."
+   },
+   {
+    "title": "Ranked: 7 Pop-Culture Moments From The Last 24 Hours, From \"Aw, Cute\" To \"Wait, Shirtless Dalton Is BACK?!\"",
+    "url": "https://newsfizz.com/blog/ranked-7-pop-culture-moments-from-the-last-24-hours-from-aw-cute-to-wait-shirtless-dalton-is-back",
+    "source": "newsfizz.com",
+    "published": "",
+    "excerpt": "## 5. Cardi B Confirms Album #3 AND A Tour (But No Acting, Thanks) At Variety's Hitmakers brunch, Cardi told Variety a follow-up to Am I the Drama? is coming \"absolutely,\" and a tour is \"absolutely\" in the works for 2027. Details? \"I'm not a teaser, I'm a shower.\" Iconic. On acting, she was blunt: \"I just don't like doing it.\" We respect the honesty, even if Hustlers fans are sighing. ## 4. 'Heated Rivalry' Seasons 2 And 3 Have Reportedly Finished Filming Preseason mode, everyone! According to Deadline, author Rachel Reid said at a virtual festival appearance, \"I'm emotional because we recently finished filming.\" It's been \"bittersweet.\" Season 2, based on The Long Game, is set for spring 2027, and Season 3 and a holiday special were filmed too. The fandom is, predictably, losing it. ... ## 2. Jake Gyllenhaal's 'Road House 2' Gets A March 31 Date Dalton's back, and The Hollywood Reporter says it hits Prime Video on March 31, 2027. Gyllenhaal promised \"bigger, bolder, more fights, less clothes\" and a global setting, from Alaska to the Mediterranean. He also screened the first eight minutes at CCXP Brazil, which includes the immortal line, \"Will you make sure nobody eats my sandwich?\""
+   },
+   {
+    "title": "Timef - Minimalist News Time Flow",
+    "url": "https://www.timef.com/source/hollywoodreporter.com/2026/12-06.html",
+    "source": "timef.com",
+    "published": "",
+    "excerpt": "- Amanda Seyfried Shares Her ‘Mean Girls’ Regina George Audition With an Elizabeth Holmes Twist, Hopes for ‘Mamma Mia! 3’ ... - Drake Fortnite Concert Sets Global Digital Concert Record With 19 Million Players hollywoodreporter.com 2026-12-06 02:48:40"
+   },
+   {
+    "title": "Timef - Minimalist News Time Flow",
+    "url": "http://www.timef.com/source/variety.com/2026/12-06.html",
+    "source": "timef.com",
+    "published": "",
+    "excerpt": "- ‘A Girl Unknown’ Wins Golden Hanoman at Jogja-Netpac Asian Film Festival, ‘Jani Be Good’ Takes Indonesian Screen Awards Best Film variety.com 2026-12-06 08:24:02 Zou Jing’s “A Girl Unknown” has won the Golden Hanoman, the top award at the 21st Jogja-Netpac Asian Film Festival (JAFF), at the closing ceremony at Empire XXI in Yogyakarta, Indonesia. Zou’s first feature is set in China during the one-child policy era. It follows a girl who lives under three separate names. The main […] ... - Cardi B Confirms a Third Album and Tour, Says She Has No Plans to Act: ‘I Just Don’t Like Doing It’ variety.com 2026-12-06 01:17:12 Cardi B shared that she is planning on a third album and that she “absolutely” has a tour in the works for next year while talking with Variety on the red carpet at the Hitmakers 2026 event in Los Angeles. ... - Drake’s ‘Fortnite’ Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game’s History variety.com 2026-12-06 00:43:36 “Fortnite’s” Out of Time event, which featured a one-time concert by Drake, drew more than 19 million players on Saturday, setting records for the largest live event in the game’s history and the largest digital concert globally. The event was created with Drake, who performed hits like “Shabang,” “God’s Plan,” “Hotline Bling,” “Burning Bridges,” “One […]"
+   }
+  ],
+  "text": "[1] Reuters Entertainment News Summary | International (devdiscourse.com)\nCeline Dion, the Canadian superstar who is one of the best-selling music artists of all ‌time, will return to Britain next summer to play her first UK show for eight years, following her sell-out ‌Paris residency two months ago. Dion will headline two\n\n[2] December 6, 2026 | News Headlines | Page Six (pagesix.com)\n### Tom Brady celebrates ... ### Marlyne Barrett’s ‘Chicago Med’ castmates pay tribute to late actress after her tragic death at 48 December 6, 2026 | 9:45am Barrett died on Saturday following a \"brief illness,\" her rep told People. She was 48.\n\n[3] Film News Today — December 6, 2026 — FilmNews.net (filmnews.net)\nThe Jogja-Netpac Asian Film Festival has just announced its winners, with 'A Girl Unknown' taking home the prestigious Golden Hanoman award, while 'Jani Be Good' snagged the Best Film prize at the Indonesian Screen Awards. Meanwhile, Sebastian Stan is\n\n[4] First Day, First Show Newsletter | Latest Movies & Entertainment - The Hindu (thehindu.com)\nSunday | 06 December, 2026 ... Michael Caine, a superstar from the slums of London who smashed through the rotting British class system with a laconic charm that electrified the 1960s social revolution, has died, the Independent newspaper ... He was 93.\n\n[5] AP Entertainment SummaryBrief at 10:54 a.m. EST | Entertainment | santamariatimes.com (santamariatimes.com)\n- AP - Dec 6, 2026 - Dec 6, 2026 Updated 2 mins ago How 10 AP Breakthrough Entertainers' lives and careers have changed The Associated Press is celebrating its 10th class of Breakthrough Entertainers this week. Since 2017, the list has recognized rising stars, many of whom have achieved significant success. Alumni include Oscar winners and Grammy recipients. The AP spoke with past honorees to learn how their lives have changed. Some, like child stars Millicent Simmonds and Brooklynn Prince, are pursuing directing. Awkwafina, Stephanie Hsu and Daryl McCormack say landing on the list gave them …\n\n[6] Music News Today — December 6, 2026 — MusicNewsletter.com (musicnewsletter.com)\nThe Oscars are also looming large, with Taylor Swift, Lady Gaga, and Phoebe Bridgers making a strong case for the Original Song category. As the Academy Music Branch delves into the original scores that are pushing the boundaries of sound and technique,\n\n[7] Entertainment News | ArcaMax Publishing (arcamax.com)\n## Kate Hudson teases How To Lose A Guy In 10 Days sequel is 'cooking' Entertainment / Entertainment News / Dec 06, 2026 Kate Hudson has teased things are \"cooking\" with the How To Lose a Guy in 10 Days sequel. It was revealed back in August that a follow-up to the beloved 2003 romantic comedy is in the works, and the 47-year-old actress, who starred in the film alongside Matthew McConaughey, has revealed that progress is being made on the project. ## Jake Gyllenhaal teases Road House 2 will feature 'more fights, less clothes' Entertainment / Entertainment News / Dec 06, 2026 Jake Gyllenhaal …\n\n[8] Ranked: 7 Pop-Culture Moments From The Last 24 Hours, From \"Aw, Cute\" To \"Wait, Shirtless Dalton Is BACK?!\" (newsfizz.com)\n## 5. Cardi B Confirms Album #3 AND A Tour (But No Acting, Thanks) At Variety's Hitmakers brunch, Cardi told Variety a follow-up to Am I the Drama? is coming \"absolutely,\" and a tour is \"absolutely\" in the works for 2027. Details? \"I'm not a teaser, I'm a shower.\" Iconic. On acting, she was blunt: \"I just don't like doing it.\" We respect the honesty, even if Hustlers fans are sighing. ## 4. 'Heated Rivalry' Seasons 2 And 3 Have Reportedly Finished Filming Preseason mode, everyone! According to Deadline, author Rachel Reid said at a virtual festival appearance, \"I'm emotional because we …\n\n[9] Timef - Minimalist News Time Flow (timef.com)\n- Amanda Seyfried Shares Her ‘Mean Girls’ Regina George Audition With an Elizabeth Holmes Twist, Hopes for ‘Mamma Mia! 3’ ... - Drake Fortnite Concert Sets Global Digital Concert Record With 19 Million Players hollywoodreporter.com 2026-12-06 02:48:40\n\n[10] Timef - Minimalist News Time Flow (timef.com)\n- ‘A Girl Unknown’ Wins Golden Hanoman at Jogja-Netpac Asian Film Festival, ‘Jani Be Good’ Takes Indonesian Screen Awards Best Film variety.com 2026-12-06 08:24:02 Zou Jing’s “A Girl Unknown” has won the Golden Hanoman, the top award at the 21st Jogja-Netpac Asian Film Festival (JAFF), at the closing ceremony at Empire XXI in Yogyakarta, Indonesia. Zou’s first feature is set in China during the one-child policy era. It follows a girl who lives under three separate names. The main […] ... - Cardi B Confirms a Third Album and Tour, Says She Has No Plans to Act: ‘I Just Don’t Like Doing It’ …",
+  "hash": "3c6b93923bfebd15f22f183fe71946579c512ed59a48266faca114985683da09",
+  "notes": []
+ }
+}

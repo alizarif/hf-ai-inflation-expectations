@@ -3,15 +3,15 @@
 ## Run calendar
 
 <!-- CALENDAR:START -->
-**Next scheduled wave:** **Sun Dec 6, 12:00 New York** (EST) = **Sun Dec 6, 20:30 Tehran**  
-**Completed waves:** 285 · calendar updated Dec 6, 08:11 New York / 16:41 Tehran (it refreshes after every wave)
+**Next scheduled wave:** **Sun Dec 6, 16:00 New York** (EST) = **Mon Dec 7, 00:30 Tehran**  
+**Completed waves:** 286 · calendar updated Dec 6, 12:10 New York / 20:40 Tehran (it refreshes after every wave)
 
 Times in the cells are **Tehran time** for each New York slot. 🟢 completed · 🔴 missed · 🟡 due now · ⏳ next · ⚪ scheduled
 
 | New York date | 00:00 ET | 04:00 ET | 08:00 ET | 12:00 ET | 16:00 ET | 20:00 ET |
 |---|---|---|---|---|---|---|
 | Mon Dec 7 | ⚪ 08:30 | ⚪ 12:30 | ⚪ 16:30 | ⚪ 20:30 | ⚪ 00:30 (+1d) | ⚪ 04:30 (+1d) |
-| Sun Dec 6 | 🟢 08:30 | 🟢 12:30 | 🟢 16:30 | ⏳ 20:30 | ⚪ 00:30 (+1d) | ⚪ 04:30 (+1d) |
+| Sun Dec 6 | 🟢 08:30 | 🟢 12:30 | 🟢 16:30 | 🟢 20:30 | ⏳ 00:30 (+1d) | ⚪ 04:30 (+1d) |
 | Sat Dec 5 | 🟢 08:30 | 🟢 12:30 | 🟢 16:30 | 🟢 20:30 | 🟢 00:30 (+1d) | 🟢 04:30 (+1d) |
 | Fri Dec 4 | 🟢 08:30 | 🟢 12:30 | 🟢 16:30 | 🟢 20:30 | 🟢 00:30 (+1d) | 🟢 04:30 (+1d) |
 | Thu Dec 3 | 🟢 08:30 | 🟢 12:30 | 🟢 16:30 | 🟢 20:30 | 🟢 00:30 (+1d) | 🟢 04:30 (+1d) |
@@ -36,8 +36,8 @@ were shown, every prompt, every raw reply, and the parsed answers.
 **Live website:** https://alizarif.github.io/hf-ai-inflation-expectations/ (all waves over time, each wave in detail, and the method; rebuilt after every wave)
 
 <!-- STATUS:START -->
-**Latest wave:** `2026-12-06T08ET` · 420 trials · 420 fully valid · 35 had a probability list rescaled to 100 · cost $0.417  
-**Waves so far:** 285 · **rows in panel:** 119700 · **total cost:** $122.68
+**Latest wave:** `2026-12-06T12ET` · 420 trials · 420 fully valid · 31 had a probability list rescaled to 100 · cost $0.410  
+**Waves so far:** 286 · **rows in panel:** 120120 · **total cost:** $123.09
 <!-- STATUS:END -->
 
 ## Design
