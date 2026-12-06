@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-06T13:04:17+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 6, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-06T13:04:17+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Briefing: Dec. 6, 2026",
+    "url": "https://aa.com.tr/en/world/morning-briefing-dec-6-2026/4149256",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Here’s a rundown of all the news you need to start your Sunday, including the first US military execution in 65 years; a major political shift in Israel as six lawmakers join Gadi Eisenkot’s party; and Iran’s announcement that dialogue with Gulf states has begun on a new regional security framework. The US military executed former Army psychiatrist Nidal Hasan by firing squad at Fort Hood, Texas -- the country's first military execution since 1961, according to a US Army spokesperson. Hasan, 56, was sentenced to death in 2013 for killing 13 people and wounding 32 in a shooting at the military base on Nov. 5, 2009. He was pronounced dead at 1.17 pm local time (1917GMT), according to an army statement. Six Israeli lawmakers who split with former Prime Minister Naftali Bennett have decided to join Gadi Eisenkot's Yashar Party, Israeli public broadcaster KAN reported. The move brings Yashar's representation in the Knesset to 27 seats, matching Prime Minister Benjamin Netanyahu's Likud Party, the Israel Hayom newspaper reported. The six lawmakers had already backed Eisenkot, leaving his bloc unchanged at 47 seats in the 120-member parliament. Foreign Minister Abbas Araghchi said Iran had begun a dialogue with Gulf Cooperation Council (GCC) countries and was ready to work with its neighbors on a new regional security framework. Speaking at the Doha Forum in Qatar, Araghchi said “some sort of dialogue” had begun with GCC members and other countries in the region. He said contacts would continue but did not provide details on which countries were involved or what the discussions covered. “We need to work with each other for a new security structure,” he said, arguing that a US-centered approach to regional security had failed. He added that Iran wanted a lasting end to the war and urged “new collective security arrangements” to prevent additional conflict."
+   },
+   {
+    "title": "The Hindu Morning Digest: December 6, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-6-2026/article71782119.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Pakistan says all attackers are dead in mining camp attack; eight hostages killed Pakistan said all attackers are dead following a mining camp attack in which eight hostages died. Gunmen attacked a camp at a copper and gold mining project in Pakistan’s southwestern province of Balochistan, killing three foreign employees and five Pakistani civilians and taking about two dozen people hostage, officials said on Saturday (December 5, 2026). A Pakistani soldier was killed in the ensuing firefight. #### Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood Former U.S. Army Maj. Nidal Malik Hasan was executed by firing squad on Saturday (December 5, 2026) by a 13-member volunteer firing squad at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 in retaliation for U.S.-led wars in Iraq and Afghanistan. An officer’s shout of “Ready, aim, fire” marked the first US military execution since 1961 and the only one by a firing squad since 1945. About 55 people watched, including relatives of the victims and some of the 30 or so people wounded in the attack."
+   },
+   {
+    "title": "World news | World | The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/06/all",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "- ### Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful ... - ### British businessman released after 18 years’"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 6-Xinhua",
+    "url": "https://english.news.cn/20261206/bf0a4d5980594aa7b8fa2273a9700ff7/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Iran's main military command, Khatam al-Anbiya Central Headquarters, said on Saturday that the crash of a U.S. F-16 fighter aircraft in the Strait of Hormuz the previous day was caused by friendly fire. The aircraft crashed after being hit by a missile"
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 6, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-6-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "Errol Musk was taken to the hospital’s emergency department and admitted to its neurological ... The 80-year-old underwent a CT angiography scan and an MRI examination and remains under observation, the official added, saying his life was not in danger."
+   },
+   {
+    "title": "Top 7 stories of December 6, 2026 – Video | Cupure",
+    "url": "https://cupure.com/en/daily-video/2026-12-06",
+    "source": "cupure.com",
+    "published": "",
+    "excerpt": "### Isack Hadjar claims first F1 ... ### MI6 chief warns AI could accelerate conflict MI6 chief Blaise Metreweli warned AI could accelerate conflicts and pose potentially catastrophic risks. ... ### Mercedes-Benz agrees to keep all German plants open"
+   },
+   {
+    "title": "What you need to know about new White House press secretary Mike Waltz | Daily briefing, 2026-12-06 | NewsAgo",
+    "url": "https://newsago.com/briefing/2026-12-06",
+    "source": "newsago.com",
+    "published": "",
+    "excerpt": "## What you need to know about new White House press secretary Mike Waltz The read NPR says Waltz’s appointment fills a White House press-secretary position that has been largely vacant since the summer. ... ## Trump pardons jazz singer ... -one"
+   },
+   {
+    "title": "Across the Globe",
+    "url": "https://link.cfr.org/public/41842093",
+    "source": "link.cfr.org",
+    "published": "",
+    "excerpt": "It marks a sweeping assertion of war powers without prior Congressional approval. Lawmakers from both parties had called for the Pentagon to provide legal ... The White House claimed without providing evidence that the boats carried drug traffickers."
+   },
+   {
+    "title": "The Day's Top 10 Stories · December 6th · Storyflo",
+    "url": "https://www.storyflo.com/story/daily-brief-2026-12-06",
+    "source": "storyflo.com",
+    "published": "",
+    "excerpt": "- A truck fire inside the Jikeng tunnel in China's Fujian province killed 26 people late Friday, most of ... - State media says the driver unhooked his cab and left the trailer in the tunnel. He and the bus driver are among five people in police custody."
+   },
+   {
+    "title": "World news digest for December 6, 2026 | World Watch",
+    "url": "https://worldwatch.media/en/digest/2026-12-06",
+    "source": "worldwatch.media",
+    "published": "",
+    "excerpt": "The pilot was rescued by a drone boat, and President ... nobody knows exactly ... Iran's military says the jet was downed by friendly fire from another US aircraft, while US Central Command says its investigation into the cause is still ongoing.⁠ 2 4"
+   }
+  ],
+  "text": "[1] Morning Briefing: Dec. 6, 2026 (aa.com.tr)\nHere’s a rundown of all the news you need to start your Sunday, including the first US military execution in 65 years; a major political shift in Israel as six lawmakers join Gadi Eisenkot’s party; and Iran’s announcement that dialogue with Gulf states has begun on a new regional security framework. The US military executed former Army psychiatrist Nidal Hasan by firing squad at Fort Hood, Texas -- the country's first military execution since 1961, according to a US Army spokesperson. Hasan, 56, was sentenced to death in 2013 for killing 13 people and wounding 32 in a shooting at the military …\n\n[2] The Hindu Morning Digest: December 6, 2026 - The Hindu (thehindu.com)\n#### Pakistan says all attackers are dead in mining camp attack; eight hostages killed Pakistan said all attackers are dead following a mining camp attack in which eight hostages died. Gunmen attacked a camp at a copper and gold mining project in Pakistan’s southwestern province of Balochistan, killing three foreign employees and five Pakistani civilians and taking about two dozen people hostage, officials said on Saturday (December 5, 2026). A Pakistani soldier was killed in the ensuing firefight. #### Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood Former U.S. Army …\n\n[3] World news | World | The Guardian (theguardian.com)\n- ### Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful ... - ### British businessman released after 18 years’\n\n[4] Daily World Briefing, Dec. 6-Xinhua (english.news.cn)\nIran's main military command, Khatam al-Anbiya Central Headquarters, said on Saturday that the crash of a U.S. F-16 fighter aircraft in the Strait of Hormuz the previous day was caused by friendly fire. The aircraft crashed after being hit by a missile\n\n[5] While You Were Sleeping: 5 stories you might have missed, Dec 6, 2026 | The Straits Times (straitstimes.com)\nErrol Musk was taken to the hospital’s emergency department and admitted to its neurological ... The 80-year-old underwent a CT angiography scan and an MRI examination and remains under observation, the official added, saying his life was not in danger.\n\n[6] Top 7 stories of December 6, 2026 – Video | Cupure (cupure.com)\n### Isack Hadjar claims first F1 ... ### MI6 chief warns AI could accelerate conflict MI6 chief Blaise Metreweli warned AI could accelerate conflicts and pose potentially catastrophic risks. ... ### Mercedes-Benz agrees to keep all German plants open\n\n[7] What you need to know about new White House press secretary Mike Waltz | Daily briefing, 2026-12-06 | NewsAgo (newsago.com)\n## What you need to know about new White House press secretary Mike Waltz The read NPR says Waltz’s appointment fills a White House press-secretary position that has been largely vacant since the summer. ... ## Trump pardons jazz singer ... -one\n\n[8] Across the Globe (link.cfr.org)\nIt marks a sweeping assertion of war powers without prior Congressional approval. Lawmakers from both parties had called for the Pentagon to provide legal ... The White House claimed without providing evidence that the boats carried drug traffickers.\n\n[9] The Day's Top 10 Stories · December 6th · Storyflo (storyflo.com)\n- A truck fire inside the Jikeng tunnel in China's Fujian province killed 26 people late Friday, most of ... - State media says the driver unhooked his cab and left the trailer in the tunnel. He and the bus driver are among five people in police custody.\n\n[10] World news digest for December 6, 2026 | World Watch (worldwatch.media)\nThe pilot was rescued by a drone boat, and President ... nobody knows exactly ... Iran's military says the jet was downed by friendly fire from another US aircraft, while US Central Command says its investigation into the cause is still ongoing.⁠ 2 4",
+  "hash": "e77c24d5aca091c180587c25730e6e3c856821b3d81164563c723ab4e275bc48",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 6, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-06T13:04:28+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
+    "url": "https://www.washingtonpost.com/business/2026/12/06/fed-expected-raise-rates-again-putting-warsh-odds-with-trump/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Hiking rates helps curb inflation by making it more expensive to borrow for a house, a car or a business expansion. People and companies borrow and spend less, and when there are fewer buyers, ... That slowdown can also cost some Americans their jobs."
+   },
+   {
+    "title": "US inflation stays stubbornly high, so Fed is tipped to raise rates next week | Malay Mail",
+    "url": "https://www.malaymail.com/news/money/2026/12/06/us-inflation-stays-stubbornly-high-so-fed-is-tipped-to-raise-rates-next-week/246157",
+    "source": "malaymail.com",
+    "published": "",
+    "excerpt": "In October, the Fed’s preferred inflation gauge came in at 3.8 per cent, a three-year high fuelled by high energy prices due to the Iran war, US President Donald Trump’s tariffs and a massive AI investment boom. ... And while fuel prices have begun to"
+   },
+   {
+    "title": "US Federal Reserve expected to raise rates as inflation bites | ABS-CBN News",
+    "url": "https://www.abs-cbn.com/news/business/2026/12/6/us-federal-reserve-expected-to-raise-rates-as-inflation-bites-2025",
+    "source": "abs-cbn.com",
+    "published": "",
+    "excerpt": "WASHINGTON — US Federal Reserve policymakers are set to meet next week with markets expecting them to resume raising interest rates to combat stubbornly high inflation, which hit another three-year high in October. The central bank's Federal Open Market Committee (FOMC) will start a two-day meeting on Tuesday, with a rate decision to be announced at 2 p.m. (1900 GMT) the following day. In October, the Fed chose to hold interest rates steady, after it raised them by 25 basis points to between 3.75 and 4.00 percent the month before, the first hike in three years. US inflation has run higher than the Fed's long-term two-percent target for almost six years, and Fed Chair Kevin Warsh has vowed to bring it back under control. In October, the Fed's preferred inflation gauge came in at 3.8 percent, a three-year high fuelled by high energy prices due to the Iran war, US President Donald Trump's tariffs and a massive AI investment boom. The Fed has a dual mandate to keep inflation to its target while also ensuring maximum employment. The US labor market has been largely stable in the last nine months, although November's jobs data showed an unexpected contraction in total jobs. Still, with the overall US labor force decreasing in size due to an aging population and lower net immigration, the unemployment rate ticked down to 4.0 percent."
+   },
+   {
+    "title": "US Federal Reserve expected to raise rates as inflation bites",
+    "url": "https://finance.yahoo.com/economy/policy/articles/us-federal-expected-raise-rates-012356735.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "US inflation has run higher than the ... In October, the Fed's preferred inflation gauge came in at 3.8 percent, a three-year high fuelled by high energy prices due to the Iran war, US President Donald Trump's tariffs and a massive AI investment boom."
+   },
+   {
+    "title": "US Fed expected to raise rates on Dec 9, with inflation and home sales data also due - The Business Times",
+    "url": "https://www.businesstimes.com.sg/international/us-fed-expected-raise-rates-dec-9-inflation-and-home-sales-data-also-due",
+    "source": "businesstimes.com.sg",
+    "published": "",
+    "excerpt": "Prices for food, utilities and rent have strained budgets in 2026, and that will likely intensify heading into the holiday shopping season. There will be a new read on US ... The US will release the consumer price index for November on Thursday."
+   },
+   {
+    "title": "US economy feels pressure as Iran war drives up fuel, food and inflation costs - [İLKHA] Ilke News Agency",
+    "url": "https://ilkha.com/english/world/us-economy-feels-pressure-as-iran-war-drives-up-fuel-food-and-inflation-costs-538102",
+    "source": "ilkha.com",
+    "published": "",
+    "excerpt": "Petrol prices reached an average of $4.22 per gallon for regular fuel, compared to $2.98 before the escalation, according to the American Automobile Association (AAA). ... Moody’s Analytics estimates that US households are now spending an average of"
+   },
+   {
+    "title": "GMT EIGHT - Latest - CICC: Inflation stickiness persists, supporting the Fed to continue raising rates.",
+    "url": "https://gmt8press.com/flash/detail/1602448",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "CICC research report indicates that US October CPI rose 0.4% month-on-month seasonally adjusted (0.6% last month), and core CPI rose 0.3% month-on-month (0.3% last month), both above market expectations. The US government shutdown in October last year"
+   },
+   {
+    "title": "GMT EIGHT - Latest - US September PCE year-on-year increase rises to 3.6%; Fed December rate hike expectations remain high",
+    "url": "https://gmteight.com/flash/detail/1582439",
+    "source": "gmteight.com",
+    "published": "",
+    "excerpt": "Excluding food and energy, the September core PCE price index rose 3.1% year-over-year, in line with expectations, with the previous value at 3.0%; the month-over-month increase was 0.3%, in line with expectations, with the previous value revised to 0.3%"
+   },
+   {
+    "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week – WTOP News",
+    "url": "https://wtop.com/national/2026/12/the-federal-reserve-updates-its-interest-rate-policy-amid-inflation-and-home-sales-reports-this-week/",
+    "source": "wtop.com",
+    "published": "",
+    "excerpt": "Inflation will be the ... The central bank is expected to raise its benchmark interest rate in an effort to cool inflation that just keeps rising. Prices are being fueled by the U.S. war with Iran and the disruption of global oil supplies. The U.S."
+   },
+   {
+    "title": "Fed Faces Fresh Rate Hike As Inflation And US Growth Defy Expectations",
+    "url": "https://coinsinsight.com/1112028761/Fed-Faces-Fresh-Rate-Hike-As-Inflation-And-US-Growth-Defy-Expectations",
+    "source": "coinsinsight.com",
+    "published": "",
+    "excerpt": "More troublingly, core PCE, which excludes food and energy, accelerated to 3.3% from 3.1%, exceeding economists' expectations. Both headline and core prices increased 0.3% during the month. ... GDP expanded at an annualised 4.3% pace in the third"
+   }
+  ],
+  "text": "[1] Fed expected to raise rates again this week, putting Warsh at odds with Trump (washingtonpost.com)\nHiking rates helps curb inflation by making it more expensive to borrow for a house, a car or a business expansion. People and companies borrow and spend less, and when there are fewer buyers, ... That slowdown can also cost some Americans their jobs.\n\n[2] US inflation stays stubbornly high, so Fed is tipped to raise rates next week | Malay Mail (malaymail.com)\nIn October, the Fed’s preferred inflation gauge came in at 3.8 per cent, a three-year high fuelled by high energy prices due to the Iran war, US President Donald Trump’s tariffs and a massive AI investment boom. ... And while fuel prices have begun to\n\n[3] US Federal Reserve expected to raise rates as inflation bites | ABS-CBN News (abs-cbn.com)\nWASHINGTON — US Federal Reserve policymakers are set to meet next week with markets expecting them to resume raising interest rates to combat stubbornly high inflation, which hit another three-year high in October. The central bank's Federal Open Market Committee (FOMC) will start a two-day meeting on Tuesday, with a rate decision to be announced at 2 p.m. (1900 GMT) the following day. In October, the Fed chose to hold interest rates steady, after it raised them by 25 basis points to between 3.75 and 4.00 percent the month before, the first hike in three years. US inflation has run higher …\n\n[4] US Federal Reserve expected to raise rates as inflation bites (finance.yahoo.com)\nUS inflation has run higher than the ... In October, the Fed's preferred inflation gauge came in at 3.8 percent, a three-year high fuelled by high energy prices due to the Iran war, US President Donald Trump's tariffs and a massive AI investment boom.\n\n[5] US Fed expected to raise rates on Dec 9, with inflation and home sales data also due - The Business Times (businesstimes.com.sg)\nPrices for food, utilities and rent have strained budgets in 2026, and that will likely intensify heading into the holiday shopping season. There will be a new read on US ... The US will release the consumer price index for November on Thursday.\n\n[6] US economy feels pressure as Iran war drives up fuel, food and inflation costs - [İLKHA] Ilke News Agency (ilkha.com)\nPetrol prices reached an average of $4.22 per gallon for regular fuel, compared to $2.98 before the escalation, according to the American Automobile Association (AAA). ... Moody’s Analytics estimates that US households are now spending an average of\n\n[7] GMT EIGHT - Latest - CICC: Inflation stickiness persists, supporting the Fed to continue raising rates. (gmt8press.com)\nCICC research report indicates that US October CPI rose 0.4% month-on-month seasonally adjusted (0.6% last month), and core CPI rose 0.3% month-on-month (0.3% last month), both above market expectations. The US government shutdown in October last year\n\n[8] GMT EIGHT - Latest - US September PCE year-on-year increase rises to 3.6%; Fed December rate hike expectations remain high (gmteight.com)\nExcluding food and energy, the September core PCE price index rose 3.1% year-over-year, in line with expectations, with the previous value at 3.0%; the month-over-month increase was 0.3%, in line with expectations, with the previous value revised to 0.3%\n\n[9] The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week – WTOP News (wtop.com)\nInflation will be the ... The central bank is expected to raise its benchmark interest rate in an effort to cool inflation that just keeps rising. Prices are being fueled by the U.S. war with Iran and the disruption of global oil supplies. The U.S.\n\n[10] Fed Faces Fresh Rate Hike As Inflation And US Growth Defy Expectations (coinsinsight.com)\nMore troublingly, core PCE, which excludes food and energy, accelerated to 3.3% from 3.1%, exceeding economists' expectations. Both headline and core prices increased 0.3% during the month. ... GDP expanded at an annualised 4.3% pace in the third",
+  "hash": "7fbcb23c7266d73cff95441156469683fb257a73bc28fcca92afff766b09b6f4",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 6, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-06T13:04:36+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/06",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "Families who fought to make America remember a racist massacre ... Why it matters: Trump's border wall push has opened a fight over whether families can still reach massacre sites, Black freedom landmarks and Indigenous sacred places along the border."
+   },
+   {
+    "title": "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party",
+    "url": "https://apnews.com/article/schumer-retires-senate-4c278b5c35b94bc4aa6da82a6e9b6201",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Democrats last week elected Schumer as Senate majority leader for the next Congress after rejecting an insurgent challenge from Sen. ... But the outcome did little to quell questions about Schumer's future. His retirement tees up two political contests"
+   },
+   {
+    "title": "Hill Republicans are furious Trump wants to thwart a hemp ban. They could shut down the government over it. - POLITICO",
+    "url": "https://www.politico.com/news/2026/12/06/hemp-products-ban-shutdown-01194783",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "With days left to avert a government shutdown, a group of Republicans on Capitol Hill is quietly battling the White House over the sale of hemp products that can get people high. The current short-term funding bill expires late Friday night, and with it a provision that delayed a ban on intoxicating hemp products throughout the country. Though negotiations to stop money for the Iran war have overshadowed all other policy fights, top lawmakers see the intra-GOP hemp clash as the sleeper issue that could derail a deal this week — and hold up a slew of year-end priorities like emergency military cash, a farm bill and disaster aid. The White House secured a last-minute pause of the ban this fall — allowing stores to sell gummies, canned drinks, pills and vapes that are often designed to appeal to kids. At the time, President Donald Trump’s top aides promised irate GOP lawmakers they would not come asking for another punt this month. “There are real strong feelings,” Sen. Katie Britt of"
+   },
+   {
+    "title": "AP Top U.S. News at 6:26 a.m. EST - AccessNorthGA",
+    "url": "https://accessnorthga.com/ap_article/ap-top-u-s-news-at-626-a-m-est",
+    "source": "accessnorthga.com",
+    "published": "",
+    "excerpt": "12:00 am on December 6, 2026 AP Top U.S. News at 6:26 a.m. ESTThe Associated Press Firing squad executes former Army Maj. ... Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary ... Chuck Schumer will"
+   },
+   {
+    "title": "AP News Summary at 6:26 a.m. EST | Billings News | kulr8.com",
+    "url": "https://www.kulr8.com/news/national/ap-news-summary-at-5-56-a-m-est/article_6c9db726-3b48-584d-9c13-612cbf6152d8.html",
+    "source": "kulr8.com",
+    "published": "",
+    "excerpt": "WASHINGTON (AP) — Congressional Democrats believe they finally have leverage to rein in President Donald Trump over the war in Iran. That's because there's a government funding deadline fast approaching, and majority Republicans will need some Democratic"
+   },
+   {
+    "title": "Dems stuck by Chuck Schumer. But progressives aren't done with him",
+    "url": "https://www.usatoday.com/story/news/politics/2026/12/06/chuck-schumer-progressives-leadership-election/93085201007/",
+    "source": "usatoday.com",
+    "published": "",
+    "excerpt": "In conversations with USA TODAY after Van Hollen's defeat, four of ... They stressed that the caucus, despite its internal divisions, is still in broad agreement about pushing an affordability-based legislative agenda and fighting President Donald Trump."
+   },
+   {
+    "title": "Schumer says he will not seek reelection in 2028",
+    "url": "https://www.washingtonpost.com/politics/2026/12/06/schumer-says-he-will-not-seek-re-election-2028/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Chuck Schumer (D-New ... “It’s time to pass the torch,” the 76-year-old minority leader said in an interview with The New York Times.** **Schumer is set to speak at 11 a.m. Sunday, his office said. ... Chris Van Hollen (D-Maryland) on a 38-12 vote."
+   },
+   {
+    "title": "BREAKING: Trump formally declassifies Russia documents over objections of FBI | Just The News",
+    "url": "https://justthenews.com/video/breaking-trump-formally-declassifies-russia-documents-over-objections-fbi-0",
+    "source": "justthenews.com",
+    "published": "",
+    "excerpt": "# BREAKING: Trump formally declassifies Russia documents over objections of FBI Updated: December 6, 2026 - 7:37am Trump says he approved materials in a foot-tall binder of FBI documents \"be declassified to the maximum extent possible.\" Story by:"
+   },
+   {
+    "title": "Patty Murray at center of government funding talks as Congress aims to avoid government shutdown",
+    "url": "https://www.spokesman.com/stories/2026/dec/06/patty-murray-at-center-of-government-funding-talks/",
+    "source": "spokesman.com",
+    "published": "",
+    "excerpt": "Sen. Patty Murray, the top Democrat on the Senate Appropriations Committee ... In a news conference Tuesday, the Washington senator said she was negotiating a short-term funding bill that would let her party set a new course for federal spending in 2027."
+   },
+   {
+    "title": "High Court Backs Direct White House Control of Agencies Such as Those Overseeing Federal Employee Protections",
+    "url": "https://www.fedweek.com/fedweek/high-court-backs-direct-white-house-control-of-agencies-such-as-those-overseeing-federal-employee-protections/",
+    "source": "fedweek.com",
+    "published": "",
+    "excerpt": "In a ruling that could have wide implications for the legal protections of federal employees, the U.S. Supreme Court has held that the heads of agencies such as those that oversee those rights are subject to being fired by the president at-will. The court split 6-3 along ideological lines in a case involving the firing early in the Trump administration of two Democratic members of the FTC; the central question was whether heads of agencies that have semi-judicial roles can be removed only for “good cause.” Overturning a precedent that they have such protection, the court majority said the FTC “enforces and administers” a range of laws, has power to issue roles and performs other functions of the sort that the Constitution envisions as under direct control of the president. “Although it is up to the Senate to decide whether to confirm those with whom the President would prefer to work, neither Congress nor the courts may saddle him with those with whom he cannot work. ... Then, and only then, can they remain accountable to the President, and the President to the people,” the majority said in an opinion by Chief Justice John Roberts and joined by the court’s other conservative justices."
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\nFamilies who fought to make America remember a racist massacre ... Why it matters: Trump's border wall push has opened a fight over whether families can still reach massacre sites, Black freedom landmarks and Indigenous sacred places along the border.\n\n[2] Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party (apnews.com)\nDemocrats last week elected Schumer as Senate majority leader for the next Congress after rejecting an insurgent challenge from Sen. ... But the outcome did little to quell questions about Schumer's future. His retirement tees up two political contests\n\n[3] Hill Republicans are furious Trump wants to thwart a hemp ban. They could shut down the government over it. - POLITICO (politico.com)\nWith days left to avert a government shutdown, a group of Republicans on Capitol Hill is quietly battling the White House over the sale of hemp products that can get people high. The current short-term funding bill expires late Friday night, and with it a provision that delayed a ban on intoxicating hemp products throughout the country. Though negotiations to stop money for the Iran war have overshadowed all other policy fights, top lawmakers see the intra-GOP hemp clash as the sleeper issue that could derail a deal this week — and hold up a slew of year-end priorities like emergency military …\n\n[4] AP Top U.S. News at 6:26 a.m. EST - AccessNorthGA (accessnorthga.com)\n12:00 am on December 6, 2026 AP Top U.S. News at 6:26 a.m. ESTThe Associated Press Firing squad executes former Army Maj. ... Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary ... Chuck Schumer will\n\n[5] AP News Summary at 6:26 a.m. EST | Billings News | kulr8.com (kulr8.com)\nWASHINGTON (AP) — Congressional Democrats believe they finally have leverage to rein in President Donald Trump over the war in Iran. That's because there's a government funding deadline fast approaching, and majority Republicans will need some Democratic\n\n[6] Dems stuck by Chuck Schumer. But progressives aren't done with him (usatoday.com)\nIn conversations with USA TODAY after Van Hollen's defeat, four of ... They stressed that the caucus, despite its internal divisions, is still in broad agreement about pushing an affordability-based legislative agenda and fighting President Donald Trump.\n\n[7] Schumer says he will not seek reelection in 2028 (washingtonpost.com)\nChuck Schumer (D-New ... “It’s time to pass the torch,” the 76-year-old minority leader said in an interview with The New York Times.** **Schumer is set to speak at 11 a.m. Sunday, his office said. ... Chris Van Hollen (D-Maryland) on a 38-12 vote.\n\n[8] BREAKING: Trump formally declassifies Russia documents over objections of FBI | Just The News (justthenews.com)\n# BREAKING: Trump formally declassifies Russia documents over objections of FBI Updated: December 6, 2026 - 7:37am Trump says he approved materials in a foot-tall binder of FBI documents \"be declassified to the maximum extent possible.\" Story by:\n\n[9] Patty Murray at center of government funding talks as Congress aims to avoid government shutdown (spokesman.com)\nSen. Patty Murray, the top Democrat on the Senate Appropriations Committee ... In a news conference Tuesday, the Washington senator said she was negotiating a short-term funding bill that would let her party set a new course for federal spending in 2027.\n\n[10] High Court Backs Direct White House Control of Agencies Such as Those Overseeing Federal Employee Protections (fedweek.com)\nIn a ruling that could have wide implications for the legal protections of federal employees, the U.S. Supreme Court has held that the heads of agencies such as those that oversee those rights are subject to being fired by the president at-will. The court split 6-3 along ideological lines in a case involving the firing early in the Trump administration of two Democratic members of the FTC; the central question was whether heads of agencies that have semi-judicial roles can be removed only for “good cause.” Overturning a precedent that they have such protection, the court majority said the FTC …",
+  "hash": "615d63108210c79822cd0044c56c5691c3d084354a116a08eb012dccd78ffc46",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 6, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-06T13:04:52+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "December 6, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/06/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### Stephen Baldwin says Sean Penn called his sobriety a sign of weakness — and got him fired ... ### ... star: ‘Famous for all the wrong reasons’ ... ### ‘SNL’ host Amanda Seyfried channels ‘Mean Girls’ to roast Elizabeth Holmes during monologue"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 3:01 a.m. EST | Entertainment | santamariatimes.com",
+    "url": "https://santamariatimes.com/ap/entertainment/ap-entertainment-summarybrief-at-3-01-a-m-est/article_ac070d58-8d19-59e3-aa6d-2190b1864b6f.html",
+    "source": "santamariatimes.com",
+    "published": "",
+    "excerpt": "- Dec 6, 2026 - 4 hrs ago Jennifer Hudson wows Vatican at Christmas concert and Pope Leo gets into the act with \"Respect\" VATICAN CITY (AP) — Jennifer Hudson has serenaded Pope Leo XIV with the songs “Respect” and “(You Make Me Feel Like) A Natural Woman” popularized by Aretha Franklin during a Christmas concert at the Vatican. Leo got into the act, mouthing the letters of “Respect” on Hudson’s command during the annual concert at the Vatican’s auditorium. The EGOT-winning entertainer was the headliner at the concert Saturday. Rome-area underprivileged people were invited for an evening of music with the pope and a dinner. Leo thanked Hudson in English for “so generously sharing your gift with all of us tonight.” Leo noted that Hudson’s repertoire included songs “drawn from the rich African American musical tradition.” ... NEW YORK (AP) — A lawyer for rap superstar Drake says that even though nasty insults are a bedrock feature of rap battles, Kendrick Lamar’s 2024 diss track “Not Like Us” crossed a line. Drake’s legal team was in court in New York on Friday trying to revive his defamation lawsuit against Universal Music Group for putting out and promoting the withering takedown that implies Drake is a pedophile. A lower-court judge tossed out Drake’s lawsuit last year. The judge ruled that a reasonable listener would not have thought the song was conveying true"
+   },
+   {
+    "title": "Entertainment News Today (Dec 6): Drake's Fortnite Concert Sets Gaming Record",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Today in Entertainment (Sunday, December 6, 2026): ... Also: Jennifer Hudson performed at Vatican Christmas concert with songs popularized by Aretha Franklin; The Hunger Games: Sunrise on the Reaping release date and streaming availability announced."
+   },
+   {
+    "title": "Music News Today — December 6, 2026 — MusicNewsletter.com",
+    "url": "https://musicnewsletter.com/news/daily-signal-20261206",
+    "source": "musicnewsletter.com",
+    "published": "",
+    "excerpt": "The Oscars are also looming large, with Taylor Swift, Lady Gaga, and Phoebe Bridgers making a strong case for the Original Song category. As the Academy Music Branch delves into the original scores that are pushing the boundaries of sound and technique,"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4017280-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Celine Dion, the Canadian superstar ‌who is one of the best-selling music artists of all time, will return to Britain next summer to play her first UK show for eight years, following her sell-out Paris ‌residency two months ago. ... British actor Idris"
+   },
+   {
+    "title": "First Day, First Show Newsletter | Latest Movies & Entertainment - The Hindu",
+    "url": "https://www.thehindu.com/newsletter/first-day-first-show/",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "Su ... Michael Caine, a superstar from the slums of London who smashed through the rotting British class system with a laconic charm that electrified the 1960s social revolution, has died, the Independent newspaper reported on Tuesday (December 1, 2026)."
+   },
+   {
+    "title": "Africa Entertainment News Archive: December 6, 2026 | AfricaFrontPage",
+    "url": "https://www.africafrontpage.com/archive/2026-12-06/entertainment",
+    "source": "africafrontpage.com",
+    "published": "",
+    "excerpt": "# Africa Entertainment News Archive: December 6, 2026 173 headlines from Africa Entertainment on December 6, 2026, each linking to the original publisher. Times are GMT. Africa Entertainment News Archive » - Mr Favour crowned Musician of the Year The"
+   },
+   {
+    "title": "Quickreads: Get quick information on latest, top breaking news | Hindustan Times",
+    "url": "https://www.hindustantimes.com/quick-read/bollywood/deepika-padukone-to-make-her-hollywood-comeback-with-cross-cultural-romantic-comedy-to-co-produce-it-too-101630383934807-quickread.html",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "Jay Patel says Sanjay Dutt has asked him to stay on standby for *Khalnayak Returns*, set to begin filming next year, although casting and pre-production details remain under wraps. Patel calls joining the sequel to the 1993 film a surreal, full-circle"
+   },
+   {
+    "title": "Movies & series News, December 6, 2026: Doomsday hits 280K presales; Spider-Verse trailer drops",
+    "url": "https://todayin.email/e/t-movies/2026-12-06",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "# Movies & series news on Sunday, December 6, 2026 In Movies & series on Sunday, December 6, 2026: Doomsday hits 280K presales; Spider-Verse trailer drops. Also: Avengers: Doomsday sold 280,000 advance tickets before opening this weekend; Spider-Man: Beyond the Spider-Verse revealed emotional first trailer showing Miles versus evil twin."
+   },
+   {
+    "title": "Celebs & TV News, December 6, 2026: New Netflix, ABC & Apple TV series announced",
+    "url": "https://todayin.email/e/t-celebs-and-tv/2026-12-06",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "In Celebs & TV on Sunday, December 6, 2026: New Netflix, ABC & Apple TV series announced. Also: ABC developing Premonition TV series based on Sandra Bullock film with Clarice showrunner Elizabeth Klaviter; Monday ratings: Santa Claus special up from 2025"
+   }
+  ],
+  "text": "[1] December 6, 2026 | News Headlines | Page Six (pagesix.com)\n### Stephen Baldwin says Sean Penn called his sobriety a sign of weakness — and got him fired ... ### ... star: ‘Famous for all the wrong reasons’ ... ### ‘SNL’ host Amanda Seyfried channels ‘Mean Girls’ to roast Elizabeth Holmes during monologue\n\n[2] AP Entertainment SummaryBrief at 3:01 a.m. EST | Entertainment | santamariatimes.com (santamariatimes.com)\n- Dec 6, 2026 - 4 hrs ago Jennifer Hudson wows Vatican at Christmas concert and Pope Leo gets into the act with \"Respect\" VATICAN CITY (AP) — Jennifer Hudson has serenaded Pope Leo XIV with the songs “Respect” and “(You Make Me Feel Like) A Natural Woman” popularized by Aretha Franklin during a Christmas concert at the Vatican. Leo got into the act, mouthing the letters of “Respect” on Hudson’s command during the annual concert at the Vatican’s auditorium. The EGOT-winning entertainer was the headliner at the concert Saturday. Rome-area underprivileged people were invited for an evening of …\n\n[3] Entertainment News Today (Dec 6): Drake's Fortnite Concert Sets Gaming Record (todayin.email)\nToday in Entertainment (Sunday, December 6, 2026): ... Also: Jennifer Hudson performed at Vatican Christmas concert with songs popularized by Aretha Franklin; The Hunger Games: Sunrise on the Reaping release date and streaming availability announced.\n\n[4] Music News Today — December 6, 2026 — MusicNewsletter.com (musicnewsletter.com)\nThe Oscars are also looming large, with Taylor Swift, Lady Gaga, and Phoebe Bridgers making a strong case for the Original Song category. As the Academy Music Branch delves into the original scores that are pushing the boundaries of sound and technique,\n\n[5] Reuters Entertainment News Summary | International (devdiscourse.com)\nCeline Dion, the Canadian superstar ‌who is one of the best-selling music artists of all time, will return to Britain next summer to play her first UK show for eight years, following her sell-out Paris ‌residency two months ago. ... British actor Idris\n\n[6] First Day, First Show Newsletter | Latest Movies & Entertainment - The Hindu (thehindu.com)\nSu ... Michael Caine, a superstar from the slums of London who smashed through the rotting British class system with a laconic charm that electrified the 1960s social revolution, has died, the Independent newspaper reported on Tuesday (December 1, 2026).\n\n[7] Africa Entertainment News Archive: December 6, 2026 | AfricaFrontPage (africafrontpage.com)\n# Africa Entertainment News Archive: December 6, 2026 173 headlines from Africa Entertainment on December 6, 2026, each linking to the original publisher. Times are GMT. Africa Entertainment News Archive » - Mr Favour crowned Musician of the Year The\n\n[8] Quickreads: Get quick information on latest, top breaking news | Hindustan Times (hindustantimes.com)\nJay Patel says Sanjay Dutt has asked him to stay on standby for *Khalnayak Returns*, set to begin filming next year, although casting and pre-production details remain under wraps. Patel calls joining the sequel to the 1993 film a surreal, full-circle\n\n[9] Movies & series News, December 6, 2026: Doomsday hits 280K presales; Spider-Verse trailer drops (todayin.email)\n# Movies & series news on Sunday, December 6, 2026 In Movies & series on Sunday, December 6, 2026: Doomsday hits 280K presales; Spider-Verse trailer drops. Also: Avengers: Doomsday sold 280,000 advance tickets before opening this weekend; Spider-Man: Beyond the Spider-Verse revealed emotional first trailer showing Miles versus evil twin.\n\n[10] Celebs & TV News, December 6, 2026: New Netflix, ABC & Apple TV series announced (todayin.email)\nIn Celebs & TV on Sunday, December 6, 2026: New Netflix, ABC & Apple TV series announced. Also: ABC developing Premonition TV series based on Sandra Bullock film with Clarice showrunner Elizabeth Klaviter; Monday ratings: Santa Claus special up from 2025",
+  "hash": "591bee6eb4186e11384cb07ab7fbfb7f5f959ac3c21f107f04be6f289bb716df",
+  "notes": []
+ }
+}
