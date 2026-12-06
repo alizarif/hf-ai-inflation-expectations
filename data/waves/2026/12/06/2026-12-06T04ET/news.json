@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-06T09:03:46+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 6, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-06T09:03:46+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Briefing: Dec. 6, 2026",
+    "url": "https://aa.com.tr/en/world/morning-briefing-dec-6-2026/4149256",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Here’s a rundown of all the news you need to start your Sunday, including the first US military execution in 65 years; a major political shift in Israel as six lawmakers join Gadi Eisenkot’s party; and Iran’s announcement that dialogue with Gulf states has begun on a new regional security framework. The US military executed former Army psychiatrist Nidal Hasan by firing squad at Fort Hood, Texas -- the country's first military execution since 1961, according to a US Army spokesperson. Hasan, 56, was sentenced to death in 2013 for killing 13 people and wounding 32 in a shooting at the military base on Nov. 5, 2009. He was pronounced dead at 1.17 pm local time (1917GMT), according to an army statement. Six Israeli lawmakers who split with former Prime Minister Naftali Bennett have decided to join Gadi Eisenkot's Yashar Party, Israeli public broadcaster KAN reported. The move brings Yashar's representation in the Knesset to 27 seats, matching Prime Minister Benjamin Netanyahu's Likud Party, the Israel Hayom newspaper reported. The six lawmakers had already backed Eisenkot, leaving his bloc unchanged at 47 seats in the 120-member parliament. Foreign Minister Abbas Araghchi said Iran had begun a dialogue with Gulf Cooperation Council (GCC) countries and was ready to work with its neighbors on a new regional security framework. Speaking at the Doha Forum in Qatar, Araghchi said “some sort of dialogue” had begun with GCC members and other countries in the region. He said contacts would continue but did not provide details on which countries were involved or what the discussions covered. “We need to work with each other for a new security structure,” he said, arguing that a US-centered approach to regional security had failed. He added that Iran wanted a lasting end to the war and urged “new collective security arrangements” to prevent additional conflict. ... - The Saudi-led coalition in Yemen said it intercepted and destroyed a drone launched by the Houthi group toward Saudi Arabia’s Riyadh region. ... - Explosions and fires broke out aboard five oil tankers in the eastern Strait of Hormuz during an “illegal” ship-to-ship transfer of crude oil, the navy of Iran’s Islamic Revolutionary Guard Corps (IRGC) said. ... - Several people, including foreign nationals, were taken hostage after attackers stormed a copper and gold mining project in Pakistan's southwestern Balochistan province. - At least 26 people were killed when a vehicle caught fire inside a highway tunnel in eastern China's Fujian province, authorities said. - Heavy rainfall across the Gaza Strip has flooded 12 tent camps sheltering more than 4,000 displaced Palestinians, most of whom are women, children and elderly people, Gaza's Government Media Office said. - Israeli forces ... - Seven Palestinians, including two women, were wounded by Israeli gunfire in the Gaza Strip, in the latest violations of a ceasefire that took effect in October 2025."
+   },
+   {
+    "title": "The Hindu Morning Digest: December 6, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-6-2026/article71782119.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Pakistan says all attackers are dead in mining camp attack; eight hostages killed Pakistan said all attackers are dead following a mining camp attack in which eight hostages died. Gunmen attacked a camp at a copper and gold mining project in Pakistan’s southwestern province of Balochistan, killing three foreign employees and five Pakistani civilians and taking about two dozen people hostage, officials said on Saturday (December 5, 2026). A Pakistani soldier was killed in the ensuing firefight. #### Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood Former U.S. Army Maj. Nidal Malik Hasan was executed by firing squad on Saturday (December 5, 2026) by a 13-member volunteer firing squad at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 in retaliation for U.S.-led wars in Iraq and Afghanistan. An officer’s shout of “Ready, aim, fire” marked the first US military execution since 1961 and the only one by a firing squad since 1945. About 55 people watched, including relatives of the victims and some of the 30 or so people wounded in the attack."
+   },
+   {
+    "title": "Daily World Briefing, Dec. 6-Xinhua",
+    "url": "https://english.news.cn/20261206/bf0a4d5980594aa7b8fa2273a9700ff7/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "The aircraft crashed after being hit by a missile fired from another U.S. ... It added that technical and intelligence assessments indicate that the downing of the fighter jet occurred as a result of a \"blatant operational error and ... Central Command."
+   },
+   {
+    "title": "Breaking News Live Updates, December 6: Five tankers ‘explode’ near Strait of Hormuz, Iran's Revolutionary Guards claim - The Times of India",
+    "url": "https://timesofindia.indiatimes.com/india/latest-india-world-news-live-updates-today-breaking-news-december-6/liveblog/136487570.cms",
+    "source": "timesofindia.indiatimes.com",
+    "published": "",
+    "excerpt": "The International Contact Group (ICG) for the Great Lakes ... It urged all parties to respect ceasefire commitments and existing peace agreements, while calling on Rwanda to end military support for the FRN and withdraw its forces from Congolese territory."
+   },
+   {
+    "title": "Morning recap | Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-177",
+    "source": "middleeasteye.net",
+    "published": "",
+    "excerpt": "*The death toll from an Israeli air strike on an apartment in Gaza City has risen to four, a medical source at al-Shifa hospital has told Al Jazeera. ... *A 40-year-old Palestinians woman, Rania Fallah Ahmed Yassin, died from a severe brain haemorrhage"
+   },
+   {
+    "title": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy | US-Israel war on Iran News | Al Jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+    "source": "aljazeera.com",
+    "published": "",
+    "excerpt": "- The foreign ministers of Saudi Arabia, Iran, Turkiye, Qatar, Egypt and Pakistan have met at the sidelines of the Doha Forum and called for intensified diplomatic efforts to de-escalate tensions, according to Riyadh. - Iran’s Foreign Minister Abbas"
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 6, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-6-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "Errol Musk was taken to the hospital’s emergency department and admitted to its neurological ... The 80-year-old underwent a CT angiography scan and an MRI examination and remains under observation, the official added, saying his life was not in danger."
+   },
+   {
+    "title": "Middle East latest: IRGC claims five tankers exploded and caught fire near Strait of Hormuz | The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/06/live-iran-war-tankers-fire-hormuz/",
+    "source": "thenationalnews.com",
+    "published": "",
+    "excerpt": "# Middle East latest: IRGC claims five tankers exploded and caught fire near Strait of Hormuz - Qatar, Pakistan and regional partners working to advance US-Iran talks, PM says ... - Iran's IRGC says three oil tankers hit naval mines in Strait of Hormuz"
+   },
+   {
+    "title": "Top 7 stories of December 6, 2026 – Video | Cupure",
+    "url": "https://cupure.com/en/daily-video/2026-12-06",
+    "source": "cupure.com",
+    "published": "",
+    "excerpt": "### Luke Campbell quits ... ### MI6 chief warns AI could accelerate conflict MI6 chief Blaise Metreweli warned AI could accelerate conflicts and pose potentially catastrophic risks. ... 7 ### Mercedes-Benz agrees to keep all German plants open"
+   },
+   {
+    "title": "Xinhua world news summary at 0030 GMT, Dec. 6-Xinhua",
+    "url": "https://english.news.cn/20261206/2f0efd676f9c46dba61bb58175dc8e11/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "SANAA -- Yemen's Houthi group reported Saturday at least eight people were killed and 10 others injured in what it described as Saudi airstrikes, amid intensifying cross-border hostilities. The Houthi-run al-Masirah TV reported that four children and two"
+   }
+  ],
+  "text": "[1] Morning Briefing: Dec. 6, 2026 (aa.com.tr)\nHere’s a rundown of all the news you need to start your Sunday, including the first US military execution in 65 years; a major political shift in Israel as six lawmakers join Gadi Eisenkot’s party; and Iran’s announcement that dialogue with Gulf states has begun on a new regional security framework. The US military executed former Army psychiatrist Nidal Hasan by firing squad at Fort Hood, Texas -- the country's first military execution since 1961, according to a US Army spokesperson. Hasan, 56, was sentenced to death in 2013 for killing 13 people and wounding 32 in a shooting at the military …\n\n[2] The Hindu Morning Digest: December 6, 2026 - The Hindu (thehindu.com)\n#### Pakistan says all attackers are dead in mining camp attack; eight hostages killed Pakistan said all attackers are dead following a mining camp attack in which eight hostages died. Gunmen attacked a camp at a copper and gold mining project in Pakistan’s southwestern province of Balochistan, killing three foreign employees and five Pakistani civilians and taking about two dozen people hostage, officials said on Saturday (December 5, 2026). A Pakistani soldier was killed in the ensuing firefight. #### Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood Former U.S. Army …\n\n[3] Daily World Briefing, Dec. 6-Xinhua (english.news.cn)\nThe aircraft crashed after being hit by a missile fired from another U.S. ... It added that technical and intelligence assessments indicate that the downing of the fighter jet occurred as a result of a \"blatant operational error and ... Central Command.\n\n[4] Breaking News Live Updates, December 6: Five tankers ‘explode’ near Strait of Hormuz, Iran's Revolutionary Guards claim - The Times of India (timesofindia.indiatimes.com)\nThe International Contact Group (ICG) for the Great Lakes ... It urged all parties to respect ceasefire commitments and existing peace agreements, while calling on Rwanda to end military support for the FRN and withdraw its forces from Congolese territory.\n\n[5] Morning recap | Middle East Eye (middleeasteye.net)\n*The death toll from an Israeli air strike on an apartment in Gaza City has risen to four, a medical source at al-Shifa hospital has told Al Jazeera. ... *A 40-year-old Palestinians woman, Rania Fallah Ahmed Yassin, died from a severe brain haemorrhage\n\n[6] Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy | US-Israel war on Iran News | Al Jazeera (aljazeera.com)\n- The foreign ministers of Saudi Arabia, Iran, Turkiye, Qatar, Egypt and Pakistan have met at the sidelines of the Doha Forum and called for intensified diplomatic efforts to de-escalate tensions, according to Riyadh. - Iran’s Foreign Minister Abbas\n\n[7] While You Were Sleeping: 5 stories you might have missed, Dec 6, 2026 | The Straits Times (straitstimes.com)\nErrol Musk was taken to the hospital’s emergency department and admitted to its neurological ... The 80-year-old underwent a CT angiography scan and an MRI examination and remains under observation, the official added, saying his life was not in danger.\n\n[8] Middle East latest: IRGC claims five tankers exploded and caught fire near Strait of Hormuz | The National (thenationalnews.com)\n# Middle East latest: IRGC claims five tankers exploded and caught fire near Strait of Hormuz - Qatar, Pakistan and regional partners working to advance US-Iran talks, PM says ... - Iran's IRGC says three oil tankers hit naval mines in Strait of Hormuz\n\n[9] Top 7 stories of December 6, 2026 – Video | Cupure (cupure.com)\n### Luke Campbell quits ... ### MI6 chief warns AI could accelerate conflict MI6 chief Blaise Metreweli warned AI could accelerate conflicts and pose potentially catastrophic risks. ... 7 ### Mercedes-Benz agrees to keep all German plants open\n\n[10] Xinhua world news summary at 0030 GMT, Dec. 6-Xinhua (english.news.cn)\nSANAA -- Yemen's Houthi group reported Saturday at least eight people were killed and 10 others injured in what it described as Saudi airstrikes, amid intensifying cross-border hostilities. The Houthi-run al-Masirah TV reported that four children and two",
+  "hash": "207582b9dd83bd7c272feb81b72a4ed48154c8d5febe44247cf2c54d8fa820bc",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 6, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-06T09:03:57+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "US Federal Reserve expected to raise rates as inflation bites | The Straits Times",
+    "url": "https://www.straitstimes.com/business/us-federal-reserve-expected-to-raise-rates-as-inflation-bites",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "US inflation has run higher than the Fed’s long-term 2% target for almost six years, and Fed chair Kevin Warsh has vowed to bring it back under control. In October, the Fed’s preferred inflation gauge came in at 3.8%, a three-year high fuelled by high energy prices due to the Iran war, US President Donald Trump’s tariffs and a massive AI investment boom."
+   },
+   {
+    "title": "US inflation stays stubbornly high, so Fed is tipped to raise rates next week | Malay Mail",
+    "url": "https://www.malaymail.com/news/money/2026/12/06/us-inflation-stays-stubbornly-high-so-fed-is-tipped-to-raise-rates-next-week/246157",
+    "source": "malaymail.com",
+    "published": "",
+    "excerpt": "In October, the Fed’s preferred inflation gauge came in at 3.8 per cent, a three-year high fuelled by high energy prices due to the Iran war, US President Donald Trump’s tariffs and a massive AI investment boom. ... And while fuel prices have begun to"
+   },
+   {
+    "title": "US Federal Reserve expected to raise rates as inflation bites",
+    "url": "https://finance.yahoo.com/economy/policy/articles/us-federal-expected-raise-rates-012356735.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "In October, the Fed's preferred inflation gauge came in at 3.8 percent, a three-year high fuelled by high energy prices due to the Iran war, US President Donald Trump's tariffs and a massive AI investment boom. The Fed has a dual mandate to keep"
+   },
+   {
+    "title": "US Fed expected to raise rates on Dec 9, with inflation and home sales data also due - The Business Times",
+    "url": "https://www.businesstimes.com.sg/international/us-fed-expected-raise-rates-dec-9-inflation-and-home-sales-data-also-due",
+    "source": "businesstimes.com.sg",
+    "published": "",
+    "excerpt": "The US will release the consumer price index for November on Thursday. It is a closely watched index that measures price changes for a wide range of products and services. It has mirrored other measures of inflation that show rates remain stubbornly well"
+   },
+   {
+    "title": "US economy feels pressure as Iran war drives up fuel, food and inflation costs - [İLKHA] Ilke News Agency",
+    "url": "https://ilkha.com/english/world/us-economy-feels-pressure-as-iran-war-drives-up-fuel-food-and-inflation-costs-538102",
+    "source": "ilkha.com",
+    "published": "",
+    "excerpt": "Petrol prices reached an average of $4.22 per gallon for regular fuel, compared to $2.98 before the escalation, according to the American Automobile Association (AAA). ... The US Department of Commerce reported a 5.5% rise in energy prices in its latest"
+   },
+   {
+    "title": "US consumer sentiment rose to a 10-month high in December, and households expect less inflation | How the World Works",
+    "url": "https://howtheworldworks.news/news/us-consumer-sentiment-december-55-7-inflation-expectations-ease",
+    "source": "howtheworldworks.news",
+    "published": "",
+    "excerpt": "- Expectations, households' view of the economy's prospects, ... - Inflation expectations fell: households expect prices to rise 3.5% over the next year, down from 3.7%, and 3.2% a year over the next five to ten years, also lower than in November."
+   },
+   {
+    "title": "US Week Ahead: Fed hike won’t solve the inflation problem - RBC Economics",
+    "url": "https://www.rbc.com/en/economics/us-week-ahead/us-week-ahead-fed-hike-wont-solve-the-inflation-problem/",
+    "source": "rbc.com",
+    "published": "",
+    "excerpt": "Next week our focus will be on the CPI report, which comes out the day after the last FOMC meeting of 2026. The November inflation reading is expected to show relief in headline prices (we forecast -0.1% m/m). Gas prices fell nearly 12% m/m (NSA) and will knock headline inflation negative, but don’t be fooled – the underlying core picture remains problematic. We look for core prices to remain sticky – we forecast a rise of 0.3% m/m. Importantly, this month we will see the y/y pace of inflation reported (we expect 3.7% for headline and 2.9% for core) following the October omission due to the 2025 government shutdown. The costs for an outperforming economy are stacking up with monetary policy now stepping even closer to restrictive territory to control rising inflation. While we do expect the Fed will raise interest rates in the final meeting of 2026, we do not think it will resolve the inflation pressures from moving down the pipeline to the consumer. Much of that stems from inflation pressures that are making their way through the supply chain (just look at the table below). Import prices are running hot and businesses are facing higher input costs from both imports and domestic supply chains. Concerningly, core goods are only beginning to capture the impact of both spillovers from higher energy prices and tariffs, where, after five consecutive quarters of inventory drawdown, we are starting to see a rebuilding of inventories at post-tariff prices."
+   },
+   {
+    "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week – WTOP News",
+    "url": "https://wtop.com/national/2026/12/the-federal-reserve-updates-its-interest-rate-policy-amid-inflation-and-home-sales-reports-this-week/",
+    "source": "wtop.com",
+    "published": "",
+    "excerpt": "Inflation will be the priority at the Federal Reserve this week. The central bank is expected to raise its benchmark interest rate in an effort to cool inflation that just keeps rising. Prices are being fueled by the U.S. war with Iran and the disruption of global oil supplies. The U.S. has also embarked on a trade policy that leans heavily into tariffs for its trading partners. The Fed is expected to raise its benchmark interest rate by a quarter percentage point on Wednesday when it closes its two-day meeting. It held rates steady at its last meeting in October, even as inflation squeezes household budgets. The benchmark interest rate acts as a baseline for borrowing costs, and raising the rate makes borrowing more expensive. The goal is to slow the economy and cool inflation, which is approaching a rate of 4% by several measures and sits well above the Fed’s target of 2%. The latest decision from the Fed arrives as its members grow increasingly worried that inflation could persist even if gas prices fall and the impact from tariffs fades. ## The holidays are here, and so is inflation Prices for food, utilities and rent have strained budgets this year, and that will likely intensify heading into the holiday shopping season. There will be a new read on U.S. inflation that has been relentless this year. The U.S. will release the consumer price index for November on Thursday. It is a closely watched index that measures price changes for a wide range of products and services. It has mirrored other measures of inflation that show rates remain stubbornly well above 3%."
+   },
+   {
+    "title": "Topstep Weekly Market Kickoff: December 6, 2026",
+    "url": "https://www.topstep.com/blog/weekly-market-kickoff",
+    "source": "topstep.com",
+    "published": "",
+    "excerpt": "- Payrolls fell. November nonfarm payrolls were −6,000 against about +90,000 expected, unemployment dipped to 4.0% (4.1% expected) as the labor force shrank, and October was revised down to 144,000. Yet a 25-basis-point Fed hike on December 9 stayed around"
+   },
+   {
+    "title": "US Economy Grew 4.3% in Q3 as GDP Revised Higher and Core Inflation Runs Hot - US News Pulse",
+    "url": "https://usnewspulse.com/business/us-economy-grew-43-in-q3-as-gdp-revised-higher-and-core-inflation-runs-hot",
+    "source": "usnewspulse.com",
+    "published": "",
+    "excerpt": "The US economy grew 4.3% in the third quarter of 2026, far faster than first estimated, while the Federal Reserve's preferred inflation gauge ran hotter than expected in October. The twin releases, published by the Bureau of Economic Analysis on Wednesday, November 25, hand the central bank a difficult pair of signals two weeks before its December meeting: growth is strong, but price pressures are not fading. The Bureau of Economic Analysis revised third-quarter real GDP up by nine-tenths of a point from its 3.4% advance estimate, well above the 3.5% economists expected. October core PCE inflation rose to 3.3% year on year, up from 3.1% in September and above the 3.2% forecast, while weekly jobless claims fell to 189,000. ... The second estimate of third-quarter GDP, released at 8:30 a.m. ET on Wednesday, November 25, rewrote the picture of the summer economy. Real GDP grew at a 4.3% annual rate in the July-to-September quarter, after 2.2% in the second quarter, with the revision driven by stronger investment — particularly software and intellectual property — and consumer spending. Other measures were equally strong. Real final sales to private domestic purchasers rose 5.8%, revised up from 4.9%, while real gross domestic income rose 4.4% and current-dollar GDP rose 6.2%. Corporate profits from current production rose $206.0 billion in the third quarter, less than the $384.0 billion gain in the second quarter, suggesting profit growth is cooling even as the wider economy accelerates. The October inflation figures told a less comfortable story. The PCE price index rose 0.3% on the month and 3.8% from a year earlier, up from 3.6% in September. Core PCE also rose 0.3% on the month and 3.3% on the year, up from 3.1% and above the 3.2% forecast, leaving core inflation 1.3 points above the Fed's 2% target. Personal income rose 0.7%, beating the 0.4% expected, spending rose 0.3% and the saving rate stood at 4.1%. Initial jobless claims fell to 189,000 in the week ending November 21, from 203,000, and continuing claims fell to 1.697 million. One soft spot: durable goods orders rose just 0.2%, against 0.7% expected."
+   }
+  ],
+  "text": "[1] US Federal Reserve expected to raise rates as inflation bites | The Straits Times (straitstimes.com)\nUS inflation has run higher than the Fed’s long-term 2% target for almost six years, and Fed chair Kevin Warsh has vowed to bring it back under control. In October, the Fed’s preferred inflation gauge came in at 3.8%, a three-year high fuelled by high energy prices due to the Iran war, US President Donald Trump’s tariffs and a massive AI investment boom.\n\n[2] US inflation stays stubbornly high, so Fed is tipped to raise rates next week | Malay Mail (malaymail.com)\nIn October, the Fed’s preferred inflation gauge came in at 3.8 per cent, a three-year high fuelled by high energy prices due to the Iran war, US President Donald Trump’s tariffs and a massive AI investment boom. ... And while fuel prices have begun to\n\n[3] US Federal Reserve expected to raise rates as inflation bites (finance.yahoo.com)\nIn October, the Fed's preferred inflation gauge came in at 3.8 percent, a three-year high fuelled by high energy prices due to the Iran war, US President Donald Trump's tariffs and a massive AI investment boom. The Fed has a dual mandate to keep\n\n[4] US Fed expected to raise rates on Dec 9, with inflation and home sales data also due - The Business Times (businesstimes.com.sg)\nThe US will release the consumer price index for November on Thursday. It is a closely watched index that measures price changes for a wide range of products and services. It has mirrored other measures of inflation that show rates remain stubbornly well\n\n[5] US economy feels pressure as Iran war drives up fuel, food and inflation costs - [İLKHA] Ilke News Agency (ilkha.com)\nPetrol prices reached an average of $4.22 per gallon for regular fuel, compared to $2.98 before the escalation, according to the American Automobile Association (AAA). ... The US Department of Commerce reported a 5.5% rise in energy prices in its latest\n\n[6] US consumer sentiment rose to a 10-month high in December, and households expect less inflation | How the World Works (howtheworldworks.news)\n- Expectations, households' view of the economy's prospects, ... - Inflation expectations fell: households expect prices to rise 3.5% over the next year, down from 3.7%, and 3.2% a year over the next five to ten years, also lower than in November.\n\n[7] US Week Ahead: Fed hike won’t solve the inflation problem - RBC Economics (rbc.com)\nNext week our focus will be on the CPI report, which comes out the day after the last FOMC meeting of 2026. The November inflation reading is expected to show relief in headline prices (we forecast -0.1% m/m). Gas prices fell nearly 12% m/m (NSA) and will knock headline inflation negative, but don’t be fooled – the underlying core picture remains problematic. We look for core prices to remain sticky – we forecast a rise of 0.3% m/m. Importantly, this month we will see the y/y pace of inflation reported (we expect 3.7% for headline and 2.9% for core) following the October omission due to the …\n\n[8] The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week – WTOP News (wtop.com)\nInflation will be the priority at the Federal Reserve this week. The central bank is expected to raise its benchmark interest rate in an effort to cool inflation that just keeps rising. Prices are being fueled by the U.S. war with Iran and the disruption of global oil supplies. The U.S. has also embarked on a trade policy that leans heavily into tariffs for its trading partners. The Fed is expected to raise its benchmark interest rate by a quarter percentage point on Wednesday when it closes its two-day meeting. It held rates steady at its last meeting in October, even as inflation squeezes …\n\n[9] Topstep Weekly Market Kickoff: December 6, 2026 (topstep.com)\n- Payrolls fell. November nonfarm payrolls were −6,000 against about +90,000 expected, unemployment dipped to 4.0% (4.1% expected) as the labor force shrank, and October was revised down to 144,000. Yet a 25-basis-point Fed hike on December 9 stayed around\n\n[10] US Economy Grew 4.3% in Q3 as GDP Revised Higher and Core Inflation Runs Hot - US News Pulse (usnewspulse.com)\nThe US economy grew 4.3% in the third quarter of 2026, far faster than first estimated, while the Federal Reserve's preferred inflation gauge ran hotter than expected in October. The twin releases, published by the Bureau of Economic Analysis on Wednesday, November 25, hand the central bank a difficult pair of signals two weeks before its December meeting: growth is strong, but price pressures are not fading. The Bureau of Economic Analysis revised third-quarter real GDP up by nine-tenths of a point from its 3.4% advance estimate, well above the 3.5% economists expected. October core PCE …",
+  "hash": "361b731ed0811f734bc4b3f40d7d1bda598da956dec3975681414936efa14827",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 6, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-06T09:04:08+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/06",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "The United States executed former Army Maj. Nidal Hasan by firing squad Saturday at Fort Hood, Texas, 17 years after he killed 13 people at the military base. ... military refrained from putting prisoners to death, reopening a chapter in the history of"
+   },
+   {
+    "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
+    "url": "https://apnews.com/article/mike-waltz-press-secretary-trump-reagan-defense-d1f97aeb1f0064012f58ef5d9e49487f",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "(AP) — United Nations Ambassador Mike Waltz on Saturday said he will be a “blocker” and a “fighter” for President Donald Trump while serving as the next press secretary, affirming his loyalty to the president in his first public appearance since being"
+   },
+   {
+    "title": "NEWS: Trump Administration Says Voting Isn't a Constitutional Right, Census Moves to Drop Race Data, Hegseth May Release Execution Video",
+    "url": "https://aaronparnas.substack.com/p/news-trump-administration-says-voting",
+    "source": "aaronparnas.substack.com",
+    "published": "",
+    "excerpt": "Trump Administration Tells Supreme Court the Right to Vote Is Not “Constitutionally Protected” - The Trump administration told the Supreme Court this week that Americans do not have a constitutionally protected right to vote. The argument came in a brief from Solicitor General D. John Sauer urging the justices to take up a Pennsylvania case over mail-in ballots. Republicans in that case are defending a rule that throws out mail-in ballots without a correct, handwritten date on the return envelope. Lower courts struck down the rule, finding that it violated the First and 14th Amendments and that officials were “unable to justify” disqualifying “thousands of presumably proper ballots.” Sauer argued the courts got it wrong. “Under both the text of the Constitution and this Court’s precedents, ‘the right to vote, per se, is not a constitutionally protected right,’” he wrote. He said the administration wants “much-needed clarity before the next election cycle.” - Sauer argued that voting is protected only from discrimination, not from “evenhanded” election rules. He wrote that “the ability to vote is not part of ‘the freedom of speech’ protected by the First Amendment,” and that it isn’t covered by the 14th Amendment’s due process protections either. The amendments that protect voting, such as the 15th, which bans racial discrimination at the polls, and the 26th, which extends the vote to 18-year-olds, “target invidious discrimination, not neutral laws,” he argued. “There is no deeply rooted right to be free from evenhanded election regulations,” Sauer wrote, adding that states have “broad leeway” to adopt laws “far more burdensome than Pennsylvania’s modest date requirement.” The administration is also asking the court to narrow a decades-old legal test that requires judges to weigh how much an election law burdens voters against the state’s reasons for it. If the court agrees, voting rights groups warn, it could become much harder to challenge restrictions nationwide, including rules that toss ballots over minor, fixable errors. - The argument cuts against decades of Supreme Court rulings that treat voting as a fundamental right. The original Constitution doesn’t explicitly grant a right to vote, but the court has long recognized it as an implied right. In a 1941 case, the court said the right of voters “to cast their ballots and have them counted” was secured by the Constitution, and that “no member of the Court seems ever to have questioned it.” In ... The brief comes after Republicans suffered major losses in last month’s midterms. ... - The Census Bureau is moving forward with a plan to stop collecting race and ethnicity data in the 2030 census, according to internal documents obtained by Talking Points Memo. If finalized, it would be the first census since the count began in 1790 that does not ask about race and ethnicity. The documents include draft responses to nearly 150,000 public comments on a rule the Trump administration proposed in September. That proposal would also bar questions about sexual orientation and change who is counted when House seats are divided among the states. The internal records show the bureau now plans to split the proposal into two separate final rules, one on demographic questions and one on who counts as a resident. TPM reported the rules could be published as early as Friday. The White House referred questions to the Census Bureau, and neither the bureau nor the Commerce Department responded to requests for comment."
+   },
+   {
+    "title": "AP News Summary at 10:48 p.m. EST | National News | mankatofreepress.com",
+    "url": "https://www.mankatofreepress.com/news/state_national_news/ap-news-summary-at-7-58-p-m-est/article_bf5711af-1a90-5055-af41-24c70290f538.html",
+    "source": "mankatofreepress.com",
+    "published": "",
+    "excerpt": "Ratcliffe gave a rare interview Saturday during a defense conference held at the Ronald Reagan Presidential Library. His comments offered a glimpse of the Trump administration’s foreign policy dealings. ... However, Ratcliffe said the CIA did its job and"
+   },
+   {
+    "title": "Across the Globe",
+    "url": "https://link.cfr.org/public/41842093",
+    "source": "link.cfr.org",
+    "published": "",
+    "excerpt": "In a confidential memo to Congress this week, Trump declared that the ... It marks a sweeping assertion of war powers without prior Congressional approval. ... The White House claimed without providing evidence that the boats carried drug traffickers."
+   },
+   {
+    "title": "High Court Backs Direct White House Control of Agencies Such as Those Overseeing Federal Employee Protections",
+    "url": "https://www.fedweek.com/fedweek/high-court-backs-direct-white-house-control-of-agencies-such-as-those-overseeing-federal-employee-protections/",
+    "source": "fedweek.com",
+    "published": "",
+    "excerpt": "The court split 6-3 along ideological lines in a case involving the firing early in the Trump administration of two Democratic members of the FTC; the central question was whether heads of agencies that have semi-judicial roles can be removed only for"
+   },
+   {
+    "title": "BREAKING: Trump formally declassifies Russia documents over objections of FBI | Just The News",
+    "url": "https://justthenews.com/video/breaking-trump-formally-declassifies-russia-documents-over-objections-fbi",
+    "source": "justthenews.com",
+    "published": "",
+    "excerpt": "# BREAKING: Trump formally declassifies Russia documents over objections of FBI Updated: December 6, 2026 - 3:00am Trump says he approved materials in a foot-tall binder of FBI documents \"be declassified to the maximum extent possible.\" Story by:"
+   },
+   {
+    "title": "Republican Leaders and White House Negotiate Border Security and Spending Deal - WashingTone",
+    "url": "https://washingtone.com/ntmemb-republican-leaders-and-white-house-negotiate-border-security-and-spending-deal",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "# Republican Leaders and White ... Senior Republican lawmakers and White House officials are negotiating a large border enforcement and federal spending package that could reshape asylum processing and agency budgets ahead of upcoming funding deadlines."
+   },
+   {
+    "title": "Timef - Minimalist News Time Flow",
+    "url": "https://timef.com/source/thehill.com/2026/12-06.html",
+    "source": "timef.com",
+    "published": "",
+    "excerpt": "- Democratic governors pick Hobbs to lead their campaign arm thehill.com ... Gov. Katie Hobbs (D-Ariz.) will lead the Democratic Governors’ Association (DGA) next cycle, earning the support of her colleagues at the DGA meeting in North Carolina Saturday."
+   },
+   {
+    "title": "Trump orders Justice Department to investigate Democrats over impeachment threats - [İLKHA] Ilke News Agency",
+    "url": "https://ilkha.com/english/world/trump-orders-justice-department-to-investigate-democrats-over-impeachment-threats-574472",
+    "source": "ilkha.com",
+    "published": "",
+    "excerpt": "US President Donald Trump on Saturday directed the Justice Department to ... In a social media post, Trump described the Democrats' actions as a potential \"criminal act,\" accusing them of sending \"threatening letters to many people, all innocent.\""
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\nThe United States executed former Army Maj. Nidal Hasan by firing squad Saturday at Fort Hood, Texas, 17 years after he killed 13 people at the military base. ... military refrained from putting prisoners to death, reopening a chapter in the history of\n\n[2] Mike Waltz vows to be a fighter for Trump as the next press secretary (apnews.com)\n(AP) — United Nations Ambassador Mike Waltz on Saturday said he will be a “blocker” and a “fighter” for President Donald Trump while serving as the next press secretary, affirming his loyalty to the president in his first public appearance since being\n\n[3] NEWS: Trump Administration Says Voting Isn't a Constitutional Right, Census Moves to Drop Race Data, Hegseth May Release Execution Video (aaronparnas.substack.com)\nTrump Administration Tells Supreme Court the Right to Vote Is Not “Constitutionally Protected” - The Trump administration told the Supreme Court this week that Americans do not have a constitutionally protected right to vote. The argument came in a brief from Solicitor General D. John Sauer urging the justices to take up a Pennsylvania case over mail-in ballots. Republicans in that case are defending a rule that throws out mail-in ballots without a correct, handwritten date on the return envelope. Lower courts struck down the rule, finding that it violated the First and 14th Amendments and …\n\n[4] AP News Summary at 10:48 p.m. EST | National News | mankatofreepress.com (mankatofreepress.com)\nRatcliffe gave a rare interview Saturday during a defense conference held at the Ronald Reagan Presidential Library. His comments offered a glimpse of the Trump administration’s foreign policy dealings. ... However, Ratcliffe said the CIA did its job and\n\n[5] Across the Globe (link.cfr.org)\nIn a confidential memo to Congress this week, Trump declared that the ... It marks a sweeping assertion of war powers without prior Congressional approval. ... The White House claimed without providing evidence that the boats carried drug traffickers.\n\n[6] High Court Backs Direct White House Control of Agencies Such as Those Overseeing Federal Employee Protections (fedweek.com)\nThe court split 6-3 along ideological lines in a case involving the firing early in the Trump administration of two Democratic members of the FTC; the central question was whether heads of agencies that have semi-judicial roles can be removed only for\n\n[7] BREAKING: Trump formally declassifies Russia documents over objections of FBI | Just The News (justthenews.com)\n# BREAKING: Trump formally declassifies Russia documents over objections of FBI Updated: December 6, 2026 - 3:00am Trump says he approved materials in a foot-tall binder of FBI documents \"be declassified to the maximum extent possible.\" Story by:\n\n[8] Republican Leaders and White House Negotiate Border Security and Spending Deal - WashingTone (washingtone.com)\n# Republican Leaders and White ... Senior Republican lawmakers and White House officials are negotiating a large border enforcement and federal spending package that could reshape asylum processing and agency budgets ahead of upcoming funding deadlines.\n\n[9] Timef - Minimalist News Time Flow (timef.com)\n- Democratic governors pick Hobbs to lead their campaign arm thehill.com ... Gov. Katie Hobbs (D-Ariz.) will lead the Democratic Governors’ Association (DGA) next cycle, earning the support of her colleagues at the DGA meeting in North Carolina Saturday.\n\n[10] Trump orders Justice Department to investigate Democrats over impeachment threats - [İLKHA] Ilke News Agency (ilkha.com)\nUS President Donald Trump on Saturday directed the Justice Department to ... In a social media post, Trump described the Democrats' actions as a potential \"criminal act,\" accusing them of sending \"threatening letters to many people, all innocent.\"",
+  "hash": "de7abd61cbe09e93a56740caffcb87506f9af6061937773a4c2a306227ca55e9",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 6, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-06T09:04:19+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "AP Entertainment SummaryBrief at 3:01 a.m. EST | Features | rutlandherald.com",
+    "url": "https://www.rutlandherald.com/features/ap-entertainment/ap-entertainment-summarybrief-at-3-01-a-m-est/article_fc0c1c0d-0fb1-58e9-b0f8-5006aef46a67.html",
+    "source": "rutlandherald.com",
+    "published": "",
+    "excerpt": "- AP - Dec 6, 2026 - 29 mins ago Jennifer Hudson wows Vatican at Christmas concert and Pope Leo gets into the act with \"Respect\" VATICAN CITY (AP) — Jennifer Hudson has serenaded Pope Leo XIV with the songs “Respect” and “(You Make Me Feel Like) A Natural Woman” popularized by Aretha Franklin during a Christmas concert at the Vatican. Leo got into the act, mouthing the letters of “Respect” on Hudson’s command during the annual concert at the Vatican’s auditorium. The EGOT-winning entertainer was the headliner at the concert Saturday. Rome-area underprivileged people were invited for an evening of music with the pope and a dinner. Leo thanked Hudson in English for “so generously sharing your gift with all of us tonight.” Leo noted that Hudson’s repertoire included songs “drawn from the rich African American musical tradition.” ... Movie Review: Brad Bird's film noir with flying cars doesn't achieve liftoff Brad Bird's \"Ray Gunn\" is an affectionate homage to noir, set in a retro-futuristic world. The film blends classic detective tropes with a sci-fi twist, featuring a city called Metropia with art deco skyscrapers and rocket-boosted elevators. The story centers on Ray Gunn, a private eye voiced by Sam Rockwell, who lacks the charisma needed for the role. Despite its vibrant setting and clever references, the film struggles with a lifeless protagonist. Highlights include Tom Waits as Eye-Ra, a one-eyed alien investigator, and Scarlett Johansson as pop star Venus Nova. \"Ray Gunn\" is colorful and clever but misses something at its core. Drake's lawyer argues Kendrick Lamar's 'Not Like Us' crossed a line NEW YORK (AP) — A lawyer for rap superstar Drake says that even though nasty insults are a bedrock feature of rap battles, Kendrick Lamar’s 2024 diss track “Not Like Us” crossed a line. Drake’s legal team was in court in New York on Friday trying to revive his defamation lawsuit against Universal Music Group for putting out and promoting the withering takedown that implies Drake is a pedophile. A lower-court judge tossed out Drake’s lawsuit last year. The judge ruled that a reasonable listener would not have thought the song was conveying true facts about the Canadian superstar."
+   },
+   {
+    "title": "December 2026 – Deadline",
+    "url": "https://deadline.com/2026/12/",
+    "source": "deadline.com",
+    "published": "",
+    "excerpt": "### Amanda Seyfried Kicks Off ‘SNL’ Debut With “Mamma Mia” Performance, Pitches Third Movie & Does Elizabeth Holmes’ ‘Mean Girls’ Audition More than 20 years after making her onscreen debut in the Lorne Michaels-produced Mean Girls, Amanda Seyfried has"
+   },
+   {
+    "title": "December 6, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/06/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### Jesse Eisenberg blasts working with ‘blowhard’ co-star: ‘Famous for all the wrong reasons’ December 6, 2026 | 1:06am \"They’re a complete and utter blowhard,” Eisenberg said. ### ‘SNL’ host Amanda Seyfried channels ‘Mean Girls’ to roast"
+   },
+   {
+    "title": "Entertainment News Today (Dec 6): Drake's Fortnite Concert Sets Gaming Record",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Today in Entertainment (Sunday, December 6, 2026): ... Also: Jennifer Hudson performed at Vatican Christmas concert with songs popularized by Aretha Franklin; The Hunger Games: Sunrise on the Reaping release date and streaming availability announced"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4017280-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Celine Dion, the Canadian superstar ‌who is one of the best-selling music artists of all time, will return to Britain next summer to play her first UK show for eight years, following her sell-out Paris ‌residency two months ago. Dion will headline two"
+   },
+   {
+    "title": "First Day, First Show Newsletter | Latest Movies & Entertainment - The Hindu",
+    "url": "https://www.thehindu.com/newsletter/first-day-first-show/",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "Sunday | 06 December, 2026 ... He was 93. ... Beyond Borders Feminist Film Festival 2026: 50+ films from five countries to screen in Delhi from ... In ‘The Studio’ Season 2 teaser, Seth Rogen returns with Madonna, Emma Stone, Michael Keaton and more"
+   },
+   {
+    "title": "Celebs & TV News, December 6, 2026: New Netflix, ABC & Apple TV series announced",
+    "url": "https://todayin.email/e/t-celebs-and-tv/2026-12-06",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "# Celebs & TV news on Sunday, December 6, 2026 In Celebs & TV on Sunday, December 6, 2026: New Netflix, ABC & Apple TV series announced. Also: ABC developing Premonition TV series based on Sandra Bullock film with Clarice showrunner Elizabeth Klaviter; Mo"
+   },
+   {
+    "title": "Timef - Minimalist News Time Flow",
+    "url": "https://www.timef.com/entertainment/2026/12-06.html",
+    "source": "timef.com",
+    "published": "",
+    "excerpt": "- Anya Taylor-Joy’s Action-Adventure Blockbuster 'Super Mario Galaxy' Officially Conquers Netflix collider.com 2026-12-06 04:42:12 The video game movie renaissance was confirmed by Anya Taylor-Joy's Super Mario Galaxy, which debuted on Netflix as the platform's #1 movie. ... - Drake’s ‘Fortnite’ Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game’s History variety.com 2026-12-06 00:43:36 “Fortnite’s” Out of Time event, which featured a one-time concert by Drake, drew more than 19 million players on Saturday, setting records for the largest live event in the game’s history and the largest digital concert globally. The event was created with Drake, who performed hits like “Shabang,” “God’s Plan,” “Hotline Bling,” “Burning Bridges,” “One […]"
+   },
+   {
+    "title": "Movies & series News, December 6, 2026: Doomsday hits 280K presales; Spider-Verse trailer drops",
+    "url": "https://todayin.email/e/t-movies/2026-12-06",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "# Movies & series news on Sunday, December 6, 2026 In Movies & series on Sunday, December 6, 2026: Doomsday hits 280K presales; Spider-Verse trailer drops. Also: Avengers: Doomsday sold 280,000 advance tickets before opening this weekend; Spider-Man: Beyond the Spider-Verse revealed emotional first trailer showing Miles versus evil twin."
+   },
+   {
+    "title": "Quickreads: Get quick information on latest, top breaking news | Hindustan Times",
+    "url": "https://www.hindustantimes.com/quick-read/bollywood/deepika-padukone-to-make-her-hollywood-comeback-with-cross-cultural-romantic-comedy-to-co-produce-it-too-101630383934807-quickread.html",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "Several cast and crew members were injured, suffered fractures or fainted during Maatrubhumi’s Ladakh shoot, actor Tenzin Bodh said, though an ambulance and oxygen support were available. The difficult conditions challenged filming, and director Apoorva"
+   }
+  ],
+  "text": "[1] AP Entertainment SummaryBrief at 3:01 a.m. EST | Features | rutlandherald.com (rutlandherald.com)\n- AP - Dec 6, 2026 - 29 mins ago Jennifer Hudson wows Vatican at Christmas concert and Pope Leo gets into the act with \"Respect\" VATICAN CITY (AP) — Jennifer Hudson has serenaded Pope Leo XIV with the songs “Respect” and “(You Make Me Feel Like) A Natural Woman” popularized by Aretha Franklin during a Christmas concert at the Vatican. Leo got into the act, mouthing the letters of “Respect” on Hudson’s command during the annual concert at the Vatican’s auditorium. The EGOT-winning entertainer was the headliner at the concert Saturday. Rome-area underprivileged people were invited for an …\n\n[2] December 2026 – Deadline (deadline.com)\n### Amanda Seyfried Kicks Off ‘SNL’ Debut With “Mamma Mia” Performance, Pitches Third Movie & Does Elizabeth Holmes’ ‘Mean Girls’ Audition More than 20 years after making her onscreen debut in the Lorne Michaels-produced Mean Girls, Amanda Seyfried has\n\n[3] December 6, 2026 | News Headlines | Page Six (pagesix.com)\n### Jesse Eisenberg blasts working with ‘blowhard’ co-star: ‘Famous for all the wrong reasons’ December 6, 2026 | 1:06am \"They’re a complete and utter blowhard,” Eisenberg said. ### ‘SNL’ host Amanda Seyfried channels ‘Mean Girls’ to roast\n\n[4] Entertainment News Today (Dec 6): Drake's Fortnite Concert Sets Gaming Record (todayin.email)\nToday in Entertainment (Sunday, December 6, 2026): ... Also: Jennifer Hudson performed at Vatican Christmas concert with songs popularized by Aretha Franklin; The Hunger Games: Sunrise on the Reaping release date and streaming availability announced\n\n[5] Reuters Entertainment News Summary | International (devdiscourse.com)\nCeline Dion, the Canadian superstar ‌who is one of the best-selling music artists of all time, will return to Britain next summer to play her first UK show for eight years, following her sell-out Paris ‌residency two months ago. Dion will headline two\n\n[6] First Day, First Show Newsletter | Latest Movies & Entertainment - The Hindu (thehindu.com)\nSunday | 06 December, 2026 ... He was 93. ... Beyond Borders Feminist Film Festival 2026: 50+ films from five countries to screen in Delhi from ... In ‘The Studio’ Season 2 teaser, Seth Rogen returns with Madonna, Emma Stone, Michael Keaton and more\n\n[7] Celebs & TV News, December 6, 2026: New Netflix, ABC & Apple TV series announced (todayin.email)\n# Celebs & TV news on Sunday, December 6, 2026 In Celebs & TV on Sunday, December 6, 2026: New Netflix, ABC & Apple TV series announced. Also: ABC developing Premonition TV series based on Sandra Bullock film with Clarice showrunner Elizabeth Klaviter; Mo\n\n[8] Timef - Minimalist News Time Flow (timef.com)\n- Anya Taylor-Joy’s Action-Adventure Blockbuster 'Super Mario Galaxy' Officially Conquers Netflix collider.com 2026-12-06 04:42:12 The video game movie renaissance was confirmed by Anya Taylor-Joy's Super Mario Galaxy, which debuted on Netflix as the platform's #1 movie. ... - Drake’s ‘Fortnite’ Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game’s History variety.com 2026-12-06 00:43:36 “Fortnite’s” Out of Time event, which featured a one-time concert by Drake, drew more than 19 million players on Saturday, setting records for the largest live event in the game’s …\n\n[9] Movies & series News, December 6, 2026: Doomsday hits 280K presales; Spider-Verse trailer drops (todayin.email)\n# Movies & series news on Sunday, December 6, 2026 In Movies & series on Sunday, December 6, 2026: Doomsday hits 280K presales; Spider-Verse trailer drops. Also: Avengers: Doomsday sold 280,000 advance tickets before opening this weekend; Spider-Man: Beyond the Spider-Verse revealed emotional first trailer showing Miles versus evil twin.\n\n[10] Quickreads: Get quick information on latest, top breaking news | Hindustan Times (hindustantimes.com)\nSeveral cast and crew members were injured, suffered fractures or fainted during Maatrubhumi’s Ladakh shoot, actor Tenzin Bodh said, though an ambulance and oxygen support were available. The difficult conditions challenged filming, and director Apoorva",
+  "hash": "7a2f577e339b4a34a08d6c1471fcbb3af0fdb586321ffb6833b85683515e83d7",
+  "notes": []
+ }
+}
