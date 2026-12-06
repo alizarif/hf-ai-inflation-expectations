@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-06T01:04:06+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 5, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-06T01:04:06+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "AP Top Stories December 5 | AP News",
+    "url": "https://apnews.com/video/ap-top-stories-december-5-f1ea2e93e0f54f5caa64b9f86dbb69c8",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "5th: Former U.S. Army Maj. Nidal Malik Hasan was executed by firing squad Saturday at Fort Hood in Texas, where he fatally shot 13 people in a 2009 attack; Regional and international leaders voiced concern over the lack of a clear exit strategy for the"
+   },
+   {
+    "title": "Morning Briefing: Dec. 5, 2026",
+    "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Here's a rundown of all the news you need to know for Saturday, including a US F-16 pilot being rescued by a drone boat after the jet went down near the coast of Oman; former US National Security Adviser John Bolton being sentenced to six months in prison for retaining classified intelligence; and the US Supreme Court clearing the way for the first US military execution in 65 years. US President Donald Trump said Friday that an American F-16 fighter jet went down near the Strait of Hormuz and that its pilot had been rescued and was in good condition. \"He's in great shape. They have him one hundred percent. They went out and picked him up. Nobody knows exactly what happened with the plane, F-16, but he's in great shape,\" Trump told Fox News. US Central Command (CENTCOM) subsequently confirmed the rescue in a statement on US social media platform X. The Wall Street Journal earlier reported the pilot was rescued by an American drone vessel. - Ex-US security adviser John Bolton sentenced to 6 months for retaining classified intel Former US National Security Adviser John Bolton was sentenced to six months in prison and fined more than $2 million after pleading guilty to unlawfully retaining national defense information, US media reported. US District Judge Theodore Chuang said Bolton \"absolutely should have known better\" and that probation would not be adequate punishment, though he acknowledged Bolton had no intention of sharing the information with the public or foreign governments. US President Donald Trump called Bolton \"a total sleazebag\" on Truth Social, saying he \"did not serve our Country well.\" - US Supreme Court clears way for 1st military execution in 65 years The US Supreme Court denied former Army Maj. Nidal Hasan's last-minute application for a stay of execution, clearing the way for his firing squad execution at Fort Hood, Texas, which would be the first US military execution since 1961. Hasan asked the court to halt the execution so he could pursue a federal habeas corpus petition, and his lawyers alleged that anti-Muslim bias influenced the decision to carry out his sentence. The order gave no explanation and recorded no dissents. Human Rights Watch called the method \"barbaric,\" saying the US military would use it for the first time since World War II. It said the death penalty \"should be abolished once and for all.\" US President Donald Trump said Hasan, who killed 13 people and wounded 32 others in a shooting, \"will be executed by firing squad tomorrow.\""
+   },
+   {
+    "title": "Top news of the day December 5 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/top-news-of-the-day-december-5-2026/article71780593.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### All three RJD MPs who voted for delimitation, women’s quota bills to be expelled: MP Sudhakar ... A truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 26 people, state media reported Saturday"
+   },
+   {
+    "title": "World news digest for December 5, 2026 | World Watch",
+    "url": "https://worldwatch.media/en/digest/2026-12-05",
+    "source": "worldwatch.media",
+    "published": "",
+    "excerpt": "Iranian President Masoud Pezeshkian said Tehran is ready for dialogue with Washington but set preconditions, including guarantees that attacks will not be repeated and compensation for damage, while Mohsen Rezaei, secretary of the Supreme National"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 5-Xinhua",
+    "url": "https://english.news.cn/20261205/8ea3364f78e142f986a99d25006bcd49/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Global economic growth is projected to reach 3.2 percent ... In its latest Economic Outlook, the OECD said the 2026 growth projection was 0.3 percentage points higher than the 2.9 percent forecast in its Interim Economic Outlook released in September."
+   },
+   {
+    "title": "December 05, 2026 — World news | The World in Summary",
+    "url": "https://worldinsummary.com/editions/2026-12-05/",
+    "source": "worldinsummary.com",
+    "published": "",
+    "excerpt": "### U.S. unexpectedly lost 6,000 jobs in November The U.S. lost 6,000 jobs in November, while the unemployment rate edged down to 4.0%; employment figures for the prior two months were revised down by a combined 78,000. ... The department also revised"
+   },
+   {
+    "title": "The Daily Edition, Saturday, 5 December 2026 — urgent.news",
+    "url": "https://urgent.news/daily/2026-12-05",
+    "source": "urgent.news",
+    "published": "",
+    "excerpt": "Nidal Hasan, a former US Army major, died by firing squad at Fort Hood, Texas, 17 years after killing 13 people in a ... Researchers at Anthropic and OpenAI found vulnerabilities in internet cryptography, but the discoveries do not compromise NIST PQC."
+   },
+   {
+    "title": "Top News Stories Today — December 5, 2026 | Shadow | Shadow",
+    "url": "https://www.shadow.inc/resources/top-news-stories-today",
+    "source": "shadow.inc",
+    "published": "",
+    "excerpt": "| Story | Consequence | Region | Earliest cited in-window source | Evidence strength | ... | 1. Reko Diq hostage crisis | Worker safety and mining-project security | Pakistan / international | Dec 4, 22:00 UTC — Barrick statement | ... | 4. ... | 5."
+   },
+   {
+    "title": "The World Report — December 5, 2026 — thetechpencil",
+    "url": "https://thetechpencil.com/article/world-report-2026-12-05",
+    "source": "thetechpencil.com",
+    "published": "",
+    "excerpt": "### Pakistan ends the siege at Reko Diq Gunmen killed hostages at the Reko Diq copper and gold project in southwestern Pakistan before security forces regained control of the camp on Saturday. Pakistan’s government said eight hostages were killed, including an Australian and two South Africans. Security forces evacuated more than 1,000 employees, according to the government. All seven attackers died, officials said. Barrick Mining confirmed the overnight attack on its camp in Balochistan’s Chagai district. Officials gave different accounts of the Pakistani deaths. The Associated Press reported that five Pakistani civilians were among the hostages killed and that a Pakistani soldier died in the firefight. Pakistan’s foreign secretary included a member of the security forces among the five Pakistani dead when he offered his condolences to Australian and South African diplomats. ### A truck fire fills a highway tunnel with smoke in China A truck caught fire around midnight in the Jikeng Tunnel on the Shenyang–Haikou Expressway in Fujian province. Chinese state broadcaster CCTV reported that flames from the wheels reached plastic goods in the trailer. The burning cargo filled the tunnel with smoke. Most of those who died were on a bus behind the truck. Authorities reported 26 deaths. Twenty-two people died at the scene and four more died after reaching a hospital. Ten others were receiving treatment, mostly for smoke inhalation, and two were in intensive care, according to CCTV. ... ### Saudi Arabia reports a missile hit on its Red ... On the other side of the Arabian Peninsula, U.S. Central Command said an F-16 pilot was rescued in good condition after ejecting near Oman. Investigators were still working to establish what brought down the aircraft. ... ### Russian strikes kill at least ten people across Ukraine Ukrainian authorities reported at least ten deaths in Russian attacks overnight and on Saturday. Four people died in the overnight bombardment, including two in Kyiv, where officials said 17 more were wounded. Six people died in subsequent strikes in the Zaporizhzhia region, four in the city itself and two in the village of Balabyne. The overnight attack also hit the area around the Kaniv hydroelectric dam, forcing officials to suspend traffic across it. President Volodymyr Zelenskyy said Ukrainian forces intercepted all 25 cruise missiles and most of the more than 120 drones Russia launched. Ballistic missiles reached Kyiv. The strikes followed a joint statement on Friday in which Ukraine, five European governments, the European Union and NATO asked Russia to set a date for peace talks. On Saturday in Doha, Britain’s MI6 chief, Blaise Metreweli, estimated that more than 600,000 Russian troops had been killed since the full-scale invasion and that total Russian casualties exceeded 1.6 million. Neither side regularly publishes a comprehensive count of its own losses."
+   },
+   {
+    "title": "World News Digest: Top Stories of December 5, 2026 | ASAS PRESS",
+    "url": "https://asaspress.com/en/news/world-news-digest-top-stories-of-december-5-2026",
+    "source": "asaspress.com",
+    "published": "",
+    "excerpt": "The authorized intervention agency in Tom (ODAIT) announced the discovery of remains of 21 additional infants inside coffins during ongoing excavation work at the site of the Unmarried Mothers and Their Children Institution in Galway County, Ireland,"
+   }
+  ],
+  "text": "[1] AP Top Stories December 5 | AP News (apnews.com)\n5th: Former U.S. Army Maj. Nidal Malik Hasan was executed by firing squad Saturday at Fort Hood in Texas, where he fatally shot 13 people in a 2009 attack; Regional and international leaders voiced concern over the lack of a clear exit strategy for the\n\n[2] Morning Briefing: Dec. 5, 2026 (aa.com.tr)\nHere's a rundown of all the news you need to know for Saturday, including a US F-16 pilot being rescued by a drone boat after the jet went down near the coast of Oman; former US National Security Adviser John Bolton being sentenced to six months in prison for retaining classified intelligence; and the US Supreme Court clearing the way for the first US military execution in 65 years. US President Donald Trump said Friday that an American F-16 fighter jet went down near the Strait of Hormuz and that its pilot had been rescued and was in good condition. \"He's in great shape. They have him one …\n\n[3] Top news of the day December 5 2026 - The Hindu (thehindu.com)\n#### All three RJD MPs who voted for delimitation, women’s quota bills to be expelled: MP Sudhakar ... A truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 26 people, state media reported Saturday\n\n[4] World news digest for December 5, 2026 | World Watch (worldwatch.media)\nIranian President Masoud Pezeshkian said Tehran is ready for dialogue with Washington but set preconditions, including guarantees that attacks will not be repeated and compensation for damage, while Mohsen Rezaei, secretary of the Supreme National\n\n[5] Daily World Briefing, Dec. 5-Xinhua (english.news.cn)\nGlobal economic growth is projected to reach 3.2 percent ... In its latest Economic Outlook, the OECD said the 2026 growth projection was 0.3 percentage points higher than the 2.9 percent forecast in its Interim Economic Outlook released in September.\n\n[6] December 05, 2026 — World news | The World in Summary (worldinsummary.com)\n### U.S. unexpectedly lost 6,000 jobs in November The U.S. lost 6,000 jobs in November, while the unemployment rate edged down to 4.0%; employment figures for the prior two months were revised down by a combined 78,000. ... The department also revised\n\n[7] The Daily Edition, Saturday, 5 December 2026 — urgent.news (urgent.news)\nNidal Hasan, a former US Army major, died by firing squad at Fort Hood, Texas, 17 years after killing 13 people in a ... Researchers at Anthropic and OpenAI found vulnerabilities in internet cryptography, but the discoveries do not compromise NIST PQC.\n\n[8] Top News Stories Today — December 5, 2026 | Shadow | Shadow (shadow.inc)\n| Story | Consequence | Region | Earliest cited in-window source | Evidence strength | ... | 1. Reko Diq hostage crisis | Worker safety and mining-project security | Pakistan / international | Dec 4, 22:00 UTC — Barrick statement | ... | 4. ... | 5.\n\n[9] The World Report — December 5, 2026 — thetechpencil (thetechpencil.com)\n### Pakistan ends the siege at Reko Diq Gunmen killed hostages at the Reko Diq copper and gold project in southwestern Pakistan before security forces regained control of the camp on Saturday. Pakistan’s government said eight hostages were killed, including an Australian and two South Africans. Security forces evacuated more than 1,000 employees, according to the government. All seven attackers died, officials said. Barrick Mining confirmed the overnight attack on its camp in Balochistan’s Chagai district. Officials gave different accounts of the Pakistani deaths. The Associated Press …\n\n[10] World News Digest: Top Stories of December 5, 2026 | ASAS PRESS (asaspress.com)\nThe authorized intervention agency in Tom (ODAIT) announced the discovery of remains of 21 additional infants inside coffins during ongoing excavation work at the site of the Unmarried Mothers and Their Children Institution in Galway County, Ireland,",
+  "hash": "3f3848d89d448cbaa45424aecb174790ee5da5d30d5d29bc95ad45bc8c757cf0",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 5, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-06T01:04:16+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week – WTOP News",
+    "url": "https://wtop.com/national/2026/12/the-federal-reserve-updates-its-interest-rate-policy-amid-inflation-and-home-sales-reports-this-week/",
+    "source": "wtop.com",
+    "published": "",
+    "excerpt": "## The Federal Reserve’s fight against inflation heats up Inflation will be the priority at the Federal Reserve this week. The central bank is expected to raise its benchmark interest rate in an effort to cool inflation that just keeps rising. Prices are being fueled by the U.S. war with Iran and the disruption of global oil supplies. The U.S. has also embarked on a trade policy that leans heavily into tariffs for its trading partners. The Fed is expected to raise its benchmark interest rate by a quarter percentage point on Wednesday when it closes its two-day meeting. It held rates steady at its last meeting in October, even as inflation squeezes household budgets. The benchmark interest rate acts as a baseline for borrowing costs, and raising the rate makes borrowing more expensive. The goal is to slow the economy and cool inflation, which is approaching a rate of 4% by several measures and sits well above the Fed’s target of 2%. The latest decision from the Fed arrives as its members grow increasingly worried that inflation could persist even if gas prices fall and the impact from tariffs fades. ## The holidays are here, and so is inflation Prices for food, utilities and rent have strained budgets this year, and that will likely intensify heading into the holiday shopping season. There will be a new read on U.S. inflation that has been relentless this year. The U.S. will release the consumer price index for November on Thursday. It is a closely watched index that measures price changes for a wide range of products and services. It has mirrored other measures of inflation that show rates remain stubbornly well above 3%."
+   },
+   {
+    "title": "Eyes turn to Fed rate decision after surprise US job losses",
+    "url": "https://www.aa.com.tr/en/economy/eyes-turn-to-fed-rate-decision-after-surprise-us-job-losses/4148756",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "05 December 2026• Update: 05 December 2026 ... An unexpected drop in US nonfarm payrolls in November has clouded the outlook for the labor market and monetary policy, yet expectations remain firm that the Federal Reserve will raise interest rates next week. The surprise job losses contrasted with other resilient labor indicators, heightening uncertainty ahead of the Federal Open Market Committee's (FOMC) Dec. 8-9 policy meeting. Nonfarm payrolls fell by 6,000 in November, the first monthly decline since July, sharply missing market expectations for a 90,000 gain, according to US Labor Department data. Prior months were also revised lower, with September job growth cut from 60,000 to 3,000 and October trimmed from 165,000 to 144,000, subtracting a combined 78,000 jobs from earlier estimates. At the same time, the unemployment rate edged down 0.1 percentage points to 4%, beating forecasts that it would hold steady at October's 4.1%. That decline, however, came with a shrinking labor force, which contracted by 178,000 as the participation rate slipped from 61.9% to 61.8%. Average hourly earnings rose 0.2% month-on-month and 3% year-on-year in November, easing from October's 0.4% monthly and 3.2% annual gains and coming in below the 0.3% monthly forecast. Other recent labor readings painted a mixed picture, with initial jobless claims falling by 10,000 to 181,000 in the week ending Nov. 28, the lowest since May 1969, while ADP private payrolls added a below-forecast 76,000 jobs. ## Sticky inflation keeps tightening bias intact Meanwhile, US consumer prices rose 0.4% month-on-month in October, slowing from 0.6% in September but still exceeding estimates. Annual October inflation was not published because data could not be collected during the 2025 federal government shutdown, leaving September's 3.7% as the latest annual reading. Core consumer inflation, excluding food and energy, rose 0.3% monthly in October, matching September and topping forecasts, while third-quarter US economic growth was revised up to 4.3% from 3.4%. With inflation running above the Fed's 2% target for more than five years, minutes from the Oct. 27 - 28 FOMC meeting showed nearly all officials viewed additional rate hikes as likely appropriate. The minutes also indicated that a move larger than 25 basis points could be considered if inflation worsened, briefly putting a 50-basis-point hike on the table before Friday's payrolls report reinforced expectations for a 25-basis-point increase. Alongside next week's rate decision, investors will closely examine the Fed's updated economic projections for clues on the 2027 policy path. ... \"However, that signal is not strong and clear enough to stop the Fed from hiking next week, by 25 ... ## Softer fuel prices cool 50-basis-point expectations Padhraic Garvey, regional head of research for the Americas at ING, described the jobs report as \"all over the place,\" suggesting seasonal adjustment issues may be distorting the numbers. Noting that the drop in unemployment to 4% was driven more by falling participation than job creation, and that wage growth remained soft, Garvey said lower fuel prices could soften market pricing for future hikes. \"Definitely Dec. hike, probably a Jan. hike, but anything more is far from guaranteed,\" Garvey said. ... Garvey highlighted that October consumer spending came in softer than expected, while gasoline prices have fallen $1 per gallon since late September to their lowest since March 8, and retail diesel has dropped 90 cents. That decline could produce a negative monthly headline inflation reading for November, and potentially December, convincing most officials that a 25-basis-point hike is sufficient even if some policymakers push for 50 basis points, he said."
+   },
+   {
+    "title": "The Fed is expected to raise interest rates Dec. 9. Here's what you can do now.",
+    "url": "https://www.washingtonpost.com/business/2026/12/05/fed-is-expected-raise-interest-rates-dec-9-heres-what-you-can-do-now/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "If the Federal Reserve raises interest rates by a quarter of a percentage point in December, as widely ... Minutes from the Fed’s October meeting indicate that market participants surveyed by the Fed were anticipating another rate increase in March 2027."
+   },
+   {
+    "title": "Core PCE Inflation Climbs to 3.3% in October as U.S. Q3 GDP Surges to 4.3%, Sealing December Fed Rate Hike | CampbellStocks",
+    "url": "https://campbellstocks.com/news/global/core-pce-inflation-climbs-to-3-3-in-october-as-u-s-q3-gdp-surges-to-4-3-sealing-december-fed-rate-hike",
+    "source": "campbellstocks.com",
+    "published": "",
+    "excerpt": "Headline PCE inflation, the central bank’s official benchmark, increased 3.8% from a year earlier, up from 3.7% in September and matching economists’ ... On a monthly basis, both headline and core PCE prices climbed 0.3%. ... underlying ... breakdown"
+   },
+   {
+    "title": "U.S. consumer sentiment rises for second straight month in December-Xinhua",
+    "url": "https://english.news.cn/northamerica/20261205/aa6dfde0301d42b99d24ccd3c344ecb4/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "The Current ... Consumers' year-ahead inflation expectations declined to 3.5 percent in December from 3.7 percent in November, while long-run inflation expectations fell to 3.2 percent from 3.3 percent over the same period, according to the survey."
+   },
+   {
+    "title": "Economy Today: Saturday, December 5, 2026 – Candid Dragon",
+    "url": "https://candiddragon.com/economy-today-2026-12-05/",
+    "source": "candiddragon.com",
+    "published": "",
+    "excerpt": "Futures now price two more hikes in 2027 instead of three, and the Fed’s preferred inflation gauge ran 3.8% in October, 3.3% excluding food and energy, Reuters (⏺️ Center) reported. November consumer prices come out Thursday, Dec. 10 (BLS). The AAA"
+   },
+   {
+    "title": "US Consumer Sentiment Jumps to 10-Month High of 55.7 as Inflation Expectations Ease",
+    "url": "https://kalkine.com/news/general-news/us-consumer-sentiment-jumps-to-10-month-high-of-557-as-inflation-expectations-ease",
+    "source": "kalkine.com",
+    "published": "",
+    "excerpt": "- Long-run (5 to 10 year) inflation expectations: Fell to 3.2% from 3.3%. Long-run ... Survey Director Joanne Hsu said consumers remained dissatisfied with the cost of living, while expectations improved across several dimensions of the economy."
+   },
+   {
+    "title": "Fed Faces Fresh Rate Hike As Inflation And US Growth Defy Expectations",
+    "url": "https://coinsinsight.com/1112028761/Fed-Faces-Fresh-Rate-Hike-As-Inflation-And-US-Growth-Defy-Expectations",
+    "source": "coinsinsight.com",
+    "published": "",
+    "excerpt": "More troublingly, core PCE, which excludes food and energy, accelerated to 3.3% from 3.1%, exceeding ... Higher petrol prices can lift headline inflation temporarily, but rising core inflation suggests price pressures remain embedded across the economy."
+   },
+   {
+    "title": "U.S. Wholesale Inflation Hits a Four-Year High, Putting Fed",
+    "url": "https://sociallyversed.com/news/us-wholesale-inflation-october-2026-ppi-four-year-high-fed-rate-hike",
+    "source": "sociallyversed.com",
+    "published": "",
+    "excerpt": "The Producer Price Index increased ... But prices received by domestic producers were 6.5% higher than a year earlier, the largest 12-month increase since November 2022. Core PPI, excluding food and energy, rose 0.3% for the month, matching expectations."
+   },
+   {
+    "title": "US Consumer Inflation Hotter Than Expected As Midterms Loom",
+    "url": "https://coinsinsight.com/1111811169/US-Consumer-Inflation-Hotter-Than-Expected-As-Midterms-Loom",
+    "source": "coinsinsight.com",
+    "published": "",
+    "excerpt": "The consumer price ... Inflation picked up pace on a month-on-month basis too, accelerating from 0.4 percent in August to 0.6 percent last month. Gasoline costs accounted for more than half of the monthly CPI jump, surging 9.1 percent in September."
+   }
+  ],
+  "text": "[1] The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week – WTOP News (wtop.com)\n## The Federal Reserve’s fight against inflation heats up Inflation will be the priority at the Federal Reserve this week. The central bank is expected to raise its benchmark interest rate in an effort to cool inflation that just keeps rising. Prices are being fueled by the U.S. war with Iran and the disruption of global oil supplies. The U.S. has also embarked on a trade policy that leans heavily into tariffs for its trading partners. The Fed is expected to raise its benchmark interest rate by a quarter percentage point on Wednesday when it closes its two-day meeting. It held rates steady at …\n\n[2] Eyes turn to Fed rate decision after surprise US job losses (aa.com.tr)\n05 December 2026• Update: 05 December 2026 ... An unexpected drop in US nonfarm payrolls in November has clouded the outlook for the labor market and monetary policy, yet expectations remain firm that the Federal Reserve will raise interest rates next week. The surprise job losses contrasted with other resilient labor indicators, heightening uncertainty ahead of the Federal Open Market Committee's (FOMC) Dec. 8-9 policy meeting. Nonfarm payrolls fell by 6,000 in November, the first monthly decline since July, sharply missing market expectations for a 90,000 gain, according to US Labor …\n\n[3] The Fed is expected to raise interest rates Dec. 9. Here's what you can do now. (washingtonpost.com)\nIf the Federal Reserve raises interest rates by a quarter of a percentage point in December, as widely ... Minutes from the Fed’s October meeting indicate that market participants surveyed by the Fed were anticipating another rate increase in March 2027.\n\n[4] Core PCE Inflation Climbs to 3.3% in October as U.S. Q3 GDP Surges to 4.3%, Sealing December Fed Rate Hike | CampbellStocks (campbellstocks.com)\nHeadline PCE inflation, the central bank’s official benchmark, increased 3.8% from a year earlier, up from 3.7% in September and matching economists’ ... On a monthly basis, both headline and core PCE prices climbed 0.3%. ... underlying ... breakdown\n\n[5] U.S. consumer sentiment rises for second straight month in December-Xinhua (english.news.cn)\nThe Current ... Consumers' year-ahead inflation expectations declined to 3.5 percent in December from 3.7 percent in November, while long-run inflation expectations fell to 3.2 percent from 3.3 percent over the same period, according to the survey.\n\n[6] Economy Today: Saturday, December 5, 2026 – Candid Dragon (candiddragon.com)\nFutures now price two more hikes in 2027 instead of three, and the Fed’s preferred inflation gauge ran 3.8% in October, 3.3% excluding food and energy, Reuters (⏺️ Center) reported. November consumer prices come out Thursday, Dec. 10 (BLS). The AAA\n\n[7] US Consumer Sentiment Jumps to 10-Month High of 55.7 as Inflation Expectations Ease (kalkine.com)\n- Long-run (5 to 10 year) inflation expectations: Fell to 3.2% from 3.3%. Long-run ... Survey Director Joanne Hsu said consumers remained dissatisfied with the cost of living, while expectations improved across several dimensions of the economy.\n\n[8] Fed Faces Fresh Rate Hike As Inflation And US Growth Defy Expectations (coinsinsight.com)\nMore troublingly, core PCE, which excludes food and energy, accelerated to 3.3% from 3.1%, exceeding ... Higher petrol prices can lift headline inflation temporarily, but rising core inflation suggests price pressures remain embedded across the economy.\n\n[9] U.S. Wholesale Inflation Hits a Four-Year High, Putting Fed (sociallyversed.com)\nThe Producer Price Index increased ... But prices received by domestic producers were 6.5% higher than a year earlier, the largest 12-month increase since November 2022. Core PPI, excluding food and energy, rose 0.3% for the month, matching expectations.\n\n[10] US Consumer Inflation Hotter Than Expected As Midterms Loom (coinsinsight.com)\nThe consumer price ... Inflation picked up pace on a month-on-month basis too, accelerating from 0.4 percent in August to 0.6 percent last month. Gasoline costs accounted for more than half of the monthly CPI jump, surging 9.1 percent in September.",
+  "hash": "7b63c76b897ab0f4250b2a9cbc4ab922206722aaba68622433ddc775a80e7ce2",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 5, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-06T01:04:24+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/05",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "Families who fought to make America remember a racist massacre ... Why it matters: Trump's border wall push has opened a fight over whether families can still reach massacre sites, Black freedom landmarks and Indigenous sacred places along the border."
+   },
+   {
+    "title": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms",
+    "url": "https://apnews.com/article/government-funding-shutdown-deadline-trump-iran-war-eeccad52e4d6cdebb884339ee8b438ba",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "“To use the power of the purse to stop a ... Congress doesn’t do it,” said Sen. ... In exchange, they have expressed a willingness to approve some of the additional money that the Trump administration wants to replenish America's munitions stockpiles."
+   },
+   {
+    "title": "Live updates: Nidal Hasan executed by firing squad at Fort Hood",
+    "url": "https://thehill.com/homenews/administration/6260956-live-trump-press-secretary-army-execution/amp/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "Convicted mass shooter Nidal Hasan was executed on Saturday afternoon, marking the U.S. military’s first execution by firing squad since World War II. He was pronounced dead at 2:17 p.m. EST. ... The Supreme Court declined his last-minute attempt to"
+   },
+   {
+    "title": "Congress explores two paths to prevent a government shutdown as deadline nears",
+    "url": "https://www.nbcnews.com/politics/congress/government-shutdown-deadline-nears-congress-two-paths-iran-war-rcna611985",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "B ... If not, a short-term deal appears likely. ... Dec. 5, 2026, 6:00 AM EST By Sahil Kapur WASHINGTON — The U.S. government is scheduled to run out of money in less than a week. Leaders in Congress still haven’t released a bill to prevent a shutdown."
+   },
+   {
+    "title": "Week in Politics: Jensen Huang’s Senate hearing; sticking points on funding bill : NPR",
+    "url": "https://www.npr.org/2026/12/05/nx-s1-6060150/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on-funding-bill",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "Now, Republicans, as much as Democrats, were all over him, questioning his believability, openly mocking his failures or his claims of forgetfulness and his assertions of ignorance. The Republicans, like the Democrats, were just not buying it. ... PERALTA: Ron, this week, the Senate unanimously voted in favor of a second Epstein transparency bill. The first one passed over a year ago and was supposed to force the Justice Department to release all files related to the deceased sex offender. How is this bill different? ELVING: This one has teeth. If the Department of Justice defies Congress or once again releases lots of files while withholding millions more, this bill empowers a variety of actors to sue the Justice Department and sue its individual attorneys, including Attorney General Todd Blanche. PERALTA: And, Ron, an almost evergreen question these days, but where is Congress on that government funding bill? What are the big sticking points? ELVING: Among other things, the cuts that are coming to the Medicaid program and other social spending. But the big focus may be the Iran war because the Democrats have an opportunity to flex their muscles here and say, we want an end to that costly mistake, the Iran war, or we won't vote for keeping the government open. You want the government open, then move to end that war. Trump's been hoping to get a big increase in funding for the war and some of his other priorities using the pressure of a government shutdown that would come just before Christmas. That pressure, of course, would be felt by both parties in Congress and by the White House itself. So the holiday season may be about peace on earth, but there's likely to be a season of high-stakes political battling before we get there."
+   },
+   {
+    "title": "Trump and Semiconductors, Medicaid Cuts in Boston, Wall Street's New Trading Hours : Up First from NPR : NPR",
+    "url": "https://www.npr.org/2026/12/05/nx-s1-6064890/trump-and-semiconductors-medicaid-cuts-in-boston-wall-streets-new-trading-hours",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "President Trump travels to a key chip-making manufacturing site after bruising ... Boston is setting up an \"incident command structure,\" originally designed to respond to wildfires, to try and prevent 40,000 residents from losing their health care."
+   },
+   {
+    "title": "Morning News Brief - The Center Voter",
+    "url": "https://centervoter.com/p/morning-news-brief-2c8",
+    "source": "centervoter.com",
+    "published": "",
+    "excerpt": "President Trump used a keynote address at the Ronald Reagan Presidential Library on Friday to ... Dueling GOP Stock Trading Bills Set Up House Showdown House Republicans released two competing stock trading bills on Friday, each with backers claiming a floor vote next week. House Administration Chair Bryan Steil introduced a revised bill extending trading limits to the president, vice president and Supreme Court justices, along with members of Congress. Hours later, Reps. Brian Fitzpatrick, Anna Paulina Luna, Kat Cammack and Tim Burchett said Speaker Mike Johnson had committed to a Wednesday vote on their broader bill, which also covers cryptocurrency and prediction markets. Neither bill requires divestment. Rep. Joe Morelle, a New York Democrat, called both proposals “another half-measure.” 2 Trump Says He Will Review New Epstein Records Bill President Trump said Friday he would review the bill Congress passed this week to force the release of more Jeffrey Epstein files, but he did not commit to signing it. “We’ll take a look at it. It has not been sent to me yet,” Trump told reporters as he left the White House. He added that he is “not involved with Epstein in any way, shape, or form.” The measure would let state attorneys general, victims and members of Congress challenge Justice Department decisions to withhold records. A White House spokesperson said the bill would be reviewed once it arrives. ... Federal Judge Strikes Down Refugee Detention Policy A federal judge in Massachusetts on Friday struck down a Trump administration policy that would have allowed the detention of refugees who had not received green cards a year after arriving. Judge Richard Stearns ruled in favor of six refugees and two resettlement groups, finding the policy contrary to the Refugee Act of 1980. The Department of Homeland Security issued the rule in February, and the court had paused it in March. According to GBH News, more than 180,000 refugees nationwide could have been detained under the policy. The government did not say immediately whether it would appeal the ruling. ... Mississippi Lawmakers Send Court Map To Gov. Reeves Mississippi lawmakers wrapped up a three-day special session on Friday and sent Gov. Tate Reeves a bill redrawing the state Supreme Court districts to favor Republicans. The map, approved in near party-line votes, matches the one Reeves asked the Legislature to adopt. Republicans said the old map had to change because it took race into account. Democratic leaders said the new lines would weaken the voting power of Black residents and predicted court challenges. Lawmakers also sent Reeves a bill setting a January qualifying period for a Southern District court seat, with the election set for Nov. 2."
+   },
+   {
+    "title": "Saturday (12/5) News Roundup: Mike Waltz Goes from Signalgate to WH Press Secretary; Will Media Give Massive Eric Trump Corruption the Hunter Biden Treatment?; Trump Renames Forest, Peak After John Wayne - Blue Virginia",
+    "url": "https://bluevirginia.us/2026/12/saturday-12-5-news-roundup-mike-waltz-goes-from-signalgate-to-wh-press-secretary-will-media-give-massive-eric-trump-corruption-the-hunter-biden-treatment-trump-renames-forest-peak-after-john-w/",
+    "source": "bluevirginia.us",
+    "published": "",
+    "excerpt": "- MAGA judge splits hairs on challenge to Virginia abortion rights amendment (“Jack Hurley, best known for usurping the will of the voters with a May ruling overturning the results of an April referendum in which voters approved a change to the state’s"
+   },
+   {
+    "title": "Congress eyes one last mega-bill to accomplish end-of-year agenda – Deseret News",
+    "url": "https://www.deseret.com/politics/2026/12/05/congress-eyes-one-mega-bill-before-end-of-year/",
+    "source": "deseret.com",
+    "published": "",
+    "excerpt": "We are in the final stretch of the congressional session — which means it’s go time for Republicans, who will soon lose their majority come January. They’re moving a million miles a minute to confirm Trump nominees, get the government funded, and a whole lot of other things. Time is, as always, not on their side. But Republican leaders appear optimistic they can get through their list. The government funding deadline is Dec. 11, which is *checks calendar* next Friday. Lawmakers are still finalizing a deal to keep the government open — and, while they’re at it, get other must-pass bills done before the end of the year. Republicans are especially motivated to check off these boxes. After all, anything they don’t get done will be up to Democrats when they take control of the House and Senate. Government funding is the main beast. ... “I’d like to do it all separately,” House Speaker Mike Johnson, R-La., said on Thursday. “(The House) is at the mercy of the Senate right now to determine what they can do.” Of course, all of this is tentative. Lawmakers could end up trying to approve everything one by one — or just pass a narrow spending bill, saving the rest for later."
+   },
+   {
+    "title": "Fastrack · The Daily Brief — Saturday, December 5, 2026",
+    "url": "https://www.fastrack.news/fastrack/brief/2026-12-05",
+    "source": "fastrack.news",
+    "published": "",
+    "excerpt": "## Nvidia CEO Grilled by Senate Over China Chip Exports ... Nvidia CEO Jensen ... - The details: Huang said he met Alice Huang after Trump's May visit to China, that she had a chance to reach his devices unobserved, and that Rubio never discussed her."
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\nFamilies who fought to make America remember a racist massacre ... Why it matters: Trump's border wall push has opened a fight over whether families can still reach massacre sites, Black freedom landmarks and Indigenous sacred places along the border.\n\n[2] Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms (apnews.com)\n“To use the power of the purse to stop a ... Congress doesn’t do it,” said Sen. ... In exchange, they have expressed a willingness to approve some of the additional money that the Trump administration wants to replenish America's munitions stockpiles.\n\n[3] Live updates: Nidal Hasan executed by firing squad at Fort Hood (thehill.com)\nConvicted mass shooter Nidal Hasan was executed on Saturday afternoon, marking the U.S. military’s first execution by firing squad since World War II. He was pronounced dead at 2:17 p.m. EST. ... The Supreme Court declined his last-minute attempt to\n\n[4] Congress explores two paths to prevent a government shutdown as deadline nears (nbcnews.com)\nB ... If not, a short-term deal appears likely. ... Dec. 5, 2026, 6:00 AM EST By Sahil Kapur WASHINGTON — The U.S. government is scheduled to run out of money in less than a week. Leaders in Congress still haven’t released a bill to prevent a shutdown.\n\n[5] Week in Politics: Jensen Huang’s Senate hearing; sticking points on funding bill : NPR (npr.org)\nNow, Republicans, as much as Democrats, were all over him, questioning his believability, openly mocking his failures or his claims of forgetfulness and his assertions of ignorance. The Republicans, like the Democrats, were just not buying it. ... PERALTA: Ron, this week, the Senate unanimously voted in favor of a second Epstein transparency bill. The first one passed over a year ago and was supposed to force the Justice Department to release all files related to the deceased sex offender. How is this bill different? ELVING: This one has teeth. If the Department of Justice defies Congress or …\n\n[6] Trump and Semiconductors, Medicaid Cuts in Boston, Wall Street's New Trading Hours : Up First from NPR : NPR (npr.org)\nPresident Trump travels to a key chip-making manufacturing site after bruising ... Boston is setting up an \"incident command structure,\" originally designed to respond to wildfires, to try and prevent 40,000 residents from losing their health care.\n\n[7] Morning News Brief - The Center Voter (centervoter.com)\nPresident Trump used a keynote address at the Ronald Reagan Presidential Library on Friday to ... Dueling GOP Stock Trading Bills Set Up House Showdown House Republicans released two competing stock trading bills on Friday, each with backers claiming a floor vote next week. House Administration Chair Bryan Steil introduced a revised bill extending trading limits to the president, vice president and Supreme Court justices, along with members of Congress. Hours later, Reps. Brian Fitzpatrick, Anna Paulina Luna, Kat Cammack and Tim Burchett said Speaker Mike Johnson had committed to a Wednesday …\n\n[8] Saturday (12/5) News Roundup: Mike Waltz Goes from Signalgate to WH Press Secretary; Will Media Give Massive Eric Trump Corruption the Hunter Biden Treatment?; Trump Renames Forest, Peak After John Wayne - Blue Virginia (bluevirginia.us)\n- MAGA judge splits hairs on challenge to Virginia abortion rights amendment (“Jack Hurley, best known for usurping the will of the voters with a May ruling overturning the results of an April referendum in which voters approved a change to the state’s\n\n[9] Congress eyes one last mega-bill to accomplish end-of-year agenda – Deseret News (deseret.com)\nWe are in the final stretch of the congressional session — which means it’s go time for Republicans, who will soon lose their majority come January. They’re moving a million miles a minute to confirm Trump nominees, get the government funded, and a whole lot of other things. Time is, as always, not on their side. But Republican leaders appear optimistic they can get through their list. The government funding deadline is Dec. 11, which is *checks calendar* next Friday. Lawmakers are still finalizing a deal to keep the government open — and, while they’re at it, get other must-pass bills done …\n\n[10] Fastrack · The Daily Brief — Saturday, December 5, 2026 (fastrack.news)\n## Nvidia CEO Grilled by Senate Over China Chip Exports ... Nvidia CEO Jensen ... - The details: Huang said he met Alice Huang after Trump's May visit to China, that she had a chance to reach his devices unobserved, and that Rubio never discussed her.",
+  "hash": "939672266bee633a9e986c31378522a666815f79d5fa37c4701545acdebe25c6",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 5, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-06T01:04:34+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4017136-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Celine Dion names 2027 ... Celine Dion, the Canadian superstar who is one of the best-selling music artists of all time, will return to Britain next summer to play her ‌first UK show for eight years, following her sell-out Paris residency two months ago."
+   },
+   {
+    "title": "First Day, First Show Newsletter | Latest Movies & Entertainment - The Hindu",
+    "url": "https://www.thehindu.com/newsletter/first-day-first-show/",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "Saturday | 05 December, 2026 ... Michael Caine, a superstar from the slums of London who smashed through the rotting British class system with a laconic charm that electrified the 1960s social revolution, has died, the Independent newspaper reported on"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 3:35 p.m. EST | Features | rutlandherald.com",
+    "url": "https://www.rutlandherald.com/features/ap-entertainment/ap-entertainment-summarybrief-at-3-35-p-m-est/article_78500cce-a82d-52ff-b375-93061e5d5505.html",
+    "source": "rutlandherald.com",
+    "published": "",
+    "excerpt": "VATICAN CITY (AP) — Jennifer Hudson has serenaded Pope Leo XIV with the songs “Respect” and “(You Make Me Feel Like) A Natural Woman” popularized by Aretha Franklin during a ... The EGOT-winning entertainer was the headliner at the annual concert Saturday."
+   },
+   {
+    "title": "December 5, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/05/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### Natalie Portman on how her new film ‘The Gallerist’ skewers influencers and the art world equally December 5, 2026 | 5:40pm Portman, whose mother is an artist, plays Polina Polinski, a gallerist struggling to keep her business open as she prepares for Art Basel. ... ### Olivia Rodrigo, Hilary Duff, Raye and more ring in the holiday season at LA Jingle Ball 2026 December 5, 2026 | 3:25pm The trio brought the holiday spirit to the 102.7 KISS-FM hosted event at Intuit Dome in Inglewood, California, on Friday night."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4016933-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Celine Dion, the Canadian superstar ‌who is one of the best-selling music artists of all time, will return to Britain next summer to play her first UK show for eight years, following her sell-out Paris residency two months ago. Dion will headline two"
+   },
+   {
+    "title": "Culture News Today — December 5, 2026 — CultureNews.com",
+    "url": "https://culturenews.com/news/daily-signal-20261205",
+    "source": "culturenews.com",
+    "published": "",
+    "excerpt": "As the Oscar season heats up, the parody 'A Kidman Carol' is generating buzz with its humorous take on the lives of Hollywood stars like Nicole Kidman and Cate Blanchett, played by Marla Mindelle and Josh Sharp. ... Today's signal: • Ron Perlman Slams"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 6:55 p.m. EST | Entertainment | santamariatimes.com",
+    "url": "https://santamariatimes.com/ap/entertainment/ap-entertainment-summarybrief-at-6-55-p-m-est/article_bf968a21-9872-569f-b324-ac3f18aa4a25.html",
+    "source": "santamariatimes.com",
+    "published": "",
+    "excerpt": "VATICAN CITY (AP) — Jennifer Hudson has serenaded Pope Leo XIV with the songs “Respect” and “(You Make Me Feel Like) A Natural Woman” popularized by Aretha Franklin during a Christmas concert at the Vatican. The EGOT-winning entertainer was the headliner at the annual concert Saturday. Rome-area underprivileged people were invited for an evening of music with the pope and a dinner."
+   },
+   {
+    "title": "Entertainment news roundup 5 December 2026 | SVCZZ",
+    "url": "https://svczz.com/articles/entertainment-news-roundup-5-december-2026",
+    "source": "svczz.com",
+    "published": "",
+    "excerpt": "## Maatrubhumi edges Eetha on opening day Maatrubhumi: May War Rest in Peace opened with Rs 6.75 crore India net and Rs 8 crore gross on its first day, 4 December 2026, across 9,204 shows. Eetha took Rs 6.15 crore net and Rs 7.25 crore gross from 8,727 shows, so Salman Khan’s war film leads Shraddha Kapoor’s biographical drama by a narrow margin after day one. Both figures come from box office tracker Sacnilk, via the Times of India and The Week. ## Ramayana crosses $200 million worldwide Ramayana: Part 1 crossed $200 million worldwide on day 29, 3 December 2026, with a worldwide gross of Rs 1,881.45 crore and Rs 4.50 crore on the day. The India gross is Rs 1,259.26 crore. The film passed Dhurandhar, at Rs 1,307.35 crore, on day 18, and its next target is Dangal at Rs 2,070.03 crore, according to Filmfare. ## Critics Choice Awards nominations announced The 32nd Critics Choice Awards nominations were announced on 3 December 2026 on E! and USA Network. The ceremony takes place on 3 January 2027 at the Barker Hangar in Santa Monica, hosted by Janelle James. The Odyssey led the below-the-line shortlists with 11 mentions, ahead of Dune: Part Three with eight and La Bola Negra with six. ## AFI names its top 10 films and television programmes of 2026 The American Film Institute announced its AFI Awards 2026 top 10s on 3 December 2026. The film list is led by The Odyssey, Dune: Part Three, Disclosure Day, The Further Mis-Adventures of Cliff Booth, Project Hail Mary and The Invite. The television list is led by Cupertino, The Diplomat, The Pitt and East of Eden, with special awards for La Bola Negra and You Can See Everything. The honorees will be celebrated at a luncheon on 8 January 2027. ## National Board of Review names Project Hail Mary best film The National Board of Review named its 2026 honorees on 2 December 2026, with Project Hail Mary taking Best Film, Best Director for Phil Lord and Christopher Miller, and Best Adapted Screenplay for Drew Goddard. John Malkovich won Best Actor for Wild Horse Nine and Sandra Huller won Best Actress for Rose. The gala takes place on 12 January 2027. ## Sherry Alberoni dies aged 79 Sherry Alberoni, the original Mickey Mouse Club Mouseketeer and voice of Alexandra Cabot on Josie and the Pussycats, died aged 79 at home in Ladera Ranch, California on 2 December 2026 after a battle with cancer, two days before her 80th birthday. A representative for the Alberoni family confirmed the death to The Hollywood Reporter, as reported by Entertainment Weekly and People. ## Courteney Cox to play serial killer Dorothea Puente for Netflix Courteney Cox will play serial killer Dorothea Puente in Netflix limited series Dorothea, in development from showrunner Jenny Bicks, known for The Big C and Divorce. Cox will also executive produce, and no release date has been announced. ## Zack Snyder’s 300 prequel series Sparta moves forward at Netflix Zack Snyder’s 300 prequel series Sparta has moved forward at Netflix, with an eight-episode first season ordered. The series is set 20 years before the 2006 film as a muscular period drama in the vein of Game of Thrones. Production is expected to begin in spring 2027, with Snyder expected to direct the pilot. The series comes from Legendary, Warner Bros. Television and Stone Quarry. ## Netflix releases the official trailer for The Twin Netflix has released the official trailer for The Twin, with Jamie Dornan in a dual role as estranged identical twin brothers opposite Mackenzie Davis. The trailer arrived on 4 December 2026. ## Chor Nikal Ke Bhaga 2 trailer lands ... ## Magnificent Seven remake cast unveiled Matt Dillon plays Chris Adams and Michael Ealy plays Vin Tanner in MGM+’s Magnificent Seven remake, whose full cast was unveiled at Content London on 3 December 2026. The eight-episode drama debuts in the second half of 2027. ... ## Josh Finan first cast member for Wes Anderson’s next film Josh Finan is the first announced cast member for Wes Anderson’s next film, with Anderson co-writing alongside Roman Coppola. Production is expected to begin in 2027. No title, plot or distributor has been announced, per a Deadline exclusive on 4 December 2026. ... ## Chiwetel Ejiofor joins Netflix action drama Trigger Point Chiwetel Ejiofor plays Duncan, a relentless FBI agent hunting a crew of former special forces operators, in Netflix action drama Trigger Point, opposite Joel"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 2:55 a.m. EST | Entertainment | hastingstribune.com",
+    "url": "https://www.hastingstribune.com/ap/entertainment/ap-entertainment-summarybrief-at-2-55-a-m-est/article_1789b2ff-65ac-5dd2-b984-0cbc4e500f82.html",
+    "source": "hastingstribune.com",
+    "published": "",
+    "excerpt": "NEW YORK (AP) — A lawyer for rap superstar Drake says that even though nasty insults are a bedrock feature of rap battles, Kendrick Lamar’s 2024 diss track “Not Like Us” crossed a line. Drake’s legal team was in court in New York on Friday trying to revive"
+   },
+   {
+    "title": "Amanda Seyfried to Host 'SNL' on Dec. 5, Don Toliver as Musical Guest",
+    "url": "https://variety.com/2026/tv/news/amanda-seyfried-snl-host-debut-december-don-toliver-1236947942/",
+    "source": "variety.com",
+    "published": "",
+    "excerpt": "Amanda Seyfried will make her debut as host of ... ” on Dec. ... Seyfried is center stage in one of the year’s most talked-about movies, the Elizabeth Holmes documentary “You Can See Everything.” The episode’s musical guest will be rapper Don Toliver."
+   }
+  ],
+  "text": "[1] Reuters Entertainment News Summary | International (devdiscourse.com)\nCeline Dion names 2027 ... Celine Dion, the Canadian superstar who is one of the best-selling music artists of all time, will return to Britain next summer to play her ‌first UK show for eight years, following her sell-out Paris residency two months ago.\n\n[2] First Day, First Show Newsletter | Latest Movies & Entertainment - The Hindu (thehindu.com)\nSaturday | 05 December, 2026 ... Michael Caine, a superstar from the slums of London who smashed through the rotting British class system with a laconic charm that electrified the 1960s social revolution, has died, the Independent newspaper reported on\n\n[3] AP Entertainment SummaryBrief at 3:35 p.m. EST | Features | rutlandherald.com (rutlandherald.com)\nVATICAN CITY (AP) — Jennifer Hudson has serenaded Pope Leo XIV with the songs “Respect” and “(You Make Me Feel Like) A Natural Woman” popularized by Aretha Franklin during a ... The EGOT-winning entertainer was the headliner at the annual concert Saturday.\n\n[4] December 5, 2026 | News Headlines | Page Six (pagesix.com)\n### Natalie Portman on how her new film ‘The Gallerist’ skewers influencers and the art world equally December 5, 2026 | 5:40pm Portman, whose mother is an artist, plays Polina Polinski, a gallerist struggling to keep her business open as she prepares for Art Basel. ... ### Olivia Rodrigo, Hilary Duff, Raye and more ring in the holiday season at LA Jingle Ball 2026 December 5, 2026 | 3:25pm The trio brought the holiday spirit to the 102.7 KISS-FM hosted event at Intuit Dome in Inglewood, California, on Friday night.\n\n[5] Reuters Entertainment News Summary | International (devdiscourse.com)\nCeline Dion, the Canadian superstar ‌who is one of the best-selling music artists of all time, will return to Britain next summer to play her first UK show for eight years, following her sell-out Paris residency two months ago. Dion will headline two\n\n[6] Culture News Today — December 5, 2026 — CultureNews.com (culturenews.com)\nAs the Oscar season heats up, the parody 'A Kidman Carol' is generating buzz with its humorous take on the lives of Hollywood stars like Nicole Kidman and Cate Blanchett, played by Marla Mindelle and Josh Sharp. ... Today's signal: • Ron Perlman Slams\n\n[7] AP Entertainment SummaryBrief at 6:55 p.m. EST | Entertainment | santamariatimes.com (santamariatimes.com)\nVATICAN CITY (AP) — Jennifer Hudson has serenaded Pope Leo XIV with the songs “Respect” and “(You Make Me Feel Like) A Natural Woman” popularized by Aretha Franklin during a Christmas concert at the Vatican. The EGOT-winning entertainer was the headliner at the annual concert Saturday. Rome-area underprivileged people were invited for an evening of music with the pope and a dinner.\n\n[8] Entertainment news roundup 5 December 2026 | SVCZZ (svczz.com)\n## Maatrubhumi edges Eetha on opening day Maatrubhumi: May War Rest in Peace opened with Rs 6.75 crore India net and Rs 8 crore gross on its first day, 4 December 2026, across 9,204 shows. Eetha took Rs 6.15 crore net and Rs 7.25 crore gross from 8,727 shows, so Salman Khan’s war film leads Shraddha Kapoor’s biographical drama by a narrow margin after day one. Both figures come from box office tracker Sacnilk, via the Times of India and The Week. ## Ramayana crosses $200 million worldwide Ramayana: Part 1 crossed $200 million worldwide on day 29, 3 December 2026, with a worldwide gross of Rs …\n\n[9] AP Entertainment SummaryBrief at 2:55 a.m. EST | Entertainment | hastingstribune.com (hastingstribune.com)\nNEW YORK (AP) — A lawyer for rap superstar Drake says that even though nasty insults are a bedrock feature of rap battles, Kendrick Lamar’s 2024 diss track “Not Like Us” crossed a line. Drake’s legal team was in court in New York on Friday trying to revive\n\n[10] Amanda Seyfried to Host 'SNL' on Dec. 5, Don Toliver as Musical Guest (variety.com)\nAmanda Seyfried will make her debut as host of ... ” on Dec. ... Seyfried is center stage in one of the year’s most talked-about movies, the Elizabeth Holmes documentary “You Can See Everything.” The episode’s musical guest will be rapper Don Toliver.",
+  "hash": "45bf8c31ecb07d488a70d83027490f9befba07ac9f51441f065190b436d8ab6e",
+  "notes": []
+ }
+}
