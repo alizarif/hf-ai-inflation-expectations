@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-07T05:03:55+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 7, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-07T05:03:55+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "The Hindu Morning Digest: December 7, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-7-2026/article71785003.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Israel’s Eisenkot says ready for minority government to oust Netanyahu Gadi Eisenkot, ‌the ex-military chief who has vowed to unite a polarised Israel, said on Sunday (December 6, 2026) he had won enough support to unseat veteran leader Benjamin Netanyahu through an emergency, minority government that he is still trying to broaden. Three hours before his mandate was set to expire, Mr. Eisenkot informed ... #### Pakistan gold mine was attacked using massive car bomb, official says Militants ​exploded a car packed with 2,000 kg (4,500 lb) ⁠of explosives near Pakistan’s Reko Diq copper-gold mine project in Saturday’s (December 5, 2026) attack, before taking over two dozen hostages, officials said on Sunday (December 6, 2026). Three ‌foreigners, four Pakistani civilians, and a soldier were killed when separatist militants attacked the site in ‌the country’s southwestern Balochistan province in the early hours of ‌Saturday (December 5, 2026)."
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 7, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-7-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "Yemen’s Houthis struck a landmark skyscraper in the heart of Riyadh on Dec 6, the second such attack in days on a high-rise tower in the Saudi capital. The strike on Al Faisaliah Tower caused a blast to ring out around the capital’s centre ... , ... to"
+   },
+   {
+    "title": "World - Axios",
+    "url": "https://www.axios.com/world/2026/12/07",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "Israel's opposition leader Gadi Eisenkot announced Sunday that he's succeeded ... Why it matters: Though Eisenkot's effort to create a centrist governing coalition could still fall apart, his move signals that Netanyahu is on the brink of losing power."
+   },
+   {
+    "title": "World news digest for December 7, 2026 | World Watch",
+    "url": "https://worldwatch.media/en/digest/2026-12-07",
+    "source": "worldwatch.media",
+    "published": "",
+    "excerpt": "In the Democratic Republic of the Congo, the World Health Organization warned that escalating armed violence in the east is severely hindering efforts to contain an Ebola outbreak that has killed more than 6,200 people since it was declared in May.⁠ 8 9 Reuters reported that China tested a weapon launched from an orbiting satellite in late October in an attempt to intercept a ground-launched missile, the first publicly known demonstration of such a capability.⁠ 10"
+   },
+   {
+    "title": "AP Top Stories December 7 | AP News",
+    "url": "https://apnews.com/video/ap-top-stories-december-7-f9fce6a7a2464b1089df2b1d32a4a37a",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Here’s the latest for Sunday, Dec. 7: Trump to host the Kennedy Center Honors; Israel and Hamas to enter ceasefire’s second phase; Supporters of Venezuelan opposition leader march in cities worldwide; Runners in Santa costumes jog the streets of Budapest."
+   },
+   {
+    "title": "HT Morning News Brief December 7: Eisenkot forms Israel's new government, Lalu raps cross-voting MPs | India News",
+    "url": "https://www.hindustantimes.com/india-news/ht-morning-news-brief-december-7-eisenkot-forms-israels-new-government-lalu-raps-cross-voting-mps-101796611661615.html",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "## US F-16 pilot ... A US Air Force F-16 pilot had to eject in an emergency on December 4 because another US aircraft targeted the jet by mistake, according to a preliminary assessment by CENTCOM. The US Central Command shared the details in a post on X."
+   },
+   {
+    "title": "Reuters World News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4017427-reuters-world-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Israeli military kills chief of Hamas' armed ... Israel's military said on Sunday it had killed the head of Hamas' armed wing, Nafez Sbeih, in an overnight air strike on Gaza City that the militant group said had also killed three of its commanders."
+   },
+   {
+    "title": "Top 6 stories of December 7, 2026 – Video | Cupure",
+    "url": "https://cupure.com/en/daily-video/2026-12-07",
+    "source": "cupure.com",
+    "published": "",
+    "excerpt": "4. 4 ### Verstappen wins Abu Dhabi season finale Max Verstappen won the Abu Dhabi Grand Prix after overtaking Oscar Piastri. 5. 5 ### Turkey placed in Group I for EURO 2028 qualifying Turkey was placed in Group I in the EURO 2028 qualifying draw."
+   },
+   {
+    "title": "Breaking News Live Updates, December 7: Australia isolates traveller from Congo with suspected Ebola symptoms - The Times of India",
+    "url": "https://timesofindia.indiatimes.com/india/latest-india-world-news-live-updates-today-breaking-news-december-7/liveblog/136507320.cms",
+    "source": "timesofindia.indiatimes.com",
+    "published": "",
+    "excerpt": "Australian health authorities will isolate a person who recently returned ... Test results are expected later on Monday. ... She said the traveller was not infectious during the journey back to Australia and the risk to the community was \"negligible\"."
+   },
+   {
+    "title": "Daily World Briefing, Dec. 7 -Xinhua",
+    "url": "https://english.news.cn/20261207/22fae33ce1f14574a8ca467e22887620/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "F-16 fighter jet that went down near the Strait of Hormuz on Friday was mistakenly targeted by another U.S. ... Central Command (CENTCOM) said Sunday. \"CENTCOM's preliminary assessment indicates that a U.S. Air ... aircraft,\" CENTCOM said in a post on X."
+   }
+  ],
+  "text": "[1] The Hindu Morning Digest: December 7, 2026 - The Hindu (thehindu.com)\n#### Israel’s Eisenkot says ready for minority government to oust Netanyahu Gadi Eisenkot, ‌the ex-military chief who has vowed to unite a polarised Israel, said on Sunday (December 6, 2026) he had won enough support to unseat veteran leader Benjamin Netanyahu through an emergency, minority government that he is still trying to broaden. Three hours before his mandate was set to expire, Mr. Eisenkot informed ... #### Pakistan gold mine was attacked using massive car bomb, official says Militants ​exploded a car packed with 2,000 kg (4,500 lb) ⁠of explosives near Pakistan’s Reko Diq copper-gold …\n\n[2] While You Were Sleeping: 5 stories you might have missed, Dec 7, 2026 | The Straits Times (straitstimes.com)\nYemen’s Houthis struck a landmark skyscraper in the heart of Riyadh on Dec 6, the second such attack in days on a high-rise tower in the Saudi capital. The strike on Al Faisaliah Tower caused a blast to ring out around the capital’s centre ... , ... to\n\n[3] World - Axios (axios.com)\nIsrael's opposition leader Gadi Eisenkot announced Sunday that he's succeeded ... Why it matters: Though Eisenkot's effort to create a centrist governing coalition could still fall apart, his move signals that Netanyahu is on the brink of losing power.\n\n[4] World news digest for December 7, 2026 | World Watch (worldwatch.media)\nIn the Democratic Republic of the Congo, the World Health Organization warned that escalating armed violence in the east is severely hindering efforts to contain an Ebola outbreak that has killed more than 6,200 people since it was declared in May.⁠ 8 9 Reuters reported that China tested a weapon launched from an orbiting satellite in late October in an attempt to intercept a ground-launched missile, the first publicly known demonstration of such a capability.⁠ 10\n\n[5] AP Top Stories December 7 | AP News (apnews.com)\nHere’s the latest for Sunday, Dec. 7: Trump to host the Kennedy Center Honors; Israel and Hamas to enter ceasefire’s second phase; Supporters of Venezuelan opposition leader march in cities worldwide; Runners in Santa costumes jog the streets of Budapest.\n\n[6] HT Morning News Brief December 7: Eisenkot forms Israel's new government, Lalu raps cross-voting MPs | India News (hindustantimes.com)\n## US F-16 pilot ... A US Air Force F-16 pilot had to eject in an emergency on December 4 because another US aircraft targeted the jet by mistake, according to a preliminary assessment by CENTCOM. The US Central Command shared the details in a post on X.\n\n[7] Reuters World News Summary | International (devdiscourse.com)\nIsraeli military kills chief of Hamas' armed ... Israel's military said on Sunday it had killed the head of Hamas' armed wing, Nafez Sbeih, in an overnight air strike on Gaza City that the militant group said had also killed three of its commanders.\n\n[8] Top 6 stories of December 7, 2026 – Video | Cupure (cupure.com)\n4. 4 ### Verstappen wins Abu Dhabi season finale Max Verstappen won the Abu Dhabi Grand Prix after overtaking Oscar Piastri. 5. 5 ### Turkey placed in Group I for EURO 2028 qualifying Turkey was placed in Group I in the EURO 2028 qualifying draw.\n\n[9] Breaking News Live Updates, December 7: Australia isolates traveller from Congo with suspected Ebola symptoms - The Times of India (timesofindia.indiatimes.com)\nAustralian health authorities will isolate a person who recently returned ... Test results are expected later on Monday. ... She said the traveller was not infectious during the journey back to Australia and the risk to the community was \"negligible\".\n\n[10] Daily World Briefing, Dec. 7 -Xinhua (english.news.cn)\nF-16 fighter jet that went down near the Strait of Hormuz on Friday was mistakenly targeted by another U.S. ... Central Command (CENTCOM) said Sunday. \"CENTCOM's preliminary assessment indicates that a U.S. Air ... aircraft,\" CENTCOM said in a post on X.",
+  "hash": "2058cc9a9b4796a18d67d697fa7ce2384fa2cf697221b59139fc972006f36964",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 7, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-07T05:04:05+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Is the US Federal Reserve behind the curve? | The National",
+    "url": "https://www.thenationalnews.com/business/economy/2026/12/07/is-the-us-federal-reserve-behind-the-curve/",
+    "source": "thenationalnews.com",
+    "published": "",
+    "excerpt": "Instead, they will be looking to see the Fed's projected path for 2027, as inflation moves further away from its 2 per cent target after the central bank held steady in October and worries grow the Fed has been too slow to act. ... Markets anticipate the Fed will raise rates two more times early next year to bring inflation down, according to CME Group data. Fed officials will also update their interest rate path projections for 2027 and the following years. Fed chairman Kevin Warsh, who has eschewed forward guidance, is expected to opt out of the exercise. Since the Fed's last meeting, headline inflation, at 3.8 per cent, is nearly double its long-term inflation target, and already running above the 3.7 per cent it had forecast in September. ... Inflation risks are also mounting. The Fed's recent beige book survey showed inflationary pressures are broadening to other sectors. US President Donald Trump recently proposed a new round of tariffs on major trading partners, while energy costs remain elevated due to the Iran war compared to pre-conflict levels."
+   },
+   {
+    "title": "Dollar stands tall as traders turn to the Fed",
+    "url": "https://www.cnbc.com/2026/12/07/dollar-stands-tall-as-traders-turn-to-the-fed.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "The dollar has been rallying for weeks on bets that US ... Traders expect the Fed to raise rates by 25 basis points on Wednesday, with a small chance of a 50 bp hike, pricing that was barely dented by softer-than-expected US jobs figures on Friday."
+   },
+   {
+    "title": "U.S. Inflation Data Show Prices Rising Ahead of January 2027 Fed Meeting | EconoTimes",
+    "url": "https://econotimes.com/U-S-Inflation-Data-Show-Prices-Rising-Ahead-of-January-2027-Fed-Meeting-1783944",
+    "source": "econotimes.com",
+    "published": "",
+    "excerpt": "Bureau of Labor Statistics said consumer prices increased 0.4% in October 2026 from September on a seasonally adjusted basis. The U.S. Bureau of Economic Analysis reported that the Personal Consumption Expenditures (PCE) price index was 3.8% higher than a"
+   },
+   {
+    "title": "Trump lashes out at Federal Reserve over interest rate hike expected this week",
+    "url": "https://www.washingtonpost.com/business/2026/12/06/fed-expected-raise-rates-again-putting-warsh-odds-with-trump/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Hiking rates helps curb inflation by making it more expensive to borrow ... People and companies borrow and spend less, and when there are fewer buyers, businesses have a harder time raising prices. That slowdown can also cost some Americans their jobs."
+   },
+   {
+    "title": "Fed decision, CPI data and dot plot in focus this week as weak jobs data clouds 2027 rate hike outlook",
+    "url": "https://www.moneycontrol.com/news/opinion/fed-decision-cpi-data-and-dot-plot-in-focus-this-week-as-weak-jobs-data-clouds-2027-rate-hike-outlook-14097269.html",
+    "source": "moneycontrol.com",
+    "published": "",
+    "excerpt": "Combined revisions reduced employment gains over the previous ... The unemployment rate edged down to 4.0 percent from 4.1 percent, though the decline was driven largely by a fall in labour-force participation to 61.8 percent rather than stronger hiring."
+   },
+   {
+    "title": "Payrolls Fell, So Why Is a Fed Rate Hike Still Locked In? - Babypips.com",
+    "url": "https://www.babypips.com/news/headline-us-payrolls-fell-fed-rate-hike-locked-in-2026-12-07",
+    "source": "babypips.com",
+    "published": "",
+    "excerpt": "Consensus forecasts called for a gain of 82,000, and other surveys sat closer to 90,000. The BLS also cut its September and ... The underlying details look soft, too. ... Average hourly earnings rose 0.2% for the month and 3.0% from a year earlier."
+   },
+   {
+    "title": "Fed Seen Raising Rates Again, With Three Hikes Possible by March - Seoul Economic Daily",
+    "url": "https://en.sedaily.com/world/2026/12/07/fed-seen-raising-rates-again-with-three-hikes-possible-by",
+    "source": "en.sedaily.com",
+    "published": "",
+    "excerpt": "NEW YORK — Markets now treat as a near certainty that the U.S. Federal Reserve will raise its benchmark interest rate by 0.25 percentage point at the Federal Open Market Committee meeting on Dec. 8-9. ... According to the CME FedWatch tool on Dec. 5 local time, the federal funds futures market priced in a 95.6% chance that the Fed will lift rates by 0.25 percentage point at this month's FOMC meeting. The share betting on no change was 0%, while the probability of a \"big step,\" or a 0.50 percentage point increase, was put at 4.4%. In effect, the market sees a 100% chance of a rate increase, regardless of the size. Wall Street is leaning toward a rate increase this month because U.S. inflation remains far above the Fed's 2% target. The personal consumption expenditures price index, the inflation gauge the Fed watches most closely in setting rates, rose 3.8% in October from a year earlier, nearly double the Fed's target. The core PCE price index, which excludes volatile energy and food prices, also climbed to 3.3% in October from 3.1% in September, the highest level since 2023. The October consumer price index rose 0.4% from the previous month, above the market forecast of 0.3%. The University of Michigan, which released a preliminary December consumer sentiment index of 55.7, the highest in 10 months, said that \"as complaints about the cost of living persist, an overwhelming majority of consumers see inflation causing greater difficulty than unemployment over the next one to two years.\""
+   },
+   {
+    "title": "Fed Rate Decision Leads U.S. Week of CPI Data and Tech Earnings | EconoTimes",
+    "url": "https://econotimes.com/Fed-Rate-Decision-Leads-U-S-Week-of-CPI-Data-and-Tech-Earnings-1784023",
+    "source": "econotimes.com",
+    "published": "",
+    "excerpt": "November consumer price index (CPI) data are due from the BLS at 8:30 a.m. ET (13:30 UTC) Thursday, Dec. 10. The October release showed headline prices up 0.4% from the previous month; core CPI and shelter costs both rose 0.3%. With the data coming after"
+   },
+   {
+    "title": "Washington's growth upgrade meets sticky 3.8% inflation ahead of Fed decision — PrismaNews",
+    "url": "https://prismanews.com/en/briefing/core-pce-at-3-3-sharpens-the-fed-s-december-rate-decision-1d5b6846-ee624038",
+    "source": "prismanews.com",
+    "published": "",
+    "excerpt": "The growth revision rested on households and on corporate capital spending. Consumer spending rose 4.2 per cent in the quarter and business investment 16.1 per cent, lifted by equipment and intellectual-property products such as software, with data-centre construction for artificial intelligence a recurring driver; government spending also"
+   },
+   {
+    "title": "Fed Rate Hike December 2026: Hot CPI Puts a Jumbo 50-Point Move on the Table - US News Pulse",
+    "url": "https://usnewspulse.com/business/fed-rate-hike-december-2026-hot-cpi-puts-a-jumbo-50-point-move-on-the-table",
+    "source": "usnewspulse.com",
+    "published": "",
+    "excerpt": "The Bureau of Labor Statistics reported on Tuesday, November 10, 2026, that consumer prices rose 0.4% in October, above the 0.3% forecast, while core prices climbed 0.3% for a third straight month. That 0.3% core reading was the line Governor Christopher"
+   }
+  ],
+  "text": "[1] Is the US Federal Reserve behind the curve? | The National (thenationalnews.com)\nInstead, they will be looking to see the Fed's projected path for 2027, as inflation moves further away from its 2 per cent target after the central bank held steady in October and worries grow the Fed has been too slow to act. ... Markets anticipate the Fed will raise rates two more times early next year to bring inflation down, according to CME Group data. Fed officials will also update their interest rate path projections for 2027 and the following years. Fed chairman Kevin Warsh, who has eschewed forward guidance, is expected to opt out of the exercise. Since the Fed's last meeting, …\n\n[2] Dollar stands tall as traders turn to the Fed (cnbc.com)\nThe dollar has been rallying for weeks on bets that US ... Traders expect the Fed to raise rates by 25 basis points on Wednesday, with a small chance of a 50 bp hike, pricing that was barely dented by softer-than-expected US jobs figures on Friday.\n\n[3] U.S. Inflation Data Show Prices Rising Ahead of January 2027 Fed Meeting | EconoTimes (econotimes.com)\nBureau of Labor Statistics said consumer prices increased 0.4% in October 2026 from September on a seasonally adjusted basis. The U.S. Bureau of Economic Analysis reported that the Personal Consumption Expenditures (PCE) price index was 3.8% higher than a\n\n[4] Trump lashes out at Federal Reserve over interest rate hike expected this week (washingtonpost.com)\nHiking rates helps curb inflation by making it more expensive to borrow ... People and companies borrow and spend less, and when there are fewer buyers, businesses have a harder time raising prices. That slowdown can also cost some Americans their jobs.\n\n[5] Fed decision, CPI data and dot plot in focus this week as weak jobs data clouds 2027 rate hike outlook (moneycontrol.com)\nCombined revisions reduced employment gains over the previous ... The unemployment rate edged down to 4.0 percent from 4.1 percent, though the decline was driven largely by a fall in labour-force participation to 61.8 percent rather than stronger hiring.\n\n[6] Payrolls Fell, So Why Is a Fed Rate Hike Still Locked In? - Babypips.com (babypips.com)\nConsensus forecasts called for a gain of 82,000, and other surveys sat closer to 90,000. The BLS also cut its September and ... The underlying details look soft, too. ... Average hourly earnings rose 0.2% for the month and 3.0% from a year earlier.\n\n[7] Fed Seen Raising Rates Again, With Three Hikes Possible by March - Seoul Economic Daily (en.sedaily.com)\nNEW YORK — Markets now treat as a near certainty that the U.S. Federal Reserve will raise its benchmark interest rate by 0.25 percentage point at the Federal Open Market Committee meeting on Dec. 8-9. ... According to the CME FedWatch tool on Dec. 5 local time, the federal funds futures market priced in a 95.6% chance that the Fed will lift rates by 0.25 percentage point at this month's FOMC meeting. The share betting on no change was 0%, while the probability of a \"big step,\" or a 0.50 percentage point increase, was put at 4.4%. In effect, the market sees a 100% chance of a rate increase, …\n\n[8] Fed Rate Decision Leads U.S. Week of CPI Data and Tech Earnings | EconoTimes (econotimes.com)\nNovember consumer price index (CPI) data are due from the BLS at 8:30 a.m. ET (13:30 UTC) Thursday, Dec. 10. The October release showed headline prices up 0.4% from the previous month; core CPI and shelter costs both rose 0.3%. With the data coming after\n\n[9] Washington's growth upgrade meets sticky 3.8% inflation ahead of Fed decision — PrismaNews (prismanews.com)\nThe growth revision rested on households and on corporate capital spending. Consumer spending rose 4.2 per cent in the quarter and business investment 16.1 per cent, lifted by equipment and intellectual-property products such as software, with data-centre construction for artificial intelligence a recurring driver; government spending also\n\n[10] Fed Rate Hike December 2026: Hot CPI Puts a Jumbo 50-Point Move on the Table - US News Pulse (usnewspulse.com)\nThe Bureau of Labor Statistics reported on Tuesday, November 10, 2026, that consumer prices rose 0.4% in October, above the 0.3% forecast, while core prices climbed 0.3% for a third straight month. That 0.3% core reading was the line Governor Christopher",
+  "hash": "ddbff01868ec7ddce54053fa651ef26f73a3a79ca542f502fb38ecb7682aba53",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 7, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-07T05:04:16+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "House Passes Bill to Repeal GPO, WEP; Fate in Senate Uncertain",
+    "url": "https://www.fedweek.com/fedweek/house-schedules-vote-on-gpo-wep-repeal-bill/",
+    "source": "fedweek.com",
+    "published": "",
+    "excerpt": "UPDATED: The House has passed a bill (HR-82) to repeal the Social Security government pension offset and windfall elimination provision, the farthest the repeal effort has advanced over ... The bill now moves to the Senate, where its fate is uncertain."
+   },
+   {
+    "title": "Senate Passes Stopgap Spending Bill Ahead of August Recess",
+    "url": "https://www.fedweek.com/fedweek/senate-takes-up-stopgap-spending-bill-ahead-of-august-recess/",
+    "source": "fedweek.com",
+    "published": "",
+    "excerpt": "On Monday it had voted 89-4 to end debate on the measure, hammered out by Senate Appropriations Committee, Sen. Susan Collins, R-Maine, and ranking member Patty Murray, D-Wash., who both hailed the “bipartisan” continuing resolution, one that is notably"
+   },
+   {
+    "title": "Senators Challenge Guidance on Pay, Other Terms for Political Appointees",
+    "url": "https://www.fedweek.com/federal-managers-daily-report/senators-challenge-guidance-on-pay-other-terms-for-schedule-c-appointees/",
+    "source": "fedweek.com",
+    "published": "",
+    "excerpt": "The policy “makes clear the Trump Administration’s ultimate goal is to decimate the nonpolitical career civil service and use taxpayer dollars to enrich and reward political allies, all at the cost of the government services that people rely on,” they"
+   },
+   {
+    "title": "Congress faces crowded lame-duck agenda ahead of Dec. 11 funding deadline — The Wave",
+    "url": "https://mtf.news/terminal/issues/post-midterm-lame-duck-congressional-agenda-and-funding-deadline",
+    "source": "mtf.news",
+    "published": "",
+    "excerpt": "Sun, Dec 6 · 11:39 PM ET ## Congress faces crowded lame-duck agenda ahead of Dec. 11 funding deadline ... Sen. ... 23 that the $350 billion Pentagon reconciliation bill is effectively dead and urged a bipartisan FY27 topline first, while the House"
+   },
+   {
+    "title": "Federal Appeals Court Blocks Administration Effort to Stop California From Tabulating Ballots From Alleged Noncitizens - WashingTone",
+    "url": "https://washingtone.com/nvtmbm-federal-appeals-court-blocks-administration-effort-to-stop-california-from-tabulating-ballots-from-alleged",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "A United States appeals court ruled against the Trump administration in a high-stakes voting dispute, blocking federal efforts to prevent California from tabulating ballots submitted by individuals from a state list of alleged noncitizens, setting up a"
+   },
+   {
+    "title": "Trump orders Justice Department to investigate Democrats over impeachment threats - [İLKHA] Ilke News Agency",
+    "url": "https://ilkha.com/english/world/trump-orders-justice-department-to-investigate-democrats-over-impeachment-threats-574472",
+    "source": "ilkha.com",
+    "published": "",
+    "excerpt": "US President Donald Trump on Saturday directed the Justice Department to investigate Democrats, accusing them of threatening individuals with impeachment and other forms of punishment, without providing evidence to support his allegations. In a social media post, Trump described the Democrats' actions as a potential \"criminal act,\" accusing them of sending \"threatening letters to many people, all innocent.\" ... Democratic leaders have pledged to intensify congressional oversight of the executive branch through hearings and investigations into the Trump administration's actions. ... Trump's post also singled out Democratic Senator Elissa Slotkin of Michigan, who said last month that Congress should investigate individuals who have enabled the president's policies. ... Her remarks drew criticism from Republicans. Senator Mike Lee of Utah accused Slotkin of threatening young people seeking careers in public service. Slotkin rejected the accusation, saying Lee had misrepresented her comments and describing the criticism as \"manufactured outrage.\""
+   },
+   {
+    "title": "House Republicans Face Funding Revolt Ahead of Government Shutdown Deadline - WashingTone",
+    "url": "https://washingtone.com/ntrmvn-house-republicans-face-funding-revolt-ahead-of-government-shutdown-deadline",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "# House Republicans Face Funding Revolt Ahead of ... Republican House leaders are struggling to secure votes for a temporary spending measure as conservative lawmakers demand additional border enforcement provisions ahead of the federal funding deadline."
+   },
+   {
+    "title": "Congress Nears Dec. 11 Funding Deadline | SecureResearch US Politics Brief - Dec 06, 2026",
+    "url": "https://secureresearch.com/politics/2026-12-06.html",
+    "source": "secureresearch.com",
+    "published": "",
+    "excerpt": "The Court agreed to hear a challenge to the administration's deportation of immigrants to third countries, a case on Arizona voting requirements, and a case on procedural requirements in criminal appeals. It declined to block enforcement of a school"
+   },
+   {
+    "title": "Reuters US Domestic News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4017428-reuters-us-domestic-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "US Senator Chuck Schumer, a New York Democrat, announced on Sunday he will not seek reelection in 2028, ending what will be a nearly ... \"This morning, I am announcing I will not be running for reelection in 2028,\" Schumer ⁠posted on social media."
+   },
+   {
+    "title": "U.S. Shutdown Deadline Nears as Iran War Dispute Complicates Senate Funding Talks - World Media Feed",
+    "url": "https://worldmediafeed.com/2026/12/07/us-shutdown-deadline-iran-war-dispute-senate-funding-talks-december-7-2026/",
+    "source": "worldmediafeed.com",
+    "published": "",
+    "excerpt": "and that a cloture motion on proceeding to H.R. 2913, a bill to authorize support for Ukraine, is set to ripen after disposition of another resolution. The calendar also provides for a possible motion to proceed to a resolution disapproving the U.S.–Saudi"
+   }
+  ],
+  "text": "[1] House Passes Bill to Repeal GPO, WEP; Fate in Senate Uncertain (fedweek.com)\nUPDATED: The House has passed a bill (HR-82) to repeal the Social Security government pension offset and windfall elimination provision, the farthest the repeal effort has advanced over ... The bill now moves to the Senate, where its fate is uncertain.\n\n[2] Senate Passes Stopgap Spending Bill Ahead of August Recess (fedweek.com)\nOn Monday it had voted 89-4 to end debate on the measure, hammered out by Senate Appropriations Committee, Sen. Susan Collins, R-Maine, and ranking member Patty Murray, D-Wash., who both hailed the “bipartisan” continuing resolution, one that is notably\n\n[3] Senators Challenge Guidance on Pay, Other Terms for Political Appointees (fedweek.com)\nThe policy “makes clear the Trump Administration’s ultimate goal is to decimate the nonpolitical career civil service and use taxpayer dollars to enrich and reward political allies, all at the cost of the government services that people rely on,” they\n\n[4] Congress faces crowded lame-duck agenda ahead of Dec. 11 funding deadline — The Wave (mtf.news)\nSun, Dec 6 · 11:39 PM ET ## Congress faces crowded lame-duck agenda ahead of Dec. 11 funding deadline ... Sen. ... 23 that the $350 billion Pentagon reconciliation bill is effectively dead and urged a bipartisan FY27 topline first, while the House\n\n[5] Federal Appeals Court Blocks Administration Effort to Stop California From Tabulating Ballots From Alleged Noncitizens - WashingTone (washingtone.com)\nA United States appeals court ruled against the Trump administration in a high-stakes voting dispute, blocking federal efforts to prevent California from tabulating ballots submitted by individuals from a state list of alleged noncitizens, setting up a\n\n[6] Trump orders Justice Department to investigate Democrats over impeachment threats - [İLKHA] Ilke News Agency (ilkha.com)\nUS President Donald Trump on Saturday directed the Justice Department to investigate Democrats, accusing them of threatening individuals with impeachment and other forms of punishment, without providing evidence to support his allegations. In a social media post, Trump described the Democrats' actions as a potential \"criminal act,\" accusing them of sending \"threatening letters to many people, all innocent.\" ... Democratic leaders have pledged to intensify congressional oversight of the executive branch through hearings and investigations into the Trump administration's actions. ... Trump's …\n\n[7] House Republicans Face Funding Revolt Ahead of Government Shutdown Deadline - WashingTone (washingtone.com)\n# House Republicans Face Funding Revolt Ahead of ... Republican House leaders are struggling to secure votes for a temporary spending measure as conservative lawmakers demand additional border enforcement provisions ahead of the federal funding deadline.\n\n[8] Congress Nears Dec. 11 Funding Deadline | SecureResearch US Politics Brief - Dec 06, 2026 (secureresearch.com)\nThe Court agreed to hear a challenge to the administration's deportation of immigrants to third countries, a case on Arizona voting requirements, and a case on procedural requirements in criminal appeals. It declined to block enforcement of a school\n\n[9] Reuters US Domestic News Summary | International (devdiscourse.com)\nUS Senator Chuck Schumer, a New York Democrat, announced on Sunday he will not seek reelection in 2028, ending what will be a nearly ... \"This morning, I am announcing I will not be running for reelection in 2028,\" Schumer ⁠posted on social media.\n\n[10] U.S. Shutdown Deadline Nears as Iran War Dispute Complicates Senate Funding Talks - World Media Feed (worldmediafeed.com)\nand that a cloture motion on proceeding to H.R. 2913, a bill to authorize support for Ukraine, is set to ripen after disposition of another resolution. The calendar also provides for a possible motion to proceed to a resolution disapproving the U.S.–Saudi",
+  "hash": "c9340fbc9fe769b027144f1b3b79a099121e8f6f0a835b0fda9d82a7c348040b",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 7, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-07T05:04:28+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "December 2026 – Deadline",
+    "url": "https://deadline.com/2026/12/",
+    "source": "deadline.com",
+    "published": "",
+    "excerpt": "### Denis Villeneuve Responds To Florence Pugh’s Pitch To Play A Bond ... Clio Barnard's I See Buildings Fall Like Lightning dominated this evening's British Independent Film Awards in London, winning five awards, including Best British Independent Film."
+   },
+   {
+    "title": "Entertainment News Today (Dec 7): Movie Theme Songs: The Craft Behind the Magic",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Mo ... Today in Entertainment (Monday, December 7, 2026): Movie Theme Songs: The Craft Behind the Magic. Also: Seven movies available free on YouTube streaming in December 2026; HBO's sci-fi series surges on streaming charts with renewed viewer interest."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4017405-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "US President Donald Trump has pardoned American jazz singer Billie Holiday nearly 70 years ⁠after her death. Trump pardoned Holiday, who was born Eleanora Fagan, for ⁠her 1947 ⁠conviction for narcotics possession. She had been sentenced to a year and a day"
+   },
+   {
+    "title": "스타줌인 - 시사투데이",
+    "url": "https://sisatoday.co.kr/newslist/181930893",
+    "source": "sisatoday.co.kr",
+    "published": "",
+    "excerpt": "김남길·이주빈, ENA 월화드라마 '사짜변호사' 주연…내년 하반기 첫선 : 배우 김남길과 이주빈이 ENA 새 월화드라마 '사짜변호사'에서 사기꾼과 변호사로 분해 호흡을 맞춘다.ENA는 김남길·이주빈 주연의 '사짜변호사'를 내년 하반기에 첫 방송 한다고 7일 밝혔다.'사짜변호사'는 돈이 목적인 변 ... : 홍선화 기자 2026.12.07 박은빈·김재원의 궁중 로맨스…'궁에는 개꽃이 산다' 내년 방송 : 배우 박은빈과 김재원이 궁중 로맨스로 만난다. MBC는 7일 두 사람이 주연하는 새 금토드라마 '궁에는 개꽃이 산다'를 내년 방송한다고 밝혔다. 원작인 윤태루 작가의 동명 소설은 2007년 출간 이후 2013년 웹소설로도 연재돼 사랑 ... : 홍선화 기자 2026.12.07 ‘Asia Artist Awards 2026(AAA 2026)’ 박지훈, 대상 포함 3관왕…‘올해의 배우’ 수상! : 배우 겸 가수 박지훈이 ‘Asia Artist Awards 2026(AAA 2026)’에서 대상인 ‘올해의 배우’를 포함해 3관왕을 차지했다. 박지훈은 지난 5일과 6일 대만 가오슝에서 열 ..."
+   },
+   {
+    "title": "The CrossTalk Entertainment Report: Hollywood’s Holiday Showdown, Awards Season Heats Up and WWE Builds Toward Wrestlepalooza | CrossTalk Media",
+    "url": "https://crosstalkmediahub.com/articles/6b156432d38f5c21780372b5",
+    "source": "crosstalkmediahub.com",
+    "published": "",
+    "excerpt": "The next major development arrives Monday, December 7, when the Golden Globe nominations are announced. ... Lionsgate continues to enjoy a successful holiday movie season as The Hunger Games: Sunrise on the Reaping maintains its position atop the"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4017333-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Reuters | Updated: 06-12-2026 18:28 IST | Created: 06-12-2026 18:28 IST ... Celine Dion, the Canadian superstar who is one of the best-selling music artists of all ‌time, will return to Britain next summer to play her first UK show for eight years,"
+   },
+   {
+    "title": "Seyfried Sings, Bieber Surprises, CORTIS Conquers AAA, BTS Rocks Bangkok, and Hunger Games Rules Box Office Again – namhoangnguyen.com",
+    "url": "https://namhoangnguyen.com/2026/12/06/seyfried-sings-bieber-surprises-cortis-conquers-aaa-bts-rocks-bangkok-and-hunger-games-rules-box-office-again/",
+    "source": "namhoangnguyen.com",
+    "published": "",
+    "excerpt": "December 6, 2026 ... - Sunrise on ... 1 weekend, reaching roughly $267M domestic. - Focker In-Law is at No. ... Violent Night 2 opened at No. 3 with about $8M, below forecasts. ... with Pedro Pascal opened soft at about $2.3M, with a B+ CinemaScore."
+   },
+   {
+    "title": "ABC Music News - Mixx 99.3",
+    "url": "https://mixx993.com/abc-music-news",
+    "source": "mixx993.com",
+    "published": "",
+    "excerpt": "The Guardian is set to release Yuval Abraham and Rachel Szor’s award-winning documentary for free to global audiences on its website Dec. 7. ... The film’s title, NAZA, is an acronym euphemistically used by Israel’s military to indicate the number of"
+   },
+   {
+    "title": "Latest Showbiz News & Updates | ABS-CBN Showbiz Entertainment",
+    "url": "https://www.abs-cbn.com/entertainment/showbiz",
+    "source": "abs-cbn.com",
+    "published": "",
+    "excerpt": "# Showbiz ## Sharon Cuneta, more celebs congratulate Coco Martin, Julia Montes #### Dec 2, 2026 #### 'T.G.I.S.' reunion, FranSeth ... ## Celebrities #### Gary V, Jericho Rosales, Carlos Yulo, others honored at GQ Men of the Year #### Dec 5, 2026"
+   },
+   {
+    "title": "Ranked: 7 Pop-Culture Moments From The Last 24 Hours, From \"Aw, Cute\" To \"Wait, Shirtless Dalton Is BACK?!\"",
+    "url": "https://newsfizz.com/blog/ranked-7-pop-culture-moments-from-the-last-24-hours-from-aw-cute-to-wait-shirtless-dalton-is-back",
+    "source": "newsfizz.com",
+    "published": "",
+    "excerpt": "Cardi B Confirms Album #3 AND A Tour (But No Acting, Thanks) At Variety's Hitmakers brunch, Cardi told Variety a follow-up to Am I the Drama? is coming \"absolutely,\" and a tour is \"absolutely\" in the works for 2027. ... \"I'm not a teaser, I'm a shower.\""
+   }
+  ],
+  "text": "[1] December 2026 – Deadline (deadline.com)\n### Denis Villeneuve Responds To Florence Pugh’s Pitch To Play A Bond ... Clio Barnard's I See Buildings Fall Like Lightning dominated this evening's British Independent Film Awards in London, winning five awards, including Best British Independent Film.\n\n[2] Entertainment News Today (Dec 7): Movie Theme Songs: The Craft Behind the Magic (todayin.email)\nMo ... Today in Entertainment (Monday, December 7, 2026): Movie Theme Songs: The Craft Behind the Magic. Also: Seven movies available free on YouTube streaming in December 2026; HBO's sci-fi series surges on streaming charts with renewed viewer interest.\n\n[3] Reuters Entertainment News Summary | International (devdiscourse.com)\nUS President Donald Trump has pardoned American jazz singer Billie Holiday nearly 70 years ⁠after her death. Trump pardoned Holiday, who was born Eleanora Fagan, for ⁠her 1947 ⁠conviction for narcotics possession. She had been sentenced to a year and a day\n\n[4] 스타줌인 - 시사투데이 (sisatoday.co.kr)\n김남길·이주빈, ENA 월화드라마 '사짜변호사' 주연…내년 하반기 첫선 : 배우 김남길과 이주빈이 ENA 새 월화드라마 '사짜변호사'에서 사기꾼과 변호사로 분해 호흡을 맞춘다.ENA는 김남길·이주빈 주연의 '사짜변호사'를 내년 하반기에 첫 방송 한다고 7일 밝혔다.'사짜변호사'는 돈이 목적인 변 ... : 홍선화 기자 2026.12.07 박은빈·김재원의 궁중 로맨스…'궁에는 개꽃이 산다' 내년 방송 : 배우 박은빈과 김재원이 궁중 로맨스로 만난다. MBC는 7일 두 사람이 주연하는 새 금토드라마 '궁에는 개꽃이 산다'를 내년 방송한다고 밝혔다. 원작인 윤태루 작가의 동명 소설은 2007년 출간 이후 2013년 웹소설로도 연재돼 사랑 ... : 홍선화 기자 2026.12.07 ‘Asia Artist Awards 2026(AAA 2026)’ 박지훈, 대상 포함 3관왕…‘올해의 배우’ 수상! : 배우 겸 가수 박지훈이 ‘Asia Artist Awards 2026(AAA 2026)’에서 대상인 ‘올해의 배우’를 포함해 3관왕을 차지했다. 박지훈은 지난 5일과 6일 대만 가오슝에서 열 ...\n\n[5] The CrossTalk Entertainment Report: Hollywood’s Holiday Showdown, Awards Season Heats Up and WWE Builds Toward Wrestlepalooza | CrossTalk Media (crosstalkmediahub.com)\nThe next major development arrives Monday, December 7, when the Golden Globe nominations are announced. ... Lionsgate continues to enjoy a successful holiday movie season as The Hunger Games: Sunrise on the Reaping maintains its position atop the\n\n[6] Reuters Entertainment News Summary | International (devdiscourse.com)\nReuters | Updated: 06-12-2026 18:28 IST | Created: 06-12-2026 18:28 IST ... Celine Dion, the Canadian superstar who is one of the best-selling music artists of all ‌time, will return to Britain next summer to play her first UK show for eight years,\n\n[7] Seyfried Sings, Bieber Surprises, CORTIS Conquers AAA, BTS Rocks Bangkok, and Hunger Games Rules Box Office Again – namhoangnguyen.com (namhoangnguyen.com)\nDecember 6, 2026 ... - Sunrise on ... 1 weekend, reaching roughly $267M domestic. - Focker In-Law is at No. ... Violent Night 2 opened at No. 3 with about $8M, below forecasts. ... with Pedro Pascal opened soft at about $2.3M, with a B+ CinemaScore.\n\n[8] ABC Music News - Mixx 99.3 (mixx993.com)\nThe Guardian is set to release Yuval Abraham and Rachel Szor’s award-winning documentary for free to global audiences on its website Dec. 7. ... The film’s title, NAZA, is an acronym euphemistically used by Israel’s military to indicate the number of\n\n[9] Latest Showbiz News & Updates | ABS-CBN Showbiz Entertainment (abs-cbn.com)\n# Showbiz ## Sharon Cuneta, more celebs congratulate Coco Martin, Julia Montes #### Dec 2, 2026 #### 'T.G.I.S.' reunion, FranSeth ... ## Celebrities #### Gary V, Jericho Rosales, Carlos Yulo, others honored at GQ Men of the Year #### Dec 5, 2026\n\n[10] Ranked: 7 Pop-Culture Moments From The Last 24 Hours, From \"Aw, Cute\" To \"Wait, Shirtless Dalton Is BACK?!\" (newsfizz.com)\nCardi B Confirms Album #3 AND A Tour (But No Acting, Thanks) At Variety's Hitmakers brunch, Cardi told Variety a follow-up to Am I the Drama? is coming \"absolutely,\" and a tour is \"absolutely\" in the works for 2027. ... \"I'm not a teaser, I'm a shower.\"",
+  "hash": "e439e72130b597f4d010251190bdac553b64eca832bbb2df335ff463effc8cdc",
+  "notes": []
+ }
+}
