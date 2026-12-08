@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-08T13:04:04+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 8, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-08T13:04:04+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Briefing: Dec. 8, 2026",
+    "url": "https://aa.com.tr/en/world/morning-briefing-dec-8-2026/4151315",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "US President Donald Trump warned that Washington would be forced to withdraw troops from Asia, Europe and Africa and halt foreign aid if lawmakers fail to avert a federal government shutdown. ... Under standard US budget procedures, essential national"
+   },
+   {
+    "title": "The 7 things to know for Tuesday, December 8 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/08/7-things-know-tuesday-december-8/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: Kennedy Center Honors; Roman telescope; Banksy Today’s seven most important and interesting stories. Today at 6:15 a.m. EST By Jamie Ross and ... ## 1 Incoming Senate majority leader Chuck Schumer laid out the Democratic agenda."
+   },
+   {
+    "title": "Up First briefing: Trump's arch; SCOTUS on NRVA; Kennedy Center Honors : NPR",
+    "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Today's top stories The Trump administration confirmed plans to allocate $300 million from its TikTok settlement over children's privacy violations to fund its controversial D.C. arch. Critics, including Democrats, legal experts and government watchdogs, argue this move is unlawful because only Congress has authority to control federal spending. The administration is defending its actions as legal and beneficial to taxpayers. Democrats are gearing up to challenge Trump's construction agenda and block funding when they take the majority in January. Currently, the arch is tied up in court by two federal judges in part because Congress hasn't authorized it. ... - 🎧 The White House told NPR that the Justice Department vetted the fund transfer and it's legal, but legal experts disagree, NPR's Rachel Treisman tells Up First. Adam Zimmerman, a law professor at USC, tells Treisman that the action violates the separation of powers and ethical norms. Although the DOJ said it has written an internal memo justifying its actions, it hasn't been released. The U.S. Supreme Court is hearing a pivotal case today that could empower states to impose new restrictions on voter registration and maintenance of voter rolls. The case centers on two Arizona voting law provisions: One requires documentary proof of U.S. citizenship for voter registration in federal elections and the other permits mass purges of registration lists close to Election Day. Voting rights advocates have challenged these provisions, leading lower courts to rule that they violate the National Voter Registration Act. - 🎧 Voting rights groups worry that weakening the NVRA would enable Republican-controlled states to impose new voter registration restrictions under the guise of security, NPR's Miles Parks says. The NVRA states that people do not need to provide a birth certificate or other proof of citizenship when registering to vote. On federal forms, people simply have to check a box stating that they are citizens and that they understand they are committing perjury if they lie. While the current case doesn't affect the federal form, many people use state registration forms, and Arizona's 2022 law requires proof of citizenship for state registrations. Lower courts said that is illegal, but if the Supreme Court approves it, experts predict similar restrictions could emerge in other states. For the first time, the Kennedy Center Honors was held yesterday at Washington's Capital One Arena instead of the Kennedy Center. The event recognized singer-songwriter Paul Anka, musician David Foster, actor Andy Garcia, playwright David Mamet and country star Barbara Mandrell. The ceremony comes just days after a judge approved a two-year closure of the iconic building for renovations that President Trump has said are necessary."
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/12/08/nx-s1-6064815/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "December 8, 2026 4:46 AM ET Heard on Morning Edition ... Trump administration plans to use TikTok settlement to fund D.C. arch, SCOTUS to hear case concerning voter registration lists, Paul Anka, David Foster and more celebrated at Kennedy Center Honors."
+   },
+   {
+    "title": "News 8 December 2026 - Archive Euronews",
+    "url": "https://www.euronews.com/2026/12/08",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "- Tech News Watch: NASA unveils first images from its new Roman Space Telescope NASA has unveiled the first images from its Nancy Grace Roman Space Telescope, offering extraordinary views of star-forming regions, distant galaxies and the centre of the"
+   },
+   {
+    "title": "AfD Vote Falls Short; Hormuz Tensions: world news, December 8, 2026 | One Turn",
+    "url": "https://oneturn.news/day/2026-12-08/",
+    "source": "oneturn.news",
+    "published": "",
+    "excerpt": "### Far-right AfD misses majority by one vote in Saxony-Anhalt premier vote The AfD's candidate Ulrich Siegmund fell one vote short of a majority in the first round of voting for state premier in Saxony-Anhalt. ... A second round is expected, and the"
+   },
+   {
+    "title": "ABC News Top Stories - ABC listen",
+    "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories",
+    "source": "abc.net.au",
+    "published": "",
+    "excerpt": "NASA has shared the first images from its Nancy Grace Roman Space Telescope, which is now orbiting about 1.6 million kilometres from Earth. ... ### Why the RBA held interest rates despite high inflation The Reserve Bank has left the cash rate unchanged"
+   },
+   {
+    "title": "World news digest for December 8, 2026 | World Watch",
+    "url": "https://worldwatch.media/en/digest/2026-12-08",
+    "source": "worldwatch.media",
+    "published": "",
+    "excerpt": "US Central Command released footage of the ... In Nigeria, gunmen killed as many as 98 people and destroyed more than 2,000 homes in coordinated attacks on villages in Plateau State that began on Thursday, six weeks before a presidential election.⁠ 7"
+   },
+   {
+    "title": "World briefing — December 8, 2026 | Argus",
+    "url": "https://argus.yeomniverse.com/en/archive/2026-12-08/",
+    "source": "argus.yeomniverse.com",
+    "published": "",
+    "excerpt": "disables blockade-running tanker; another tanker hit in Hormuz ... Central Command said it disabled the Angola-flagged tanker Fogas in the Gulf of Oman on Dec. ... Iran's navy said it struck a mine, while UKMTO said it was hit by an unknown projectile"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 8-Xinhua",
+    "url": "https://english.news.cn/20261208/ff54865c8a914304a418917b26b088f2/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "No Russia-U.S.-Ukraine talks by year-end: Kremlin There are currently no plans to hold a new round of Russia-U.S.-Ukraine trilateral talks on the Ukraine crisis before the end of this year, Kremlin Spokesman Dmitry Peskov said Monday. It is too early to"
+   }
+  ],
+  "text": "[1] Morning Briefing: Dec. 8, 2026 (aa.com.tr)\nUS President Donald Trump warned that Washington would be forced to withdraw troops from Asia, Europe and Africa and halt foreign aid if lawmakers fail to avert a federal government shutdown. ... Under standard US budget procedures, essential national\n\n[2] The 7 things to know for Tuesday, December 8 - The Washington Post (washingtonpost.com)\n# Catch up quickly: Kennedy Center Honors; Roman telescope; Banksy Today’s seven most important and interesting stories. Today at 6:15 a.m. EST By Jamie Ross and ... ## 1 Incoming Senate majority leader Chuck Schumer laid out the Democratic agenda.\n\n[3] Up First briefing: Trump's arch; SCOTUS on NRVA; Kennedy Center Honors : NPR (npr.org)\n### Today's top stories The Trump administration confirmed plans to allocate $300 million from its TikTok settlement over children's privacy violations to fund its controversial D.C. arch. Critics, including Democrats, legal experts and government watchdogs, argue this move is unlawful because only Congress has authority to control federal spending. The administration is defending its actions as legal and beneficial to taxpayers. Democrats are gearing up to challenge Trump's construction agenda and block funding when they take the majority in January. Currently, the arch is tied up in court …\n\n[4] Morning news brief : NPR (npr.org)\nDecember 8, 2026 4:46 AM ET Heard on Morning Edition ... Trump administration plans to use TikTok settlement to fund D.C. arch, SCOTUS to hear case concerning voter registration lists, Paul Anka, David Foster and more celebrated at Kennedy Center Honors.\n\n[5] News 8 December 2026 - Archive Euronews (euronews.com)\n- Tech News Watch: NASA unveils first images from its new Roman Space Telescope NASA has unveiled the first images from its Nancy Grace Roman Space Telescope, offering extraordinary views of star-forming regions, distant galaxies and the centre of the\n\n[6] AfD Vote Falls Short; Hormuz Tensions: world news, December 8, 2026 | One Turn (oneturn.news)\n### Far-right AfD misses majority by one vote in Saxony-Anhalt premier vote The AfD's candidate Ulrich Siegmund fell one vote short of a majority in the first round of voting for state premier in Saxony-Anhalt. ... A second round is expected, and the\n\n[7] ABC News Top Stories - ABC listen (abc.net.au)\nNASA has shared the first images from its Nancy Grace Roman Space Telescope, which is now orbiting about 1.6 million kilometres from Earth. ... ### Why the RBA held interest rates despite high inflation The Reserve Bank has left the cash rate unchanged\n\n[8] World news digest for December 8, 2026 | World Watch (worldwatch.media)\nUS Central Command released footage of the ... In Nigeria, gunmen killed as many as 98 people and destroyed more than 2,000 homes in coordinated attacks on villages in Plateau State that began on Thursday, six weeks before a presidential election.⁠ 7\n\n[9] World briefing — December 8, 2026 | Argus (argus.yeomniverse.com)\ndisables blockade-running tanker; another tanker hit in Hormuz ... Central Command said it disabled the Angola-flagged tanker Fogas in the Gulf of Oman on Dec. ... Iran's navy said it struck a mine, while UKMTO said it was hit by an unknown projectile\n\n[10] Daily World Briefing, Dec. 8-Xinhua (english.news.cn)\nNo Russia-U.S.-Ukraine talks by year-end: Kremlin There are currently no plans to hold a new round of Russia-U.S.-Ukraine trilateral talks on the Ukraine crisis before the end of this year, Kremlin Spokesman Dmitry Peskov said Monday. It is too early to",
+  "hash": "48634af1889d66076eab7f9fc86a6296c9450ba2ffeb3c2e6218ff2b7ce47a08",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 8, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-08T13:04:17+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+    "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Published Tue, Dec 8 2026 7:00 AM EST Updated 21 Min Ago ... Key Points - Respondents to the CNBC Fed Survey still see the Federal Reserve hiking at the December meeting and once more by the spring. - In the survey, 72% said inflation is concerning because it's broader than just energy. - Oil prices, now around $82 a barrel, are forecast to decline to $76 over the next six months. Despite a decline in oil prices and expectations that they have further to fall, respondents to the CNBC Fed Survey still see the Federal Reserve hiking at the December meeting and once more by the spring. The reason: Most of the 29 respondents, who include fund managers, analysts and economists, are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy. \"This is the time for Chair Warsh to show he is serious about inflation,\" said Joel Naroff, president of Naroff Economics. \"Otherwise, he will make it clear that we have met the new boss and he is the same as the old boss.\" Fully 72% said inflation is concerning because it's broader than just energy, while 28% say it's mostly energy. Meanwhile, 35% say the Fed has to slow the economy to below potential to hit its 2% inflation target. A further 14% say the economy needs to be slowed to potential, which most economists place around 2% GDP growth, while 21% believe the Fed does not need to slow the economy at all. ... On the outlook for Fed rate hikes, respondents are unanimous on a 25 basis point rate hike coming this week and two-thirds see a follow-up increase in either January or March. On average, the funds rate is forecast to finish 2027 at 4.3%, reflecting that few see additional rate hikes beyond the spring. And for 2028, the funds rate is forecast to fall to 3.87%, showing rate cuts that could be enacted once inflation is under control. That's the expectation in the survey, though it will take time. The Consumer Price Index is seen finishing this year at 3.7% and falling to 2.6% next year and 2.4% in 2028. Growth is also expected to weaken, from 2.7% this year down to 2.2% in 2028, or around potential, while the unemployment rate remains around 4.1 to 4.2%. Oil prices, now around $82 a barrel, are forecast to decline to $77 over the next six months. Inflation could also get an assist from higher productivity, spurred by investment in AI."
+   },
+   {
+    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+    "url": "https://apnews.com/article/federal-reserve-inflation-trump-f0124787a6628befee2be98e9ec5fd77",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Core prices — which exclude the volatile food and energy categories — rose 3.3% in October from a year earlier, up from 3.1% in September, according to the Fed's preferred measure. On a monthly basis, core prices have increased 0.3% for three months in a"
+   },
+   {
+    "title": "Iran conflict lifts US household costs to USD2,340: Moody’s - World - Business Recorder",
+    "url": "https://www.brecorder.com/news/40452540",
+    "source": "brecorder.com",
+    "published": "",
+    "excerpt": "WASHINGTON: The US-Israel conflict with Iran has cost a typical American household about USD2,340 on average, up from an estimated USD2,000 two months ago, according to a LinkedIn post by Moody’s Analytics Chief Economist Mark Zandi late on Sunday. The estimate reflects nearly 30 percent higher energy costs, 5 percent higher interest rates and increased military spending from the conflict that started in late February, Zandi said, describing the figure as conservative."
+   },
+   {
+    "title": "Fed Expected To Hike Interest Rates Despite Trump’s Latest Call for a ‘Giant’ Cut",
+    "url": "https://finance.yahoo.com/economy/policy/articles/fed-expected-hike-interest-rates-100000792.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "Financial markets now estimate a 95% chance that the Fed will raise its benchmark rate a quarter percentage point, according to CME Fedwatch. ... As measured by core PCE, the Fed's preferred metric, inflation has remained above the central bank's 2%"
+   },
+   {
+    "title": "Gas prices surge 9.1% in one month, pushing CPI to 3.7% — and the Fed may hike rates again by December",
+    "url": "https://finance.yahoo.com/economy/policy/articles/gas-prices-surge-9-1-163000038.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "Bureau of Labor Statistics (BLS) shows prices rose 0.4% for the month ... the October 2025 data, so the BLS couldn't publish most 12-month comparisons. That leaves September's 3.7% as the latest official annual rate until November's data is released."
+   },
+   {
+    "title": "Treasury yields are little changed ahead of Fed’s December meeting",
+    "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "CPI report,\" Bank of America analysts said in a note on Monday. \"Headline inflation should decline by 0.1% m/m (3.7% y/y) on lower energy prices, but core inflation should remain sticky at 0.3% m/m (0.26% unrounded, 2.9% y/y). We forecast a fifth"
+   },
+   {
+    "title": "Morning Bid: The Fed after ’peak Trump’ By Reuters",
+    "url": "https://www.investing.com/news/economy-news/morning-bid-the-fed-after-peak-trump-5072530",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "On the US economic front, the Census Bureau is expected to report today that the US trade deficit widened to $119.3 billion in October from $105 billion the previous month. On Thursday, the US Labor Department will release its latest consumer price index"
+   },
+   {
+    "title": "Inflation Monitor: Sinking Energy, Stubborn Core | Charles Schwab",
+    "url": "https://www.schwab.com/learn/story/inflation-monitor-can-energys-dip-offer-relief",
+    "source": "schwab.com",
+    "published": "",
+    "excerpt": "This sharp decline in energy prices could help bring down headline inflation, but it also might mask persistent underlying inflation pressures. Core inflation—which excludes more volatile food and energy prices—remains elevated. The core Personal Consumption Expenditures (PCE) price index rose 3.3% from a year ago in October, its largest annual increase since November 2023. Both services and goods inflation were sticky in the Fed's favored inflation report. Recent data has also shown that businesses are facing higher input costs, and wage growth has held up relatively well."
+   },
+   {
+    "title": "October CPI Outpaces Forecasts as Food and Rent Costs Surge - Time News",
+    "url": "https://time.news/october-cpi-outpaces-forecasts-as-food-and-rent-costs-surge/",
+    "source": "time.news",
+    "published": "",
+    "excerpt": "Consumer prices rose 0.4 percent in October as surging food and rent costs outpaced a modest dip in retail gasoline prices, according to the Bureau of Labor Statistics. The latest Consumer Price Index report arrived hotter than economists anticipated, complicating the economic outlook just weeks after voters cast midterm ballots amid deep cost-of-living anxieties. Analysts polled by FactSet had forecast a 0.3 percent monthly increase, while the Federal Reserve Bank of Cleveland projected a 0.2 percent rise. Instead, persistent price pressures extended across multiple sectors. ## Core Inflation and Grocery Prices Rise in October Core inflation, which strips out volatile food and energy costs, rose 0.3 percent in October. That matched September’s pace and outstripped analyst projections of 0.2 percent. Food prices jumped 0.5 percent during the month. ... Grocery bills climbed 0.4 percent, driven higher by a 0.6 percent increase in dairy, fruits, and vegetables, alongside a 0.5 percent rise in meat, poultry, fish, and eggs. Lettuce prices spiked 7.3 percent, and baby food jumped 5.1 percent. Shelter costs added further upward pressure, rising 0.3 percent and accounting for more than 30 percent of the overall monthly increase. The index for primary residence rent rose 0.2 percent, while owners’ equivalent rent increased 0.3 percent. Transportation services rose 0.8 percent, lifted by a 0.4 percent increase in airline fares. Medical care items increased 0.5 percent, and medical services rose 0.3 percent. Used cars and trucks fell 1.2 percent over the month. ... ## Energy Costs and Four-Month Lows at the Pump Energy prices rose 0.7 percent in October, a sharp deceleration from the 5.2 percent surge recorded in September. Gasoline prices increased 1 percent during the month, following larger jumps of 9.1 percent in September and 3.9 percent in August. Electricity costs increased 0.9 percent last month, while natural gas prices fell 0.8 percent."
+   },
+   {
+    "title": "Hot US Inflation Lifts Odds Of A 50-Bps Fed Rate Hike In December",
+    "url": "https://coinsinsight.com/1111942784/Hot-US-Inflation-Lifts-Odds-Of-A-50-Bps-Fed-Rate-Hike-In-December",
+    "source": "coinsinsight.com",
+    "published": "",
+    "excerpt": "According to the US Bureau of Labor Statistics, the Consumer Price Index (CPI) rose 0.4% month over month in October, beating economists' forecast of 0.3%-though it ... Core CPI, which excludes food and energy, increased 0.3% versus expectations of 0.2%."
+   }
+  ],
+  "text": "[1] Fed survey: After a December hike, inflation worries point to another one by spring (cnbc.com)\nPublished Tue, Dec 8 2026 7:00 AM EST Updated 21 Min Ago ... Key Points - Respondents to the CNBC Fed Survey still see the Federal Reserve hiking at the December meeting and once more by the spring. - In the survey, 72% said inflation is concerning because it's broader than just energy. - Oil prices, now around $82 a barrel, are forecast to decline to $76 over the next six months. Despite a decline in oil prices and expectations that they have further to fall, respondents to the CNBC Fed Survey still see the Federal Reserve hiking at the December meeting and once more by the spring. The …\n\n[2] Fed interest rate hike anticipated with inflation remaining stubbornly persistent (apnews.com)\nCore prices — which exclude the volatile food and energy categories — rose 3.3% in October from a year earlier, up from 3.1% in September, according to the Fed's preferred measure. On a monthly basis, core prices have increased 0.3% for three months in a\n\n[3] Iran conflict lifts US household costs to USD2,340: Moody’s - World - Business Recorder (brecorder.com)\nWASHINGTON: The US-Israel conflict with Iran has cost a typical American household about USD2,340 on average, up from an estimated USD2,000 two months ago, according to a LinkedIn post by Moody’s Analytics Chief Economist Mark Zandi late on Sunday. The estimate reflects nearly 30 percent higher energy costs, 5 percent higher interest rates and increased military spending from the conflict that started in late February, Zandi said, describing the figure as conservative.\n\n[4] Fed Expected To Hike Interest Rates Despite Trump’s Latest Call for a ‘Giant’ Cut (finance.yahoo.com)\nFinancial markets now estimate a 95% chance that the Fed will raise its benchmark rate a quarter percentage point, according to CME Fedwatch. ... As measured by core PCE, the Fed's preferred metric, inflation has remained above the central bank's 2%\n\n[5] Gas prices surge 9.1% in one month, pushing CPI to 3.7% — and the Fed may hike rates again by December (finance.yahoo.com)\nBureau of Labor Statistics (BLS) shows prices rose 0.4% for the month ... the October 2025 data, so the BLS couldn't publish most 12-month comparisons. That leaves September's 3.7% as the latest official annual rate until November's data is released.\n\n[6] Treasury yields are little changed ahead of Fed’s December meeting (cnbc.com)\nCPI report,\" Bank of America analysts said in a note on Monday. \"Headline inflation should decline by 0.1% m/m (3.7% y/y) on lower energy prices, but core inflation should remain sticky at 0.3% m/m (0.26% unrounded, 2.9% y/y). We forecast a fifth\n\n[7] Morning Bid: The Fed after ’peak Trump’ By Reuters (investing.com)\nOn the US economic front, the Census Bureau is expected to report today that the US trade deficit widened to $119.3 billion in October from $105 billion the previous month. On Thursday, the US Labor Department will release its latest consumer price index\n\n[8] Inflation Monitor: Sinking Energy, Stubborn Core | Charles Schwab (schwab.com)\nThis sharp decline in energy prices could help bring down headline inflation, but it also might mask persistent underlying inflation pressures. Core inflation—which excludes more volatile food and energy prices—remains elevated. The core Personal Consumption Expenditures (PCE) price index rose 3.3% from a year ago in October, its largest annual increase since November 2023. Both services and goods inflation were sticky in the Fed's favored inflation report. Recent data has also shown that businesses are facing higher input costs, and wage growth has held up relatively well.\n\n[9] October CPI Outpaces Forecasts as Food and Rent Costs Surge - Time News (time.news)\nConsumer prices rose 0.4 percent in October as surging food and rent costs outpaced a modest dip in retail gasoline prices, according to the Bureau of Labor Statistics. The latest Consumer Price Index report arrived hotter than economists anticipated, complicating the economic outlook just weeks after voters cast midterm ballots amid deep cost-of-living anxieties. Analysts polled by FactSet had forecast a 0.3 percent monthly increase, while the Federal Reserve Bank of Cleveland projected a 0.2 percent rise. Instead, persistent price pressures extended across multiple sectors. ## Core …\n\n[10] Hot US Inflation Lifts Odds Of A 50-Bps Fed Rate Hike In December (coinsinsight.com)\nAccording to the US Bureau of Labor Statistics, the Consumer Price Index (CPI) rose 0.4% month over month in October, beating economists' forecast of 0.3%-though it ... Core CPI, which excludes food and energy, increased 0.3% versus expectations of 0.2%.",
+  "hash": "45d9c2c3bf83b56bb8d324f0e208db04709a1b52481e0b63ae81e48c220eb31a",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 8, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-08T13:04:36+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Live updates: White House taps TikTok settlement to pay for Trump’s DC projects | AP News",
+    "url": "https://apnews.com/live/trump-politics-congress-news-updates-12-8-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Democrats will launch their new majority with a ... The new majority also wants to “stop funding that damn war, get people’s gas prices lower, and get us out of that mess” in Iran, Schumer said in a wide-ranging interview with The Associated Press."
+   },
+   {
+    "title": "Live updates: Supreme Court to weigh citizenship voting requirements in Arizona",
+    "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-supreme-court-voting-congress-shutdown-live-updates-rcna613387",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "- SENATE AGENDA: Incoming Senate Majority Leader Chuck Schumer, D-N.Y., outlined the Democrats’ legislative agenda as his party prepares to take control of Congress next month. The plans include lowering costs, addressing government and corporate"
+   },
+   {
+    "title": "Congress gains ground in push to avoid shutdown as deadline inches closer",
+    "url": "https://thehill.com/newsletters/morning-report/6265119-congress-government-shutdown-supreme-court-voter-id-mississippi-redistricting/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "Members of Congress are getting closer to reaching a deal to avoid a government shutdown at the end of the week, though hurdles still remain — especially in the House, where conservatives are fuming over the Senate’s megabill. Senators revealed a variety of agreements they’ve reached Monday as part of a stopgap measure to keep the government open past the current deadline of midnight Friday, also attaching a long-delayed farm bill to provide aid to farmers. In one of the highest-profile deals of the day, Republican and Democratic negotiators agreed to delay reforms to the Supplemental Nutrition Assistance Program (SNAP) for two years. The cuts were set to go into effect as part of the One Big Beautiful Bill Act that Republicans passed last year. Senate Agriculture Committee Chair John Boozman (R-Ark.) said the deal marked the first time a new farm bill would pass since 2018, “end[ing] the need for one-year extensions of outdated policies.” Sen. Amy Klobuchar (D-Minn.) praised the agreement as a major development after Republicans initially proposed only a one-year delay. Democrats will likely seek to cancel the SNAP cuts entirely in the next Congress. The farm bill also is set to include a provision permitting the year-round sale of high-ethanol gasoline, another bipartisan and bicameral agreement negotiated by members of the House and Senate Agriculture committees. Senate Majority Leader John Thune (R-S.D.) is looking to include the annual National Defense Authorization Act, which sets funding levels and policies for the Pentagon, in the end-of-year Christmas tree bill. A senior Senate aide said legislation to reauthorize enhanced surveillance authorities under the Foreign Intelligence Surveillance Act (FISA), which expired earlier this year, could also be added to the package, The Hill’s Alexander Bolton reports. “The best way to get all of those things done is to figure how to meld them together and move them in a package,” Thune said on Monday. Still, the planned megabill faces obstacles ahead as it includes provisions likely to upset some members. For one, it’s expected to include far less in new defense funding than the $350 billion that President Trump asked for from a separate reconciliation bill, which GOP leaders decided against pursuing. The legislation would also provide the Environmental Protection Agency five more years to review the health impacts of pesticides, which is angering members of the “Make America Healthy Again” movement. Rep. Anna Paulina Luna (R-Fla.) said in a post on the social platform X on Monday that she plans to offer an amendment to remove the deadline extension, though she said House leaders might not allow it, or other amendments, to be considered. “It is deeply disappointing to be a member of a conference that would knowingly prioritize special interests over the health and safety of American families,” she said. And a clash is emerging between House and Senate Republicans as party members in the lower chamber express frustration that they’ve been largely cut out of negotiations. The Hill’s Mike Lillis and Sudiksha Kochi report that GOP leaders in the House are working to advance their own narrow government funding bill with just days to go before the deadline. That bill would extend government funding through March 19 but leave out many other provisions in the emerging Senate package. Leaders of the staunchly conservative House Freedom Caucus are leading the charge against Senate Republicans’ plan, calling the deal a “mess.” “We should hold the line and finish the job: Pass clean government funding bills at current spending levels — no omnibus with poison pills. Pass only fiscally responsible reauthorization bills — don’t undo deficit reduction secured in the 119th Congress,” the group posted on X. “Stay here through Christmas and New Year’s if that’s what it takes.” They’re also angry with the deal to delay SNAP cuts for two years. And the federal government’s warrantless spy powers, as outlined by Section 702 of FISA, has emerged as another thorny issue. A bipartisan coalition of House privacy hawks warned leadership Monday against any moves to insert a reauthorization into any must-pass legislation. Section 702 expired earlier this year, though surveillance on foreigners located abroad can continue until March."
+   },
+   {
+    "title": "Inside Congress Live - Live Updates - POLITICO",
+    "url": "https://www.politico.com/live-updates/2026/12/08/congress",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "Cory Booker (D-N.J.) is tapping a veteran campaign manager to join his political ... Booker is bringing on Preston Elliott as a senior political adviser to assist him in finalizing his next steps, according to details shared first with POLITICO."
+   },
+   {
+    "title": "The 7 things to know for Tuesday, December 8 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/08/7-things-know-tuesday-december-8/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: Kennedy Center Honors; Roman telescope; Banksy Today’s seven most important and interesting stories. Today at 6:15 a.m. EST ... and Izin Akhabau ## 1 Incoming Senate majority leader Chuck Schumer laid out the Democratic agenda."
+   },
+   {
+    "title": "Supreme court to weigh Republican-backed Arizona voter restrictions – US politics live",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Looking to the new Congress, healthcare access, affordability and government corruption were tied as the top issues that lawmakers should tackle next year, with 80% of Americans agreeing that it should be prioritized in the new session. Social Security,"
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/12/08/nx-s1-6064815/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "December 8, 2026 4:46 AM ET Heard on Morning Edition ... Trump administration plans to use TikTok settlement to fund D.C. arch, SCOTUS to hear case concerning voter registration lists, Paul Anka, David Foster and more celebrated at Kennedy Center Honors."
+   },
+   {
+    "title": "Capitol agenda: Thune seeks time as House eyes skinny stopgap - Live Updates - POLITICO",
+    "url": "https://www.politico.com/live-updates/2026/12/08/congress/thune-seeks-time-house-eyes-stopgap-01197757",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "Senators in both parties Monday indicated key provisions were still in flux, including a top-line amount for added defense spending and language blocking funding for offensive Iran operations. ... told reporters Monday the White House ... the ... 9"
+   },
+   {
+    "title": "Up First briefing: Trump's arch; SCOTUS on NRVA; Kennedy Center Honors : NPR",
+    "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "The Trump administration confirmed plans to allocate $300 million from its TikTok settlement over children's privacy violations to fund its controversial D.C. arch. Critics, including Democrats, legal experts and government watchdogs, argue this move is unlawful because only Congress has authority to control federal spending. The administration is defending its actions as legal and beneficial to taxpayers. Democrats are gearing up to challenge Trump's construction agenda and block funding when they take the majority in January. Currently, the arch is tied up in court by two federal judges in part because Congress hasn't authorized it."
+   },
+   {
+    "title": "Morning News Brief - The Center Voter",
+    "url": "https://centervoter.com/p/morning-news-brief-f0a",
+    "source": "centervoter.com",
+    "published": "",
+    "excerpt": "The Trump administration is backing the parents. ... history. ... In his petition, Madigan argued that prosecutors relied on novel bribery ... The Trump administration urged the justices to deny review, and the order leaves his conviction in place."
+   }
+  ],
+  "text": "[1] Live updates: White House taps TikTok settlement to pay for Trump’s DC projects | AP News (apnews.com)\nDemocrats will launch their new majority with a ... The new majority also wants to “stop funding that damn war, get people’s gas prices lower, and get us out of that mess” in Iran, Schumer said in a wide-ranging interview with The Associated Press.\n\n[2] Live updates: Supreme Court to weigh citizenship voting requirements in Arizona (nbcnews.com)\n- SENATE AGENDA: Incoming Senate Majority Leader Chuck Schumer, D-N.Y., outlined the Democrats’ legislative agenda as his party prepares to take control of Congress next month. The plans include lowering costs, addressing government and corporate\n\n[3] Congress gains ground in push to avoid shutdown as deadline inches closer (thehill.com)\nMembers of Congress are getting closer to reaching a deal to avoid a government shutdown at the end of the week, though hurdles still remain — especially in the House, where conservatives are fuming over the Senate’s megabill. Senators revealed a variety of agreements they’ve reached Monday as part of a stopgap measure to keep the government open past the current deadline of midnight Friday, also attaching a long-delayed farm bill to provide aid to farmers. In one of the highest-profile deals of the day, Republican and Democratic negotiators agreed to delay reforms to the Supplemental …\n\n[4] Inside Congress Live - Live Updates - POLITICO (politico.com)\nCory Booker (D-N.J.) is tapping a veteran campaign manager to join his political ... Booker is bringing on Preston Elliott as a senior political adviser to assist him in finalizing his next steps, according to details shared first with POLITICO.\n\n[5] The 7 things to know for Tuesday, December 8 - The Washington Post (washingtonpost.com)\n# Catch up quickly: Kennedy Center Honors; Roman telescope; Banksy Today’s seven most important and interesting stories. Today at 6:15 a.m. EST ... and Izin Akhabau ## 1 Incoming Senate majority leader Chuck Schumer laid out the Democratic agenda.\n\n[6] Supreme court to weigh Republican-backed Arizona voter restrictions – US politics live (theguardian.com)\nLooking to the new Congress, healthcare access, affordability and government corruption were tied as the top issues that lawmakers should tackle next year, with 80% of Americans agreeing that it should be prioritized in the new session. Social Security,\n\n[7] Morning news brief : NPR (npr.org)\nDecember 8, 2026 4:46 AM ET Heard on Morning Edition ... Trump administration plans to use TikTok settlement to fund D.C. arch, SCOTUS to hear case concerning voter registration lists, Paul Anka, David Foster and more celebrated at Kennedy Center Honors.\n\n[8] Capitol agenda: Thune seeks time as House eyes skinny stopgap - Live Updates - POLITICO (politico.com)\nSenators in both parties Monday indicated key provisions were still in flux, including a top-line amount for added defense spending and language blocking funding for offensive Iran operations. ... told reporters Monday the White House ... the ... 9\n\n[9] Up First briefing: Trump's arch; SCOTUS on NRVA; Kennedy Center Honors : NPR (npr.org)\nThe Trump administration confirmed plans to allocate $300 million from its TikTok settlement over children's privacy violations to fund its controversial D.C. arch. Critics, including Democrats, legal experts and government watchdogs, argue this move is unlawful because only Congress has authority to control federal spending. The administration is defending its actions as legal and beneficial to taxpayers. Democrats are gearing up to challenge Trump's construction agenda and block funding when they take the majority in January. Currently, the arch is tied up in court by two federal judges in …\n\n[10] Morning News Brief - The Center Voter (centervoter.com)\nThe Trump administration is backing the parents. ... history. ... In his petition, Madigan argued that prosecutors relied on novel bribery ... The Trump administration urged the justices to deny review, and the order leaves his conviction in place.",
+  "hash": "848fda65329ad59b6d3dc90d2b288e2b870748968860389c75c65ec1a90e988a",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 8, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-08T13:04:51+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "AP Entertainment SummaryBrief at 6:27 a.m. EST | Ap | timesargus.com",
+    "url": "https://www.timesargus.com/ap/entertainment/ap-entertainment-summarybrief-at-6-27-a-m-est/article_5779f24b-9d4d-5984-9265-39a4343da3fe.html",
+    "source": "timesargus.com",
+    "published": "",
+    "excerpt": "- AP - Dec 8, 2026 - Dec 8, 2026 Updated 35 mins ago ‘The Odyssey’ dominates Golden Globes nominations, 'Digger' rebounds and 'Beef' leads in TV Christopher Nolan’s “The Odyssey” dominated nominations to the 84th Golden Globes, in an early awards-season show of force for the Oscar front-runner. “The Odyssey,” Nolan’s three-hour Homer epic and box-office hit, landed nine nominations in total, including best motion picture (drama), director, score and acting nods for Matt Damon, John Leguizamo, Anne Hathaway and Samantha Morton. Actor Robert Pattinson missed out on a nomination for “The Odyssey” but was nominated for his performance in “Primetime.” Andrew Scott, Jesse Eisenberg and Carrie Coon react to Golden Globe nominations The Golden Globes nominees have been announced, with \"The Odyssey\" and \"Beef\" leading in the movie and TV categories. Andrew Scott earned a nomination for his work in “Elsinore,” saying “if it makes more people come and see the film, that’s completely wonderful.” Carrie Coon earned a nod for her work in “The Gilded Age” and says she's stunned the series “continued to grow the audience week after week.” Jesse Eisenberg got three nominations for “The Debut” and wanted to thank his fellow actors Julianne Moore and Paul Giamatti. Riz Ahmed says his nomination for “Bait” is “beyond emotional.” Golden Globes snubs and surprises from Tom Cruise to ‘You Can See Everything’ The Golden Globe nominations have their share of snubs and surprises. Tom Cruise and Emily Blunt received nods for their roles in “Digger” and “Disclosure Day.” Robert Pattinson was overlooked for several films but recognized for “Primetime.” Jesse Eisenberg unexpectedly received directing and screenwriting nominations for “The Debut.” “Dune: Part Three” only got a nod for its score, while “Club Kid” was nominated for best picture drama. Hannah Einbinder surprised with an acting nomination for a film, and Nicolas Cage was recognized for “Spider-Noir.” Despite its popularity, “The Pitt” received only two nominations. AP Breakthrough Entertainer: 'La Bola Negra' made pop star Guitarricadelafuente into a movie star LOS ANGELES (AP) — Once known primarily for his music, Guitarricadelafuente makes his acting debut in Oscar contender “La Bola Negra.” The Spanish film directed by the filmmaking duo known as Los Javis explores themes of generational trauma and healing. Guitarricadelafuente plays a soldier in the Spanish Civil War grappling with his identity. Los Javis said they always had the Spanish pop star in mind when they were writing the film and knew he would be able to rise to the challenge. Guitarricadelafuente is among the 2026 class of The Associated Press’ Breakthrough Entertainers. AP ... NEW YORK (AP) — Ashley Padilla has become a breakout star on “Saturday Night Live,” earning a spot as one of The Associated Press’ Breakthrough Entertainers of 2026. Her sketches, like playing a high-strung office worker who loudly passes gas when surprised, have resonated with audiences. Padilla describes her year as “crazy” and “a whirlwind.” She is set to appear in the romantic comedy “The Catch” with Emma Stone and Chris Pine. Padilla also plans to direct a female-driven horror comedy. ... NEW YORK (AP) — Kane Parsons has become a headline storyteller on YouTube, using those skills to create a No. 1 hit movie at the box office with “Backrooms” at just 20. He's been named among The Associated Press’ Breakthrough Entertainers of 2026. Parsons' film explores the dread of empty spaces and has captured audiences' imaginations. ... Super Bowl 2027: Mariah Carey to sing national anthem, John Legend and Lainey Wilson to join pregame LOS ANGELES (AP) — Mariah Carey is set to perform the national anthem at the Super Bowl, 25 years after her last appearance. The NFL and Roc Nation announced Monday that Carey will sing “The Star-Spangled Banner” at SoFi Stadium in Southern California on February 14. John Legend will perform “Lift Every Voice and Sing,” and Lainey Wilson will sing “America the Beautiful.” Carey is known for her wide vocal range and has 19 No. 1 singles. Legend, a 13-time Grammy winner, has performed at two Super Bowl pregame shows. Wilson won a Grammy for best country album in 2024."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4018026-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "takes 'Avengers: Doomsday' to 'a darker realm', cast say Robert Downey Jr. raises the stakes with his villainous turn in \"Avengers: Doomsday\", stars of the highly anticipated superhero adventure said as they assembled for a London fan event on Monday. Wit"
+   },
+   {
+    "title": "Music News Today — December 8, 2026 — MusicNewsletter.com",
+    "url": "https://musicnewsletter.com/news/daily-signal-20261208",
+    "source": "musicnewsletter.com",
+    "published": "",
+    "excerpt": "Jimmy Kimmel Questions Trump’s Defense of ‘Deceased Racist’ John Wayne and more — today's music signal. ... Today's signal: • Jimmy Kimmel Questions Trump’s Defense of ‘Deceased Racist’ John Wayne (rollingstone.com) • Jon Stewart Critiques Jensen Huang’s"
+   },
+   {
+    "title": "ENT LIVE Update Today (Dec 8) | Salman Khan Mother Health Latest Update | Salma Khan Health | Manish Malhotra Birthday Inside Pics | Aishwarya Rai Abhishek Bachchan Twin In Black | Bollywood News Today | Salman Khan Latest News - Filmibeat",
+    "url": "https://www.filmibeat.com/bollywood/news/2026/ent-live-update-today-dec-8-salman-mom-hospitalised-aishwarya-abhishek-twin-for-manish-malhotra-bash-540569.html",
+    "source": "filmibeat.com",
+    "published": "",
+    "excerpt": "To begin with, Salman Khan's mother Salma Khan was recently hospitalised in Mumbai wherein she underwent a minor injury. On the other hand, Aishwarya Rai was seen twinning with Abhishek Bachchan and made a perfect couple in black as they posed with Manish"
+   },
+   {
+    "title": "Entertainment News Today (Dec 8): The 10 Best Movie Performances of 2026",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Today in Entertainment (Tuesday, December 8, 2026): The 10 Best Movie Performances of 2026. Also: ‘The Simpsons vs. The Future: The Movie’ Officially Announced; ‘The Simpsons’ Sequel Movie Teaser Trailer Trolls ‘Avengers: Doomsday’. ... From public news"
+   },
+   {
+    "title": "Celebs & TV News, December 8, 2026: 'The Traitors: New Blood' Seduced A Fresh Audience To The Franchise",
+    "url": "https://todayin.email/e/t-celebs-and-tv/2026-12-08",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "# Celebs & TV news on Tuesday, December 8, 2026 In Celebs & TV on Tuesday, December 8, 2026: 'The Traitors: New Blood' Seduced A Fresh Audience To The Franchise. ... Every line is our own one-sentence summary and links to the original publisher. Sources"
+   },
+   {
+    "title": "Grammys 2026: The hottest looks from the red carpet at music's biggest awards",
+    "url": "https://www.yahoo.com/entertainment/music/articles/grammys-2026-hottest-looks-red-143800867.html",
+    "source": "yahoo.com",
+    "published": "",
+    "excerpt": "Many eyes were on African artists with Nigeria's late great **Afrobeat pioneer Fela Kuti** receiving a Lifetime Achievement award and South Africa's Tyla up for Best African music performance. The South African also opted for a train and gown designed by"
+   },
+   {
+    "title": "Celebrity news live: December 8 | Gıybetoloji",
+    "url": "https://giybetoloji.com/en/news/celebrity-news-live-december-8",
+    "source": "giybetoloji.com",
+    "published": "",
+    "excerpt": "The ... ### Viola Davis exits lead role in Paramount+ series Ascent over creative differences Oscar-winning Viola Davis has left John Logan's Paramount+ series Ascent. Creative differences were cited, and the production is now searching for a new lead."
+   },
+   {
+    "title": "Timef - Minimalist News Time Flow",
+    "url": "http://www.timef.com/source/thewrap.com/2026/12-08.html",
+    "source": "timef.com",
+    "published": "",
+    "excerpt": "- Mariah Carey to Sing National Anthem at Super Bowl LXI thewrap.com 2026-12-08 03:24:13 Lainey Wilson and John Legend are also announced as pregame musical performers The post Mariah Carey to Sing National Anthem at Super Bowl LXI appeared first on"
+   },
+   {
+    "title": "Prince Mario-Max Schaumburg-Lippe: Broadway Gets a New Roxie, the Globes Name Their Field and Awards Season Opens in Earnest - NYLANEWS",
+    "url": "https://nylanews.com/hottest-entertainment-news-december-8-2026-nylanews/",
+    "source": "nylanews.com",
+    "published": "",
+    "excerpt": "## Ayesha Curry Takes Roxie Hart in Chicago Ayesha Curry, 37, will make her Broadway debut as Roxie Hart in Chicago at the Ambassador Theatre, in a six week engagement running from February 8 to March 21, 2027. Curry is an actress, a chef, a bestselling cookbook author and an entrepreneur, and she called the role a dream come true. ... ## Mariah Carey Sings the Anthem at Super Bowl LXI Mariah Carey will sing the national anthem at Super Bowl LXI on February 14, 2027 at SoFi Stadium in Inglewood, 25 years after her 2002 Super Bowl anthem in New Orleans. Lainey Wilson sings America the Beautiful and John Legend sings Lift Every Voice and Sing. Jay-Z headlines the halftime show and Alicia Keys performs in the opening ceremony, with kickoff at 6:30 p.m."
+   }
+  ],
+  "text": "[1] AP Entertainment SummaryBrief at 6:27 a.m. EST | Ap | timesargus.com (timesargus.com)\n- AP - Dec 8, 2026 - Dec 8, 2026 Updated 35 mins ago ‘The Odyssey’ dominates Golden Globes nominations, 'Digger' rebounds and 'Beef' leads in TV Christopher Nolan’s “The Odyssey” dominated nominations to the 84th Golden Globes, in an early awards-season show of force for the Oscar front-runner. “The Odyssey,” Nolan’s three-hour Homer epic and box-office hit, landed nine nominations in total, including best motion picture (drama), director, score and acting nods for Matt Damon, John Leguizamo, Anne Hathaway and Samantha Morton. Actor Robert Pattinson missed out on a nomination for “The …\n\n[2] Reuters Entertainment News Summary | International (devdiscourse.com)\ntakes 'Avengers: Doomsday' to 'a darker realm', cast say Robert Downey Jr. raises the stakes with his villainous turn in \"Avengers: Doomsday\", stars of the highly anticipated superhero adventure said as they assembled for a London fan event on Monday. Wit\n\n[3] Music News Today — December 8, 2026 — MusicNewsletter.com (musicnewsletter.com)\nJimmy Kimmel Questions Trump’s Defense of ‘Deceased Racist’ John Wayne and more — today's music signal. ... Today's signal: • Jimmy Kimmel Questions Trump’s Defense of ‘Deceased Racist’ John Wayne (rollingstone.com) • Jon Stewart Critiques Jensen Huang’s\n\n[4] ENT LIVE Update Today (Dec 8) | Salman Khan Mother Health Latest Update | Salma Khan Health | Manish Malhotra Birthday Inside Pics | Aishwarya Rai Abhishek Bachchan Twin In Black | Bollywood News Today | Salman Khan Latest News - Filmibeat (filmibeat.com)\nTo begin with, Salman Khan's mother Salma Khan was recently hospitalised in Mumbai wherein she underwent a minor injury. On the other hand, Aishwarya Rai was seen twinning with Abhishek Bachchan and made a perfect couple in black as they posed with Manish\n\n[5] Entertainment News Today (Dec 8): The 10 Best Movie Performances of 2026 (todayin.email)\nToday in Entertainment (Tuesday, December 8, 2026): The 10 Best Movie Performances of 2026. Also: ‘The Simpsons vs. The Future: The Movie’ Officially Announced; ‘The Simpsons’ Sequel Movie Teaser Trailer Trolls ‘Avengers: Doomsday’. ... From public news\n\n[6] Celebs & TV News, December 8, 2026: 'The Traitors: New Blood' Seduced A Fresh Audience To The Franchise (todayin.email)\n# Celebs & TV news on Tuesday, December 8, 2026 In Celebs & TV on Tuesday, December 8, 2026: 'The Traitors: New Blood' Seduced A Fresh Audience To The Franchise. ... Every line is our own one-sentence summary and links to the original publisher. Sources\n\n[7] Grammys 2026: The hottest looks from the red carpet at music's biggest awards (yahoo.com)\nMany eyes were on African artists with Nigeria's late great **Afrobeat pioneer Fela Kuti** receiving a Lifetime Achievement award and South Africa's Tyla up for Best African music performance. The South African also opted for a train and gown designed by\n\n[8] Celebrity news live: December 8 | Gıybetoloji (giybetoloji.com)\nThe ... ### Viola Davis exits lead role in Paramount+ series Ascent over creative differences Oscar-winning Viola Davis has left John Logan's Paramount+ series Ascent. Creative differences were cited, and the production is now searching for a new lead.\n\n[9] Timef - Minimalist News Time Flow (timef.com)\n- Mariah Carey to Sing National Anthem at Super Bowl LXI thewrap.com 2026-12-08 03:24:13 Lainey Wilson and John Legend are also announced as pregame musical performers The post Mariah Carey to Sing National Anthem at Super Bowl LXI appeared first on\n\n[10] Prince Mario-Max Schaumburg-Lippe: Broadway Gets a New Roxie, the Globes Name Their Field and Awards Season Opens in Earnest - NYLANEWS (nylanews.com)\n## Ayesha Curry Takes Roxie Hart in Chicago Ayesha Curry, 37, will make her Broadway debut as Roxie Hart in Chicago at the Ambassador Theatre, in a six week engagement running from February 8 to March 21, 2027. Curry is an actress, a chef, a bestselling cookbook author and an entrepreneur, and she called the role a dream come true. ... ## Mariah Carey Sings the Anthem at Super Bowl LXI Mariah Carey will sing the national anthem at Super Bowl LXI on February 14, 2027 at SoFi Stadium in Inglewood, 25 years after her 2002 Super Bowl anthem in New Orleans. Lainey Wilson sings America the …",
+  "hash": "1c521439e85e3eb8c5de99a185ea5f0cf37b748be2e193031e4830e6f4361244",
+  "notes": []
+ }
+}
