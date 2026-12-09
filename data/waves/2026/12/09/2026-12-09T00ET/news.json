@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-09T05:04:11+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 9, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-09T05:04:11+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "The Hindu Morning Digest: December 9, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-9-2026/article71793286.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "The revised needs of Indian States will have to be taken into account before India proceeds with negotiations on the Ganga Water Treaty, the government has ... Siegmund lost the first vote but prevailed on the second ballot with an absolute majority."
+   },
+   {
+    "title": "Globe at a glance: From Ukraine security talks to Trump's communications shake-up",
+    "url": "https://www.firstpost.com/world/globe-at-a-glance-from-ukraine-security-talks-to-trumps-communications-shake-up-14065348.html",
+    "source": "firstpost.com",
+    "published": "",
+    "excerpt": "Ukraine security talks: US envoy Jared Kushner says military representatives from the US, Ukraine, Britain, France, Germany, Italy, Poland, the European Union and Nato will meet in Brussels in the coming days to discuss post-war security arrangements and"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 9-Xinhua",
+    "url": "https://english.news.cn/20261209/7fd457ac43a140d899eb1f65a0433fe7/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Iran says 3 more \"violating\" oilers explode after hitting mines in Hormuz Strait Iran's armed forces said Tuesday three more \"violating\" oil tankers exploded and caught fire after hitting naval mines in the Strait of Hormuz within the preceding hours. In"
+   },
+   {
+    "title": "HT morning brief Dec 9: Cyclone Kani brews over Indian Ocean; Afghanistan hits ISI facility in Balochistan; Chennai tiger still at large and more | India News",
+    "url": "https://www.hindustantimes.com/india-news/ht-morning-news-brief-december-9-cyclone-kaani-afghanistan-strikes-isi-pak-facility-chennai-zoo-tiger-escape-saudi-houthis-harry-potter-101796783340541.html",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "## Cyclone Kaani to intensify into ‘severe’ cyclonic storm Cyclonic Storm Kaani, which formed over the East Equatorial Indian Ocean and adjoining Southwest Bay of Bengal, is likely to intensify into a ‘severe’ cyclonic storm by the evening of Wednesday, the India Meteorological Department (IMD) said. The storm is around 360 km south-southwest of Hambantota in Sri Lanka, 600 km south-southeast of Kanniyakumari in Tamil Nadu and 660 km south-southeast of Thiruvananthapuram in Kerala. It is also about 690 km east of Male in the Maldives. ... ## Afghanistan says its struck Pakistan’s ISI facility in Balochistan Afghanistan’s Taliban-led government on Wednesday said its forces carried out retaliatory drone strikes on a Pakistani intelligence facility in Balochistan. Twenty-four Pakistani intelligence and military personnel were killed or wounded, they claimed. The strikes follow Pakistani airstrikes inside Afghanistan earlier this week. Pakistan claimed it killed over 36 ‘terrorists’, while Afghan officials reported three security personnel killed and four injured."
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 9",
+    "url": "https://english.kyodonews.net/articles/-/93907",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "MOSCOW - The Russian Foreign Ministry warned Tuesday against Japan's plan to deploy long-range missiles with counterstrike capabilities to its northern main island of Hokkaido, calling the move \"absolutely unacceptable\" and a direct threat to Russia's"
+   },
+   {
+    "title": "Reuters World News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4018582-reuters-world-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "CEO worked with Meg ... The US Justice Department accused a Chinese businessman on Tuesday of working with Singaporean cloud firm Megaspeed to divert computer servers with Nvidia technology to China in violation of US export laws. ‌The federal indictment"
+   },
+   {
+    "title": "World news digest for December 9, 2026 | World Watch",
+    "url": "https://worldwatch.media/en/digest/2026-12-09",
+    "source": "worldwatch.media",
+    "published": "",
+    "excerpt": "## Summary Attacks on merchant ships in the Strait of Hormuz have spread to liquefied natural gas, with a Qatari LNG tanker catching fire after being struck, turning the standoff over the strait into a threat to energy shipping itself.⁠ 1 2 Iran's navy said two oil tankers that were in violation of regulations had struck naval mines east of the strait in the past few hours.⁠ 2 Vice President JD Vance said the United States is not engaged in major combat operations with Iran, while Foreign Minister Abbas Araghchi said Tehran is open to continuing talks with Vance's team.⁠ 3 4 The International Air Transport Association said global jet fuel prices have nearly doubled since the start of the year.⁠ 5 In Germany, Ulrich Siegmund of the Alternative for Germany was elected premier of Saxony-Anhalt in a second round with 44 votes, the first time an AfD politician has led a German state government.⁠ 6 In Africa, Ebola deaths in Congo reached a three-month high as renewed fighting displaced more than 100,000 people and forced health teams to curtail operations in some areas.⁠ 7 Treasury Secretary Scott Bessent said Iran will lose all of its oil income by the end of the month, so whether another tanker is hit in Hormuz before that deadline will be the next test for Iran.⁠ 8"
+   },
+   {
+    "title": "Morning Briefing: 5 Things to Know Today, December 9, 2026",
+    "url": "https://amk.news/article/morning-briefing-2026-12-09",
+    "source": "amk.news",
+    "published": "",
+    "excerpt": "Pentagon Threatens Troop Withdrawal ... Defense Secretary Pete Hegseth has drafted a contingency plan to halt military support for Ukraine and withdraw U.S. troops from Europe if Congress fails to pass a budget by Friday's government shutdown deadline."
+   },
+   {
+    "title": "Breaking News Live Updates, December 9: Saudi-led coalition says two Houthi cruise missiles intercepted over Riyadh region - The Times of India",
+    "url": "https://timesofindia.indiatimes.com/india/latest-india-world-news-live-updates-today-breaking-news-december-9-2026/liveblog/136571639.cms",
+    "source": "timesofindia.indiatimes.com",
+    "published": "",
+    "excerpt": "A California man convicted of deliberately starting one of the state's largest wildfires has been sentenced to 34 years to life in prison. ... According to prosecutors, Stout pushed a burning car down a gully in Chico in July 2024, sparking the Park"
+   },
+   {
+    "title": "09 December 2026 · Australia | The World in Summary",
+    "url": "https://worldinsummary.com/au/editions/2026-12-09/",
+    "source": "worldinsummary.com",
+    "published": "",
+    "excerpt": "### US Senate clears path for Trump’s nuclear technology deal with Saudi Arabia The US Senate rejected a motion to block a 30-year nuclear technology agreement with Saudi Arabia, clearing the way for the deal despite warnings about the kingdom’s position"
+   }
+  ],
+  "text": "[1] The Hindu Morning Digest: December 9, 2026 - The Hindu (thehindu.com)\nThe revised needs of Indian States will have to be taken into account before India proceeds with negotiations on the Ganga Water Treaty, the government has ... Siegmund lost the first vote but prevailed on the second ballot with an absolute majority.\n\n[2] Globe at a glance: From Ukraine security talks to Trump's communications shake-up (firstpost.com)\nUkraine security talks: US envoy Jared Kushner says military representatives from the US, Ukraine, Britain, France, Germany, Italy, Poland, the European Union and Nato will meet in Brussels in the coming days to discuss post-war security arrangements and\n\n[3] Daily World Briefing, Dec. 9-Xinhua (english.news.cn)\nIran says 3 more \"violating\" oilers explode after hitting mines in Hormuz Strait Iran's armed forces said Tuesday three more \"violating\" oil tankers exploded and caught fire after hitting naval mines in the Strait of Hormuz within the preceding hours. In\n\n[4] HT morning brief Dec 9: Cyclone Kani brews over Indian Ocean; Afghanistan hits ISI facility in Balochistan; Chennai tiger still at large and more | India News (hindustantimes.com)\n## Cyclone Kaani to intensify into ‘severe’ cyclonic storm Cyclonic Storm Kaani, which formed over the East Equatorial Indian Ocean and adjoining Southwest Bay of Bengal, is likely to intensify into a ‘severe’ cyclonic storm by the evening of Wednesday, the India Meteorological Department (IMD) said. The storm is around 360 km south-southwest of Hambantota in Sri Lanka, 600 km south-southeast of Kanniyakumari in Tamil Nadu and 660 km south-southeast of Thiruvananthapuram in Kerala. It is also about 690 km east of Male in the Maldives. ... ## Afghanistan says its struck Pakistan’s ISI facility …\n\n[5] Kyodo News Digest: Dec. 9 (english.kyodonews.net)\nMOSCOW - The Russian Foreign Ministry warned Tuesday against Japan's plan to deploy long-range missiles with counterstrike capabilities to its northern main island of Hokkaido, calling the move \"absolutely unacceptable\" and a direct threat to Russia's\n\n[6] Reuters World News Summary | International (devdiscourse.com)\nCEO worked with Meg ... The US Justice Department accused a Chinese businessman on Tuesday of working with Singaporean cloud firm Megaspeed to divert computer servers with Nvidia technology to China in violation of US export laws. ‌The federal indictment\n\n[7] World news digest for December 9, 2026 | World Watch (worldwatch.media)\n## Summary Attacks on merchant ships in the Strait of Hormuz have spread to liquefied natural gas, with a Qatari LNG tanker catching fire after being struck, turning the standoff over the strait into a threat to energy shipping itself.⁠ 1 2 Iran's navy said two oil tankers that were in violation of regulations had struck naval mines east of the strait in the past few hours.⁠ 2 Vice President JD Vance said the United States is not engaged in major combat operations with Iran, while Foreign Minister Abbas Araghchi said Tehran is open to continuing talks with Vance's team.⁠ 3 4 The International …\n\n[8] Morning Briefing: 5 Things to Know Today, December 9, 2026 (amk.news)\nPentagon Threatens Troop Withdrawal ... Defense Secretary Pete Hegseth has drafted a contingency plan to halt military support for Ukraine and withdraw U.S. troops from Europe if Congress fails to pass a budget by Friday's government shutdown deadline.\n\n[9] Breaking News Live Updates, December 9: Saudi-led coalition says two Houthi cruise missiles intercepted over Riyadh region - The Times of India (timesofindia.indiatimes.com)\nA California man convicted of deliberately starting one of the state's largest wildfires has been sentenced to 34 years to life in prison. ... According to prosecutors, Stout pushed a burning car down a gully in Chico in July 2024, sparking the Park\n\n[10] 09 December 2026 · Australia | The World in Summary (worldinsummary.com)\n### US Senate clears path for Trump’s nuclear technology deal with Saudi Arabia The US Senate rejected a motion to block a 30-year nuclear technology agreement with Saudi Arabia, clearing the way for the deal despite warnings about the kingdom’s position",
+  "hash": "87fc576bec54b290bd94e0b958ccbe4549361ac1686bb428821bfb08e1ddf899",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 9, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-09T05:04:21+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Federal Reserve interest rate decision preview: Hike expected",
+    "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "This fall’s inflation data, including the central bank’s preferred inflation gauge — the personal consumption expenditures price index (PCE) — indicates elevated inflation is going to stick around. The annual rate ... That’s its highest level since 2022."
+   },
+   {
+    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Los Angeles Times",
+    "url": "https://www.latimes.com/business/story/2026-12-08/fed-interest-rate-hike-anticipated-with-inflation-remaining-stubbornly-persistent",
+    "source": "latimes.com",
+    "published": "",
+    "excerpt": "At its last meeting in October, the Fed kept its short-term rate ... Core prices — which exclude the volatile food and energy categories — rose 3.3% in October from a year earlier, up from 3.1% in September, according to the Fed’s preferred measure."
+   },
+   {
+    "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+    "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "The consumer price index is seen finishing this year at 3.7% and falling to 2.6% next year and 2.4% ... Growth is also expected to weaken from 2.7% this year to 2.2% in 2028, or around potential, while the unemployment rate remains around 4.1% to 4.2%."
+   },
+   {
+    "title": "Falling Gas Prices Seen Driving November CPI Down, but Core Inflation Remains Elevated | Morningstar",
+    "url": "https://www.morningstar.com/economy/falling-gas-prices-seen-driving-november-cpi-down-core-inflation-remains-elevated",
+    "source": "morningstar.com",
+    "published": "",
+    "excerpt": "After a series of hot inflation reports, Thursday’s Consumer Price Index is expected to show inflation turning negative in November, thanks to falling gas prices. That said, core inflation, which excludes volatile energy and food categories, is forecast to remain stubbornly high. Economists predict the CPI decreased 0.1% in November after rising 0.4% in October, according to estimates compiled by FactSet. The annual inflation rate is expected to be 3.7%, holding steady since September at a pace well above the Fed’s 2.0% target. (The Bureau of Labor Statistics did not publish an annual inflation rate in October because of data disruptions from last year’s government shutdown.) Core inflation is expected to slow to 0.2% from 0.3% in October. Annual core inflation is seen accelerating to 2.9% from 2.6% in September. “I hesitate to say any one month is a turning point,” says Bernard Yaros, deputy chief US economist at Oxford Economics. But, he adds, if oil prices at least hold steady and no new supply shocks emerge, “you’ll see inflation moving toward [the Federal Reserve’s 2%] target” next year. Christopher Hodge, chief US economist at Natixis, agrees that inflation is likely to trend lower. “We’ve seen peak inflation,” he says. Still, economists say the Federal Reserve will need further evidence of a"
+   },
+   {
+    "title": "Report: Consumer spending holds steady despite persistent inflation",
+    "url": "https://phys.org/news/2026-12-consumer-steady-persistent-inflation.html",
+    "source": "phys.org",
+    "published": "",
+    "excerpt": "Year over year, prices rose 3.8% in October, up from 3.7% in September, 3.5% in ... Core PCE inflation, which excludes food and energy, was 3.3%. Despite rising inflation, consumer spending rose 0.3% for the month, matching the 0.3% rise in prices."
+   },
+   {
+    "title": "U.S. November CPI Report Due Thursday After Fed Decision | EconoTimes",
+    "url": "https://econotimes.com/U-S-November-CPI-Report-Due-Thursday-After-Fed-Decision-1784761",
+    "source": "econotimes.com",
+    "published": "",
+    "excerpt": "The U.S. Bureau of Labor Statistics (BLS) is scheduled to publish November consumer price index data after the Federal Reserve’s rate decision, making the release a follow-up test of the central bank’s 2027 outlook. The Fed’s decision is due at 2 p.m. ET (19:00 UTC) Wednesday, Dec. 9, while BLS has scheduled the CPI release for 8:30 a.m. ET (13:30 UTC) Thursday, Dec. 10. The later release cannot alter the December rate outcome. Its figures can be compared with the Fed’s latest 2027 projections for inflation and interest rates. October’s headline CPI rose 0.4% from the previous month. If November’s index matches October’s, the month-to-month change would be zero; the year-over-year measure would still compare November with November 2025. The reading’s composition includes core CPI, housing costs and core services excluding housing."
+   },
+   {
+    "title": "November CPI Report: What the Inflation Data Is Expected to Show | Kiplinger",
+    "url": "https://www.kiplinger.com/investing/economy/november-cpi-report-what-the-inflation-data-is-expected-to-show",
+    "source": "kiplinger.com",
+    "published": "",
+    "excerpt": "The BLS will release the November CPI report at 8:30 am Eastern Standard Time ... Headline CPI is expected to be down 0.1% from October to November, but up 3.7% year over year. Core CPI is forecast to rise 0.2% month over month and 2.9% year over year."
+   },
+   {
+    "title": "Inflation Monitor: Sinking Energy, Stubborn Core | Charles Schwab",
+    "url": "https://www.schwab.com/learn/story/inflation-monitor-can-energys-dip-offer-relief",
+    "source": "schwab.com",
+    "published": "",
+    "excerpt": "Core inflation—which excludes more volatile food and energy prices—remains elevated. The core Personal ... Expenditures (PCE) price index rose 3.3% from a year ago in October, its largest annual increase since November 2023. Both services and goods"
+   },
+   {
+    "title": "Fed models split on inflation as Warsh weighs a rate rise - The Rundown",
+    "url": "https://vestibg.com/2026/12/09/fed-models-split-on-inflation-as-warsh-weighs-a-rate-rise/",
+    "source": "vestibg.com",
+    "published": "",
+    "excerpt": "9 December 2026, 01:00 4 min read 34 reads Inflation remains elevated as the year ends, and there is still no consensus on how or why it stays so high. Even the Fed’s own models disagree, according to a recent note by Apollo chief economist Torsten Slok. The Fed’s two-day meeting began Tuesday and ends with a rate decision Wednesday. According to a Reuters poll, all 93 economists expect the central bank to raise rates by a quarter percentage point, bringing the benchmark range to 4% to 4.25%. Nearly 60% of the economists also anticipated another increase after December. According to Slok, the Federal Reserve Bank of St. Louis attributes nearly all elevated inflation to supply shocks. But the Federal Reserve Bank of San Francisco estimates that demand and supply factors contribute about equally, he says. > “The bottom line is that there is no consensus on whether inflation is elevated because of demand or supply,” Slok wrote. So for Fed Chair Kevin Warsh and his colleagues, that presents a difficult decision. Higher interest rates alone won’t solve the problem—the Fed can’t reverse tariffs, reopen disrupted shipping routes, or directly lower the price of oil. But raising borrowing costs can instead make mortgages, business investment, and consumer credit more expensive—slowing economic activity. ## Inflation still above Fed’s target The Federal Reserve’s inflation gauge—the personal consumption expenditures price index—rose 3.8% in October from a year earlier. That’s nearly double the Fed’s 2% annual target, a benchmark the central bank has struggled to achieve for years. And the latest consumer price index offers little evidence that price pressures disappeared. The Bureau of Labor Statistics reported that consumer prices increased 0.4% in October, following a 0.6% jump in September. Shelter accounted for more than 30% of October’s monthly increase in the overall index. Food prices climbed 0.5% and energy prices rose 0.7%, following a 5.2% increase in September. That persistence of inflation undercuts the progress the U.S. made in bringing prices under control after the pandemic-era inflation surge. ... President Donald Trump’s tariffs have increased the cost of imported goods and components, putting pressure on businesses that rely on global supply chains. The Iran war also created pressure from disruptions to oil shipments and energy infrastructure, pushing up fuel and transportation costs. Fed officials have also pointed to the AI boom as a source of inflation. Heavy investment in data centers, computing equipment, and energy infrastructure increased demand for certain goods and services, creating even more pressure on supplies. ... In October, the Federal Open Market Committee voted 10–2 to leave its benchmark interest rate unchanged at 3.75% to 4%. But policymakers were divided on how aggressively to respond, with Governor Lisa Cook and Cleveland Fed President Beth Hammack dissenting—preferring “to raise the target range for the federal funds rate by 1/4 percentage point at this meeting,” the Fed said a statement. That means policymakers broadly agreed inflation remained elevated but split on how quickly to respond. But Slok believes it’s possible to get back to the Fed’s 2% target. > “Our view is that 2026 marked the peak of the AI spending boom,” he wrote. “In 2027, aggregate demand will slow, and the magnitude of policy shocks will diminish. As a result, we expect inflation to gradually decline through 2027 and end the year close to the Fed’s 2% target.”"
+   },
+   {
+    "title": "Gas fell 22% in 10 weeks. Why the Fed may still hike twice | The Daily Ledger",
+    "url": "https://thedailyledgerus.com/2026-12-08-analysis-core-inflation-fed-second-hike-gas-prices/",
+    "source": "thedailyledgerus.com",
+    "published": "",
+    "excerpt": "| Measure | Latest reading | Period ... --- ... | Regular gasoline, U.S. average | $3.51/gal (from $4.48) | Sept. 21 to Nov. ... 1 | ... | Headline CPI | +3.7% | 12 months to Sept. | | Core CPI (no food, energy) | +2.6% | 12 months to Sept. ... |"
+   }
+  ],
+  "text": "[1] Federal Reserve interest rate decision preview: Hike expected (nbcnews.com)\nThis fall’s inflation data, including the central bank’s preferred inflation gauge — the personal consumption expenditures price index (PCE) — indicates elevated inflation is going to stick around. The annual rate ... That’s its highest level since 2022.\n\n[2] Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Los Angeles Times (latimes.com)\nAt its last meeting in October, the Fed kept its short-term rate ... Core prices — which exclude the volatile food and energy categories — rose 3.3% in October from a year earlier, up from 3.1% in September, according to the Fed’s preferred measure.\n\n[3] Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict (cnbc.com)\nThe consumer price index is seen finishing this year at 3.7% and falling to 2.6% next year and 2.4% ... Growth is also expected to weaken from 2.7% this year to 2.2% in 2028, or around potential, while the unemployment rate remains around 4.1% to 4.2%.\n\n[4] Falling Gas Prices Seen Driving November CPI Down, but Core Inflation Remains Elevated | Morningstar (morningstar.com)\nAfter a series of hot inflation reports, Thursday’s Consumer Price Index is expected to show inflation turning negative in November, thanks to falling gas prices. That said, core inflation, which excludes volatile energy and food categories, is forecast to remain stubbornly high. Economists predict the CPI decreased 0.1% in November after rising 0.4% in October, according to estimates compiled by FactSet. The annual inflation rate is expected to be 3.7%, holding steady since September at a pace well above the Fed’s 2.0% target. (The Bureau of Labor Statistics did not publish an annual …\n\n[5] Report: Consumer spending holds steady despite persistent inflation (phys.org)\nYear over year, prices rose 3.8% in October, up from 3.7% in September, 3.5% in ... Core PCE inflation, which excludes food and energy, was 3.3%. Despite rising inflation, consumer spending rose 0.3% for the month, matching the 0.3% rise in prices.\n\n[6] U.S. November CPI Report Due Thursday After Fed Decision | EconoTimes (econotimes.com)\nThe U.S. Bureau of Labor Statistics (BLS) is scheduled to publish November consumer price index data after the Federal Reserve’s rate decision, making the release a follow-up test of the central bank’s 2027 outlook. The Fed’s decision is due at 2 p.m. ET (19:00 UTC) Wednesday, Dec. 9, while BLS has scheduled the CPI release for 8:30 a.m. ET (13:30 UTC) Thursday, Dec. 10. The later release cannot alter the December rate outcome. Its figures can be compared with the Fed’s latest 2027 projections for inflation and interest rates. October’s headline CPI rose 0.4% from the previous month. If …\n\n[7] November CPI Report: What the Inflation Data Is Expected to Show | Kiplinger (kiplinger.com)\nThe BLS will release the November CPI report at 8:30 am Eastern Standard Time ... Headline CPI is expected to be down 0.1% from October to November, but up 3.7% year over year. Core CPI is forecast to rise 0.2% month over month and 2.9% year over year.\n\n[8] Inflation Monitor: Sinking Energy, Stubborn Core | Charles Schwab (schwab.com)\nCore inflation—which excludes more volatile food and energy prices—remains elevated. The core Personal ... Expenditures (PCE) price index rose 3.3% from a year ago in October, its largest annual increase since November 2023. Both services and goods\n\n[9] Fed models split on inflation as Warsh weighs a rate rise - The Rundown (vestibg.com)\n9 December 2026, 01:00 4 min read 34 reads Inflation remains elevated as the year ends, and there is still no consensus on how or why it stays so high. Even the Fed’s own models disagree, according to a recent note by Apollo chief economist Torsten Slok. The Fed’s two-day meeting began Tuesday and ends with a rate decision Wednesday. According to a Reuters poll, all 93 economists expect the central bank to raise rates by a quarter percentage point, bringing the benchmark range to 4% to 4.25%. Nearly 60% of the economists also anticipated another increase after December. According to Slok, the …\n\n[10] Gas fell 22% in 10 weeks. Why the Fed may still hike twice | The Daily Ledger (thedailyledgerus.com)\n| Measure | Latest reading | Period ... --- ... | Regular gasoline, U.S. average | $3.51/gal (from $4.48) | Sept. 21 to Nov. ... 1 | ... | Headline CPI | +3.7% | 12 months to Sept. | | Core CPI (no food, energy) | +2.6% | 12 months to Sept. ... |",
+  "hash": "f1cf93dcb9711d58ce3902a346bb88de29accbc22fb918162339924cd751a340",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 9, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-09T05:04:33+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Senate GOP debuts funding patch to scuttle House ‘jam’ - Live Updates - POLITICO",
+    "url": "https://www.politico.com/live-updates/2026/12/08/congress/senate-gop-debuts-funding-patch-to-scuttle-house-jam-01200588",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "12/08/2026, 10:05pm ET Top Senate Republicans released bill text Tuesday night of a stopgap bill to avert a government shutdown late Friday, as they race to lock in a broader agreement on extra military cash and domestic policy. ... Senators are"
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/09",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "threw his support behind a term limits proposal. Why it matters: It would be the crowning achievement of a generational revolt that has seen lawmakers in their 70s and 80s ousted from committee leadership roles, pressed into retirement and unseated in"
+   },
+   {
+    "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements | Courts News | Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements",
+    "source": "aljazeera.com",
+    "published": "",
+    "excerpt": "By Reuters and The Associated Press Published On 9 Dec 2026 9 Dec 2026 The United States Supreme Court has heard arguments in a case about the state of Arizona’s laws requiring proof of citizenship for voter registration. On Tuesday, the swing votes appeared to be two conservative justices: Brett Kavanaugh and Amy Coney Barrett. They questioned arguments both for and against the measures’ legality. At issue are a pair of measures that Arizona’s Republican-led legislature approved in 2022 to tighten voter security. They required voters to provide proof of citizenship to register for elections, or else risk being struck from the state voter rolls. In Tuesday’s case, Republican National Committee v Mi Familia Vota, the nine justices on the high court weighed whether Arizona’s measures could result in voter purges within 90 days of an election. The National Voter Registration Act of 1993 prohibits the systematic removal of voters during that 90-day period, sometimes referred to as a “quiet period” for voter list maintenance. The aim is to prevent the accidental disenfranchisement of eligible US voters, and the 1993 act does not prohibit individual removals in the case of voter fraud or ineligibility. But several groups, including the League of United Latin American Citizens (LULAC) and the Arizona Democracy Resource Center (ADRC), filed a complaint against the Arizona laws, warning they could be used to bypass any voter safeguards. Under President Donald Trump, they argued, the federal government has sought to disqualify or sequester lists of voters on the premise of combatting non-citizen voting. Those efforts, they say, were rife with errors that could put eligible voters at risk. Chief Justice John Roberts, however, appeared sceptical of the plaintiffs’ argument. “Isn’t it a little bit of a stretch to argue that Congress meant to prohibit states from removing noncitizens from the voter rolls when everybody agrees that noncitizens can’t vote in the first place?” Roberts asked Danielle Lang, a lawyer representing the groups. The court’s three left-leaning justices, however, appeared receptive to the groups’ complaints. “What they don’t want is eligible citizens to be purged without an adequate opportunity to prove they’re not ineligible,” said Justice Sonia Sotomayor. The Republican National Committee has backed Arizona’s proof-of-citizenship measures, as has the Trump administration. Trump has repeatedly spread false or unfounded rumours about US elections that critics say are designed to undermine voter confidence. While much of the Supreme Court’s six-member conservative majority seemed inclined to leave the Arizona measures in place, Kavanaugh and Barrett questioned Gilbert Dickey, the lawyer representing the Republican National Committee, about the limits of the laws. Kavanaugh, for instance, pressed him about why the 90-day quiet period existed. “Isn’t the background history of voter purges that, historically, it had removed eligible citizens from the rolls, creating confusion in the last period?” Kavanaugh asked. Arizona’s laws requiring documentary proof of citizenship have reached the Supreme Court before. In 2013, for instance, the high court weighed the case Arizona v Inter Tribal Council of Arizona, which argued that some identification requirements could disenfranchise voters who did not have access to documents like birth certificates or passports. In that case, the court ruled that such documents could not be required for voter registration in national elections, but that Arizona could ask for certain voter identification for state and local races. That allows Arizona residents to register as “federal only” voters without having to provide proof of citizenship. But if they want to participate in state and local elections, they generally must provide additional documents. In 2024, the Supreme Court also looked at Arizona’s 2022 measures, which were passed in the wake of Trump’s false claims that voter fraud deprived him of a victory in the 2020 presidential race. In that instance, the court’s nine justices ruled that state voter registration forms could continue to require proof of citizenship. Arizona is a swing state, having backed both Democrats and Republicans in statewide elections, and it was seen as a key battleground in recent presidential races."
+   },
+   {
+    "title": "Senate unveils text of bill to avert shutdown",
+    "url": "https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "The provisions include price-transparency legislation, a one-year-delay on a 15 percent cut to laboratory payments under Medicare, around a $4 billion increase in Medicare payments for doctors to offset an anticipated 2.3 percent reduction to lab payments"
+   },
+   {
+    "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – as it happened | US news | The Guardian",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "The deal provides for the US to develop Saudi nuclear infrastructure to generate energy, but also potentially opens the door for uranium enrichment to take place on Saudi territory, which could make it possible for the kingdom to develop a nuclear weapon."
+   },
+   {
+    "title": "House Republicans unveil funding bill ahead of shutdown deadline",
+    "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-supreme-court-voting-congress-shutdown-live-updates-rcna613387",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "Alexandria Ocasio-Cortez, D-N.Y., announced this morning that she will run for Senate in 2028 to succeed Chuck Schumer of New York, two days after the longtime Democratic leader announced he won’t seek re-election. That means she won't be running for"
+   },
+   {
+    "title": "House, Senate Republicans remain split as shutdown deadline nears",
+    "url": "https://www.usatoday.com/story/news/politics/2026/12/08/house-senate-republicans-split-shutdown-looming/93142743007/",
+    "source": "usatoday.com",
+    "published": "",
+    "excerpt": "That megabill could include more Pentagon funding, a farm bill, an annual defense policy bill and an aviation safety package. ... The intraparty disagreements – a theme that has persisted throughout the 119th Congress, despite Republicans controlling"
+   },
+   {
+    "title": "Live updates: Congress races to fund government before shutdown deadline; House releases CR",
+    "url": "https://thehill.com/homenews/administration/6264853-live-updates-trump-congress-government-shutdown/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "With the 2028 races starting to take shape, Rep. Alexandria ... announced Tuesday morning she would run for Senate Minority Leader Chuck Schumer’s (D-N.Y.) seat as he retires after this term. Anticipation had long been building around her decision."
+   },
+   {
+    "title": "Republicans pursue different paths to avoid a government shutdown, complicating prospects",
+    "url": "https://apnews.com/article/congress-shutdown-government-funding-516ec15186510b1d87525d4340ddf67c",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Senate Democrats are also pushing priorities that could make it hard to reach a deal, namely their insistence that the funding bill cut off spending for offensive military operations against Iran, including the blockade of Iranian ports. In exchange, they"
+   },
+   {
+    "title": "Reuters US Domestic News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4018580-reuters-us-domestic-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Progressive US ... Ocasio-Cortez's announcement, the first for the newly ⁠open US Senate seat for New York, also reshapes the Democratic presidential field by taking one of the party's most prominent left-wing voices out of contention for the White House."
+   }
+  ],
+  "text": "[1] Senate GOP debuts funding patch to scuttle House ‘jam’ - Live Updates - POLITICO (politico.com)\n12/08/2026, 10:05pm ET Top Senate Republicans released bill text Tuesday night of a stopgap bill to avert a government shutdown late Friday, as they race to lock in a broader agreement on extra military cash and domestic policy. ... Senators are\n\n[2] Politics & Policy - Axios (axios.com)\nthrew his support behind a term limits proposal. Why it matters: It would be the crowning achievement of a generational revolt that has seen lawmakers in their 70s and 80s ousted from committee leadership roles, pressed into retirement and unseated in\n\n[3] US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements | Courts News | Al Jazeera (aljazeera.com)\nBy Reuters and The Associated Press Published On 9 Dec 2026 9 Dec 2026 The United States Supreme Court has heard arguments in a case about the state of Arizona’s laws requiring proof of citizenship for voter registration. On Tuesday, the swing votes appeared to be two conservative justices: Brett Kavanaugh and Amy Coney Barrett. They questioned arguments both for and against the measures’ legality. At issue are a pair of measures that Arizona’s Republican-led legislature approved in 2022 to tighten voter security. They required voters to provide proof of citizenship to register for elections, …\n\n[4] Senate unveils text of bill to avert shutdown (thehill.com)\nThe provisions include price-transparency legislation, a one-year-delay on a 15 percent cut to laboratory payments under Medicare, around a $4 billion increase in Medicare payments for doctors to offset an anticipated 2.3 percent reduction to lab payments\n\n[5] Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – as it happened | US news | The Guardian (theguardian.com)\nThe deal provides for the US to develop Saudi nuclear infrastructure to generate energy, but also potentially opens the door for uranium enrichment to take place on Saudi territory, which could make it possible for the kingdom to develop a nuclear weapon.\n\n[6] House Republicans unveil funding bill ahead of shutdown deadline (nbcnews.com)\nAlexandria Ocasio-Cortez, D-N.Y., announced this morning that she will run for Senate in 2028 to succeed Chuck Schumer of New York, two days after the longtime Democratic leader announced he won’t seek re-election. That means she won't be running for\n\n[7] House, Senate Republicans remain split as shutdown deadline nears (usatoday.com)\nThat megabill could include more Pentagon funding, a farm bill, an annual defense policy bill and an aviation safety package. ... The intraparty disagreements – a theme that has persisted throughout the 119th Congress, despite Republicans controlling\n\n[8] Live updates: Congress races to fund government before shutdown deadline; House releases CR (thehill.com)\nWith the 2028 races starting to take shape, Rep. Alexandria ... announced Tuesday morning she would run for Senate Minority Leader Chuck Schumer’s (D-N.Y.) seat as he retires after this term. Anticipation had long been building around her decision.\n\n[9] Republicans pursue different paths to avoid a government shutdown, complicating prospects (apnews.com)\nSenate Democrats are also pushing priorities that could make it hard to reach a deal, namely their insistence that the funding bill cut off spending for offensive military operations against Iran, including the blockade of Iranian ports. In exchange, they\n\n[10] Reuters US Domestic News Summary | International (devdiscourse.com)\nProgressive US ... Ocasio-Cortez's announcement, the first for the newly ⁠open US Senate seat for New York, also reshapes the Democratic presidential field by taking one of the party's most prominent left-wing voices out of contention for the White House.",
+  "hash": "078bd402db8f8c82ee71aa4a789fca7a7496ba1781b0c6acc1e50309c97297c5",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 9, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-09T05:04:44+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4018548-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Kpop group NewJeans will release its first new album in ... Haerin and Hyein are ‌set to return with a new ‌album in the first half of next year and have been working on their comeback, hoping to show ​their growth as artists, ADOR said in a statement."
+   },
+   {
+    "title": "'Isn't dramatic': Pink files for divorce",
+    "url": "https://www.thenewdaily.com.au/life/entertainment/celebrity/2026/12/09/pink-divorce",
+    "source": "thenewdaily.com.au",
+    "published": "",
+    "excerpt": "Singer Pink has confirmed her split from husband of nearly 21 years Carey Hart after weeks of speculation. The So What hit-maker said their separation wasn’t sudden or dramatic, and they remained friends. The 47-year-old filed for uncontested divorce from the 51-year-old ex-motocross rider in New York on Tuesday (local time), according to People. They both issued a statement to their social media accounts confirming the end of their marriage. “After more than 20 years, a lot of love, and plenty of growing up together, Carey and I have decided to end our marriage,” Pink posted to Instagram. “This wasn’t sudden, and it isn’t dramatic. We’ve taken our time and worked hard to do this the right way, quietly and privately, for the two people who matter most to us: Willow and Jameson."
+   },
+   {
+    "title": "'You Can See Everything's Nathan Fielder Named Time's 2026 Entertainer Of The Year",
+    "url": "https://deadline.com/2026/12/nathan-fielder-time-entertainer-of-the-year-2026-1237245049/",
+    "source": "deadline.com",
+    "published": "",
+    "excerpt": "closing out 2026 as Time magazine’s Entertainer of the Year after ... . The Canadian writer, producer, and comedian co-directed the doc alongside Lance Oppenheim, following Elizabeth Holmes in the days leading up to serving her 11-year prison sentence."
+   },
+   {
+    "title": "Curry Family Expands Broadway Ties, Ayesha To Star In \"Chicago\"",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/curry-family-expands-broadway-ties-010659666.html",
+    "source": "yahoo.com",
+    "published": "",
+    "excerpt": "Stephen Curry has spent his career in arenas, but on Monday he was cheering from the cheap seats of social media. Shortly after his wife Ayesha's Broadway debut was announced, the Warriors' star posted on Instagram, \"Let me introduce you to Roxie Hart,\" alongside the show's poster. His caption traced her path from Canada to the Bay Area to Broadway. Ayesha Curry revealed the news on \"CBS Mornings,\" saying her husband was the first person to congratulate her. She will make her Broadway debut as Roxie Hart in *Chicago* in a six-week run starting Feb. 8, 2027. Performances at the Ambassador Theatre run through March 21, 2027. The celebration follows a rough stretch. After fans criticized a kissing scene in her holiday movie, Steph came out in support of his wife, and in November his former teammates Nick Young and Gilbert Arenas called Ayesha a \"blemish\" on his family."
+   },
+   {
+    "title": "Entertainment Buzz | The Shillong Times",
+    "url": "https://theshillongtimes.com/2026/12/09/entertainment-buzz-594/",
+    "source": "theshillongtimes.com",
+    "published": "",
+    "excerpt": "Amitabh Bachchan resumes shoot for Kalki 2 Superstar Amitabh Bachchan said he has started shooting for his next film Kalki 2898 AD following a break advised by the doctors. Bachchan shared pictures alongside his co-actor Prabhas on his official blog on Tuesday and said he has a ‘humble and loving presence’. ‘Have never like to delay the Blog connect each day , but at times the circumstance become preventive – like for the past few days…KALKI 2 has begun its short shoot schedule with me , ending a few hours ago with the stratospheric super star – PRABAAS,’ he wrote. ‘A most humble and loving presence – respect and reverence to his elders ever and mostly is dedication despite all this to his work .. in admiration and great love for this World renowned Talent,’ he added. (PTI) Sanki makers release first poster of Ahan Shetty, Medha Rana’s film The makers of Ahan Shetty and Medha Rana-starrer Sanki have released the first look poster of the film. Shetty also shared the poster on his Instagram handle on Monday, which featured him shielding Rana from the crowd. ‘Mohabbat chheeni ya looti nahin jaa saktiâ?¦ Sirf jeeti jaa sakti haiâ?¦A Sanki love story with a fierce, unapologetic force. #Sanki Motion Poster out now,’ read the caption, Sanki is directed by Tinu Suresh Desai, whose credits include films such as Rustom, and is said to be a love story with “loads of emotions and raw and explosive action, according to a press release Sanki reunites Shetty and Rana, who earlier starred in Border 2. (PTI) Zac Efron, Michelle Randolph to feature in Winter Games Actor Zac Efron, whose credits include films such as The Iron Claw and Ricky Stanicky, and Scream star Michelle Randolph to feature in Netflix’s Winter Games. The film follows athletes whose unexpected romance unfolds against the backdrop of the Winter Games, testing their focus as they pursue success on sport’s biggest stage. It is directed by Paul Downs Colaizzo and produced by Tim White and Trevor White (of Star Thrower Entertainment), alongside Miles Teller, according to entertainment news outlet Deadline. Other details about the project are kept under wraps. Efron had his breakthrough with a role as Troy Bolton in High School Musical. Randolph made her acting debut in 2017, but it was her role in Taylor Sheridan Yellowstone prequel series 1923, in which she essayed the role of Elizabeth Strafford, that resulted in her breakthrough."
+   },
+   {
+    "title": "December 9, 2026 - Media Solutions in BlackNewss Diversity",
+    "url": "https://www.blacknewss.com/2026/12/09/",
+    "source": "blacknewss.com",
+    "published": "",
+    "excerpt": "- ## Emmy-Winner John Larroquette Starred In A Popular Hallmark Detective Series December 9, 2026 Blacknewss.com Some fans may not be aware of ... - ## LL Cool J’s Wife Says She Gave Him the Silent Treatment Over One Music Video That Went Too Far"
+   },
+   {
+    "title": "The Hollywood Reporter – Podkey",
+    "url": "https://podkey.fm/sources/the-hollywood-reporter",
+    "source": "podkey.fm",
+    "published": "",
+    "excerpt": "### ‘Scream 8’ Moving Forward with Star Isabel May and Directors Vanessa and Joseph Winter After their breakout with Deadstream, Vanessa and Joseph Winter are set to direct another project with Divide/Conquer producers. ... May will reprise her role as"
+   },
+   {
+    "title": "December 2026 – Deadline",
+    "url": "https://deadline.com/2026/12/",
+    "source": "deadline.com",
+    "published": "",
+    "excerpt": "### ... Acme’ Lands Streaming Date On Paramount+ Following Golden Globe Nom EXCLUSIVE: Paramount+ will have the streaming window for Ketchup Entertainment’s save of Warner Bros’ Coyote Vs. Acme. ... ., Canada, UK, Ireland, Australia, France and Italy."
+   },
+   {
+    "title": "Entertainment News | The Brief",
+    "url": "https://www.thebrief.news/en/standard/category/entertainment",
+    "source": "thebrief.news",
+    "published": "",
+    "excerpt": "## A$AP Rocky's \"F**kin' Problems\" Certified Diamond The RIAA has certified A$AP Rocky's 2012 single \"F**kin' Problems\" featuring Drake, 2 Chainz and Kendrick Lamar as diamond, its first diamond plaque for Rocky. The certification also extends Drake's record count of diamond plaques to 20. ... Isabel May will reprise her role as Sidney Prescott's daughter in Scream 8, from Spyglass and Paramount, with Vanessa and Joseph Winter directing from a draft by Guy Busick. Deadline reported the casting on 9 December 2026, citing Variety's earlier report."
+   },
+   {
+    "title": "2026년 12월 9일 K-pop 소식: 컴백·발매·생일·뉴스 | 케이팝투데이",
+    "url": "https://k-poptoday.com/daily/2026-12-09",
+    "source": "k-poptoday.com",
+    "published": "",
+    "excerpt": "## 12월 9일 컴백·앨범 발매 1건 - 오늘 정규 공식 엔믹스 N=MIXX 2026.12.09 (수) · JYP엔터테인먼트 ## 12월 9일 콘서트·팬미팅 1건 - 진행 중 콘서트 공식 플라이 투 더 스카이 2026 FLY TO THE SKY TOUR : ll 2026.12.05 (토) ~ 12.13 (일) ... - 슈퍼주니어-D&E, 데뷔 15주년 정규 2집…내년 1월 4일 컴백슈퍼주니어-D&E · mediapen.com · 11:46"
+   }
+  ],
+  "text": "[1] Reuters Entertainment News Summary | International (devdiscourse.com)\nKpop group NewJeans will release its first new album in ... Haerin and Hyein are ‌set to return with a new ‌album in the first half of next year and have been working on their comeback, hoping to show ​their growth as artists, ADOR said in a statement.\n\n[2] 'Isn't dramatic': Pink files for divorce (thenewdaily.com.au)\nSinger Pink has confirmed her split from husband of nearly 21 years Carey Hart after weeks of speculation. The So What hit-maker said their separation wasn’t sudden or dramatic, and they remained friends. The 47-year-old filed for uncontested divorce from the 51-year-old ex-motocross rider in New York on Tuesday (local time), according to People. They both issued a statement to their social media accounts confirming the end of their marriage. “After more than 20 years, a lot of love, and plenty of growing up together, Carey and I have decided to end our marriage,” Pink posted to Instagram. …\n\n[3] 'You Can See Everything's Nathan Fielder Named Time's 2026 Entertainer Of The Year (deadline.com)\nclosing out 2026 as Time magazine’s Entertainer of the Year after ... . The Canadian writer, producer, and comedian co-directed the doc alongside Lance Oppenheim, following Elizabeth Holmes in the days leading up to serving her 11-year prison sentence.\n\n[4] Curry Family Expands Broadway Ties, Ayesha To Star In \"Chicago\" (yahoo.com)\nStephen Curry has spent his career in arenas, but on Monday he was cheering from the cheap seats of social media. Shortly after his wife Ayesha's Broadway debut was announced, the Warriors' star posted on Instagram, \"Let me introduce you to Roxie Hart,\" alongside the show's poster. His caption traced her path from Canada to the Bay Area to Broadway. Ayesha Curry revealed the news on \"CBS Mornings,\" saying her husband was the first person to congratulate her. She will make her Broadway debut as Roxie Hart in *Chicago* in a six-week run starting Feb. 8, 2027. Performances at the Ambassador …\n\n[5] Entertainment Buzz | The Shillong Times (theshillongtimes.com)\nAmitabh Bachchan resumes shoot for Kalki 2 Superstar Amitabh Bachchan said he has started shooting for his next film Kalki 2898 AD following a break advised by the doctors. Bachchan shared pictures alongside his co-actor Prabhas on his official blog on Tuesday and said he has a ‘humble and loving presence’. ‘Have never like to delay the Blog connect each day , but at times the circumstance become preventive – like for the past few days…KALKI 2 has begun its short shoot schedule with me , ending a few hours ago with the stratospheric super star – PRABAAS,’ he wrote. ‘A most humble and loving …\n\n[6] December 9, 2026 - Media Solutions in BlackNewss Diversity (blacknewss.com)\n- ## Emmy-Winner John Larroquette Starred In A Popular Hallmark Detective Series December 9, 2026 Blacknewss.com Some fans may not be aware of ... - ## LL Cool J’s Wife Says She Gave Him the Silent Treatment Over One Music Video That Went Too Far\n\n[7] The Hollywood Reporter – Podkey (podkey.fm)\n### ‘Scream 8’ Moving Forward with Star Isabel May and Directors Vanessa and Joseph Winter After their breakout with Deadstream, Vanessa and Joseph Winter are set to direct another project with Divide/Conquer producers. ... May will reprise her role as\n\n[8] December 2026 – Deadline (deadline.com)\n### ... Acme’ Lands Streaming Date On Paramount+ Following Golden Globe Nom EXCLUSIVE: Paramount+ will have the streaming window for Ketchup Entertainment’s save of Warner Bros’ Coyote Vs. Acme. ... ., Canada, UK, Ireland, Australia, France and Italy.\n\n[9] Entertainment News | The Brief (thebrief.news)\n## A$AP Rocky's \"F**kin' Problems\" Certified Diamond The RIAA has certified A$AP Rocky's 2012 single \"F**kin' Problems\" featuring Drake, 2 Chainz and Kendrick Lamar as diamond, its first diamond plaque for Rocky. The certification also extends Drake's record count of diamond plaques to 20. ... Isabel May will reprise her role as Sidney Prescott's daughter in Scream 8, from Spyglass and Paramount, with Vanessa and Joseph Winter directing from a draft by Guy Busick. Deadline reported the casting on 9 December 2026, citing Variety's earlier report.\n\n[10] 2026년 12월 9일 K-pop 소식: 컴백·발매·생일·뉴스 | 케이팝투데이 (k-poptoday.com)\n## 12월 9일 컴백·앨범 발매 1건 - 오늘 정규 공식 엔믹스 N=MIXX 2026.12.09 (수) · JYP엔터테인먼트 ## 12월 9일 콘서트·팬미팅 1건 - 진행 중 콘서트 공식 플라이 투 더 스카이 2026 FLY TO THE SKY TOUR : ll 2026.12.05 (토) ~ 12.13 (일) ... - 슈퍼주니어-D&E, 데뷔 15주년 정규 2집…내년 1월 4일 컴백슈퍼주니어-D&E · mediapen.com · 11:46",
+  "hash": "4c16370314268bdc75925a727fea99de5cf39bd20027a6d4560cd971282d4ad9",
+  "notes": []
+ }
+}
