@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-09T13:04:11+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 9, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-09T13:04:11+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Iran-backed Houthis hit Saudi skyscraper | AP News",
+    "url": "https://apnews.com/newsletter/morning-wire/december-9-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "## Iran-backed Houthi rebels strike skyscraper in Saudi capital An aerial attack early Wednesday struck the Kingdom Tower, one of the Saudi capital’s most prominent skyscrapers, injuring at least 13 people, according to authorities and the building’s owner. Read more. What to know: - Officials blamed the strike on the Houthi rebels, who have repeatedly managed to hit targets in the oil-rich kingdom. The strike came hours after Houthi military spokesman Yahya Saree warned residents to evacuate the skyscraper and the surrounding area. It was not immediately clear how severely the building, also known as Kingdom Centre, was damaged. It was the"
+   },
+   {
+    "title": "Morning Briefing: Dec. 9, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-9-2026/4152609",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "The US Commerce Department issued a final rule removing Syria from its terrorism support and arms embargo export control categories, according to a filing in the Federal Register. The Bureau of Industry and Security said the final rule reflects \"changes in the relationship between the United States and Syria\" and aims to boost US commercial engagement in support of economic and strategic interests. The measure, scheduled for publication Thursday, moves Syria into Country Group B, a less restrictive trade category. - Germany’s AfD wins first-ever state premiership as Siegmund takes Saxony-Anhalt Ulrich Siegmund of the anti-immigrant AfD was elected premier of the eastern state of Saxony-Anhalt, becoming the first AfD politician to lead a German state government. Siegmund secured 44 votes in the second round of a secret ballot in the Magdeburg state parliament, surpassing the absolute majority of 42 required in the first two rounds. Center-right CDU candidate Tamara Zieschang received 25 votes. The socialist Left Party’s Eva von Angern received 9 votes, and five lawmakers abstained. In the first round earlier in the day, Siegmund had fallen one vote short with 41 ballots, two more than his party’s 39 seats."
+   },
+   {
+    "title": "The 7 things to know for Wednesday, December 9 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/09/7-things-know-wednesday-december-9/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The CIA is sharing secret economic intelligence with top AI companies, officials say. ... The briefings, which have not previously been reported, are aimed at helping domestic firms keep their lead over China as AI ... firms to give them an advantage."
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 9",
+    "url": "https://english.kyodonews.net/articles/-/93907",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "N. ... TOKYO - North Korea fired at least two ballistic missiles eastward on Wednesday, with the missiles believed to have fallen outside Japan's exclusive economic zone and no damage reported to Japanese vessels or aircraft, the Defense ... Launched"
+   },
+   {
+    "title": "The Hindu Morning Digest: December 9, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-9-2026/article71793286.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### India signals Ganga Water Treaty will have to be renegotiated The revised needs of Indian States will have to be taken into account before India proceeds with negotiations on the Ganga Water Treaty, the government has signalled, indicating that New"
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/12/09/nx-s1-6064816/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "December 9, 2026 4:43 AM ET Heard on Morning Edition ... Leila Fadel A Martínez Man accused of working with Megaspeed to smuggle Nvidia chips into China, Supreme Court to hear case on third country deportations, Fed expected to raise interest rates."
+   },
+   {
+    "title": "Daily World Briefing, Dec. 9-Xinhua",
+    "url": "https://english.news.cn/20261209/7fd457ac43a140d899eb1f65a0433fe7/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Trump calls for harsher punishment over fatal attack on Chinese chef in New York U.S. President Donald Trump on Monday called for harsher punishment for the youngest suspect in the fatal attack on a Chinese chef in the New York City subway, saying he"
+   },
+   {
+    "title": "Houthis Hit Riyadh; Israel Votes Thursday: world news, December 9, 2026 | One Turn",
+    "url": "https://oneturn.news/day/2026-12-09/",
+    "source": "oneturn.news",
+    "published": "",
+    "excerpt": "### AfD's ... Lawmakers in Saxony-Anhalt elected Ulrich Siegmund of the AfD as state premier after two rounds of voting. He is the first far-right state leader in Germany since World War II. Chancellor Friedrich Merz called it a profound turning point."
+   },
+   {
+    "title": "Morning Edition for December 9, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6031196/morning-edition-for-december-9-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### DOJ accuses businessman of working with Megaspeed to smuggle Nvidia chips into China by Shannon Bond, Leila Fadel ... ### Alexandria Ocasio-Cortez announces run for U.S. ... ### CIA interfered with 'Havana syndrome' research, government report"
+   },
+   {
+    "title": "HT morning brief Dec 9: Cyclone Kani brews over Indian Ocean; Afghanistan hits ISI facility in Balochistan; Chennai tiger still at large and more | India News",
+    "url": "https://www.hindustantimes.com/india-news/ht-morning-news-brief-december-9-cyclone-kaani-afghanistan-strikes-isi-pak-facility-chennai-zoo-tiger-escape-saudi-houthis-harry-potter-101796783340541.html",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "## ... Cyclonic Storm Kaani, which formed over the East Equatorial Indian Ocean and adjoining Southwest Bay of Bengal, is likely to intensify into a ‘severe’ cyclonic storm by the evening of Wednesday, the India Meteorological Department (IMD) said."
+   }
+  ],
+  "text": "[1] Iran-backed Houthis hit Saudi skyscraper | AP News (apnews.com)\n## Iran-backed Houthi rebels strike skyscraper in Saudi capital An aerial attack early Wednesday struck the Kingdom Tower, one of the Saudi capital’s most prominent skyscrapers, injuring at least 13 people, according to authorities and the building’s owner. Read more. What to know: - Officials blamed the strike on the Houthi rebels, who have repeatedly managed to hit targets in the oil-rich kingdom. The strike came hours after Houthi military spokesman Yahya Saree warned residents to evacuate the skyscraper and the surrounding area. It was not immediately clear how severely the building, also …\n\n[2] Morning Briefing: Dec. 9, 2026 (aa.com.tr)\nThe US Commerce Department issued a final rule removing Syria from its terrorism support and arms embargo export control categories, according to a filing in the Federal Register. The Bureau of Industry and Security said the final rule reflects \"changes in the relationship between the United States and Syria\" and aims to boost US commercial engagement in support of economic and strategic interests. The measure, scheduled for publication Thursday, moves Syria into Country Group B, a less restrictive trade category. - Germany’s AfD wins first-ever state premiership as Siegmund takes …\n\n[3] The 7 things to know for Wednesday, December 9 - The Washington Post (washingtonpost.com)\nThe CIA is sharing secret economic intelligence with top AI companies, officials say. ... The briefings, which have not previously been reported, are aimed at helping domestic firms keep their lead over China as AI ... firms to give them an advantage.\n\n[4] Kyodo News Digest: Dec. 9 (english.kyodonews.net)\nN. ... TOKYO - North Korea fired at least two ballistic missiles eastward on Wednesday, with the missiles believed to have fallen outside Japan's exclusive economic zone and no damage reported to Japanese vessels or aircraft, the Defense ... Launched\n\n[5] The Hindu Morning Digest: December 9, 2026 - The Hindu (thehindu.com)\n#### India signals Ganga Water Treaty will have to be renegotiated The revised needs of Indian States will have to be taken into account before India proceeds with negotiations on the Ganga Water Treaty, the government has signalled, indicating that New\n\n[6] Morning news brief : NPR (npr.org)\nDecember 9, 2026 4:43 AM ET Heard on Morning Edition ... Leila Fadel A Martínez Man accused of working with Megaspeed to smuggle Nvidia chips into China, Supreme Court to hear case on third country deportations, Fed expected to raise interest rates.\n\n[7] Daily World Briefing, Dec. 9-Xinhua (english.news.cn)\nTrump calls for harsher punishment over fatal attack on Chinese chef in New York U.S. President Donald Trump on Monday called for harsher punishment for the youngest suspect in the fatal attack on a Chinese chef in the New York City subway, saying he\n\n[8] Houthis Hit Riyadh; Israel Votes Thursday: world news, December 9, 2026 | One Turn (oneturn.news)\n### AfD's ... Lawmakers in Saxony-Anhalt elected Ulrich Siegmund of the AfD as state premier after two rounds of voting. He is the first far-right state leader in Germany since World War II. Chancellor Friedrich Merz called it a profound turning point.\n\n[9] Morning Edition for December 9, 2026 : NPR (npr.org)\n### DOJ accuses businessman of working with Megaspeed to smuggle Nvidia chips into China by Shannon Bond, Leila Fadel ... ### Alexandria Ocasio-Cortez announces run for U.S. ... ### CIA interfered with 'Havana syndrome' research, government report\n\n[10] HT morning brief Dec 9: Cyclone Kani brews over Indian Ocean; Afghanistan hits ISI facility in Balochistan; Chennai tiger still at large and more | India News (hindustantimes.com)\n## ... Cyclonic Storm Kaani, which formed over the East Equatorial Indian Ocean and adjoining Southwest Bay of Bengal, is likely to intensify into a ‘severe’ cyclonic storm by the evening of Wednesday, the India Meteorological Department (IMD) said.",
+  "hash": "815898c636f054f8042811f786037e9300be04a78528e98cfb307668b5f39ac5",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 9, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-09T13:04:25+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Federal Reserve expected to raise interest rates, ratcheting up inflation fight - ABC News",
+    "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377",
+    "source": "abcnews.com",
+    "published": "",
+    "excerpt": "The Personal Consumption Expenditures price index, the Fed's preferred gauge of inflation, climbed at an annual rate of 3.8% in October, accelerating from an annual pace of 3.6% a month earlier, according to a government report issued last month. That"
+   },
+   {
+    "title": "Fed interest rate decision December 2026: Live updates",
+    "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "That's why markets will turn quickly to the Fed's updated \"dot plot\" projections on where it sees rates heading in coming years. The Summary of Economic Projections also includes a collective outlook for gross domestic product, unemployment and inflation."
+   },
+   {
+    "title": "Market Minute: Falling oil and gas prices to dampen inflation",
+    "url": "https://realeconomy.rsmus.com/market-minute-expect-november-inflation-be-flat-driven-by-falling-energy-prices/",
+    "source": "realeconomy.rsmus.com",
+    "published": "",
+    "excerpt": "We expect the Consumer Price Index to be unchanged for November when the data is released on Thursday as declines in gasoline, diesel and fuel oil costs provide relief to households. Because of those declining prices, however, risk to the top-line estimate resides to the downside and we could observe a negative print in the November CPI report. On an annual basis, we expect the CPI to rise by 3.8% for November. Core inflation, which excludes the more volatile energy and food components, will most likely increase by 0.27% (reported as 0.3%) on the month and by 2.9% from one year ago."
+   },
+   {
+    "title": "Fed poised to unveil rate hike, updated policymaker projections By Reuters",
+    "url": "https://www.investing.com/news/economy-news/fed-poised-to-unveil-rate-hike-updated-policymaker-projections-5075966",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 9 (Reuters) - The US central bank is expected to hike interest rates by a quarter of a percentage point on Wednesday, but new economic projections and Federal Reserve Chair Kevin Warsh’s post-meeting press conference will show how much more officials expect to tighten borrowing costs next year to curb high inflation. Since the Fed’s last meeting in late October, when it left rates unchanged, key measures of inflation have strengthened and officials have grown more skeptical that price pressures will ease on their own without tighter monetary policy to restrain credit and curb household and business spending. The central bank’s latest — and perhaps final — quarterly Summary of Economic Projections will give a sense of how much higher rates will need to go to ease inflation, with investors currently anticipating two more quarter-percentage-point increases in 2027. ... Deflation — a broad-based decline in prices — is relatively rare and typically occurs during economic crises or recessions, not in an economy most recently clocked as growing at a rapid 4.3% annualized rate. Alongside that brisk growth, government data shows inflation remains more than a percentage point above the Fed’s 2% target and has gained speed since the October 27-28 policy meeting. Moreover, many Fed policymakers worry inflation is broadening beyond what could be explained by factors that central bankers might judge as temporary, such as the tariffs imposed by Trump and the high oil prices tied to the US-Israeli war with Iran."
+   },
+   {
+    "title": "The Fed's Rate Hike Puts Its Inflation and Job-Market Dilemma in Focus - Business Insider",
+    "url": "https://www.businessinsider.com/fed-rate-hike-inflation-jobs-data-stock-market-investors-outlook-2026-12",
+    "source": "businessinsider.com",
+    "published": "",
+    "excerpt": "Officials would ... On the other hand, a cool reading could give the Fed room to hit pause and let the economy breathe. But that risks letting inflation linger and fester, eating into consumer purchasing power, household savings, and investment returns."
+   },
+   {
+    "title": "Wall Street sees the Fed walking a tightrope on rates after hikes By Reuters",
+    "url": "https://www.investing.com/news/economy-news/wall-street-sees-the-fed-walking-a-tightrope-on-rates-after-hikes-5075437",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "NEW YORK, Dec 9 (Reuters) - Traders are betting the Federal Reserve will raise interest rates several more times after Wednesday’s widely expected quarter-point increase. After that, it gets complicated. Fed funds futures show short-term rates peaking near 4.71% in September 2027, up from 3.89% now, reflecting an expectation that policymakers will push rates higher to bring down stubborn inflation. Futures then show rates falling to 4.6% by early 2028 — a bet that the central bank will have to pivot quickly to support economic growth. \"Market expectations are that the rate hikes we’re going through right now will be short-lived,\" said Guy LeBas, chief fixed income strategist at Janney Montgomery Scott. He said this view likely reflects a wager that the Fed will \"tighten too far,\" or that the current inflation impulse will \"fade materially\" by spring. ... INFLATION QUESTIONS The Fed is expected to keep raising rates because inflation has run above the central bank’s 2% target for almost six years. The Personal Consumption Expenditures price index showed headline inflation at 3.8% in October, with core prices up 3.3%. Market-based inflation expectations, however, have dropped sharply. The two-year breakeven rate, which measures the average annual inflation traders expect over the next two years, has fallen to 1.96% from 2.66% in late October. Gennadiy Goldberg, head of US rates strategy at TD Securities, said some rate-cut pricing is natural. Traders are hedging against the possibility that the Fed goes too far, even if that is not their base case. He said the curve mainly reflects an expectation that the Fed will keep tightening because policymakers think financial conditions are too loose for an economy this strong. \"They have to get financial conditions tighter still because the way the economy is growing right now, the way the consumer is behaving, is not consistent with an economy that’s seeing significant tightening in financial conditions and that’s why inflation risks are still elevated,\" Goldberg said. Investment in artificial intelligence is seen as a key factor behind the strength of the economy. US gross domestic product increased at an annual rate of 4.3% in the third quarter. Consumer spending has also stayed strong, rising by 0.3% in October, following a 0.6% gain the prior month. Traders slightly trimmed their most aggressive hike bets after last week’s jobs report showed a surprise contraction in November, along with downward revisions for October. Some economists see the report as a blip within a stable labor market trend."
+   },
+   {
+    "title": "Federal Reserve expected to raise interest rates : NPR",
+    "url": "https://www.npr.org/2026/12/09/nx-s1-6069514/federal-reserve-expected-to-raise-interest-rates",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "December 9, 2026 4:41 AM ET Heard on Morning ... The Federal Reserve is expected to raise interest rates Wednesday in an effort to combat inflation. The move could make borrowing money for a car or carrying a balance on a credit card more expensive."
+   },
+   {
+    "title": "Fed's 'peak hawkishness' faces Trump's disapproval",
+    "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-hawks-trump.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "He took to Truth Social to claim America should pay the \"Lowest Interest Rate of any Country in the World,\" adding that \"these numbers are not sustainable for the United States of America,\" in an apparent reference to the current Fed policy rate of 3.75%"
+   },
+   {
+    "title": "Federal Reserve interest rate decision preview: Hike expected",
+    "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "This fall’s inflation data, including the central bank’s preferred inflation gauge — the personal ... The annual rate of wholesale inflation, what businesses pay each other, hit 6.5% in the report for October. That’s its highest level since 2022."
+   },
+   {
+    "title": "Fuel Prices Ease as Persistent Core Inflation Complicates Fed Decision | EconoTimes",
+    "url": "https://econotimes.com/Fuel-Prices-Ease-as-Persistent-Core-Inflation-Complicates-Fed-Decision-1784836",
+    "source": "econotimes.com",
+    "published": "",
+    "excerpt": "October consumer-price ... Fuel prices have moved the other way. Gasoline and diesel prices are down nearly 15% from late-October levels, offering a counterweight to persistent core-price pressure and giving policymakers conflicting inflation signals."
+   }
+  ],
+  "text": "[1] Federal Reserve expected to raise interest rates, ratcheting up inflation fight - ABC News (abcnews.com)\nThe Personal Consumption Expenditures price index, the Fed's preferred gauge of inflation, climbed at an annual rate of 3.8% in October, accelerating from an annual pace of 3.6% a month earlier, according to a government report issued last month. That\n\n[2] Fed interest rate decision December 2026: Live updates (cnbc.com)\nThat's why markets will turn quickly to the Fed's updated \"dot plot\" projections on where it sees rates heading in coming years. The Summary of Economic Projections also includes a collective outlook for gross domestic product, unemployment and inflation.\n\n[3] Market Minute: Falling oil and gas prices to dampen inflation (realeconomy.rsmus.com)\nWe expect the Consumer Price Index to be unchanged for November when the data is released on Thursday as declines in gasoline, diesel and fuel oil costs provide relief to households. Because of those declining prices, however, risk to the top-line estimate resides to the downside and we could observe a negative print in the November CPI report. On an annual basis, we expect the CPI to rise by 3.8% for November. Core inflation, which excludes the more volatile energy and food components, will most likely increase by 0.27% (reported as 0.3%) on the month and by 2.9% from one year ago.\n\n[4] Fed poised to unveil rate hike, updated policymaker projections By Reuters (investing.com)\nWASHINGTON, Dec 9 (Reuters) - The US central bank is expected to hike interest rates by a quarter of a percentage point on Wednesday, but new economic projections and Federal Reserve Chair Kevin Warsh’s post-meeting press conference will show how much more officials expect to tighten borrowing costs next year to curb high inflation. Since the Fed’s last meeting in late October, when it left rates unchanged, key measures of inflation have strengthened and officials have grown more skeptical that price pressures will ease on their own without tighter monetary policy to restrain credit and curb …\n\n[5] The Fed's Rate Hike Puts Its Inflation and Job-Market Dilemma in Focus - Business Insider (businessinsider.com)\nOfficials would ... On the other hand, a cool reading could give the Fed room to hit pause and let the economy breathe. But that risks letting inflation linger and fester, eating into consumer purchasing power, household savings, and investment returns.\n\n[6] Wall Street sees the Fed walking a tightrope on rates after hikes By Reuters (investing.com)\nNEW YORK, Dec 9 (Reuters) - Traders are betting the Federal Reserve will raise interest rates several more times after Wednesday’s widely expected quarter-point increase. After that, it gets complicated. Fed funds futures show short-term rates peaking near 4.71% in September 2027, up from 3.89% now, reflecting an expectation that policymakers will push rates higher to bring down stubborn inflation. Futures then show rates falling to 4.6% by early 2028 — a bet that the central bank will have to pivot quickly to support economic growth. \"Market expectations are that the rate hikes we’re going …\n\n[7] Federal Reserve expected to raise interest rates : NPR (npr.org)\nDecember 9, 2026 4:41 AM ET Heard on Morning ... The Federal Reserve is expected to raise interest rates Wednesday in an effort to combat inflation. The move could make borrowing money for a car or carrying a balance on a credit card more expensive.\n\n[8] Fed's 'peak hawkishness' faces Trump's disapproval (cnbc.com)\nHe took to Truth Social to claim America should pay the \"Lowest Interest Rate of any Country in the World,\" adding that \"these numbers are not sustainable for the United States of America,\" in an apparent reference to the current Fed policy rate of 3.75%\n\n[9] Federal Reserve interest rate decision preview: Hike expected (nbcnews.com)\nThis fall’s inflation data, including the central bank’s preferred inflation gauge — the personal ... The annual rate of wholesale inflation, what businesses pay each other, hit 6.5% in the report for October. That’s its highest level since 2022.\n\n[10] Fuel Prices Ease as Persistent Core Inflation Complicates Fed Decision | EconoTimes (econotimes.com)\nOctober consumer-price ... Fuel prices have moved the other way. Gasoline and diesel prices are down nearly 15% from late-October levels, offering a counterweight to persistent core-price pressure and giving policymakers conflicting inflation signals.",
+  "hash": "e7b8ba46e858c074a5299e9df7bf7220adb966056abc12ce81c220876b4ebf01",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 9, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-09T13:04:39+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Edition for December 9, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6031196/morning-edition-for-december-9-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Lawmakers reach deal on ... ### Alexandria Ocasio-Cortez announces run for U.S. Senate ... ### Former House Speaker Nancy Pelosi bids farewell with speech to Congress ... ### New York City Mayor Zohran Mamdani unveils proposal to tax the rich"
+   },
+   {
+    "title": "Live updates: Supreme Court to weigh third-country deportations",
+    "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-supreme-court-deportations-congress-shutdown-live-updates-rcna613652",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "- SUPREME COURT: The Supreme Court hears arguments today on the lawfulness of a Trump administration policy that has sent almost 30,000 immigrants to “third countries” where they have little or no ties. ... Even if tomorrow’s procedural vote gets the 60"
+   },
+   {
+    "title": "Fed expected to raise interest rates despite Trump pressure – US politics live | US news | The Guardian",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "The US Federal Reserve is expected to resume raising interest rates in the ongoing battle against high inflation, despite the president saying current rates are too high ... At its last meeting in October, the Fed opted to hold rates steady, after"
+   },
+   {
+    "title": "SCOTUS weighs deporting people to ‘third countries’ and Fed is poised to hike interest rates: Morning Rundown",
+    "url": "https://www.nbcnews.com/news/us-news/scotus-third-countries-deportations-fed-interest-rates-morning-rundown-rcna613636",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "Since the start of his second term, President Donald Trump’s “third countries” policy has sent almost 30,000 immigrants to 31 different nations they have little or no connection to. The administration says the policy enables quicker deportation of convicted criminals who cannot be returned to their home countries because of safety concerns. Immigration advocates say thousands of the people who have been expelled have no criminal records. The Supreme Court will hear arguments today on whether the practice is lawful. The key issue isn’t whether the deportations can occur at all — but to what extent affected immigrants need to be given a chance to raise objections about the risk of torture, persecution or death. The case was brought by four unnamed immigrants who argue that people should have a “meaningful argument” about the potential dangers they face. The Trump administration argues it has received pledges from other countries that deportees will not be mistreated, so no individualized determination is needed. ... ET today."
+   },
+   {
+    "title": "Up First briefing: Megaspeed; Third country removals; Fed rates; AOC : NPR",
+    "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "The Supreme Court is hearing oral arguments today on the Trump administration's policy of deporting migrants to third countries they have no connections to. Immigration advocates argue that this practice exposes people to torture and abuse and violates federal law. The White House says that judges shouldn't have a role in deciding where to send migrants. - 🎧 Lawyers for these migrants argue that while American law grants the administration discretion in immigration matters, migrants still deserve due process. The Department of Homeland Security says these removals are an essential public safety tool, and it has diplomatic assurances from many third countries that migrants will be safe. Lower courts have supported the migrant challengers, but the Supreme Court has given President Trump considerable deference on immigration, NPR's Carrie Johnson says. The key question now is whether any conservatives on the court, including Trump appointees, will side with the migrants. The Federal Reserve is expected to raise its benchmark interest rate this afternoon to curb inflation. Experts predict the Fed will raise interest rates by a quarter point this afternoon, setting the target range at 4-4.25 percent. Inflation is worse now than at the beginning of the year and remains above the Fed's 2% target. ... He ... But overall consumer spending remains strong, and raising rates is one tool the Fed has to curb that demand."
+   },
+   {
+    "title": "The 7 things to know for Wednesday, December 9 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/09/7-things-know-wednesday-december-9/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: AOC’s Senate bid; immigration courts; gift-giving mistakes Today’s seven most important and interesting stories. Today at 6:30 a.m. EST ... ## 1 The CIA is sharing secret economic intelligence with top AI companies, officials say."
+   },
+   {
+    "title": "House makes first move in race to avert government shutdown",
+    "url": "https://thehill.com/newsletters/morning-report/6267971-house-cr-text-unveiled-government-shutdown-deadline-ocasio-cortez-2028-pelosi-farewell/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "House Appropriations Committee Chair **Tom Cole** (R-Okla.) on Tuesday released the text of a bipartisan stopgap measure to keep the federal government open through March 19, mostly extending funding at current levels. The continuing resolution (CR)"
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/09",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "The Supreme Court wrestled Tuesday with how far ... . ... : A ruling upholding the Arizona laws could give Republicans more latitude to impose registration hurdles and last-minute voter purges that critics warn could disenfranchise eligible voters."
+   },
+   {
+    "title": "What to know about potential government shutdown as funding deadline approaches - ABC News",
+    "url": "https://abcnews.com/Politics/potential-government-shutdown-funding-deadline-approaches/story?id=138774556",
+    "source": "abcnews.com",
+    "published": "",
+    "excerpt": "In total, there are around 4 million federal employees, combining around 2 million civilian federal government workers, 1.3 million active ... Many of those will be deemed essential workers and required to work without pay until the shutdown is resolved."
+   },
+   {
+    "title": "Morning News Brief - The Center Voter",
+    "url": "https://centervoter.com/p/morning-news-brief-365",
+    "source": "centervoter.com",
+    "published": "",
+    "excerpt": "Appeals Court Faults End Of Venezuelan Protections A federal appeals court ruled on Tuesday that the Trump administration unlawfully ended temporary deportation protections for about 600,000 Venezuelans in the United States. A three-judge panel of the 9th U.S. Circuit Court of Appeals found that former Homeland Security Secretary Kristi Noem exceeded her legal authority when she reversed an extension granted under President Joe Biden. The Supreme Court had directed the panel to reconsider the case. Judge Kim Wardlaw wrote that the high court’s earlier ruling did not bar the panel’s finding. The decision will not take effect for seven days, and the administration is likely to seek Supreme Court review. 9"
+   }
+  ],
+  "text": "[1] Morning Edition for December 9, 2026 : NPR (npr.org)\n### Lawmakers reach deal on ... ### Alexandria Ocasio-Cortez announces run for U.S. Senate ... ### Former House Speaker Nancy Pelosi bids farewell with speech to Congress ... ### New York City Mayor Zohran Mamdani unveils proposal to tax the rich\n\n[2] Live updates: Supreme Court to weigh third-country deportations (nbcnews.com)\n- SUPREME COURT: The Supreme Court hears arguments today on the lawfulness of a Trump administration policy that has sent almost 30,000 immigrants to “third countries” where they have little or no ties. ... Even if tomorrow’s procedural vote gets the 60\n\n[3] Fed expected to raise interest rates despite Trump pressure – US politics live | US news | The Guardian (theguardian.com)\nThe US Federal Reserve is expected to resume raising interest rates in the ongoing battle against high inflation, despite the president saying current rates are too high ... At its last meeting in October, the Fed opted to hold rates steady, after\n\n[4] SCOTUS weighs deporting people to ‘third countries’ and Fed is poised to hike interest rates: Morning Rundown (nbcnews.com)\nSince the start of his second term, President Donald Trump’s “third countries” policy has sent almost 30,000 immigrants to 31 different nations they have little or no connection to. The administration says the policy enables quicker deportation of convicted criminals who cannot be returned to their home countries because of safety concerns. Immigration advocates say thousands of the people who have been expelled have no criminal records. The Supreme Court will hear arguments today on whether the practice is lawful. The key issue isn’t whether the deportations can occur at all — but to what …\n\n[5] Up First briefing: Megaspeed; Third country removals; Fed rates; AOC : NPR (npr.org)\nThe Supreme Court is hearing oral arguments today on the Trump administration's policy of deporting migrants to third countries they have no connections to. Immigration advocates argue that this practice exposes people to torture and abuse and violates federal law. The White House says that judges shouldn't have a role in deciding where to send migrants. - 🎧 Lawyers for these migrants argue that while American law grants the administration discretion in immigration matters, migrants still deserve due process. The Department of Homeland Security says these removals are an essential public …\n\n[6] The 7 things to know for Wednesday, December 9 - The Washington Post (washingtonpost.com)\n# Catch up quickly: AOC’s Senate bid; immigration courts; gift-giving mistakes Today’s seven most important and interesting stories. Today at 6:30 a.m. EST ... ## 1 The CIA is sharing secret economic intelligence with top AI companies, officials say.\n\n[7] House makes first move in race to avert government shutdown (thehill.com)\nHouse Appropriations Committee Chair **Tom Cole** (R-Okla.) on Tuesday released the text of a bipartisan stopgap measure to keep the federal government open through March 19, mostly extending funding at current levels. The continuing resolution (CR)\n\n[8] Politics & Policy - Axios (axios.com)\nThe Supreme Court wrestled Tuesday with how far ... . ... : A ruling upholding the Arizona laws could give Republicans more latitude to impose registration hurdles and last-minute voter purges that critics warn could disenfranchise eligible voters.\n\n[9] What to know about potential government shutdown as funding deadline approaches - ABC News (abcnews.com)\nIn total, there are around 4 million federal employees, combining around 2 million civilian federal government workers, 1.3 million active ... Many of those will be deemed essential workers and required to work without pay until the shutdown is resolved.\n\n[10] Morning News Brief - The Center Voter (centervoter.com)\nAppeals Court Faults End Of Venezuelan Protections A federal appeals court ruled on Tuesday that the Trump administration unlawfully ended temporary deportation protections for about 600,000 Venezuelans in the United States. A three-judge panel of the 9th U.S. Circuit Court of Appeals found that former Homeland Security Secretary Kristi Noem exceeded her legal authority when she reversed an extension granted under President Joe Biden. The Supreme Court had directed the panel to reconsider the case. Judge Kim Wardlaw wrote that the high court’s earlier ruling did not bar the panel’s finding. …",
+  "hash": "ede6498d7f452a5c5d36bd8b23ac69c19e2c0f96e951c5b15cec6f8ed13df388",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 9, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-09T13:04:56+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4018638-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "'The Odyssey' leads Golden Globe nominations with nine nods Christopher Nolan's box-office blockbuster \"The Odyssey\" led the ​Golden Globe film nominations on Monday with nine nods, cementing its status as an early ​frontrunner in Hollywood's awards race"
+   },
+   {
+    "title": "Entertainment News Today (Dec 9): Jordan Peele's Next Film; Alan Jackson's Final Concert",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Today in Entertainment (Wednesday, December 9, 2026): ... Also: Pink Floyd's Dark Side of the Moon becomes first album to reach 1,000 weeks on US Billboard chart; Amazon announces release date for limited series Joseph of Egypt from creators of The Chosen."
+   },
+   {
+    "title": "Music News Today — December 9, 2026 — MusicNewsletter.com",
+    "url": "https://musicnewsletter.com/news/daily-signal-20261209",
+    "source": "musicnewsletter.com",
+    "published": "",
+    "excerpt": "• Obama Lists Beyoncé, Don Toliver, Tinashe, and Bruce Springsteen Among Top Songs of the Year (rollingstone.com) • ... ‘Scream 8’: Isabel May to Return as Sidney Prescott’s Daughter, Vanessa and Joseph Winter to Direct (EXCLUSIVE) (variety.com) • Bad"
+   },
+   {
+    "title": "Celebs & TV News Today (Dec 9): Wayne Rooney wins I'm a Celebrity 2026",
+    "url": "https://todayin.email/e/t-celebs-and-tv",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "# ... Today in Celebs & TV (Wednesday, December 9, 2026): Wayne Rooney wins I'm a Celebrity 2026. Also: Golden Globe nominations: Digger receives two nods, Dune 3 underperforms; Kai Cenat signs major deal with Amazon spanning Prime Video and film."
+   },
+   {
+    "title": "Africa Entertainment News Archive: December 9, 2026 | AfricaFrontPage",
+    "url": "https://www.africafrontpage.com/archive/2026-12-09/entertainment",
+    "source": "africafrontpage.com",
+    "published": "",
+    "excerpt": "# Africa Entertainment News Archive: December 9, 2026 120 headlines from Africa Entertainment on December 9, 2026, each linking to the original publisher. Times are GMT. Africa Entertainment News Archive » ... - Jose Chameleone’s music will outlive"
+   },
+   {
+    "title": "Timef - Minimalist News Time Flow",
+    "url": "http://www.timef.com/entertainment/2026/12-09.html",
+    "source": "timef.com",
+    "published": "",
+    "excerpt": "# Timef 12/09/2026 ... - Jonathan Rhys Meyers to Star in Psychological Horror Film ‘The Waif’ (Exclusive) hollywoodreporter.com 2026-12-09 08:01:00 ... - Phoebe Bridgers says Cameron Winter is “Jesus Christ on Earth” and hits back ... Jordan Peele"
+   },
+   {
+    "title": "Wake Up With BroadwayWorld December 9, 2026- THE GREAT GATSBY Welcomes A New Star and More",
+    "url": "https://www.broadwayworld.com/article/Wake-Up-With-BroadwayWorld-December-9-2026--THE-GREAT-GATSBY-Welcomes-A-New-Star-and-More-20261209",
+    "source": "broadwayworld.com",
+    "published": "",
+    "excerpt": "tributes ... Get a first look at Derek Klena as Jay Gatsby in The Great Gatsby on Broadway, and see how OTHER DESERT CITIES hit a new high in the latest grosses. ... Dolly Parton was remembered on Broadway as DOLLY: ... 4% below the same week last year."
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 5:00 a.m. EST | Ap | timesargus.com",
+    "url": "https://www.timesargus.com/ap/entertainment/ap-entertainment-summarybrief-at-3-02-a-m-est/article_93d7b9b7-881e-596f-afd4-ad3d7aeaa9fe.html",
+    "source": "timesargus.com",
+    "published": "",
+    "excerpt": "- AP - Dec 9, 2026 - Dec 9, 2026 Updated 42 mins ago US film archive adds '9 to 5,' 'Coming to America' and 'Blair Witch Project' LOS ANGELES (AP) — Dolly Parton's \"9 to 5\" and \"The Blair Witch Project\" are among 25 films selected for preservation in the National Film Registry. The selections span over a century, from a 1906 film to Marvel’s “The Avengers” from 2012. Films are chosen for their cultural, historical, or aesthetic importance. This year’s group includes Hollywood favorites, documentaries, and films capturing elements of the nation's history. Turner Classic Movies will screen a selection of this year’s films in a special on January 28. The additions bring the registry to 950 titles, highlighting diverse stories and styles. Irish vampire? Cult leader? Tabloid editor? It's all in Jack O'Connell's wheelhouse Depending on who you ask, Jack O'Connell has been breaking through for over 20 years. In recent years, he's found acclaimed roles in Ryan Coogler's “Sinners” as the dancing, singing Irish vampire Remmick and in the “28 Years Later” movies as the sadistic cult leader Jimmy Crystal. His latest, as “The Sun” editor Larry Lamb, is more grounded in reality. O'Connell tells The Associated Press that “as an actor it is quite difficult to feel like you’re on certain ground” but filmmakers like Danny Boyle aren't worried about his future in the industry. Boyle called him one of the top talents. ... Maggie Gyllenhaal calls out patriarchy in Hollywood at Academy & Chanel Women's Luncheon LOS ANGELES (AP) — Maggie Gyllenhaal acknowledges her film “The Bride” underperformed at the box office, but she's not discouraged. She says a supportive text from an unnamed director inspired her to keep creating. Gyllenhaal shared this story during her keynote speech at the Academy and Chanel’s annual Women’s Luncheon on Tuesday. The event celebrates women in filmmaking. Gyllenhaal encouraged female filmmakers to make their voices heard in the male-dominated industry. She emphasized the importance of supporting each other’s work. The crowd, including Taylor Swift, erupted in cheers and gave her a standing ovation. Comic book icon Frank Miller, creator of 'Sin City' and '300,' dies at 69 NEW YORK (AP) — Frank Miller, the legendary comic book artist and filmmaker known for works like “300,” “Sin City,” and “Batman: The Dark Knight Returns,” has died at 69. His family said Miller died Sunday in a New York hospital from atherosclerotic cardiovascular disease. ... Pink files for divorce from Carey Hart after nearly 21 years of marriage Pink has filed for divorce from former motocross racer Carey Hart after nearly 21 years of marriage. Court records in New York show that the pop star filed the petition on Tuesday. Pink and Hart have two children, Willow and Jameson. They posted joint statements on Instagram, emphasizing their decision was not sudden or dramatic. They expressed their commitment to co-parenting. Pink previously denied separation rumors in February. The couple met at the X Games in 2001 and married in 2006. They briefly separated in 2008 before reuniting. ... AP Breakthrough Entertainer: Ashley Padilla is one good reason to stay home on Saturday nights NEW YORK (AP) — Ashley Padilla has become a breakout star on “Saturday Night Live,” earning a spot as one of The Associated Press’ Breakthrough Entertainers of 2026. Her sketches, like playing a high-strung office worker who loudly passes gas when surprised, have resonated with audiences. Padilla describes her year as “crazy” and “a whirlwind.” She is set to appear in the romantic comedy “The Catch” with Emma Stone and Chris Pine. Padilla also plans to direct a female-driven horror comedy. Her humor is known for its behavioral focus, and her sense of timing is so good it’s even been called the Padilla Pause. ... AP Breakthrough Entertainer: Horror maker Kane Parsons, raised on YouTube, is disrupting Hollywood NEW YORK (AP) — Kane Parsons has become a headline storyteller on YouTube, using those skills to create a No. 1 hit movie at the box office with “Backrooms” at just 20. He's been named among The Associated Press’ Breakthrough Entertainers of 2026. Parsons' film explores the dread of empty spaces and has captured audiences' imaginations. Parsons started with short films on YouTube, leading to a feature-length deal with A24. Despite his success, he remains grounded, enjoying time with friends and video games. He believes YouTube has democratized filmmaking, allowing young creators to bypass traditional Hollywood gatekeepers. Jason Blum, of Blumhouse, praises YouTube directors for their unique connection with audiences,"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 12:55 a.m. EST | Features | rutlandherald.com",
+    "url": "https://www.rutlandherald.com/features/ap-entertainment/ap-entertainment-summarybrief-at-12-55-a-m-est/article_01aa41b6-c2e2-5b6d-acaf-18b801d4d6c1.html",
+    "source": "rutlandherald.com",
+    "published": "",
+    "excerpt": "LOS ANGELES (AP) — Once known primarily for his music, Guitarricadelafuente makes his acting debut in Oscar contender “La Bola Negra.” The Spanish film directed by the filmmaking duo known as Los Javis explores themes of generational trauma and healing. Gu"
+   },
+   {
+    "title": "Timef - Minimalist News Time Flow",
+    "url": "https://www.timef.com/source/deadline.com/2026/12-09.html",
+    "source": "timef.com",
+    "published": "",
+    "excerpt": "- Coté De Pablo Returning As Ziva To Close Out ‘NC ... + will have the streaming window for Ketchup ... Acme. The Dave Green-directed, Chris DeFaria-produced movie will debut on December 18 in U.S., Canada, UK, Ireland, Australia, France and Italy."
+   }
+  ],
+  "text": "[1] Reuters Entertainment News Summary | International (devdiscourse.com)\n'The Odyssey' leads Golden Globe nominations with nine nods Christopher Nolan's box-office blockbuster \"The Odyssey\" led the ​Golden Globe film nominations on Monday with nine nods, cementing its status as an early ​frontrunner in Hollywood's awards race\n\n[2] Entertainment News Today (Dec 9): Jordan Peele's Next Film; Alan Jackson's Final Concert (todayin.email)\nToday in Entertainment (Wednesday, December 9, 2026): ... Also: Pink Floyd's Dark Side of the Moon becomes first album to reach 1,000 weeks on US Billboard chart; Amazon announces release date for limited series Joseph of Egypt from creators of The Chosen.\n\n[3] Music News Today — December 9, 2026 — MusicNewsletter.com (musicnewsletter.com)\n• Obama Lists Beyoncé, Don Toliver, Tinashe, and Bruce Springsteen Among Top Songs of the Year (rollingstone.com) • ... ‘Scream 8’: Isabel May to Return as Sidney Prescott’s Daughter, Vanessa and Joseph Winter to Direct (EXCLUSIVE) (variety.com) • Bad\n\n[4] Celebs & TV News Today (Dec 9): Wayne Rooney wins I'm a Celebrity 2026 (todayin.email)\n# ... Today in Celebs & TV (Wednesday, December 9, 2026): Wayne Rooney wins I'm a Celebrity 2026. Also: Golden Globe nominations: Digger receives two nods, Dune 3 underperforms; Kai Cenat signs major deal with Amazon spanning Prime Video and film.\n\n[5] Africa Entertainment News Archive: December 9, 2026 | AfricaFrontPage (africafrontpage.com)\n# Africa Entertainment News Archive: December 9, 2026 120 headlines from Africa Entertainment on December 9, 2026, each linking to the original publisher. Times are GMT. Africa Entertainment News Archive » ... - Jose Chameleone’s music will outlive\n\n[6] Timef - Minimalist News Time Flow (timef.com)\n# Timef 12/09/2026 ... - Jonathan Rhys Meyers to Star in Psychological Horror Film ‘The Waif’ (Exclusive) hollywoodreporter.com 2026-12-09 08:01:00 ... - Phoebe Bridgers says Cameron Winter is “Jesus Christ on Earth” and hits back ... Jordan Peele\n\n[7] Wake Up With BroadwayWorld December 9, 2026- THE GREAT GATSBY Welcomes A New Star and More (broadwayworld.com)\ntributes ... Get a first look at Derek Klena as Jay Gatsby in The Great Gatsby on Broadway, and see how OTHER DESERT CITIES hit a new high in the latest grosses. ... Dolly Parton was remembered on Broadway as DOLLY: ... 4% below the same week last year.\n\n[8] AP Entertainment SummaryBrief at 5:00 a.m. EST | Ap | timesargus.com (timesargus.com)\n- AP - Dec 9, 2026 - Dec 9, 2026 Updated 42 mins ago US film archive adds '9 to 5,' 'Coming to America' and 'Blair Witch Project' LOS ANGELES (AP) — Dolly Parton's \"9 to 5\" and \"The Blair Witch Project\" are among 25 films selected for preservation in the National Film Registry. The selections span over a century, from a 1906 film to Marvel’s “The Avengers” from 2012. Films are chosen for their cultural, historical, or aesthetic importance. This year’s group includes Hollywood favorites, documentaries, and films capturing elements of the nation's history. Turner Classic Movies will screen a …\n\n[9] AP Entertainment SummaryBrief at 12:55 a.m. EST | Features | rutlandherald.com (rutlandherald.com)\nLOS ANGELES (AP) — Once known primarily for his music, Guitarricadelafuente makes his acting debut in Oscar contender “La Bola Negra.” The Spanish film directed by the filmmaking duo known as Los Javis explores themes of generational trauma and healing. Gu\n\n[10] Timef - Minimalist News Time Flow (timef.com)\n- Coté De Pablo Returning As Ziva To Close Out ‘NC ... + will have the streaming window for Ketchup ... Acme. The Dave Green-directed, Chris DeFaria-produced movie will debut on December 18 in U.S., Canada, UK, Ireland, Australia, France and Italy.",
+  "hash": "6db867ebfa6c6736c794c5dcc4aa41b5b7588a39de60471bfaffe08e263fdd56",
+  "notes": []
+ }
+}
