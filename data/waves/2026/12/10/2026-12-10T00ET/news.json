@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-10T05:03:57+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 10, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-10T05:03:57+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "The Hindu Morning Digest: December 10, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-10-2026/article71797399.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### BJP-appointed agents filed 859 false Form 7 applications to delete Muslim voters in Delhi’s Mustafabad, finds probe A total of 859 out of the 869 Form 7 deletion applications filed in Delhi’s Mustafabad by Bharatiya Janata Party (BJP)-appointed booth-level agents (BLAs) had made false and fabricated claims, an official inquiry has found, prompting Election Commission officials to seek FIRs against these BLAs under Section 31 of the Representation of the People Act, 1950 (RP Act)."
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 10",
+    "url": "https://english.kyodonews.net/articles/-/94066",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "MOSCOW - Russia's Foreign Ministry said Wednesday that Japanese journalist Yuki Imai has been indicted on espionage charges, with a Russian court deciding the same day to extend his detention for three months, dashing hopes for his early release. ... The"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 10-Xinhua",
+    "url": "https://english.news.cn/20261210/92f5c7c6ef7648dd9e1f6e1306815ead/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "1 killed, 1 injured in suspected terrorist attack targeting Colombian president One woman was killed and one man was critically injured in a terrorist attack targeting Colombian President Abelardo de la Espriella on Wednesday, the president said on social media. The attack occurred in Pasto, the capital of the southwestern department of Narino. Preliminary investigations suggested that the attack may have targeted the president and the aircraft assigned to transport him, de la Espriella said on X. ... Ukrainian attack in Russia's Taganrog kills 8, injures 78: governor The Ukrainian Armed Forces attacked the city of Taganrog in Russia's Rostov region, leaving eight people dead and 78 injured, regional governor Yury Slyusar said Wednesday. According to the governor, four apartment buildings, an academic block of the Taganrog Mechanical College, workshops of a"
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 10, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-10-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "New Zealand aviation safety investigators found more than 13,000 Airbus aircraft worldwide are installed with switches that, if faulty, could shut down a plane engine without warning and that the efforts by the aerospace firm and European regulators to"
+   },
+   {
+    "title": "Global news highlights from AP | 無綫新聞 TVB News",
+    "url": "https://news.tvb.com/en/1211074-GlobalnewshighlightsfromAP",
+    "source": "news.tvb.com",
+    "published": "",
+    "excerpt": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner. Yemen's Iran-backed Houthi rebels claimed responsibility for the strike. Hezboll"
+   },
+   {
+    "title": "World news roundup, Dec. 10: Fed raises interest rates, President Trump sharply criticizes move; helicopter carrying Colombia’s president attacked · Stockbiz",
+    "url": "https://stockbiz.vn/en/news/world-news-roundup-dec-10-fed-raises-interest-rates-president-trump-sharply-criticizes-move-helicopter-carrying-colombias-president-attacked/43099502",
+    "source": "stockbiz.vn",
+    "published": "",
+    "excerpt": "According to AFP, Colombian President Abelardo de la Espriella said on December 9 that the helicopter carrying him had been targeted in a drone attack near the border with Ecuador. ... It fell a few blocks from the landing site, killing one person,” De"
+   },
+   {
+    "title": "10 December 2026 · Singapore | The World in Summary",
+    "url": "https://worldinsummary.com/sg/editions/2026-12-10/",
+    "source": "worldinsummary.com",
+    "published": "",
+    "excerpt": "### Israel opposition leader expands coalition ahead of confidence vote ... ### Rubio calls for immediate 90-day ceasefire in Sudan US Secretary of State Marco Rubio has called for an immediate 90-day ceasefire in Sudan, after the UAE withdrew from a"
+   },
+   {
+    "title": "World news digest for December 10, 2026 | World Watch",
+    "url": "https://worldwatch.media/en/digest/2026-12-10",
+    "source": "worldwatch.media",
+    "published": "",
+    "excerpt": "With the US economic blockade of Iran past 100 days, Tehran shut public offices and businesses on 9 December to conserve fuel, as the war strains energy supplies and authorities urge households to cut consumption.⁠ 1 2 Officials also cited efforts to fight influenza in declaring the closure, and many schools moved to remote learning for the day.⁠ 3 US Treasury Secretary Scott Bessent said Iran can no longer export oil under American economic pressure.⁠ 4 UNOPS chief Jorge Moreira da Silva warned in Doha that restricted fertiliser shipments could push 45 million people into hunger if the Hormuz disruption continues.⁠ 5 ... In Africa, a hospital in Nyala, Darfur, counted 45 child deaths linked to malnutrition in August alone, a medical charity says, as famine warnings grow in the region.⁠ 7"
+   },
+   {
+    "title": "Morning Briefing: 5 Things to Know Today — Thursday, December 10, 2026",
+    "url": "https://amk.news/article/morning-briefing-2026-12-10",
+    "source": "amk.news",
+    "published": "",
+    "excerpt": "Houthi Missile Strike Hits Riyadh Landmark A Houthi-launched missile struck the iconic Kingdom Tower in Riyadh on Wednesday, resulting in 13 injuries. ... AfD Secures Premiership in Saxony-Anhalt The political landscape in Germany faces a historic"
+   },
+   {
+    "title": "AP top stories December 10 | AP News",
+    "url": "https://apnews.com/video/ap-top-stories-december-10-bab65de862184f148d38d0ba91c80118",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Here’s the latest for Wednesday, December 10th: Trump says the US has seized an oil tanker off the coast of Venezuela; Federal Reserve cuts key rate; Foreigners face social media screening; Justice Department can unseal Epstein’s sex trafficking records."
+   }
+  ],
+  "text": "[1] The Hindu Morning Digest: December 10, 2026 - The Hindu (thehindu.com)\n#### BJP-appointed agents filed 859 false Form 7 applications to delete Muslim voters in Delhi’s Mustafabad, finds probe A total of 859 out of the 869 Form 7 deletion applications filed in Delhi’s Mustafabad by Bharatiya Janata Party (BJP)-appointed booth-level agents (BLAs) had made false and fabricated claims, an official inquiry has found, prompting Election Commission officials to seek FIRs against these BLAs under Section 31 of the Representation of the People Act, 1950 (RP Act).\n\n[2] Kyodo News Digest: Dec. 10 (english.kyodonews.net)\nMOSCOW - Russia's Foreign Ministry said Wednesday that Japanese journalist Yuki Imai has been indicted on espionage charges, with a Russian court deciding the same day to extend his detention for three months, dashing hopes for his early release. ... The\n\n[3] Daily World Briefing, Dec. 10-Xinhua (english.news.cn)\n1 killed, 1 injured in suspected terrorist attack targeting Colombian president One woman was killed and one man was critically injured in a terrorist attack targeting Colombian President Abelardo de la Espriella on Wednesday, the president said on social media. The attack occurred in Pasto, the capital of the southwestern department of Narino. Preliminary investigations suggested that the attack may have targeted the president and the aircraft assigned to transport him, de la Espriella said on X. ... Ukrainian attack in Russia's Taganrog kills 8, injures 78: governor The Ukrainian Armed …\n\n[4] While You Were Sleeping: 5 stories you might have missed, Dec 10, 2026 | The Straits Times (straitstimes.com)\nNew Zealand aviation safety investigators found more than 13,000 Airbus aircraft worldwide are installed with switches that, if faulty, could shut down a plane engine without warning and that the efforts by the aerospace firm and European regulators to\n\n[5] Global news highlights from AP | 無綫新聞 TVB News (news.tvb.com)\nAn aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner. Yemen's Iran-backed Houthi rebels claimed responsibility for the strike. Hezboll\n\n[6] World news roundup, Dec. 10: Fed raises interest rates, President Trump sharply criticizes move; helicopter carrying Colombia’s president attacked · Stockbiz (stockbiz.vn)\nAccording to AFP, Colombian President Abelardo de la Espriella said on December 9 that the helicopter carrying him had been targeted in a drone attack near the border with Ecuador. ... It fell a few blocks from the landing site, killing one person,” De\n\n[7] 10 December 2026 · Singapore | The World in Summary (worldinsummary.com)\n### Israel opposition leader expands coalition ahead of confidence vote ... ### Rubio calls for immediate 90-day ceasefire in Sudan US Secretary of State Marco Rubio has called for an immediate 90-day ceasefire in Sudan, after the UAE withdrew from a\n\n[8] World news digest for December 10, 2026 | World Watch (worldwatch.media)\nWith the US economic blockade of Iran past 100 days, Tehran shut public offices and businesses on 9 December to conserve fuel, as the war strains energy supplies and authorities urge households to cut consumption.⁠ 1 2 Officials also cited efforts to fight influenza in declaring the closure, and many schools moved to remote learning for the day.⁠ 3 US Treasury Secretary Scott Bessent said Iran can no longer export oil under American economic pressure.⁠ 4 UNOPS chief Jorge Moreira da Silva warned in Doha that restricted fertiliser shipments could push 45 million people into hunger if the …\n\n[9] Morning Briefing: 5 Things to Know Today — Thursday, December 10, 2026 (amk.news)\nHouthi Missile Strike Hits Riyadh Landmark A Houthi-launched missile struck the iconic Kingdom Tower in Riyadh on Wednesday, resulting in 13 injuries. ... AfD Secures Premiership in Saxony-Anhalt The political landscape in Germany faces a historic\n\n[10] AP top stories December 10 | AP News (apnews.com)\nHere’s the latest for Wednesday, December 10th: Trump says the US has seized an oil tanker off the coast of Venezuela; Federal Reserve cuts key rate; Foreigners face social media screening; Justice Department can unseal Epstein’s sex trafficking records.",
+  "hash": "5a8fb3c37f9931f047e6d64914d7c2ce6009fb60c1093d74d7db3dc59beaa14a",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 10, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-10T05:04:07+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "CPI preview: Federal Reserve says inflation fight continues",
+    "url": "https://www.nbcnews.com/business/economy/cpi-preview-federal-reserve-inflation-rcna613368",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "The Bureau of Labor Statistics will release the latest monthly ... ET Thursday. While economists anticipate that price pressures eased slightly in November, the expected 12-month reading of 3.7% remains well above the Federal Reserve’s official 2% target."
+   },
+   {
+    "title": "Falling Gas Prices Seen Driving November CPI Down, but Core Inflation Remains Elevated | Morningstar",
+    "url": "https://www.morningstar.com/economy/falling-gas-prices-seen-driving-november-cpi-down-core-inflation-remains-elevated",
+    "source": "morningstar.com",
+    "published": "",
+    "excerpt": "Colin Laidley Dec 8, 2026 ## Key Takeaways - Economists forecast the Consumer Price Index declined in November as energy prices fell and the pass-through of oil and diesel prices to other goods eased. - Inflation is expected to moderate as the effects of supply shocks that fueled its reacceleration this year fade. - Thursday’s inflation data isn’t expected to prevent the Fed from continuing to raise interest rates next year, though it could impact their number and timing. After a series of hot inflation reports, Thursday’s Consumer Price Index is expected to show inflation turning negative in November, thanks to falling gas prices. That said, core inflation, which excludes volatile energy and food categories, is forecast to remain stubbornly high. Economists predict the CPI decreased 0.1% in November after rising 0.4% in October, according to estimates compiled by FactSet. The annual inflation rate is expected to be 3.7%, holding steady since September at a pace well above the Fed’s 2.0% target. (The Bureau of Labor Statistics did not publish an annual inflation rate in October because of data disruptions from last year’s government shutdown.) Core inflation is expected to slow to 0.2% from 0.3% in October. Annual core inflation is seen accelerating to 2.9% from 2.6% in September. “I hesitate to say any one month is a turning point,” says Bernard Yaros, deputy chief US economist at Oxford Economics. But, he adds, if oil prices at least hold steady and no new supply shocks emerge, “you’ll see inflation moving toward [the Federal Reserve’s 2%] target” next year. Christopher Hodge, chief US economist at Natixis, agrees that inflation is likely to trend lower. “We’ve seen peak inflation,” he says. Still, economists say the Federal Reserve will need further evidence of a slowdown before it winds down the rate-hiking cycle it began in September. And Yaros warns disinflation could be choppy: “There will be ups and downs, fits and starts in this improvement.” ## November CPI Inflation Report Highlights - CPI report time and date: Thursday, Dec. 10, 2026, at 8:30 a.m. EST. - CPI is forecast to decline ... - Core CPI is expected to rise 0.2% over the month after October’s 0.3% increase. - CPI is predicted to increase 3.7% year over year, unchanged from September, the last month for which annual data exists due to the government shutdown in October 2025. - Core CPI is expected to increase 2.9% over the year, up from 2.6% in September. ## Energy Price Declines May Take Heat Off Core Goods Inflation Economists predict energy prices will be the primary driver of November’s CPI decline. Citi and Bank of America say that energy prices, which account for nearly 8% of CPI, declined 4.5% last month as Middle East oil exports increased and demand moderated. The average price of a gallon of gasoline declined around 15% in November, according to AAA. Markets and economists have seen some evidence in recent months of businesses passing higher oil and gas prices on to consumers. Declining energy prices should take some inflationary pressure off the non-energy categories that most concern the Fed, according to Natixis’ Hodge. “Once those increased transit costs are passed on, they don’t need to be passed along again unless transit costs increase again,” he says. He expects energy pass-through “will dissipate sooner than the markets are expecting.” Softening goods inflation will be key to returning inflation to the Fed’s 2% target, according to Hodge. Looking at three broad CPI categories—goods, housing, and non-housing services—“it’s really just goods inflation that is persistently running above its pre-pandemic trends,” he says. That can be taken as a sign “that we don’t have a domestically, endogenously generated inflation problem,” but rather inflation driven by factors largely beyond the Fed’s control, including the global oil supply, refinery output, and US trade policy."
+   },
+   {
+    "title": "CPI, jobless claims, and bond auction among key data due Thursday By Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/cpi-jobless-claims-and-bond-auction-among-key-data-due-thursday-93CH-5077180",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "• 8:30 AM ET – Core CPI (Mo ... , Nov): The Core Consumer Price Index, which strips out volatile food and energy prices, is forecast at 0.2%, down from the prior reading of 0.3%. ... • 8:30 AM ET – CPI (MoM, Nov): The headline Consumer Price Index on a"
+   },
+   {
+    "title": "November CPI Report: What the Inflation Data Is Expected to Show | Kiplinger",
+    "url": "https://www.kiplinger.com/investing/economy/november-cpi-report-what-the-inflation-data-is-expected-to-show",
+    "source": "kiplinger.com",
+    "published": "",
+    "excerpt": "The BLS will release the November CPI report at 8:30 am Eastern Standard Time on Thursday, December 10. Headline CPI is expected to be down 0.1% from October to November, but up 3.7% year over year. Core CPI is forecast to rise 0.2% month over month and 2.9% year over year."
+   },
+   {
+    "title": "Polymarket",
+    "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
+    "source": "polymarket.com",
+    "published": "",
+    "excerpt": "Recent economist consensus and nowcasts point to U.S. Core CPI rising 0.2% month-over-month in November, lifting the year-over-year rate to 2.9% from September’s 2.6% amid base effects from the prior year’s data gaps. Declining energy prices are expected"
+   },
+   {
+    "title": "December Fed Meeting: Updates and Commentary | Kiplinger",
+    "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
+    "source": "kiplinger.com",
+    "published": "",
+    "excerpt": "The final Federal Reserve meeting of 2026 concluded today, December 9, with the central bank's latest policy decision. With energy prices keeping inflation elevated, the central bank voted to raise the federal funds rate by a quarter percentage point,"
+   },
+   {
+    "title": "November Consumer Prices on Dec. 10 Become the Next Big Test After the Fed Decides",
+    "url": "https://kalkine.com/news/general-news/november-consumer-prices-on-dec-10-become-the-next-big-test-after-the-fed-decides",
+    "source": "kalkine.com",
+    "published": "",
+    "excerpt": "November ... The Fed will decide on Dec. 9 without seeing November inflation. Futures show odds between 88% and 95% for a quarter-point hike, so officials are largely committed. The CPI release becomes a test of whether that decision looks right."
+   },
+   {
+    "title": "US consumer prices rise briskly for third straight month | Reuters",
+    "url": "https://www.reuters.com/5f374b32b07b/world/us/us-consumer-prices-rise-above-expectations-october-2026-11-10/",
+    "source": "reuters.com",
+    "published": "",
+    "excerpt": "The CPI increased 0.4% last month after advancing 0.6% in September, the department's Bureau of Labor Statistics said. It was the third consecutive month of ​gains of 0.4% or more. Economists polled by Reuters had forecast the CPI would climb 0.3% over the"
+   },
+   {
+    "title": "Why the November CPI Report Lands the Day After the Fed Decision",
+    "url": "https://kalkine.com/news/general-news/why-the-november-cpi-report-lands-the-day-after-the-fed-decision",
+    "source": "kalkine.com",
+    "published": "",
+    "excerpt": "The ... The Fed's final policy meeting of 2026 runs December 8-9, with the decision announced on Wednesday, December 9. The November consumer price index, one of the most closely watched inflation gauges, is due a day later, on Thursday, December 10."
+   },
+   {
+    "title": "A hotter-than-expected inflation report keeps pressure on the White House and the Fed | AP News",
+    "url": "https://apnews.com/article/consumer-prices-holiday-inflation-tariffs-trump-fcd3c7766d3cdb36057f6dab19ff3a8e",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "The new inflation data heightened concerns that strong consumer and business spending, combined with higher gas prices and supply disruptions stemming from tariffs and global turmoil, are creating increasingly stubborn inflation that could extend beyond"
+   }
+  ],
+  "text": "[1] CPI preview: Federal Reserve says inflation fight continues (nbcnews.com)\nThe Bureau of Labor Statistics will release the latest monthly ... ET Thursday. While economists anticipate that price pressures eased slightly in November, the expected 12-month reading of 3.7% remains well above the Federal Reserve’s official 2% target.\n\n[2] Falling Gas Prices Seen Driving November CPI Down, but Core Inflation Remains Elevated | Morningstar (morningstar.com)\nColin Laidley Dec 8, 2026 ## Key Takeaways - Economists forecast the Consumer Price Index declined in November as energy prices fell and the pass-through of oil and diesel prices to other goods eased. - Inflation is expected to moderate as the effects of supply shocks that fueled its reacceleration this year fade. - Thursday’s inflation data isn’t expected to prevent the Fed from continuing to raise interest rates next year, though it could impact their number and timing. After a series of hot inflation reports, Thursday’s Consumer Price Index is expected to show inflation turning negative in …\n\n[3] CPI, jobless claims, and bond auction among key data due Thursday By Investing.com (investing.com)\n• 8:30 AM ET – Core CPI (Mo ... , Nov): The Core Consumer Price Index, which strips out volatile food and energy prices, is forecast at 0.2%, down from the prior reading of 0.3%. ... • 8:30 AM ET – CPI (MoM, Nov): The headline Consumer Price Index on a\n\n[4] November CPI Report: What the Inflation Data Is Expected to Show | Kiplinger (kiplinger.com)\nThe BLS will release the November CPI report at 8:30 am Eastern Standard Time on Thursday, December 10. Headline CPI is expected to be down 0.1% from October to November, but up 3.7% year over year. Core CPI is forecast to rise 0.2% month over month and 2.9% year over year.\n\n[5] Polymarket (polymarket.com)\nRecent economist consensus and nowcasts point to U.S. Core CPI rising 0.2% month-over-month in November, lifting the year-over-year rate to 2.9% from September’s 2.6% amid base effects from the prior year’s data gaps. Declining energy prices are expected\n\n[6] December Fed Meeting: Updates and Commentary | Kiplinger (kiplinger.com)\nThe final Federal Reserve meeting of 2026 concluded today, December 9, with the central bank's latest policy decision. With energy prices keeping inflation elevated, the central bank voted to raise the federal funds rate by a quarter percentage point,\n\n[7] November Consumer Prices on Dec. 10 Become the Next Big Test After the Fed Decides (kalkine.com)\nNovember ... The Fed will decide on Dec. 9 without seeing November inflation. Futures show odds between 88% and 95% for a quarter-point hike, so officials are largely committed. The CPI release becomes a test of whether that decision looks right.\n\n[8] US consumer prices rise briskly for third straight month | Reuters (reuters.com)\nThe CPI increased 0.4% last month after advancing 0.6% in September, the department's Bureau of Labor Statistics said. It was the third consecutive month of ​gains of 0.4% or more. Economists polled by Reuters had forecast the CPI would climb 0.3% over the\n\n[9] Why the November CPI Report Lands the Day After the Fed Decision (kalkine.com)\nThe ... The Fed's final policy meeting of 2026 runs December 8-9, with the decision announced on Wednesday, December 9. The November consumer price index, one of the most closely watched inflation gauges, is due a day later, on Thursday, December 10.\n\n[10] A hotter-than-expected inflation report keeps pressure on the White House and the Fed | AP News (apnews.com)\nThe new inflation data heightened concerns that strong consumer and business spending, combined with higher gas prices and supply disruptions stemming from tariffs and global turmoil, are creating increasingly stubborn inflation that could extend beyond",
+  "hash": "6493179f25a1755165920eb4a032976c84c18c772e325581e21b684a67b77f92",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 10, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-10T05:04:18+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Shutdown looms as Senate plan stalls, even as House passes funding package",
+    "url": "https://www.washingtonpost.com/business/2026/12/09/house-votes-avert-shutdown-senate-still-pursuing-separate-plan/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Senate Democrats have been negotiating with the White House on a proposal that would cut off money for offensive operations in the Iran war. Some Democrats have demanded this ... The House resolution does not include restrictions on Iran war funding."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/10",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Senate Democrats join Republicans in embracing committee term limits This is Kirsten Gillibrand Three decades after their Republican counterparts did it first, Senate Democrats have agreed to impose term limits on their committee chairs. Why it matters: Lifetime chairmanships are effectively over, starting with the incoming Congress. ... ## Supreme Court weighs Trump's third-country deportation reach ... The Supreme Court grappled with the Trump administration's third-country deportation policy during oral arguments Wednesday — pressing the administration on its process that has facilitated rapid deportations to countries where migrants have no ties. The big picture: It's one of the most significant immigration cases before the justices this term. Critics warn the policy has left immigrants stranded and facing inhumane conditions — and pressure to return to home countries where they could be tortured or persecuted."
+   },
+   {
+    "title": "Thune's nightmare before Christmas",
+    "url": "https://www.axios.com/2026/12/10/thune-senate-government-shutdown-farm-bill-ndaa",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "- 😰 His year-end megabill is stuck: It ... - 💣 A six-decade streak is at risk: Republicans are genuinely nervous that Congress could fail to pass the annual National Defense Authorization Act. It's been renewed annually since the Kennedy administration."
+   },
+   {
+    "title": "US House passes funding in major step to averting holiday shutdown | AFP.com",
+    "url": "https://www.afp.com/en/us-house-passes-funding-major-step-averting-holiday-shutdown",
+    "source": "afp.com",
+    "published": "",
+    "excerpt": "The US House of Representatives overwhelmingly passed a government funding bill Wednesday, piling pressure on the Senate to avert a Christmas shutdown amid Republican divisions and a bitter dispute over President Donald Trump's Iran war. The measure passed by 344 votes to 74, with support from both parties, and marked a major step toward keeping most federal agencies funded until March 19. But its fate remained uncertain in the Senate, where a procedural vote to advance a rival, broader spending package from Rebulican leaders failed Wednesday. The package fell short of the 60 votes needed to advance the legislation, dealing a setback to Senate Majority Leader John Thune's ambitions for a sweeping year-end deal and increasing pressure on Republicans to accept the House bill instead. With federal funding due to expire at midnight Friday, lawmakers have little time to reconcile their competing plans before a shutdown that could disrupt public services and holiday travel. \"This is the responsible thing to do -- the responsible option that's before us to ensure that neither chamber is left scrambling under the threat of a government shutdown,\" Republican House Speaker Mike Johnson told reporters before the vote. The House bill includes full-year funding for military construction, veterans' programs and congressional operations, but excludes much of the additional legislation sought by Thune. The two Republican leaders had been racing to advance their preferred plans, hoping to pressure the other chamber into accepting them. - Iran war showdown - The House vote followed an unsuccessful attempt by an unlikely bipartisan alliance to block the measure over its failure to restrict spending on Trump's Iran war. Republican Thomas Massie and Democrat Ro Khanna urged lawmakers to reject any funding measure that did not bar spending on combat operations against Iran. \"The question is not whether the government should be shut down. The question is whether the war should be shut down,\" Khanna told reporters. The pair also plan to force a separate vote Thursday on a resolution calling for US forces to withdraw from the Iran war. In the Senate, Democrats are demanding restrictions on offensive operations against Iran in exchange for approving additional money to replenish US weapons stockpiles. The unresolved dispute has complicated Thune's effort to assemble a sweeping year-end package that would also include the annual defense policy bill, a five-year farm bill and an extension of controversial government surveillance powers. The Senate legislation released Tuesday night contained only some of those provisions, with negotiations over the most contentious elements left unfinished. The divisions deepened when the House and Senate released different versions of a $1.15 trillion defense policy bill, with the House version omitting Iran war restrictions sought by Democrats. Conservative House Republicans have fiercely resisted the Senate's proposed catch-all spending package. \"If the Senate sends over a MEGA-OMNIBUS, it's DEAD ON ARRIVAL!!\" Republican congressman Ralph Norman warned on X. Another flashpoint is a bipartisan Senate agreement to delay by two years cuts to food assistance for low-income Americans, which some House conservatives oppose. The confrontation comes as Republicans prepare to surrender control of both chambers of Congress to Democrats in January following their midterm defeat."
+   },
+   {
+    "title": "Thune readies vote on House funding patch amid Iran stalemate - POLITICO",
+    "url": "https://www.politico.com/news/2026/12/09/shutdown-senate-iran-stalemate-01203676",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "Thune’s decision Wednesday night to tee up a vote on the other ... That agreement, which hasn’t been finalized, would have included funding restrictions for the Iran war, more defense money and other year-end policy priorities like a new farm bill."
+   },
+   {
+    "title": "Donald Trump lets Congress clash as government shutdown fight nears deadline",
+    "url": "https://thehill.com/homenews/administration/6270528-trump-stays-sidelines-funding-battle/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "“That means fully funding the government to keep America safe, renewing FISA [Foreign Intelligence Surveillance Act] Section 702, an irreplaceable national security tool, passing a Farm Bill to support our great farmers and ranchers, and investing in"
+   },
+   {
+    "title": "Donald Trump rejects calls to withdraw troops from Iran conflict",
+    "url": "https://thehill.com/homenews/administration/6270666-trump-rejects-iran-troop-withdrawal/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "Secretary of Defense Pete Hegseth has a memo prepared to suspend all of the Pentagon’s support for Ukraine if there is a government shutdown, prompting outcry from bipartisan lawmakers. A Pentagon official previously told The Hill that the memo will be"
+   },
+   {
+    "title": "Luigi Mangione in court, Flock misuse and more news to know Thursday",
+    "url": "https://eu.usatoday.com/story/nletter/2026/12/09/us-news-luigi-mangione-congress-shutdown-fed-time-person-of-the-year/93160544007/",
+    "source": "eu.usatoday.com",
+    "published": "",
+    "excerpt": "10, and today: This is where ... 📰 More news to know now • The House killed the latest attempt to impeach President Donald Trump. • The American Bar Association's ability to accredit law schools was revoked. • The Fed voted to hike interest rates."
+   },
+   {
+    "title": "GAO Finds More Spending Law Violations by WH, but Says a RIF Isn’t One",
+    "url": "https://www.fedweek.com/federal-managers-daily-report/gao-finds-more-spending-law-violations-by-wh-but-says-a-rif-isnt-one/",
+    "source": "fedweek.com",
+    "published": "",
+    "excerpt": "That followed similar findings regarding programs for electric vehicle charging facilities, museums and libraries, and the Head Start program. ... This foundational principle has been affirmed time and again,” said Sen. ... GAO however said that RIFs"
+   },
+   {
+    "title": "Iran war funding feud sinks Republicans attempt to avoid US shutdown",
+    "url": "https://www.telegraph.co.uk/us/politics/2026/12/10/iran-war-funding-feud-sinks-republicans-attempt-to-avoid-us/",
+    "source": "telegraph.co.uk",
+    "published": "",
+    "excerpt": "Given the Republicans’ drubbing at the midterms, and the Democrats’ overwhelming victory, neither party is keen ... The cost of living has skyrocketed for everyday Americans, and the Federal Reserve announced on Wednesday it would raise interest rates."
+   }
+  ],
+  "text": "[1] Shutdown looms as Senate plan stalls, even as House passes funding package (washingtonpost.com)\nSenate Democrats have been negotiating with the White House on a proposal that would cut off money for offensive operations in the Iran war. Some Democrats have demanded this ... The House resolution does not include restrictions on Iran war funding.\n\n[2] Politics & Policy - Axios (axios.com)\n## Senate Democrats join Republicans in embracing committee term limits This is Kirsten Gillibrand Three decades after their Republican counterparts did it first, Senate Democrats have agreed to impose term limits on their committee chairs. Why it matters: Lifetime chairmanships are effectively over, starting with the incoming Congress. ... ## Supreme Court weighs Trump's third-country deportation reach ... The Supreme Court grappled with the Trump administration's third-country deportation policy during oral arguments Wednesday — pressing the administration on its process that has …\n\n[3] Thune's nightmare before Christmas (axios.com)\n- 😰 His year-end megabill is stuck: It ... - 💣 A six-decade streak is at risk: Republicans are genuinely nervous that Congress could fail to pass the annual National Defense Authorization Act. It's been renewed annually since the Kennedy administration.\n\n[4] US House passes funding in major step to averting holiday shutdown | AFP.com (afp.com)\nThe US House of Representatives overwhelmingly passed a government funding bill Wednesday, piling pressure on the Senate to avert a Christmas shutdown amid Republican divisions and a bitter dispute over President Donald Trump's Iran war. The measure passed by 344 votes to 74, with support from both parties, and marked a major step toward keeping most federal agencies funded until March 19. But its fate remained uncertain in the Senate, where a procedural vote to advance a rival, broader spending package from Rebulican leaders failed Wednesday. The package fell short of the 60 votes needed to …\n\n[5] Thune readies vote on House funding patch amid Iran stalemate - POLITICO (politico.com)\nThune’s decision Wednesday night to tee up a vote on the other ... That agreement, which hasn’t been finalized, would have included funding restrictions for the Iran war, more defense money and other year-end policy priorities like a new farm bill.\n\n[6] Donald Trump lets Congress clash as government shutdown fight nears deadline (thehill.com)\n“That means fully funding the government to keep America safe, renewing FISA [Foreign Intelligence Surveillance Act] Section 702, an irreplaceable national security tool, passing a Farm Bill to support our great farmers and ranchers, and investing in\n\n[7] Donald Trump rejects calls to withdraw troops from Iran conflict (thehill.com)\nSecretary of Defense Pete Hegseth has a memo prepared to suspend all of the Pentagon’s support for Ukraine if there is a government shutdown, prompting outcry from bipartisan lawmakers. A Pentagon official previously told The Hill that the memo will be\n\n[8] Luigi Mangione in court, Flock misuse and more news to know Thursday (eu.usatoday.com)\n10, and today: This is where ... 📰 More news to know now • The House killed the latest attempt to impeach President Donald Trump. • The American Bar Association's ability to accredit law schools was revoked. • The Fed voted to hike interest rates.\n\n[9] GAO Finds More Spending Law Violations by WH, but Says a RIF Isn’t One (fedweek.com)\nThat followed similar findings regarding programs for electric vehicle charging facilities, museums and libraries, and the Head Start program. ... This foundational principle has been affirmed time and again,” said Sen. ... GAO however said that RIFs\n\n[10] Iran war funding feud sinks Republicans attempt to avoid US shutdown (telegraph.co.uk)\nGiven the Republicans’ drubbing at the midterms, and the Democrats’ overwhelming victory, neither party is keen ... The cost of living has skyrocketed for everyday Americans, and the Federal Reserve announced on Wednesday it would raise interest rates.",
+  "hash": "8955a511482aaaf3f593fb937e70feb293ac61ce195bf0a19f508620b9514554",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 10, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-10T05:04:29+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Zendaya stuns in Lady Gaga’s ‘Bad Romance’ look at ‘Dune: Part Three’ premiere",
+    "url": "https://ew.com/zendaya-lady-gaga-bad-romance-look-dune-part-three-premiere-12361314",
+    "source": "ew.com",
+    "published": "",
+    "excerpt": "the Euphoria ... The star stepped out at the Cineworld venue in Leicester Square, sporting the iridescent design paired with a pair of McQueen’s famous armadillo-style boots that Gaga also wore in her signature music video for “Bad Romance,” which is"
+   },
+   {
+    "title": "Brad Paisley Just Turned One of His Songs Into a 2026 Christmas Movie With His Hallmark Star Sister-in-Law (Exclusive)",
+    "url": "https://parade.com/celebrities/brad-paisley-just-turned-one-of-his-songs-into-a-2026-christmas-movie-with-his-hallmark-star-sister-in-law-exclusive",
+    "source": "parade.com",
+    "published": "",
+    "excerpt": "On Wednesday, December 9, Williams wrote in an Instagram post ... So, Williams and her producer husband, Neal Dodson, teamed up with Paisley to turn his song, about a small-town holiday so perfect it’s like living in a snow globe, into a Hallmark movie."
+   },
+   {
+    "title": "'Boss.. Can I join?': Dhanush becomes playback singer for Chiranjeevi's 'Kaaka'; reveals 'FOMO' collaboration | Telugu Movie News - The Times of India",
+    "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/boss-can-i-join-dhanush-becomes-playback-singer-for-chiranjeevis-kaaka-reveals-fomo-collaboration/articleshow/136610639.cms",
+    "source": "timesofindia.indiatimes.com",
+    "published": "",
+    "excerpt": "TOI Entertainment Desk / etimes.in / Dec 10, 2026, 09:53 IST 'Boss. FB Dhanush has joined Chiranjeevi's upcoming Telugu film 'Kaaka' as a playback singer. The actor has recorded a song titled 'FOMO' for the film and expressed his happiness about singing for the Telugu superstar. Calling the opportunity an absolute honour, Dhanush extended his wishes to the entire team. The announcement followed an interesting exchange between Chiranjeevi, director Bobby Kolli and music composer S Thaman on X. The makers have scheduled the first single's release for December 10. ... Titled 'FOMO', the song will serve as the first single from 'Kaaka'. 'Kaaka', also known as 'Mega158', features Chiranjeevi in the lead role. Directed by Bobby Kolli, the upcoming Telugu project is described as an action drama thriller. S Thaman is composing the music for the film. The makers are targeting a theatrical release on January 13, 2027, coinciding with the Sankranti festive season."
+   },
+   {
+    "title": "Robert Pattinson breaks silence on landing James Bond",
+    "url": "https://www.yahoo.com/entertainment/movies/articles/robert-pattinson-breaks-silence-landing-011654278.html",
+    "source": "yahoo.com",
+    "published": "",
+    "excerpt": "his ... Attending the London premiere of his latest film, Dune: Part Three, also directed by Bond director Denis Villeneuve, Pattinson ... I don't quite understand what's happening to me this year,\" he told ITV News. ... It ... I just can't wait.\""
+   },
+   {
+    "title": "Everything to Know About NBC100: The Live Celebration",
+    "url": "https://www.nbc.com/nbc-insider/everything-to-know-about-nbc100-the-live-celebration",
+    "source": "nbc.com",
+    "published": "",
+    "excerpt": "By Christopher Rosa Updated Dec 9, ... - NBC100: The Live Celebration airs live on December 10 at 8 p.m./7c on NBC and Peacock as a three-hour special honoring NBC’s 100-year legacy with reunions, performances, comedy tributes, and memorable moments."
+   },
+   {
+    "title": "Timef - Minimalist News Time Flow",
+    "url": "https://www.timef.com/source/hollywoodreporter.com/2026/12-10.html",
+    "source": "timef.com",
+    "published": "",
+    "excerpt": "- Cameron Diaz Is Feeling the Fashion Pressure Ahead of ‘Shrek 5’ Press Tour With Zendaya hollywoodreporter.com 2026-12-10 01:07:43 Fans are predicting Zendaya and Law Roach are going to lean into \"swamp-core\" for her red carpet looks, as she's voicing"
+   },
+   {
+    "title": "Entertainment Buzz | The Shillong Times",
+    "url": "https://theshillongtimes.com/2026/12/10/entertainment-buzz-595/",
+    "source": "theshillongtimes.com",
+    "published": "",
+    "excerpt": "Golmaal 5 wraps up shooting; film to release on January 8 Filmmaker Rohit Shetty has wrapped up shooting for the fifth instalment of his popular franchise “Golmaal”, which is scheduled to release in theatres on January 8, 2027. On Tuesday, Shetty shared the news through a video montage on Instagram featuring some of the franchise’s iconic dialogues along with glimpses from the sets of the upcoming film. Towards the end of the video, he also revealed that the trailer for “Golmaal 5” will be released on December 18. “And that’s a FILM WRAP on GOLMAAL 5! We are coming to see you at the movies in JUST A MONTH because resolutions can wait but GOLMAAL CAN’T!!! Golmaal 5 – One Month To Go,” his caption read. “Golmaal 5” stars Ajay Devgn, Arshad Warsi, Kunal Kemmu, Shreyas Talpade, Tusshar Kapoor and Sharman Joshi, who returns to the franchise after featuring in the original 2006 film. Shetty had earlier announced the addition of Akshay Kumar to the franchise in March this year. The franchise began with “Golmaal: Fun Unlimited” in 2006, followed by “Golmaal Returns” (2008), “Golmaal 3” (2010) and “Golmaal Again” (2017). The upcoming movie, returning nearly a decade later, is produced by Rohit Shetty Picturez in association with T-Series. (PTI) ... Millie Bobby Brown to star in rom-com Just Picture It Actor Millie Bobby Brown, known for her roles in “Stranger Things” and “Enola Holmes”, is set to lead her first romantic comedy, titled “Just Picture It”, which will premiere on Netflix on January 29, 2027. The streaming platform on Tuesday unveiled the first-look pictures of the film on Instagram, which also stars Gabriel LaBelle. Brown plays Bea, a college student, whose phone begins displaying photographs from 10 years into the future, showing her married with children alongside Sam, played by LaBelle. As the two discover what their seemingly shared future holds, they must decide whether to let an unexpected glimpse shape their present or forge their own paths. “Two college students are surprised when their phones glitch and start showing them pictures from 10 years in the future featuring them as a happily married couple with kids,” the official logline for the movie reads, as per People. ... Directed by Lee Toland Krieger from a screenplay"
+   },
+   {
+    "title": "Celebs & TV News Today (Dec 10): New shows debut, 'Marshals' tops fall ratings",
+    "url": "https://todayin.email/e/t-celebs-and-tv",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Today in Celebs & TV (Thursday, December 10, ... Also: 'The Grinch' and 'Frosty' lead Thursday ratings; new game show 'Can You Hide Shaq?' debuts respectably; Netflix sapphic drama 'The Hunting Wives' about gun-toting Republicans gains viewer attention."
+   },
+   {
+    "title": "December 10, 2026 - Media Solutions in BlackNewss Diversity",
+    "url": "https://www.blacknewss.com/2026/12/10/",
+    "source": "blacknewss.com",
+    "published": "",
+    "excerpt": "- ## Chicago Fire Showrunner Talks Jes Macallan’s Fall Finale Debut, Violet’s Big Discovery, And More December 10, 2026 Blacknewss.com In the final Chicago Fire episode of 2026, the show welcomed Jes Macallan as the OFI’s new captain – get scoop on"
+   },
+   {
+    "title": "Timef - Minimalist News Time Flow",
+    "url": "https://www.timef.com/source/billboard.com/2026/12-10.html",
+    "source": "timef.com",
+    "published": "",
+    "excerpt": "- Paul McCartney Remembers ‘Supremely Creative’ Kevin Godley billboard.com 2026-12-10 04:02:13 McCartney remembers the 10cc and Godley & Creme co-founder as \"extremely brave\" and \"supremely creative.\" ... - Steve Schnur, Pioneer of Music Supervision in"
+   }
+  ],
+  "text": "[1] Zendaya stuns in Lady Gaga’s ‘Bad Romance’ look at ‘Dune: Part Three’ premiere (ew.com)\nthe Euphoria ... The star stepped out at the Cineworld venue in Leicester Square, sporting the iridescent design paired with a pair of McQueen’s famous armadillo-style boots that Gaga also wore in her signature music video for “Bad Romance,” which is\n\n[2] Brad Paisley Just Turned One of His Songs Into a 2026 Christmas Movie With His Hallmark Star Sister-in-Law (Exclusive) (parade.com)\nOn Wednesday, December 9, Williams wrote in an Instagram post ... So, Williams and her producer husband, Neal Dodson, teamed up with Paisley to turn his song, about a small-town holiday so perfect it’s like living in a snow globe, into a Hallmark movie.\n\n[3] 'Boss.. Can I join?': Dhanush becomes playback singer for Chiranjeevi's 'Kaaka'; reveals 'FOMO' collaboration | Telugu Movie News - The Times of India (timesofindia.indiatimes.com)\nTOI Entertainment Desk / etimes.in / Dec 10, 2026, 09:53 IST 'Boss. FB Dhanush has joined Chiranjeevi's upcoming Telugu film 'Kaaka' as a playback singer. The actor has recorded a song titled 'FOMO' for the film and expressed his happiness about singing for the Telugu superstar. Calling the opportunity an absolute honour, Dhanush extended his wishes to the entire team. The announcement followed an interesting exchange between Chiranjeevi, director Bobby Kolli and music composer S Thaman on X. The makers have scheduled the first single's release for December 10. ... Titled 'FOMO', the song …\n\n[4] Robert Pattinson breaks silence on landing James Bond (yahoo.com)\nhis ... Attending the London premiere of his latest film, Dune: Part Three, also directed by Bond director Denis Villeneuve, Pattinson ... I don't quite understand what's happening to me this year,\" he told ITV News. ... It ... I just can't wait.\"\n\n[5] Everything to Know About NBC100: The Live Celebration (nbc.com)\nBy Christopher Rosa Updated Dec 9, ... - NBC100: The Live Celebration airs live on December 10 at 8 p.m./7c on NBC and Peacock as a three-hour special honoring NBC’s 100-year legacy with reunions, performances, comedy tributes, and memorable moments.\n\n[6] Timef - Minimalist News Time Flow (timef.com)\n- Cameron Diaz Is Feeling the Fashion Pressure Ahead of ‘Shrek 5’ Press Tour With Zendaya hollywoodreporter.com 2026-12-10 01:07:43 Fans are predicting Zendaya and Law Roach are going to lean into \"swamp-core\" for her red carpet looks, as she's voicing\n\n[7] Entertainment Buzz | The Shillong Times (theshillongtimes.com)\nGolmaal 5 wraps up shooting; film to release on January 8 Filmmaker Rohit Shetty has wrapped up shooting for the fifth instalment of his popular franchise “Golmaal”, which is scheduled to release in theatres on January 8, 2027. On Tuesday, Shetty shared the news through a video montage on Instagram featuring some of the franchise’s iconic dialogues along with glimpses from the sets of the upcoming film. Towards the end of the video, he also revealed that the trailer for “Golmaal 5” will be released on December 18. “And that’s a FILM WRAP on GOLMAAL 5! We are coming to see you at the movies in …\n\n[8] Celebs & TV News Today (Dec 10): New shows debut, 'Marshals' tops fall ratings (todayin.email)\nToday in Celebs & TV (Thursday, December 10, ... Also: 'The Grinch' and 'Frosty' lead Thursday ratings; new game show 'Can You Hide Shaq?' debuts respectably; Netflix sapphic drama 'The Hunting Wives' about gun-toting Republicans gains viewer attention.\n\n[9] December 10, 2026 - Media Solutions in BlackNewss Diversity (blacknewss.com)\n- ## Chicago Fire Showrunner Talks Jes Macallan’s Fall Finale Debut, Violet’s Big Discovery, And More December 10, 2026 Blacknewss.com In the final Chicago Fire episode of 2026, the show welcomed Jes Macallan as the OFI’s new captain – get scoop on\n\n[10] Timef - Minimalist News Time Flow (timef.com)\n- Paul McCartney Remembers ‘Supremely Creative’ Kevin Godley billboard.com 2026-12-10 04:02:13 McCartney remembers the 10cc and Godley & Creme co-founder as \"extremely brave\" and \"supremely creative.\" ... - Steve Schnur, Pioneer of Music Supervision in",
+  "hash": "657d5ea9fd8f7c7d1bddcf26864abd25d58e88000732bb4a8413e112a7804d0b",
+  "notes": []
+ }
+}
