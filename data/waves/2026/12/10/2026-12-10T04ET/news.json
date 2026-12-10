@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-10T09:04:06+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 10, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-10T09:04:06+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Briefing: Dec. 10, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-10-2026/4153846",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "The US ... In a 45-50 vote, the Senate failed to invoke cloture on a motion to proceed to H.R. 2913, the legislative vehicle for a continuing resolution (CR). The procedural vote fell short of the 60 votes required to advance the spending package."
+   },
+   {
+    "title": "The Hindu Morning Digest: December 10, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-10-2026/article71797399.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "A total of 859 out of the 869 Form 7 deletion applications filed in Delhi’s Mustafabad by Bharatiya Janata Party (BJP)-appointed booth-level agents (BLAs) had made false and fabricated claims, an official inquiry has found, prompting Election Commission"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 10-Xinhua",
+    "url": "https://english.news.cn/20261210/92f5c7c6ef7648dd9e1f6e1306815ead/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "1 killed, 1 injured in suspected terrorist attack targeting Colombian president One woman ... Preliminary investigations suggested that the attack may have targeted the president and the aircraft assigned to transport him, de la Espriella said on X."
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 10",
+    "url": "https://english.kyodonews.net/articles/-/94066",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "Japanese, European probes ... TOKYO - Two robotic Mercury explorers developed by the Japanese and European space agencies separated on Thursday and entered independent orbits around the planet, organizations involved in the mission said on social media."
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 10, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-10-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "with switches that, if faulty, could shut down a plane engine without warning and that the efforts by the aerospace firm and European regulators to find damaged mechanisms haven’t gone far enough. The investigators this week released a ... efficiently"
+   },
+   {
+    "title": "10 Things Global News - 10th December 2026",
+    "url": "https://www.10things.news/p/10-things-global-news-10th-december-cf4",
+    "source": "10things.news",
+    "published": "",
+    "excerpt": "1. Ultra-Orthodox Party Joins Eisenkot Coalition (Middle East) 2. Rubio Leaves Door Open For Presidential Bid (Politics) 3. EU Proposes Sweeping New Trade Defence Powers (Trade) 4. Australia Faces Escalating Wave Of Cyberattacks (Cybersecurity) 5. Fed Raises Rates And Signals Further Increases (Markets) 6. Canada Unveils Strategy To Reduce US Reliance (Geopolitics) 7. Merz Denies ... FBI Director Makes Unannounced Visit To Moscow (US) 9. Iceland Warns Of Existential Threat From Atlantic Current (Climate) ... At least 11 Australian companies have reported being affected by cyberattacks that have exposed millions of customers’ personal data. Supermarket giant Woolworths’ online services remained unavailable for a third day on Thursday, while National Australia Bank suffered disruption to its digital services. Australia Post reported that personal details belonging to five million customers and 335,000 current and former employees had been accessed. ... Cybersecurity Minister Tony Burke said the attacks were not the work of a single entity, warning that artificial intelligence had accelerated criminals’ ability to identify and exploit vulnerabilities. Prime Minister Anthony Albanese said there was currently no indication of foreign state involvement, although investigators had not ruled it out. Senior government officials are holding daily crisis talks, while regulators have convened an emergency meeting involving hundreds of businesses responsible for critical infrastructure. Burke urged companies to prioritise security over continuity of service."
+   },
+   {
+    "title": "Global news highlights from AP | 無綫新聞 TVB News",
+    "url": "https://news.tvb.com/en/1211074-GlobalnewshighlightsfromAP",
+    "source": "news.tvb.com",
+    "published": "",
+    "excerpt": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner. Yemen's Iran-backed Houthi rebels claimed responsibility for the strike. Hezboll"
+   },
+   {
+    "title": "World briefing — December 10, 2026 | Argus",
+    "url": "https://argus.yeomniverse.com/en/archive/2026-12-10/",
+    "source": "argus.yeomniverse.com",
+    "published": "",
+    "excerpt": "### North Korea fires several short-range ballistic missiles, first in 39 days South Korea's Joint Chiefs of Staff said North Korea fired several short-range ballistic missiles into the East Sea from the Pyongyang area at about 4:30 p.m. ... 9 ... nuclear"
+   },
+   {
+    "title": "The Day's Top 10 Stories · December 10th · Storyflo",
+    "url": "https://www.storyflo.com/story/daily-brief-2026-12-10",
+    "source": "storyflo.com",
+    "published": "",
+    "excerpt": "## Supreme Court unanimously rules against Paramount, 247Sports in rare 9-0 ruling ... It’s important to note that the Court didn't actually decide if Paramount broke the law yet. They just cleared the path for the case to move forward. The lawsuit"
+   },
+   {
+    "title": "Edition of Thursday, 10 December 2026 · Bota",
+    "url": "https://bota.news/edition/2026-12-10",
+    "source": "bota.news",
+    "published": "",
+    "excerpt": "North Korea fired two missiles toward ... Largely overlooked, Kenya's High Court ruled unconstitutional an agreement offering up to $1.6bn in US health aid over five years, citing a lack of transparency and risks to patient data, according to Le Monde."
+   }
+  ],
+  "text": "[1] Morning Briefing: Dec. 10, 2026 (aa.com.tr)\nThe US ... In a 45-50 vote, the Senate failed to invoke cloture on a motion to proceed to H.R. 2913, the legislative vehicle for a continuing resolution (CR). The procedural vote fell short of the 60 votes required to advance the spending package.\n\n[2] The Hindu Morning Digest: December 10, 2026 - The Hindu (thehindu.com)\nA total of 859 out of the 869 Form 7 deletion applications filed in Delhi’s Mustafabad by Bharatiya Janata Party (BJP)-appointed booth-level agents (BLAs) had made false and fabricated claims, an official inquiry has found, prompting Election Commission\n\n[3] Daily World Briefing, Dec. 10-Xinhua (english.news.cn)\n1 killed, 1 injured in suspected terrorist attack targeting Colombian president One woman ... Preliminary investigations suggested that the attack may have targeted the president and the aircraft assigned to transport him, de la Espriella said on X.\n\n[4] Kyodo News Digest: Dec. 10 (english.kyodonews.net)\nJapanese, European probes ... TOKYO - Two robotic Mercury explorers developed by the Japanese and European space agencies separated on Thursday and entered independent orbits around the planet, organizations involved in the mission said on social media.\n\n[5] While You Were Sleeping: 5 stories you might have missed, Dec 10, 2026 | The Straits Times (straitstimes.com)\nwith switches that, if faulty, could shut down a plane engine without warning and that the efforts by the aerospace firm and European regulators to find damaged mechanisms haven’t gone far enough. The investigators this week released a ... efficiently\n\n[6] 10 Things Global News - 10th December 2026 (10things.news)\n1. Ultra-Orthodox Party Joins Eisenkot Coalition (Middle East) 2. Rubio Leaves Door Open For Presidential Bid (Politics) 3. EU Proposes Sweeping New Trade Defence Powers (Trade) 4. Australia Faces Escalating Wave Of Cyberattacks (Cybersecurity) 5. Fed Raises Rates And Signals Further Increases (Markets) 6. Canada Unveils Strategy To Reduce US Reliance (Geopolitics) 7. Merz Denies ... FBI Director Makes Unannounced Visit To Moscow (US) 9. Iceland Warns Of Existential Threat From Atlantic Current (Climate) ... At least 11 Australian companies have reported being affected by cyberattacks that …\n\n[7] Global news highlights from AP | 無綫新聞 TVB News (news.tvb.com)\nAn aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner. Yemen's Iran-backed Houthi rebels claimed responsibility for the strike. Hezboll\n\n[8] World briefing — December 10, 2026 | Argus (argus.yeomniverse.com)\n### North Korea fires several short-range ballistic missiles, first in 39 days South Korea's Joint Chiefs of Staff said North Korea fired several short-range ballistic missiles into the East Sea from the Pyongyang area at about 4:30 p.m. ... 9 ... nuclear\n\n[9] The Day's Top 10 Stories · December 10th · Storyflo (storyflo.com)\n## Supreme Court unanimously rules against Paramount, 247Sports in rare 9-0 ruling ... It’s important to note that the Court didn't actually decide if Paramount broke the law yet. They just cleared the path for the case to move forward. The lawsuit\n\n[10] Edition of Thursday, 10 December 2026 · Bota (bota.news)\nNorth Korea fired two missiles toward ... Largely overlooked, Kenya's High Court ruled unconstitutional an agreement offering up to $1.6bn in US health aid over five years, citing a lack of transparency and risks to patient data, according to Le Monde.",
+  "hash": "d72fd98f4748d80fdbe204b188ecc0a0925548d044c8e75898079f0e5f5d6d34",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 10, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-10T09:04:15+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high By Reuters",
+    "url": "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 9 (Reuters) - The Federal Reserve on Wednesday hiked interest rates by a quarter of a percentage point and signaled more increases next year, as policymakers brushed off President Donald Trump’s demands for a rate cut and pressed on with efforts to contain inflation that Trump’s hand-picked central bank chief flatly decried as \"too high.\" The hike, which pushed the central bank’s overnight interest rate to the 4.00%-4.25% range, was approved unanimously by a central bank united in the need for higher rates and now poised to keep borrowing costs elevated for longer. New projections show the Fed hiking rates by at least another half of a percentage point in 2027, and 8 of 18 officials see a third quarter-percentage-point increase over the year. Fed Chairman Kevin Warsh does not submit projections, but at his post-meeting press conference said: \"Inflation is too high, and it’s our job to bring it down.\" \"We have to be confident that underlying inflation is moving to our objective, clearly and at sufficient speed,\" Warsh said. \"The trends going into today’s meeting show that further action was needed. So, by unanimous vote just earlier today, we removed a second dose of accommodation. We’re using our tools to lower inflation.\" Warsh noted that 52% of the individual components of the Personal Consumption Expenditures Price Index used by the Fed for its 2% inflation target were still rising at annual rates exceeding 3%."
+   },
+   {
+    "title": "Inflation likely stayed high last month even as gas prices fell",
+    "url": "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Some Fed policymakers have expressed concern in recent weeks that inflation is becoming a more widespread phenomenon because of solid demand. That could require more rate hikes to combat, as opposed to inflation stemming from supply shocks, which could"
+   },
+   {
+    "title": "Lower gasoline prices likely provided some relief from US inflation in November",
+    "url": "https://finance.yahoo.com/economy/policy/articles/lower-gasoline-prices-likely-provided-050614274.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 10 (Reuters) - Monthly US consumer prices likely fell in November amid a pullback in gasoline prices, offering households some relief, though inflation probably remained too high to deter the Federal Reserve from raising interest rates again in early 2027. The Consumer Price Index report from the Labor Department on Thursday is also expected ‌to show a moderation in prices outside the volatile food and energy components last month. Still, the monthly pace of increase in the so-called core CPI would likely be insufficient ‌to generate confidence that inflation would slow to the US central bank's 2% target anytime soon. ... The CPI likely dipped 0.1% last month after increasing 0.4% in October, a Reuters survey of economists predicted. Estimates ranged from a 0.3% drop to a 0.1% gain. The national average gasoline price declined by about 11% in November, data from the US Energy Information Administration showed. Oil ‌prices in November marked their first monthly drop since June as Middle ⁠East producers pressed ahead with crude exports despite the ongoing conflict. Some of the relief at the pump was, however, likely partially offset by a further increase in food prices. Grocery store prices are expected to have risen again in November as trucking companies passed on the record-high diesel prices from earlier this year ⁠to consumers. ... Excluding food and energy, the CPI is expected to have risen ​0.2% ​in November. There is a ... Core CPI inflation has ​increased by 0.3% for three straight months. ... It advanced 2.6% in September."
+   },
+   {
+    "title": "US Fed Hikes Interest Rate By 25 Bps To 4.25%; Signals Further Increase In 2027",
+    "url": "https://www.etvbharat.com/en/business/us-federal-reserve-hikes-interest-rate-by-25-bps-to-4-dot-25-percent-signals-further-increase-in-2027-enn26121001147",
+    "source": "etvbharat.com",
+    "published": "",
+    "excerpt": "Economic activity is expanding at a strong pace. While uncertainty ... Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little. Inflation remains elevated."
+   },
+   {
+    "title": "CPI preview: Federal Reserve says inflation fight continues",
+    "url": "https://www.nbcnews.com/business/economy/cpi-preview-federal-reserve-inflation-rcna613368",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "Ever ... It’s been driven by a combination of still-elevated energy prices, the lingering impact of President Donald Trump’s tariffs and consumer spending that has yet to relent thanks in large part to gains in the stock market for more affluent Americans."
+   },
+   {
+    "title": "CPI inflation report November 2026: What to expect",
+    "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "The bad news is that core CPI, which strips out often-volatile swings in food and energy, is projected to post a 0.3% gain, according to the Dow Jones consensus. Putting those numbers together, they are forecast to show an annual headline reading of 3.7%"
+   },
+   {
+    "title": "Lower gasoline prices likely provided some relief from US inflation in November By Reuters",
+    "url": "https://www.investing.com/news/economy-news/lower-gasoline-prices-likely-provided-some-relief-from-us-inflation-in-november-5078156",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 10 (Reuters) - Monthly US consumer prices likely fell in November amid a pullback in gasoline prices, offering households some relief, though inflation probably remained too high to deter the Federal Reserve from raising interest rates again in early 2027. The Consumer Price Index report from the Labor Department on Thursday is also expected to show a moderation in prices outside the volatile food and energy components last month. Still, the monthly pace of increase in the so-called core CPI would likely be insufficient to generate confidence that inflation would slow to the US central bank’s 2% target anytime soon. The US central bank on Wednesday raised its benchmark overnight interest rate by half a percentage point to the 4.00%-4.25% range. New projections showed the Fed hiking rates by at least another half of a percentage point in 2027. \"We are certainly getting a break on the fuel and gasoline prices, but that’s sort of from nosebleed levels,\" said Brian Bethune, an economics professor at Boston College. \"It’s kind of like what I call a band-aid right now, it’s not really a structural improvement ... core is still running too high.\" The CPI likely dipped 0.1% last month after increasing 0.4% in October, a Reuters survey of economists predicted. Estimates ranged from a 0.3% drop to a 0.1% gain. The national average gasoline price declined by about 11% in November, data from the US Energy Information Administration showed. Oil prices in November marked their first monthly drop since June as Middle East producers pressed ahead with crude exports despite the ongoing conflict. Some of the relief at the pump was, however, likely partially offset by a further increase in food prices. Grocery store prices are expected to have risen again in November as trucking companies passed on the record-high diesel prices from earlier this year to consumers. In the 12 months through November, the CPI is forecast to have advanced 3.7%. The Labor Department’s Bureau of Labor Statistics did not publish the year-on-year CPI rate for October because last year’s government shutdown prevented the collection of price data. The CPI increased 3.7% on a year-on-year basis in September. The Fed tracks the Personal Consumption Expenditures Price Indexes for its inflation target. Excluding food and energy, the CPI is expected to have risen 0.2% in November. There is a chance that it could round up to a 0.3% gain. Core CPI inflation has increased by 0.3% for three straight months. In the 12 months through November, core CPI inflation was forecast to have increased 2.9%. It advanced 2.6% in September."
+   },
+   {
+    "title": "Core PCE inflation rose 0.30% in October — Ahead of Print",
+    "url": "https://1m.aheadofprint.com/article/us-inflation-cooling-2026",
+    "source": "1m.aheadofprint.com",
+    "published": "",
+    "excerpt": "The Core personal consumption expenditures price index rose 0.30% month-over-month in October, according to figures published on 25 November. In November, the Core consumer price index posted a modest increase above zero, while its year-over-year rate"
+   },
+   {
+    "title": "Beige Book: Growth Slows in 9 of 12 Fed Districts, Costs Climb",
+    "url": "https://coinsinsight.com/1111812704/Beige-Book-Growth-Slows-in-9-of-12-Fed-Districts-Costs-Climb",
+    "source": "coinsinsight.com",
+    "published": "",
+    "excerpt": "The district-level breakdown ... Most districts characterized overall price growth as moderate, but input costs rose at a faster pace. Firms cited elevated diesel prices and said fuel surcharges are driving up costs at every stage of the supply chain."
+   },
+   {
+    "title": "Hot US Inflation Lifts Odds Of A 50-Bps Fed Rate Hike In December",
+    "url": "https://coinsinsight.com/1111942784/Hot-US-Inflation-Lifts-Odds-Of-A-50-Bps-Fed-Rate-Hike-In-December",
+    "source": "coinsinsight.com",
+    "published": "",
+    "excerpt": "According to the US Bureau of Labor Statistics, the Consumer Price Index (CPI) rose 0.4% month over month in October, beating economists' forecast of 0.3%-though it was still a slowdown from September's 0.6% increase. Core CPI, which excludes food and"
+   }
+  ],
+  "text": "[1] Fed raises rates, sees more hikes coming; Warsh says inflation is too high By Reuters (investing.com)\nWASHINGTON, Dec 9 (Reuters) - The Federal Reserve on Wednesday hiked interest rates by a quarter of a percentage point and signaled more increases next year, as policymakers brushed off President Donald Trump’s demands for a rate cut and pressed on with efforts to contain inflation that Trump’s hand-picked central bank chief flatly decried as \"too high.\" The hike, which pushed the central bank’s overnight interest rate to the 4.00%-4.25% range, was approved unanimously by a central bank united in the need for higher rates and now poised to keep borrowing costs elevated for longer. New …\n\n[2] Inflation likely stayed high last month even as gas prices fell (apnews.com)\nSome Fed policymakers have expressed concern in recent weeks that inflation is becoming a more widespread phenomenon because of solid demand. That could require more rate hikes to combat, as opposed to inflation stemming from supply shocks, which could\n\n[3] Lower gasoline prices likely provided some relief from US inflation in November (finance.yahoo.com)\nWASHINGTON, Dec 10 (Reuters) - Monthly US consumer prices likely fell in November amid a pullback in gasoline prices, offering households some relief, though inflation probably remained too high to deter the Federal Reserve from raising interest rates again in early 2027. The Consumer Price Index report from the Labor Department on Thursday is also expected ‌to show a moderation in prices outside the volatile food and energy components last month. Still, the monthly pace of increase in the so-called core CPI would likely be insufficient ‌to generate confidence that inflation would slow to the …\n\n[4] US Fed Hikes Interest Rate By 25 Bps To 4.25%; Signals Further Increase In 2027 (etvbharat.com)\nEconomic activity is expanding at a strong pace. While uncertainty ... Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little. Inflation remains elevated.\n\n[5] CPI preview: Federal Reserve says inflation fight continues (nbcnews.com)\nEver ... It’s been driven by a combination of still-elevated energy prices, the lingering impact of President Donald Trump’s tariffs and consumer spending that has yet to relent thanks in large part to gains in the stock market for more affluent Americans.\n\n[6] CPI inflation report November 2026: What to expect (cnbc.com)\nThe bad news is that core CPI, which strips out often-volatile swings in food and energy, is projected to post a 0.3% gain, according to the Dow Jones consensus. Putting those numbers together, they are forecast to show an annual headline reading of 3.7%\n\n[7] Lower gasoline prices likely provided some relief from US inflation in November By Reuters (investing.com)\nWASHINGTON, Dec 10 (Reuters) - Monthly US consumer prices likely fell in November amid a pullback in gasoline prices, offering households some relief, though inflation probably remained too high to deter the Federal Reserve from raising interest rates again in early 2027. The Consumer Price Index report from the Labor Department on Thursday is also expected to show a moderation in prices outside the volatile food and energy components last month. Still, the monthly pace of increase in the so-called core CPI would likely be insufficient to generate confidence that inflation would slow to the …\n\n[8] Core PCE inflation rose 0.30% in October — Ahead of Print (1m.aheadofprint.com)\nThe Core personal consumption expenditures price index rose 0.30% month-over-month in October, according to figures published on 25 November. In November, the Core consumer price index posted a modest increase above zero, while its year-over-year rate\n\n[9] Beige Book: Growth Slows in 9 of 12 Fed Districts, Costs Climb (coinsinsight.com)\nThe district-level breakdown ... Most districts characterized overall price growth as moderate, but input costs rose at a faster pace. Firms cited elevated diesel prices and said fuel surcharges are driving up costs at every stage of the supply chain.\n\n[10] Hot US Inflation Lifts Odds Of A 50-Bps Fed Rate Hike In December (coinsinsight.com)\nAccording to the US Bureau of Labor Statistics, the Consumer Price Index (CPI) rose 0.4% month over month in October, beating economists' forecast of 0.3%-though it was still a slowdown from September's 0.6% increase. Core CPI, which excludes food and",
+  "hash": "788b72244ea0362ecb6b219ea7c563cfa57ef1bdf999d11127c932781e18e1fb",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 10, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-10T09:04:29+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/10",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Supreme Court weighs Trump's third-country deportation reach ... The Supreme Court grappled with the Trump administration's third-country deportation policy during oral arguments Wednesday — pressing the administration on its process that has facilitated rapid deportations to countries where migrants have no ties. The big picture: It's one of the most significant immigration cases before the justices this term. Critics warn the policy has left immigrants stranded and facing inhumane conditions — and pressure to return to home countries where they could be tortured or persecuted."
+   },
+   {
+    "title": "Shutdown looms as Senate plan stalls, even as House passes funding package",
+    "url": "https://www.washingtonpost.com/business/2026/12/09/house-votes-avert-shutdown-senate-still-pursuing-separate-plan/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The House voted 344-74 to pass a continuing resolution that will fund most of the government through March 19, with full-year funding for the legislative branch, and military construction and veterans affairs, along with a few other measures. The GOP-led"
+   },
+   {
+    "title": "Today's Headlines: House approves ban on stock trading for leaders in all three branches of federal government",
+    "url": "https://www.washingtontimes.com/newsletters/alternate-morning-edition/",
+    "source": "washingtontimes.com",
+    "published": "",
+    "excerpt": "December ... # House approves ban on stock trading for leaders in all three branches of federal government The House on Wednesday passed a bill to ban congressional lawmakers, judges and the president from trading stock. Read More By George Caldwell"
+   },
+   {
+    "title": "Thune readies vote on House funding patch amid Iran stalemate - POLITICO",
+    "url": "https://www.politico.com/news/2026/12/09/shutdown-senate-iran-stalemate-01203676",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "That agreement, which hasn’t been finalized, would have included funding restrictions for the Iran war, more ... But hopes of attaching Democratic demands for Iran war spending guardrails to a short-term funding measure appear, effectively, over."
+   },
+   {
+    "title": "Thune's nightmare before Christmas",
+    "url": "https://www.axios.com/2026/12/10/thune-senate-government-shutdown-farm-bill-ndaa",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "- 💣 A six-decade streak is at risk: Republicans are genuinely nervous that Congress could fail to pass the annual National Defense Authorization Act. It's been renewed annually since the Kennedy administration. - 🌽 Even his deputy is breaking with him:"
+   },
+   {
+    "title": "Luigi Mangione in court, Flock misuse and more news to know Thursday",
+    "url": "https://eu.usatoday.com/story/nletter/2026/12/09/us-news-luigi-mangione-congress-shutdown-fed-time-person-of-the-year/93160544007/",
+    "source": "eu.usatoday.com",
+    "published": "",
+    "excerpt": "A few months after pleading guilty to two federal stalking charges in the fatal shooting of a health care executive, Luigi Mangione today could learn whether he'll still face trial on state murder charges. A judge is expected to rule on his attorneys'"
+   },
+   {
+    "title": "US House passes funding in major step to averting holiday shutdown | AFP.com",
+    "url": "https://www.afp.com/en/us-house-passes-funding-major-step-averting-holiday-shutdown",
+    "source": "afp.com",
+    "published": "",
+    "excerpt": "The measure passed by 344 votes to 74, with support from both parties, and marked a major step toward keeping most federal agencies funded until March 19. But its fate remained uncertain in the Senate, where a procedural vote to advance a rival, broader spending package from Rebulican leaders failed Wednesday. The package fell short of the 60 votes needed to advance the legislation, dealing a setback to Senate Majority Leader John Thune's ambitions for a sweeping year-end deal and increasing pressure on Republicans to accept the House bill instead. With federal funding due to expire at midnight Friday, lawmakers have little time to"
+   },
+   {
+    "title": "Senate at odds over funding deal as shutdown ticks closer",
+    "url": "https://www.usatoday.com/story/news/politics/2026/12/09/senate-government-funding-shutdown/93167177007/",
+    "source": "usatoday.com",
+    "published": "",
+    "excerpt": "But rather than take up that measure, Senate leaders are attempting to advance a competing government funding package that would also include the farm bill, raises for military troops and air travel safety measures. That effort, however, appears to be"
+   },
+   {
+    "title": "BREAKING: Trump formally declassifies Russia documents over objections of FBI | Just The News",
+    "url": "https://justthenews.com/video/breaking-trump-formally-declassifies-russia-documents-over-objections-fbi-0",
+    "source": "justthenews.com",
+    "published": "",
+    "excerpt": "# BREAKING: Trump formally declassifies Russia documents over objections of FBI Updated: December 10, 2026 - 1:15am Trump says he approved materials in a foot-tall binder of FBI documents \"be declassified to the maximum extent possible.\" Story by:"
+   },
+   {
+    "title": "Democrats split over Iran war and government shutdown | The Straits Times",
+    "url": "https://www.straitstimes.com/world/united-states/us-democrats-vowed-to-end-the-iran-war-is-now-their-time",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "With government funding due to expire at midnight on Dec 11, the deadline is the first opportunity for Democrats to make good on their promise. But lawmakers in the party are at loggerheads over whether to do so. In the Senate, Democrats are trying to attach conditions to a funding package that would avert a shutdown and ensure the government would keep operating, aiming to force the Trump administration to immediately stop offensive military action in the war, which started in February. Their counterparts in the House, meanwhile, say it is not worth risking a damaging government shutdown over the issue. “No one wins in a shutdown,” said Representative Brad Schneider, an Illinois Democrat. After sweeping victories in the November midterm elections, Democrats will start January with 56 seats in the US Senate and at least 260 in the US House of Representatives, wiping out the narrow Republican majorities in both chambers. Republicans and Democrats alike acknowledged that the Iran war was a key factor in the outcome, as the conflict spiked fuel prices and angered voters. More than 7 in 10 Americans said they wanted Congress to pass legislation to end the conflict in Iran, according to a November Reuters/Ipsos poll. The war has been in a rough stalemate for months, with Iran restricting shipping traffic through the vital Strait of Hormuz and the US maintaining a blockade with the hopes of pressuring Iran economically. Democrats have framed the conflict as Trump’s illegal “war of choice,” saying Congress never authorised the use of military force in Iran. The administration argues it does not need authorisation because US forces are not engaged in active hostilities. ## House Democrats wary of shutdown In the House, Democrats opted not to press the issue. Lawmakers of both parties overwhelmingly backed a short-term spending Bill on Dec 9 that did not include restrictions on the Iran war. Democrats said they would not gain any leverage by shutting down the government over the issue, as the Pentagon would still be free to pursue military action. Republicans – for now – still control the legislative agenda, they said. Democrats forced two separate shutdowns over the past year as they tried to extend expiring healthcare subsidies and impose some limits on Trump’s immigration crackdown. Though unsuccessful, their efforts helped rally a party locked out of power in Washington. Representative Rosa DeLauro, a Connecticut Democrat who helped negotiate the Bill, said Democrats were “laying the groundwork to fully cut off funding” in 2027. House Democratic Leader Hakeem Jeffries said the Bill excludes hundreds of billions of dollars in additional Pentagon funding sought by the administration. ## Senate Democrats seek Iran limits That strategy is at odds with the Senate, where lawmakers are negotiating a broad package with Republicans and the White House that would restrict offensive operations in Iran, delay planned cuts to the Supplemental Nutrition Assistance Programme food aid initiative and renew lapsed government surveillance powers. The Democratic proposal would not restrict the Iran blockade or other defensive operations, according to text released by Senator Tammy Duckworth, an Illinois Democrat. However, Democrats might have to agree to additional Pentagon funding sought by Republicans in return. “The American people spoke loud and clear on Election Day that they’re fed up with this, as they should be, because this president and his incompetent secretary of defence got us into a war with no strategic goal and no plan, and that’s why they’ve screwed us up,” Senator Mark Kelly, an Arizona Democrat, said. Short of an agreement that passes both chambers and that Trump signs into law, the government is poised to shut down after 11.59pm on Dec 11."
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\n## Supreme Court weighs Trump's third-country deportation reach ... The Supreme Court grappled with the Trump administration's third-country deportation policy during oral arguments Wednesday — pressing the administration on its process that has facilitated rapid deportations to countries where migrants have no ties. The big picture: It's one of the most significant immigration cases before the justices this term. Critics warn the policy has left immigrants stranded and facing inhumane conditions — and pressure to return to home countries where they could be tortured or persecuted.\n\n[2] Shutdown looms as Senate plan stalls, even as House passes funding package (washingtonpost.com)\nThe House voted 344-74 to pass a continuing resolution that will fund most of the government through March 19, with full-year funding for the legislative branch, and military construction and veterans affairs, along with a few other measures. The GOP-led\n\n[3] Today's Headlines: House approves ban on stock trading for leaders in all three branches of federal government (washingtontimes.com)\nDecember ... # House approves ban on stock trading for leaders in all three branches of federal government The House on Wednesday passed a bill to ban congressional lawmakers, judges and the president from trading stock. Read More By George Caldwell\n\n[4] Thune readies vote on House funding patch amid Iran stalemate - POLITICO (politico.com)\nThat agreement, which hasn’t been finalized, would have included funding restrictions for the Iran war, more ... But hopes of attaching Democratic demands for Iran war spending guardrails to a short-term funding measure appear, effectively, over.\n\n[5] Thune's nightmare before Christmas (axios.com)\n- 💣 A six-decade streak is at risk: Republicans are genuinely nervous that Congress could fail to pass the annual National Defense Authorization Act. It's been renewed annually since the Kennedy administration. - 🌽 Even his deputy is breaking with him:\n\n[6] Luigi Mangione in court, Flock misuse and more news to know Thursday (eu.usatoday.com)\nA few months after pleading guilty to two federal stalking charges in the fatal shooting of a health care executive, Luigi Mangione today could learn whether he'll still face trial on state murder charges. A judge is expected to rule on his attorneys'\n\n[7] US House passes funding in major step to averting holiday shutdown | AFP.com (afp.com)\nThe measure passed by 344 votes to 74, with support from both parties, and marked a major step toward keeping most federal agencies funded until March 19. But its fate remained uncertain in the Senate, where a procedural vote to advance a rival, broader spending package from Rebulican leaders failed Wednesday. The package fell short of the 60 votes needed to advance the legislation, dealing a setback to Senate Majority Leader John Thune's ambitions for a sweeping year-end deal and increasing pressure on Republicans to accept the House bill instead. With federal funding due to expire at …\n\n[8] Senate at odds over funding deal as shutdown ticks closer (usatoday.com)\nBut rather than take up that measure, Senate leaders are attempting to advance a competing government funding package that would also include the farm bill, raises for military troops and air travel safety measures. That effort, however, appears to be\n\n[9] BREAKING: Trump formally declassifies Russia documents over objections of FBI | Just The News (justthenews.com)\n# BREAKING: Trump formally declassifies Russia documents over objections of FBI Updated: December 10, 2026 - 1:15am Trump says he approved materials in a foot-tall binder of FBI documents \"be declassified to the maximum extent possible.\" Story by:\n\n[10] Democrats split over Iran war and government shutdown | The Straits Times (straitstimes.com)\nWith government funding due to expire at midnight on Dec 11, the deadline is the first opportunity for Democrats to make good on their promise. But lawmakers in the party are at loggerheads over whether to do so. In the Senate, Democrats are trying to attach conditions to a funding package that would avert a shutdown and ensure the government would keep operating, aiming to force the Trump administration to immediately stop offensive military action in the war, which started in February. Their counterparts in the House, meanwhile, say it is not worth risking a damaging government shutdown …",
+  "hash": "5d73ddf66a7feed1d35512e692b51bd77b4d4a0c67a0802a11358446fcdcab92",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 10, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-10T09:04:43+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Robert Pattinson learned of James Bond casting 20 minutes before he was announced",
+    "url": "https://pagesix.com/2026/12/10/entertainment/robert-pattinson-learned-of-james-bond-casting-20-minutes-before-he-was-announced/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "By Reuters Published Dec. 10, 2026, 3:33 a.m. ET As Denis Villeneuve brought ​his “Dune” trilogy to a close at the London premiere of “Dune: Part Three” on Wednesday, attention was already turning ‌to the filmmaker’s next blockbuster project: James Bond. Joining him on the sand-inspired carpet was Robert Pattinson, who was announced last month as the next 007, marking the start of a new creative partnership between director and actor as they prepare to leave the desert planet Arrakis behind and enter the world of Britain’s ​most famous spy. Pattinson said becoming the next Bond was “beyond my imagination,” adding that he only learned of his casting around ​20 minutes before it was publicly announced. ... “Dune: Part Three” ‌marks the ⁠conclusion of Villeneuve’s adaptation of Herbert’s sci-fi saga. Based on the novel “Dune Messiah,” the film is set nearly two decades after Paul Atreides seized control of the Imperium and follows the emperor, played by Timothee Chalamet, as he grapples with the consequences of his rule amid growing threats and the return of figures from his past."
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 1:52 a.m. EST | Features | rutlandherald.com",
+    "url": "https://www.rutlandherald.com/features/ap-entertainment/ap-entertainment-summarybrief-at-1-52-a-m-est/article_b564beef-f844-52a1-835b-62ef7aaba820.html",
+    "source": "rutlandherald.com",
+    "published": "",
+    "excerpt": "Movie Review: In 'Dune: Part Three,' Villeneuve's sci-fi spectacle reaches a spicy but scattered end The worm hasn’t quite turned, but the desert bloom of the “Dune” movies fades somewhat under the harsh, hostile glare of “Dune: Part Three,” writes AP Film Writer Jake Coyle in his review. Denis Villeneuve intriguingly extends his somber but scintillating sci-fi spectacular with a shape-shifting palace-intrigue plot. The great achievement of the first two “Dune” movies was in their sure-handed synthesis. Together went the otherworldly political parable of Frank Herbert’s massive novels with the swaggering world-building design of Villeneuve: sandworms and screen idols. Herbert’s books grow thornier and more complicated, and “Dune: Part Three” does, too. But the sure-handedness of the first two films is only fitfully present in this spicy but scattered finale. ... LOS ANGELES (AP) — Austin Abrams’ anxious autumn of 2026 featured him sprinting away from zombies in “Resident Evil” and fighting his way out of a sperm whale’s stomach in “Whalefall.” The 30-year-old star holds the screen largely by himself throughout both films. He found humor in the panicky survival instincts of an immature delivery driver thrust into a night of horror in “Resident Evil” and conveyed the terror of his situation in “Whalefall” by acting with his eyes through a scuba mask. Abrams first drew attention on “Euphoria” in 2022 and in “Wolfs” two years later. He’s one of AP’s Breakthrough Entertainers of 2026. ... Movie Review: In Jesse Eisenberg’s delightful ‘The Debut,’ a comic community theater fairy tale Julianne Moore plays a New Jersey housewife who gets in over her head in a community theater production in “The Debut.” Jesse Eisenberg wrote and directed the musical, wrote the original songs and plays a minor role in the film, which opens in select theaters Friday. Paul Giamatti plays the director who pushes Moore's character to extremes. In her review for The Associated Press, film writer Lindsey Bahr writes that the film is “delightful,” calling it “a lovingly comic fable about the theater and the strange personalities that are drawn to it.” “The Debut” is rated R. Sundance lineup includes a Julie Andrews doc, a Connor Storrie film and a Lin-Manuel Miranda musical The Sundance Film Festival is set to premiere a diverse lineup of films in January. Highlights include a Julie Andrews documentary, a Lin-Manuel Miranda musical featuring Amanda Seyfried and a Melissa McCarthy movie with Connor Storrie. The festival is held in Boulder, Colorado, and will debut 107 feature films. Documentaries about Bruce Springsteen, Winnie and Nelson Mandela's marriage, and more are also on the slate. Narrative films include Miranda's adaptation of “Octet” and a crime thriller starring McCarthy. The festival will feature a range of documentaries and international films, emphasizing personal expression and unique voices."
+   },
+   {
+    "title": "Timef - Minimalist News Time Flow",
+    "url": "https://www.timef.com/entertainment/2026/12-10.html",
+    "source": "timef.com",
+    "published": "",
+    "excerpt": "- Ranbir Kapoor, Vicky Kaushal Become Romantic Rivals Over Alia Bhatt in Sanjay Leela Bhansali’s Spectacular ‘Love & War’ Trailer (EXCLUSIVE) variety.com 2026-12-10 07:20:00 Ranbir Kapoor and Vicky Kaushal play fighter pilots and best friends who become romantic rivals over a cabaret performer, played by Alia Bhatt, in the newly unveiled trailer for Sanjay Leela Bhansali’s 1971-set “Love & War.” The film, which unfolds during the Bangladesh Liberation War, opens in cinemas around the world on Jan."
+   },
+   {
+    "title": "Music News for Thursday, December 10, 2026 — Headlines & New Albums as Drum Beats | RockBlocks",
+    "url": "https://rockblocks.app/news/2026-12-10",
+    "source": "rockblocks.app",
+    "published": "",
+    "excerpt": "### In Heartfelt Tribute, Paul McCartney Calls Kevin Godley ‘Not Only a Friend but a Supremely Creative ... ’ ... ### Ellie Goulding Drops Lawsuit Against ... ### Randy Newman Performs a Song About Taylor Swift at Secret Show in Los Angeles"
+   },
+   {
+    "title": "Everything to Know About NBC100: The Live Celebration",
+    "url": "https://www.nbc.com/nbc-insider/everything-to-know-about-nbc100-the-live-celebration",
+    "source": "nbc.com",
+    "published": "",
+    "excerpt": "- NBC100: The Live Celebration airs live on December 10 at 8 p.m./7c on NBC and Peacock as a three-hour special honoring NBC’s 100-year legacy with reunions, performances, comedy tributes, and memorable moments. - The event takes place at the Dolby Theatre"
+   },
+   {
+    "title": "Celebs & TV News Today (Dec 10): New shows debut, 'Marshals' tops fall ratings",
+    "url": "https://todayin.email/e/t-celebs-and-tv",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Today in Celebs & TV (Thursday, December 10, ... Also: 'The Grinch' and 'Frosty' lead Thursday ratings; new game show 'Can You Hide Shaq?' debuts respectably; Netflix sapphic drama 'The Hunting Wives' about gun-toting Republicans gains viewer attention."
+   },
+   {
+    "title": "Timef - Minimalist News Time Flow",
+    "url": "https://timef.com/source/rollingstone.com/2026/12-10.html",
+    "source": "timef.com",
+    "published": "",
+    "excerpt": "- Paul McCartney Calls Kevin Godley ‘Not Only a Friend but a Supremely Creative Artist’ in Heartfelt Tribute rollingstone.com 2026-12-10 06:23:47 Throughout their careers, McCartney collaborated with the 10cc co-founder, who also directed music videos for"
+   },
+   {
+    "title": "December 10, 2026 - Modus Carry",
+    "url": "https://moduscarry.com/2026/12/10/",
+    "source": "moduscarry.com",
+    "published": "",
+    "excerpt": "Heated Rivalry's Connor Storrie plays Melissa ... ### Amanda Seyfried to sing in Octet at Sundance 2027 in Boulder Amanda Seyfried returns to Sundance in Lin-Manuel Miranda's musical Octet, part of a 107-film lineup at the festival's first Colorado"
+   },
+   {
+    "title": "Timef - Minimalist News Time Flow",
+    "url": "http://www.timef.com/source/hollywoodreporter.com/2026/12-10.html",
+    "source": "timef.com",
+    "published": "",
+    "excerpt": "- Cameron Diaz Is Feeling the Fashion Pressure Ahead of ‘Shrek 5’ Press Tour With Zendaya hollywoodreporter.com 2026-12-10 01:07:43 Fans are predicting Zendaya and Law Roach are going to lean into \"swamp-core\" for her red carpet looks, as she's voicing"
+   },
+   {
+    "title": "Timef - Minimalist News Time Flow",
+    "url": "http://www.timef.com/source/variety.com/2026/12-10.html",
+    "source": "timef.com",
+    "published": "",
+    "excerpt": "- ‘Werwulf’ First Reactions: Robert Eggers’ Latest Is the ‘Most Evil,’ ‘Gruesome’ Film of the Year With a ‘Bone-Chilling Performance’ From Aaron Taylor-Johnson variety.com 2026-12-10 05:26:13 Robert Eggers’ “Werwulf” has finally been unveiled to the film"
+   }
+  ],
+  "text": "[1] Robert Pattinson learned of James Bond casting 20 minutes before he was announced (pagesix.com)\nBy Reuters Published Dec. 10, 2026, 3:33 a.m. ET As Denis Villeneuve brought ​his “Dune” trilogy to a close at the London premiere of “Dune: Part Three” on Wednesday, attention was already turning ‌to the filmmaker’s next blockbuster project: James Bond. Joining him on the sand-inspired carpet was Robert Pattinson, who was announced last month as the next 007, marking the start of a new creative partnership between director and actor as they prepare to leave the desert planet Arrakis behind and enter the world of Britain’s ​most famous spy. Pattinson said becoming the next Bond was “beyond my …\n\n[2] AP Entertainment SummaryBrief at 1:52 a.m. EST | Features | rutlandherald.com (rutlandherald.com)\nMovie Review: In 'Dune: Part Three,' Villeneuve's sci-fi spectacle reaches a spicy but scattered end The worm hasn’t quite turned, but the desert bloom of the “Dune” movies fades somewhat under the harsh, hostile glare of “Dune: Part Three,” writes AP Film Writer Jake Coyle in his review. Denis Villeneuve intriguingly extends his somber but scintillating sci-fi spectacular with a shape-shifting palace-intrigue plot. The great achievement of the first two “Dune” movies was in their sure-handed synthesis. Together went the otherworldly political parable of Frank Herbert’s massive novels with …\n\n[3] Timef - Minimalist News Time Flow (timef.com)\n- Ranbir Kapoor, Vicky Kaushal Become Romantic Rivals Over Alia Bhatt in Sanjay Leela Bhansali’s Spectacular ‘Love & War’ Trailer (EXCLUSIVE) variety.com 2026-12-10 07:20:00 Ranbir Kapoor and Vicky Kaushal play fighter pilots and best friends who become romantic rivals over a cabaret performer, played by Alia Bhatt, in the newly unveiled trailer for Sanjay Leela Bhansali’s 1971-set “Love & War.” The film, which unfolds during the Bangladesh Liberation War, opens in cinemas around the world on Jan.\n\n[4] Music News for Thursday, December 10, 2026 — Headlines & New Albums as Drum Beats | RockBlocks (rockblocks.app)\n### In Heartfelt Tribute, Paul McCartney Calls Kevin Godley ‘Not Only a Friend but a Supremely Creative ... ’ ... ### Ellie Goulding Drops Lawsuit Against ... ### Randy Newman Performs a Song About Taylor Swift at Secret Show in Los Angeles\n\n[5] Everything to Know About NBC100: The Live Celebration (nbc.com)\n- NBC100: The Live Celebration airs live on December 10 at 8 p.m./7c on NBC and Peacock as a three-hour special honoring NBC’s 100-year legacy with reunions, performances, comedy tributes, and memorable moments. - The event takes place at the Dolby Theatre\n\n[6] Celebs & TV News Today (Dec 10): New shows debut, 'Marshals' tops fall ratings (todayin.email)\nToday in Celebs & TV (Thursday, December 10, ... Also: 'The Grinch' and 'Frosty' lead Thursday ratings; new game show 'Can You Hide Shaq?' debuts respectably; Netflix sapphic drama 'The Hunting Wives' about gun-toting Republicans gains viewer attention.\n\n[7] Timef - Minimalist News Time Flow (timef.com)\n- Paul McCartney Calls Kevin Godley ‘Not Only a Friend but a Supremely Creative Artist’ in Heartfelt Tribute rollingstone.com 2026-12-10 06:23:47 Throughout their careers, McCartney collaborated with the 10cc co-founder, who also directed music videos for\n\n[8] December 10, 2026 - Modus Carry (moduscarry.com)\nHeated Rivalry's Connor Storrie plays Melissa ... ### Amanda Seyfried to sing in Octet at Sundance 2027 in Boulder Amanda Seyfried returns to Sundance in Lin-Manuel Miranda's musical Octet, part of a 107-film lineup at the festival's first Colorado\n\n[9] Timef - Minimalist News Time Flow (timef.com)\n- Cameron Diaz Is Feeling the Fashion Pressure Ahead of ‘Shrek 5’ Press Tour With Zendaya hollywoodreporter.com 2026-12-10 01:07:43 Fans are predicting Zendaya and Law Roach are going to lean into \"swamp-core\" for her red carpet looks, as she's voicing\n\n[10] Timef - Minimalist News Time Flow (timef.com)\n- ‘Werwulf’ First Reactions: Robert Eggers’ Latest Is the ‘Most Evil,’ ‘Gruesome’ Film of the Year With a ‘Bone-Chilling Performance’ From Aaron Taylor-Johnson variety.com 2026-12-10 05:26:13 Robert Eggers’ “Werwulf” has finally been unveiled to the film",
+  "hash": "28b38444c4cece4a5c2d7a9a27e638226f7dcad111bb1fcbfa4d7e0a84cef290",
+  "notes": []
+ }
+}
