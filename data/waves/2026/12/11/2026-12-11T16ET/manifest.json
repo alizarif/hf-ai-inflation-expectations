@@ -1,0 +1,77 @@
+{
+ "wave_id": "2026-12-11T16ET",
+ "mode": "production",
+ "slot_et": "2026-12-11T16:00:00-05:00",
+ "slot_utc": "2026-12-11T21:00:00+00:00",
+ "started_utc": "2026-12-11T21:04:02+00:00",
+ "finished_utc": "2026-12-11T21:09:57+00:00",
+ "lateness_minutes": 4.0,
+ "design_hash": "71332ee5914e527b",
+ "design_version": "2026-10-18-v2",
+ "models": [
+  "openai/gpt-6-luna",
+  "openai/gpt-4o-mini",
+  "deepseek/deepseek-v4.1-flash-1017",
+  "qwen/qwen3.8-flash",
+  "meta-llama/llama-4-scout",
+  "google/gemini-3.5-flash-lite",
+  "anthropic/claude-haiku-5.5"
+ ],
+ "personas": [
+  "generic",
+  "household",
+  "firm",
+  "forecaster"
+ ],
+ "arms_run": [
+  "none",
+  "general",
+  "economy",
+  "politics",
+  "entertainment"
+ ],
+ "arms_dropped": [],
+ "trials": 3,
+ "n_trials": 420,
+ "status_counts": {
+  "partial": 1,
+  "ok": 414,
+  "failed": 5
+ },
+ "n_rescaled": 24,
+ "news": {
+  "none": {
+   "provider": null,
+   "n_items": 0,
+   "hash": "e3b0c44298fc1c14",
+   "notes": []
+  },
+  "general": {
+   "provider": "openrouter_exa",
+   "n_items": 10,
+   "hash": "96d2c8264550f73e",
+   "notes": []
+  },
+  "economy": {
+   "provider": "openrouter_exa",
+   "n_items": 10,
+   "hash": "b77f9ee06f786b79",
+   "notes": []
+  },
+  "politics": {
+   "provider": "openrouter_exa",
+   "n_items": 10,
+   "hash": "ee14c9d5baa4819d",
+   "notes": []
+  },
+  "entertainment": {
+   "provider": "openrouter_exa",
+   "n_items": 10,
+   "hash": "6abf198d4730e315",
+   "notes": []
+  }
+ },
+ "cost_usd": 0.3921,
+ "budget_cap_usd": 5.0,
+ "github_run": "48875173850"
+}
