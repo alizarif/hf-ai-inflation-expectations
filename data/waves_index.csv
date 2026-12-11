@@ -312,3 +312,4 @@ wave_id,slot_et,slot_utc,n_trials,n_ok,n_partial,n_failed,n_rescaled,n_corrected
 2026-12-10T16ET,2026-12-10T16:00:00-05:00,2026-12-10T21:00:00+00:00,420,419,0,1,25,0,0.3776,4.1,,71332ee5914e527b,openrouter_exa:10,openrouter_exa:10,openrouter_exa:10,openrouter_exa:10
 2026-12-10T20ET,2026-12-10T20:00:00-05:00,2026-12-11T01:00:00+00:00,420,420,0,0,29,0,0.4196,4.1,,71332ee5914e527b,openrouter_exa:10,openrouter_exa:10,openrouter_exa:10,openrouter_exa:10
 2026-12-11T00ET,2026-12-11T00:00:00-05:00,2026-12-11T05:00:00+00:00,420,420,0,0,30,0,0.3899,4.1,,71332ee5914e527b,openrouter_exa:10,openrouter_exa:10,openrouter_exa:10,openrouter_exa:10
+2026-12-11T04ET,2026-12-11T04:00:00-05:00,2026-12-11T09:00:00+00:00,420,420,0,0,36,0,0.3995,3.9,,71332ee5914e527b,openrouter_exa:10,openrouter_exa:10,openrouter_exa:10,openrouter_exa:10
