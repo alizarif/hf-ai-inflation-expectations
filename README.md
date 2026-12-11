@@ -3,15 +3,15 @@
 ## Run calendar
 
 <!-- CALENDAR:START -->
-**Next scheduled wave:** **Thu Dec 10, 20:00 New York** (EST) = **Fri Dec 11, 04:30 Tehran**  
-**Completed waves:** 311 · calendar updated Dec 10, 16:09 New York / 00:39 Tehran (it refreshes after every wave)
+**Next scheduled wave:** **Fri Dec 11, 00:00 New York** (EST) = **Fri Dec 11, 08:30 Tehran**  
+**Completed waves:** 312 · calendar updated Dec 10, 20:10 New York / 04:40 Tehran (it refreshes after every wave)
 
 Times in the cells are **Tehran time** for each New York slot. 🟢 completed · 🔴 missed · 🟡 due now · ⏳ next · ⚪ scheduled
 
 | New York date | 00:00 ET | 04:00 ET | 08:00 ET | 12:00 ET | 16:00 ET | 20:00 ET |
 |---|---|---|---|---|---|---|
-| Fri Dec 11 | ⚪ 08:30 | ⚪ 12:30 | ⚪ 16:30 | ⚪ 20:30 | ⚪ 00:30 (+1d) | ⚪ 04:30 (+1d) |
-| Thu Dec 10 | 🟢 08:30 | 🟢 12:30 | 🟢 16:30 | 🟢 20:30 | 🟢 00:30 (+1d) | ⏳ 04:30 (+1d) |
+| Fri Dec 11 | ⏳ 08:30 | ⚪ 12:30 | ⚪ 16:30 | ⚪ 20:30 | ⚪ 00:30 (+1d) | ⚪ 04:30 (+1d) |
+| Thu Dec 10 | 🟢 08:30 | 🟢 12:30 | 🟢 16:30 | 🟢 20:30 | 🟢 00:30 (+1d) | 🟢 04:30 (+1d) |
 | Wed Dec 9 | 🟢 08:30 | 🟢 12:30 | 🟢 16:30 | 🟢 20:30 | 🟢 00:30 (+1d) | 🟢 04:30 (+1d) |
 | Tue Dec 8 | 🟢 08:30 | 🟢 12:30 | 🟢 16:30 | 🟢 20:30 | 🟢 00:30 (+1d) | 🟢 04:30 (+1d) |
 | Mon Dec 7 | 🟢 08:30 | 🟢 12:30 | 🟢 16:30 | 🟢 20:30 | 🟢 00:30 (+1d) | 🟢 04:30 (+1d) |
@@ -36,8 +36,8 @@ were shown, every prompt, every raw reply, and the parsed answers.
 **Live website:** https://alizarif.github.io/hf-ai-inflation-expectations/ (all waves over time, each wave in detail, and the method; rebuilt after every wave)
 
 <!-- STATUS:START -->
-**Latest wave:** `2026-12-10T16ET` · 420 trials · 419 fully valid · 25 had a probability list rescaled to 100 · cost $0.378  
-**Waves so far:** 311 · **rows in panel:** 130620 · **total cost:** $133.26
+**Latest wave:** `2026-12-10T20ET` · 420 trials · 420 fully valid · 29 had a probability list rescaled to 100 · cost $0.420  
+**Waves so far:** 312 · **rows in panel:** 131040 · **total cost:** $133.68
 <!-- STATUS:END -->
 
 ## Design
