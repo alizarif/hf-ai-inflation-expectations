@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-11T05:04:04+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 11, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-11T05:04:04+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian",
+    "url": "https://www.theguardian.com/theguardian/2026/dec/11",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Friday 11 December 2026 - ### Gadi Eisenkot sworn in as Israeli PM, ousting ... - ### Cost of Palantir’s NHS data contract triples to £570m National Audit Office also finds contract with AI data firm has produced £245m of benefits from a £241m cost"
+   },
+   {
+    "title": "The Hindu Morning Digest: December 11, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-11-2026/article71801677.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Uzbekistan’s Sindarov wins World Chess Championship Javokhir Sindarov made his 69th move. D. Gukesh extended his hand. The defending champion had nothing else to do but concede. ... #### India ratifies ‘High Seas’ Treaty to govern marine resources"
+   },
+   {
+    "title": "World - Axios",
+    "url": "https://www.axios.com/world/2026/12/11",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Jensen Huang unveils sweeping plan ... retain ownership of and track its newest AI systems supplied to regional cloud providers moving forward, according to his prepared opening statement for a closed-door, classified congressional hearing Thursday."
+   },
+   {
+    "title": "Daily World Briefing, Dec. 11-Xinhua",
+    "url": "https://english.news.cn/20261211/3b83893e9ef842868695aff8334f378c/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Korea's parliament passes impeachment motion against top court chief South Korea's parliament on Thursday passed a motion to impeach Supreme Court Chief Justice Jo Hee-de, marking the first time in the country's constitutional history that the head of the judiciary has been impeached by parliament. The motion passed in a secret ballot during the National Assembly's plenary session, with 169 lawmakers voting in favor, four against, three abstaining, and four invalid ballots out of 180 lawmakers present. November 2026 marks 1st month with global temperature over 2 degrees above preindustrial levels November was the first month on record in which the global average surface air temperature exceeded preindustrial levels by more than 2 degrees Celsius, the European Union's Copernicus Climate Change Service (C3S) said Thursday. The global temperature averaged 14.53 degrees Celsius last month, up 2.05 degrees from the November average for 1850-1900. It surpassed the previous November record, set in 2023, by 0.3 degrees and capped the warmest September-to-November period on record globally."
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 11",
+    "url": "https://english.kyodonews.net/articles/-/94193",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "TOKYO - The Japanese government is considering allocating more than 80 trillion yen ($500 billion) for defense and related expenditures over the next five years, sources familiar with the matter said Thursday. Prime Minister Sanae Takaichi's government is"
+   },
+   {
+    "title": "World news digest for December 11, 2026 | World Watch",
+    "url": "https://worldwatch.media/en/digest/2026-12-11",
+    "source": "worldwatch.media",
+    "published": "",
+    "excerpt": "In the United States, the Federal Reserve raised its benchmark rate by a quarter point and signaled further hikes next year despite calls from President Trump for cuts.⁠ 7 In Japan, the government is considering revising its three non-nuclear principles"
+   },
+   {
+    "title": "Reuters World News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4019741-reuters-world-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "The number of confirmed Ebola cases in Democratic Republic of Congo now exceeds 13,000, ‌government data showed on Thursday, as attacks on health facilities and ongoing fighting hamper efforts to bring the second-largest outbreak on record under control."
+   },
+   {
+    "title": "HT morning brief December 11: Eisenkot unseats Netanyahu, TN tiger tranquillised and more | India News",
+    "url": "https://www.hindustantimes.com/india-news/ht-morning-brief-december-11-eisenkot-unseats-netanyahu-tn-tiger-tranquillised-and-more-101796961278765.html",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "## 50% of states ratify delimitation bill, over to President Murmu now for final assent ... The bill, which expands the Lok Sabha and legislative assemblies and paves the way for 33% women's quota, will now be sent to President Droupadi Murmu for assent."
+   },
+   {
+    "title": "World briefing — December 11, 2026 | Argus",
+    "url": "https://argus.yeomniverse.com/en/archive/2026-12-11/",
+    "source": "argus.yeomniverse.com",
+    "published": "",
+    "excerpt": "British AI cloud company Nscale said Dec. 9 it is winding down construction at its Monarch campus in West Virginia in stages ... Houthi-run health authorities said 16 people were killed and 95 wounded in three provinces over 24 hours (unverified)."
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 11, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-11-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "10 to overhaul how the US technology giant supplies advanced artificial intelligence systems to cloud providers, retaining ownership of the equipment to prevent restricted chips from being diverted to China. The pledge came in remarks ... old Jack"
+   }
+  ],
+  "text": "[1] Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian (theguardian.com)\nFriday 11 December 2026 - ### Gadi Eisenkot sworn in as Israeli PM, ousting ... - ### Cost of Palantir’s NHS data contract triples to £570m National Audit Office also finds contract with AI data firm has produced £245m of benefits from a £241m cost\n\n[2] The Hindu Morning Digest: December 11, 2026 - The Hindu (thehindu.com)\n#### Uzbekistan’s Sindarov wins World Chess Championship Javokhir Sindarov made his 69th move. D. Gukesh extended his hand. The defending champion had nothing else to do but concede. ... #### India ratifies ‘High Seas’ Treaty to govern marine resources\n\n[3] World - Axios (axios.com)\n## Jensen Huang unveils sweeping plan ... retain ownership of and track its newest AI systems supplied to regional cloud providers moving forward, according to his prepared opening statement for a closed-door, classified congressional hearing Thursday.\n\n[4] Daily World Briefing, Dec. 11-Xinhua (english.news.cn)\nKorea's parliament passes impeachment motion against top court chief South Korea's parliament on Thursday passed a motion to impeach Supreme Court Chief Justice Jo Hee-de, marking the first time in the country's constitutional history that the head of the judiciary has been impeached by parliament. The motion passed in a secret ballot during the National Assembly's plenary session, with 169 lawmakers voting in favor, four against, three abstaining, and four invalid ballots out of 180 lawmakers present. November 2026 marks 1st month with global temperature over 2 degrees above preindustrial …\n\n[5] Kyodo News Digest: Dec. 11 (english.kyodonews.net)\nTOKYO - The Japanese government is considering allocating more than 80 trillion yen ($500 billion) for defense and related expenditures over the next five years, sources familiar with the matter said Thursday. Prime Minister Sanae Takaichi's government is\n\n[6] World news digest for December 11, 2026 | World Watch (worldwatch.media)\nIn the United States, the Federal Reserve raised its benchmark rate by a quarter point and signaled further hikes next year despite calls from President Trump for cuts.⁠ 7 In Japan, the government is considering revising its three non-nuclear principles\n\n[7] Reuters World News Summary | International (devdiscourse.com)\nThe number of confirmed Ebola cases in Democratic Republic of Congo now exceeds 13,000, ‌government data showed on Thursday, as attacks on health facilities and ongoing fighting hamper efforts to bring the second-largest outbreak on record under control.\n\n[8] HT morning brief December 11: Eisenkot unseats Netanyahu, TN tiger tranquillised and more | India News (hindustantimes.com)\n## 50% of states ratify delimitation bill, over to President Murmu now for final assent ... The bill, which expands the Lok Sabha and legislative assemblies and paves the way for 33% women's quota, will now be sent to President Droupadi Murmu for assent.\n\n[9] World briefing — December 11, 2026 | Argus (argus.yeomniverse.com)\nBritish AI cloud company Nscale said Dec. 9 it is winding down construction at its Monarch campus in West Virginia in stages ... Houthi-run health authorities said 16 people were killed and 95 wounded in three provinces over 24 hours (unverified).\n\n[10] While You Were Sleeping: 5 stories you might have missed, Dec 11, 2026 | The Straits Times (straitstimes.com)\n10 to overhaul how the US technology giant supplies advanced artificial intelligence systems to cloud providers, retaining ownership of the equipment to prevent restricted chips from being diverted to China. The pledge came in remarks ... old Jack",
+  "hash": "8d864b90e9acb3f73e0007ed6b550b6513cf716ec43fdd087d3338ca5e3ea26c",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 11, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-11T05:04:13+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
+    "url": "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Yet consumer prices continue to rise faster than average weekly pay, ... Recent consumer confidence surveys show that Americans have developed a gloomy outlook on the economy, even as U.S. economic growth has been solid and the unemployment rate low."
+   },
+   {
+    "title": "CPI inflation report November 2026:",
+    "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "At the same time, the food index rose 0.5%, a number that included a 0.6% increase for food at home and an 11.5% surge in the cost of tomatoes, which were up 24% from a year ago. ... New vehicle prices increased 0.2%, but used cars and trucks saw a 1.6%"
+   },
+   {
+    "title": "US inflation remains high, but lower gasoline prices offer some relief By Reuters",
+    "url": "https://www.investing.com/news/economy-news/us-monthly-consumer-prices-fall-in-november-inflation-still-too-high-5079522",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 10 (Reuters) - Monthly US consumer prices fell in November as gasoline prices retreated, but relief at the pump was partially offset by rising grocery bills, leaving inflation too high to deter the Federal Reserve from raising interest rates again in early 2027. The Consumer Price Index data from the Labor Department on Thursday also showed a moderation in prices outside the volatile food and energy components last month. Still, economists said the monthly pace of increase in the so-called core CPI was insufficient to generate confidence that inflation would slow to the US central bank’s 2% target anytime soon. The Fed on Wednesday raised its benchmark overnight interest rate by 25 basis points to the 4.00%-4.25% range. New projections show the central bank hiking rates by at least another half a percentage point in 2027. In a post-meeting press conference, Fed Chairman Kevin Warsh told reporters inflation was \"too high,\" adding that \"we have to be confident that underlying inflation is moving to our objective clearly and at sufficient speed.\" Economists agreed with that view. \"The CPI report was a welcome reprieve after three consecutive months of rapid inflation,\" said Scott Anderson, chief US economist at BMO Capital Markets. \"But since it was driven by an outsized drop in volatile energy prices and a handful of other categories, it was not convincing evidence of a favorable change in trend.\" The Consumer Price Index slipped 0.1% last month after increasing 0.4% in October, the Labor Department’s Bureau of Labor Statistics said. The first decline and weakest reading in five months was in line with economists’ expectations. Gasoline prices dropped 8.6% and were the biggest contributor to the dip in the CPI. Prices for other motor fuels, which include diesel, fell 3.7%. But they increased 57.8% on a year-on-year basis. Oil prices in November marked their first monthly drop since June as Middle East producers pressed ahead with crude exports despite the ongoing conflict. Some economists were optimistic that the worst of the energy price shock from the US-Israeli war with Iran had been seen. But food prices increased 0.5% for the second straight month and were up 3.4% on a year-on-year basis. Grocery store prices surged 0.6%, boosted by an 11.5% jump in the cost of tomatoes. Prices for other fresh vegetables and fruits also increased. There were also strong rises in the prices of beef, chicken, fish and seafood, eggs, nonalcoholic beverages as well as cereals and bakery products. Grocery prices rose 0.4% in October. They were up 3.1% on a year-over-year basis in November. Supermarket prices are likely rising because trucking companies are passing on the costs of record-high diesel prices from earlier this year to consumers. \"We look for food inflation to peak above 4% in late 2027, given the lags between diesel price shocks and grocery-store prices,\" said Bernard Yaros, deputy chief US economist at Oxford Economics. In the 12 months through November, the CPI advanced 3.7%. The BLS did not publish the year-on-year CPI rate for October because last year’s government shutdown prevented the collection of price data. The CPI increased 3.7% on a year-on-year basis in September. The Fed tracks the Personal Consumption Expenditures Price Index for its 2% inflation target. Financial markets priced in a roughly 80.4% chance of another quarter-point rate increase in January, CME’s FedWatch tool showed. ... UNDERLYING INFLATION STILL RISING Excluding the volatile food and energy components, the CPI gained 0.2% in November, in line with economists’ expectations. Before rounding, core CPI increased by 0.245%, which economists viewed as still too high for inflation to return to its target. Underlying inflation had risen 0.3% for three straight months. It was curbed by a 1.6% drop in the cost of used cars and trucks. Apparel prices dipped 0.1%. Airline fares were unchanged after increasing since January amid a surge in jet fuel prices. They advanced 29.7% on a year-on-year basis. The cost of shelter increased 0.4%, with prices for hotel and motel rooms shooting up 5.0%, the largest gain since July 2021, which some economists attributed to a nationwide ground stop in mid-November that left travelers stranded at airports. Owners’ equivalent rent, a measure of the amount homeowners would pay to rent or earn from renting their property, increased 0.3%. The cost of household furnishings and supplies increased 0.9%, the most since June 2025. Motor vehicle insurance rose 0.8%, the biggest advance in nearly two years. Communication and personal care costs also increased. While prices of computer software and accessories edged up 0.1%, they soared 25.4% over the year as AI-related investments spurred demand for these products. In the 12 months through November, core CPI inflation increased 2.9%. It advanced 2.6% in September. Based on the CPI data, economists estimated that core PCE inflation increased 0.2% in November after rising 0.3% for three straight months. That estimate would keep the year-on-year advance in core PCE inflation at 3.3%. Core PCE inflation is running ahead of the core CPI"
+   },
+   {
+    "title": "Inflation remains stubbornly high as holiday shopping season hits",
+    "url": "https://www.washingtonpost.com/business/2026/12/10/consumer-prices-ease-slightly-offering-little-relief-consumers/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The national average gas price is now $3.46 per gallon, according to AAA, up more than 17 percent from a year earlier. Still, that’s down more than a dollar from Memorial Day weekend highs. ... Toy prices rose 8.7 percent from last year in November, and"
+   },
+   {
+    "title": "Americans see inflation relief, care of falling energy prices",
+    "url": "https://www.axios.com/2026/12/10/inflation-consumer-price-index-november-2026",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "- Price pressures were also more widespread: Roughly 70% of the CPI basket is seeing annual inflation above 3% — up from 64% in September, according to calculations by William Blair. ... - That means the Fed could be confronting an inflation problem"
+   },
+   {
+    "title": "Inflation stays high at 3.7% in November : NPR",
+    "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "The cost of living fell slightly between October and November of this ... AAA says the average price of gasoline has fallen more than 50 cents a gallon in the last month, but remains 48 cents higher than it was before the U.S. launched its war with Iran."
+   },
+   {
+    "title": "U.S. inflation cools sharply as gasoline prices drop",
+    "url": "https://www.axios.com/2026/12/10/cpi-inflation-november-fed",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "- But using the midpoint of September and November 2025 prices, economists estimated October ... - The relief at the pump has continued into December: A gallon of gasoline now costs $3.46 on average — down from $4.48 in late September, according to AAA."
+   },
+   {
+    "title": "U.S. inflation stays elevated in November despite lower energy costs-Xinhua",
+    "url": "https://english.news.cn/northamerica/20261211/6be34b8c3f3640899134a15a37a75b2e/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "U.S. stocks dropped on Thursday morning, with the Dow Jones Industrial Average down more than 1,100 points, as traders raised bets on another rate increase in January. ... 27 meeting at about 80 percent, up from 74 percent a day earlier, according to CME"
+   },
+   {
+    "title": "Here's the inflation breakdown for November 2026 — in one chart",
+    "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "The buildout of data centers that power AI raises ... Those data centers also rely on microchips, boosting demand and raising prices for consumer electronics like smartphones, computers and video game consoles that also use those chips, economists said."
+   },
+   {
+    "title": "Inflation Eased in November as Gas Prices Fell But Remains Well Above Fed’s Target",
+    "url": "https://www.investopedia.com/november-2026-cpi-inflation-report-federal-reserve-12363285",
+    "source": "investopedia.com",
+    "published": "",
+    "excerpt": "A gallon of regular averaged $3.46 nationwide on Thursday, up from $2.94 a year ago. ... Economists and Fed officials watch core prices because food and energy costs swing widely from month to month, which makes core a steadier guide to where inflation"
+   }
+  ],
+  "text": "[1] Inflation lingers at uncomfortable levels, challenging consumers and the Fed (apnews.com)\nYet consumer prices continue to rise faster than average weekly pay, ... Recent consumer confidence surveys show that Americans have developed a gloomy outlook on the economy, even as U.S. economic growth has been solid and the unemployment rate low.\n\n[2] CPI inflation report November 2026: (cnbc.com)\nAt the same time, the food index rose 0.5%, a number that included a 0.6% increase for food at home and an 11.5% surge in the cost of tomatoes, which were up 24% from a year ago. ... New vehicle prices increased 0.2%, but used cars and trucks saw a 1.6%\n\n[3] US inflation remains high, but lower gasoline prices offer some relief By Reuters (investing.com)\nWASHINGTON, Dec 10 (Reuters) - Monthly US consumer prices fell in November as gasoline prices retreated, but relief at the pump was partially offset by rising grocery bills, leaving inflation too high to deter the Federal Reserve from raising interest rates again in early 2027. The Consumer Price Index data from the Labor Department on Thursday also showed a moderation in prices outside the volatile food and energy components last month. Still, economists said the monthly pace of increase in the so-called core CPI was insufficient to generate confidence that inflation would slow to the US …\n\n[4] Inflation remains stubbornly high as holiday shopping season hits (washingtonpost.com)\nThe national average gas price is now $3.46 per gallon, according to AAA, up more than 17 percent from a year earlier. Still, that’s down more than a dollar from Memorial Day weekend highs. ... Toy prices rose 8.7 percent from last year in November, and\n\n[5] Americans see inflation relief, care of falling energy prices (axios.com)\n- Price pressures were also more widespread: Roughly 70% of the CPI basket is seeing annual inflation above 3% — up from 64% in September, according to calculations by William Blair. ... - That means the Fed could be confronting an inflation problem\n\n[6] Inflation stays high at 3.7% in November : NPR (npr.org)\nThe cost of living fell slightly between October and November of this ... AAA says the average price of gasoline has fallen more than 50 cents a gallon in the last month, but remains 48 cents higher than it was before the U.S. launched its war with Iran.\n\n[7] U.S. inflation cools sharply as gasoline prices drop (axios.com)\n- But using the midpoint of September and November 2025 prices, economists estimated October ... - The relief at the pump has continued into December: A gallon of gasoline now costs $3.46 on average — down from $4.48 in late September, according to AAA.\n\n[8] U.S. inflation stays elevated in November despite lower energy costs-Xinhua (english.news.cn)\nU.S. stocks dropped on Thursday morning, with the Dow Jones Industrial Average down more than 1,100 points, as traders raised bets on another rate increase in January. ... 27 meeting at about 80 percent, up from 74 percent a day earlier, according to CME\n\n[9] Here's the inflation breakdown for November 2026 — in one chart (cnbc.com)\nThe buildout of data centers that power AI raises ... Those data centers also rely on microchips, boosting demand and raising prices for consumer electronics like smartphones, computers and video game consoles that also use those chips, economists said.\n\n[10] Inflation Eased in November as Gas Prices Fell But Remains Well Above Fed’s Target (investopedia.com)\nA gallon of regular averaged $3.46 nationwide on Thursday, up from $2.94 a year ago. ... Economists and Fed officials watch core prices because food and energy costs swing widely from month to month, which makes core a steadier guide to where inflation",
+  "hash": "92fa01ec85e0cdb3e5637b90f927bd209121af7ca22ce8330d4f3128e50436fe",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 11, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-11T05:04:22+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details",
+    "url": "https://apnews.com/article/ndaa-defense-budget-military-trump-hegseth-b49a62fa840d3f07852ac4d8a1e23993",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "The legislation would force Defense Secretary Pete Hegseth to start offering reasons for firing top admirals and generals ... The Pentagon also would have to provide the total cost of the Iran war, including damage to American bases in the Middle East."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/11",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## JPMorgan, Microsoft leaders warn Congress of AI's growing cyberthreat ... JPMorgan Chase & Co. CEO Jamie Dimon and Microsoft President Brad Smith warned lawmakers in a closed-door briefing that AI-enabled cyberattacks could disrupt critical infrastructure like banks and technology companies, Axios confirmed Thursday. Why it matters: Two of the most powerful leaders in finance and technology are highlighting how AI systems are getting faster and smarter, potentially before major institutions even have the ability to fight against them. ... ## Democrats' new term limits poised to upend the party ... House and Senate Democrats believe the term limits they imposed on their committee chairs this week will have ramifications for decades to come, according to interviews with more than a dozen of them. Why it matters: The impacts will go beyond congressional committees or even Congress, lawmakers predict — changing how the party as a whole approaches questions of seniority. ... ## GOP revolt stymies Mike Johnson's final legislative push ... House Republicans' year-end legislative sprint came to a grinding halt Thursday after a pair of failed procedural votes. Why it matters: Speaker Mike Johnson is running out of time to clear a pile of unfinished legislative business before Republicans cede control of the House to Democrats in January."
+   },
+   {
+    "title": "Thune says Senate will vote on House-passed bill to fund government and avoid shutdown - CBS News",
+    "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+    "source": "cbsnews.com",
+    "published": "",
+    "excerpt": "Washington — Senate Majority Leader John Thune told reporters on Thursday that the Senate plans to move forward with a House-passed measure to keep the government funded and avoid a shutdown, after the upper chamber's chances of securing a larger deal"
+   },
+   {
+    "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+    "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "The amendment bars funding for any use of force against Iran \"except for ... It defines the \"use of force\" as \"any military operation or activity by the United States,\" including a naval blockade and the ban will last until Congress authorizes the war."
+   },
+   {
+    "title": "US news | US news | The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/11/all",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Friday 11 December 2026 - ### House passes war powers act directing Trump to withdraw US forces from Iran conflict – as it happened This live blog is now closed. House passes war powers act directing Trump to withdraw US forces from Iran conflict –"
+   },
+   {
+    "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
+    "url": "https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "spy agencies and additional money for the Pentagon to build ... But House Republicans moved a narrower funding bill instead, and Senate Democrats blocked the broader package, forcing Thune to move forward with the House legislation to avert a shutdown."
+   },
+   {
+    "title": "US House votes again to end war on Iran, with support of four Republicans | US-Israel war on Iran News | Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
+    "source": "aljazeera.com",
+    "published": "",
+    "excerpt": "Published On 11 Dec 2026 11 Dec 2026 The United States House of Representatives has passed a resolution seeking to end US military involvement in the war on Iran unless Congress authorises the use of force, in the latest legislative challenge to President Donald Trump over the conflict. The Republican-controlled House voted 213-208 on Thursday in favour of the measure, championed by Republican Congressman Thomas Massie of Kentucky and Democratic Congressman Ro Khanna of California. Republicans Warren Davidson of Ohio, Brian Fitzpatrick of Pennsylvania and Nancy Mace of South Carolina joined Massie and Democrats in supporting the resolution. The measure, introduced by Massie on November 10, invokes the 1973 War Powers Resolution to direct the withdrawal of US forces from hostilities against Iran in the absence of congressional authorisation. It marks the fourth time the House has passed such a resolution since the US and Israel launched their war on Iran on February 28, and the first since Republicans lost control of both chambers of Congress in November’s midterm elections. Like previous resolutions, the measure sets no deadline for the withdrawal of US forces, introduces no new enforcement mechanism and does not cut funding for the war. Its immediate practical impact is likely to be limited, particularly given that a similar resolution passed by both chambers of Congress in June failed to halt US military operations against Iran. ... The administration of President Donald Trump expressed strong opposition to the measure ahead of Thursday’s vote, arguing that it lacked the force of law and infringed on the president’s constitutional authority. In a statement, the White House said the resolution would create “immediate, material risks to US forces and missions, as well as those of our allies and partners”. ## Efforts to cut war funding Congressional records show that the House rejected three similar resolutions between March and May before approving measures in June, July and September. In June, both chambers of Congress backed a resolution seeking to halt the war, but the Trump administration continued military operations against Iran. Republican support for the latest measure was lower than in September, when seven members of the party joined Democrats in passing a similar resolution by 220 votes to 204. Massie and Khanna are also pursuing efforts to cut funding for the war through separate legislation. ... Ahead of Thursday’s vote, the two lawmakers announced a joint initiative urging their colleagues to oppose any temporary government funding measure that fails to end funding for the war on Iran. Under the US Constitution, Congress has the authority to declare war and control federal spending, while the president serves as commander-in-chief of the armed forces. Democrats are set to assume control of both chambers when the new Congress convenes on January 3, giving the party greater influence over government spending and the legislative agenda."
+   },
+   {
+    "title": "Senate to vote on government funding to March 19 to avoid shutdown",
+    "url": "https://www.usatoday.com/story/news/politics/2026/12/10/senate-vote-government-funding-shutdown/93174824007/",
+    "source": "usatoday.com",
+    "published": "",
+    "excerpt": "11, on a bill that funds the government through March 19 and avoids a shutdown – but that leaves the fate of other priorities Americans depend on unclear as the end of the year looms. ... But Senate Majority Leader John Thune, R-South Dakota, had been"
+   },
+   {
+    "title": "Will the US government shut down? Here’s what to know | Government News | Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know",
+    "source": "aljazeera.com",
+    "published": "",
+    "excerpt": "A government shutdown happens when congressional leaders don’t manage to pass legislation that allocates ... On September 2, Congress passed a stopgap that pushed the expiration date of federal funding to December 11, hence the Friday deadline. This time, if Congress does not manage to pass an appropriation bill or CR and have it signed by the president by the end of the day, the federal government will shut down until they can. Essential services like air traffic control, Social Security and Medicare payments, would continue despite a shutdown, but could face delays."
+   },
+   {
+    "title": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks",
+    "url": "https://www.yahoo.com/news/politics/articles/divided-us-congress-lurches-toward-111139722.html",
+    "source": "yahoo.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 10 (Reuters) - Republicans and Democrats in the US Senate on Thursday appeared to be coalescing around a plan to avert a weekend government shutdown by passing legislation ‌that would extend funding past a Friday midnight deadline, rather"
+   }
+  ],
+  "text": "[1] Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details (apnews.com)\nThe legislation would force Defense Secretary Pete Hegseth to start offering reasons for firing top admirals and generals ... The Pentagon also would have to provide the total cost of the Iran war, including damage to American bases in the Middle East.\n\n[2] Politics & Policy - Axios (axios.com)\n## JPMorgan, Microsoft leaders warn Congress of AI's growing cyberthreat ... JPMorgan Chase & Co. CEO Jamie Dimon and Microsoft President Brad Smith warned lawmakers in a closed-door briefing that AI-enabled cyberattacks could disrupt critical infrastructure like banks and technology companies, Axios confirmed Thursday. Why it matters: Two of the most powerful leaders in finance and technology are highlighting how AI systems are getting faster and smarter, potentially before major institutions even have the ability to fight against them. ... ## Democrats' new term limits poised to upend the …\n\n[3] Thune says Senate will vote on House-passed bill to fund government and avoid shutdown - CBS News (cbsnews.com)\nWashington — Senate Majority Leader John Thune told reporters on Thursday that the Senate plans to move forward with a House-passed measure to keep the government funded and avoid a shutdown, after the upper chamber's chances of securing a larger deal\n\n[4] U.S. House advances resolution to halt Iran war as government shutdown looms (cnbc.com)\nThe amendment bars funding for any use of force against Iran \"except for ... It defines the \"use of force\" as \"any military operation or activity by the United States,\" including a naval blockade and the ban will last until Congress authorizes the war.\n\n[5] US news | US news | The Guardian (theguardian.com)\nFriday 11 December 2026 - ### House passes war powers act directing Trump to withdraw US forces from Iran conflict – as it happened This live blog is now closed. House passes war powers act directing Trump to withdraw US forces from Iran conflict –\n\n[6] Senate poised to pass bill to avoid shutdown before midnight Friday deadline (apnews.com)\nspy agencies and additional money for the Pentagon to build ... But House Republicans moved a narrower funding bill instead, and Senate Democrats blocked the broader package, forcing Thune to move forward with the House legislation to avert a shutdown.\n\n[7] US House votes again to end war on Iran, with support of four Republicans | US-Israel war on Iran News | Al Jazeera (aljazeera.com)\nPublished On 11 Dec 2026 11 Dec 2026 The United States House of Representatives has passed a resolution seeking to end US military involvement in the war on Iran unless Congress authorises the use of force, in the latest legislative challenge to President Donald Trump over the conflict. The Republican-controlled House voted 213-208 on Thursday in favour of the measure, championed by Republican Congressman Thomas Massie of Kentucky and Democratic Congressman Ro Khanna of California. Republicans Warren Davidson of Ohio, Brian Fitzpatrick of Pennsylvania and Nancy Mace of South Carolina joined …\n\n[8] Senate to vote on government funding to March 19 to avoid shutdown (usatoday.com)\n11, on a bill that funds the government through March 19 and avoids a shutdown – but that leaves the fate of other priorities Americans depend on unclear as the end of the year looms. ... But Senate Majority Leader John Thune, R-South Dakota, had been\n\n[9] Will the US government shut down? Here’s what to know | Government News | Al Jazeera (aljazeera.com)\nA government shutdown happens when congressional leaders don’t manage to pass legislation that allocates ... On September 2, Congress passed a stopgap that pushed the expiration date of federal funding to December 11, hence the Friday deadline. This time, if Congress does not manage to pass an appropriation bill or CR and have it signed by the president by the end of the day, the federal government will shut down until they can. Essential services like air traffic control, Social Security and Medicare payments, would continue despite a shutdown, but could face delays.\n\n[10] Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks (yahoo.com)\nWASHINGTON, Dec 10 (Reuters) - Republicans and Democrats in the US Senate on Thursday appeared to be coalescing around a plan to avert a weekend government shutdown by passing legislation ‌that would extend funding past a Friday midnight deadline, rather",
+  "hash": "5e72ac7f4d76bafc4f5398a94bf13a9ce663c8d680f3b04892a11a0dec94d6cc",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 11, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-11T05:04:33+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Justin Timberlake pledges 'the full truth' in new documentary",
+    "url": "https://www.france24.com/en/live-news/20261211-justin-timberlake-pledges-the-full-truth-in-new-documentary",
+    "source": "france24.com",
+    "published": "",
+    "excerpt": "The four-episode production, which premieres on Apple TV Friday, recounts the life of the \"SexyBack\" singer from his childhood in Memphis, through his time with boy band \\*NSYNC, to a solo career that saw him on the front page of the tabloids as one of the most gossiped-about figures of his heyday. ... The documentary covers topics including Timberlake's breakup with Britney Spears, as well as the 2004 Super Bowl halftime show in which a \"wardrobe malfunction\" was blamed for a glimpse of Janet Jackson's breast when the two stars were performing together. It also touches on his arrest two years ago on suspicion of driving while intoxicated. ... The documentary, which includes interviews with Timberlake's parents and his wife, Jessica Biel, airs its first two episodes on Friday, with the other two available over the next two weeks."
+   },
+   {
+    "title": "Celeb roundup: Cindy Crawford's heartbreak, Pink's divorce and more",
+    "url": "https://thenational.co.za/culture/2026-12-11-celeb-roundup-cindy-crawford-s-heartbreak-pink-s-divorce-and-more/",
+    "source": "thenational.co.za",
+    "published": "",
+    "excerpt": "11 DEC 2026, 05:00 ... ## 1. Pink and Carey Hart bring their marriage to an end after 20 years Pink and former professional motocross racer Carey Hart are ending their marriage after nearly 21 years together. The singer, whose legal name is Alecia Moore Hart, filed for divorce in New York on Tuesday, according to reports. The couple, who share two children, Willow Sage, 15, and Jameson Moon, nine, also addressed the separation in matching statements on Instagram. “After more than 20 years, a lot of love, and plenty of growing up together, Carey and I have decided to end our marriage. This wasn’t sudden, and it isn’t dramatic,” Pink wrote, explaining that they had taken their time and wanted to handle the separation privately for the sake of their children. Hart described Pink as his partner, sparring buddy and one of his best friends, adding that their friendship was something they would retain. ## 2. Tyla lands on Obama's annual list ... Tyla has secured another place on former US president Barack Obama’s annual favourite songs list, this time with her track “She Did It Again”, featuring Zara Larsson. Obama shared his selection on Instagram, describing the songs as the music he had on repeat throughout the year and inviting followers to share their own favourites. ... ## 3. Blxckie celebrates Lira and two decades of Feel Good ... Blxckie has taken a moment to celebrate Lira as her second album, “Feel Good”, marks its 20th anniversary. The rapper shared a video of himself spending time with the singer, with the pair enjoying her music together. The moment also captured Lira signing a recently released vinyl edition of the album. ... Cindy Crawford speaks about life after son's death ... Supermodel Cindy Crawford has shared an emotional reflection on losing her son, Presley Gerber, asking people not to assume she is coping simply because they see her out in public. More than two months after the 27-year-old’s death in September, Crawford described her grief as “brutal” and said she felt “shattered”. Presley, who also worked as a model, died at a rehabilitation facility in California. Police are investigating the death as a suspected overdose, although the cause has not been officially determined. In her Instagram post, Crawford reflected on losing not only her son’s physical presence but also the future she had imagined with him. She said she finds comfort in feeling his presence and is trying to leave room for hope as she and her family learn to live with the loss."
+   },
+   {
+    "title": "First Day, First Show Newsletter | Latest Movies & Entertainment - The Hindu",
+    "url": "https://www.thehindu.com/newsletter/first-day-first-show/",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "Friday | 11 December, 2026 ... German filmmaker Werner Herzog to tour India for a retrospective showcase in 2027 Beyond Borders Feminist Film ... In ‘The Studio’ Season 2 teaser, Seth Rogen returns with Madonna, Emma Stone, Michael Keaton and more"
+   },
+   {
+    "title": "Lady Gaga Reveals 'The Witcher 4' Role At Game Awards",
+    "url": "https://deadline.com/2026/12/lady-gaga-reveals-the-witcher-4-role-game-awards-1237247638/",
+    "source": "deadline.com",
+    "published": "",
+    "excerpt": "During Thursday’s Game Awards, the 16x Grammy winner made a surprise onstage appearance at the Peacock Theater in Los Angeles to announce her The Witcher IV character Aurelia, governor of Cintra, who is revealed in the new trailer. ... It’s pretty"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4019680-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Welsh ... The track became the longest-running UK Number One by a solo artist in 2026 and sparked a social media dance craze, turning Miller from a ‌struggling musician into one of the year's breakout stars and earning the attention of music legend Elton John."
+   },
+   {
+    "title": "Timef - Minimalist News Time Flow",
+    "url": "https://timef.com/source/billboard.com/2026/12-11.html",
+    "source": "timef.com",
+    "published": "",
+    "excerpt": "Episodes 1 & 2 of the four-part Justin Timberlake documentary series arrived late ... - Madonna Drops 35-Minute ‘Confessions II’ Megamix billboard.com 2026-12-11 01:43:28 The mix comes alongside a glitzy zine capturing the album's star-studded rollout."
+   },
+   {
+    "title": "Celebs & TV News Today (Dec 11): P-Valley Returns Strong; New Series Orders & Casting",
+    "url": "https://todayin.email/e/t-celebs-and-tv",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Today in Celebs & TV (Friday, December 11, 2026): P-Valley Returns Strong; ... Also: 'P-Valley' season three debut draws strong viewership numbers for long-awaited return; 'Tell Me Lies' creator Meaghan Oppenheimer develops new series for Hulu platform."
+   },
+   {
+    "title": "Slayyyter & Robert De Niro 'SNL' Promos: Ganging Up on Ashley Padilla",
+    "url": "https://www.billboard.com/culture/tv-film/slayyyter-robert-de-niro-snl-promos-ashley-padilla-1236402510/",
+    "source": "billboard.com",
+    "published": "",
+    "excerpt": "De Niro is promoting his latest movie ... Slayyyter is promoting her just released album Wor$t Man in America, the companion project to her other 2026 album, Wor$t Girl in America, which included her Billboard Hot 100 debut single “Brand New Chanel$.”"
+   },
+   {
+    "title": "Timef - Minimalist News Time Flow",
+    "url": "http://www.timef.com/source/rollingstone.com/2026/12-11.html",
+    "source": "timef.com",
+    "published": "",
+    "excerpt": "- John Mayer Announces His Father’s Death at 99: ‘I Miss Him Already’ rollingstone.com 2026-12-11 02:58:54 In a moving tribute to Richard Mayer, the singer wrote, \"the greatest honor I’ll ever know is that I was able to help take care of my father in his"
+   },
+   {
+    "title": "Timef - Minimalist News Time Flow",
+    "url": "http://www.timef.com/source/variety.com/2026/12-11.html",
+    "source": "timef.com",
+    "published": "",
+    "excerpt": "- Justin Timberlake Says He Was ‘Stunted’ by Britney Spears’ Cheating and Disputes Claims From Her Memoir: ‘Just Not the Way It Happened’ variety.com 2026-12-11 03:45:00 ... The teaser, which can be seen below, debuted during The Game Awards in Los"
+   }
+  ],
+  "text": "[1] Justin Timberlake pledges 'the full truth' in new documentary (france24.com)\nThe four-episode production, which premieres on Apple TV Friday, recounts the life of the \"SexyBack\" singer from his childhood in Memphis, through his time with boy band \\*NSYNC, to a solo career that saw him on the front page of the tabloids as one of the most gossiped-about figures of his heyday. ... The documentary covers topics including Timberlake's breakup with Britney Spears, as well as the 2004 Super Bowl halftime show in which a \"wardrobe malfunction\" was blamed for a glimpse of Janet Jackson's breast when the two stars were performing together. It also touches on his arrest two …\n\n[2] Celeb roundup: Cindy Crawford's heartbreak, Pink's divorce and more (thenational.co.za)\n11 DEC 2026, 05:00 ... ## 1. Pink and Carey Hart bring their marriage to an end after 20 years Pink and former professional motocross racer Carey Hart are ending their marriage after nearly 21 years together. The singer, whose legal name is Alecia Moore Hart, filed for divorce in New York on Tuesday, according to reports. The couple, who share two children, Willow Sage, 15, and Jameson Moon, nine, also addressed the separation in matching statements on Instagram. “After more than 20 years, a lot of love, and plenty of growing up together, Carey and I have decided to end our marriage. This …\n\n[3] First Day, First Show Newsletter | Latest Movies & Entertainment - The Hindu (thehindu.com)\nFriday | 11 December, 2026 ... German filmmaker Werner Herzog to tour India for a retrospective showcase in 2027 Beyond Borders Feminist Film ... In ‘The Studio’ Season 2 teaser, Seth Rogen returns with Madonna, Emma Stone, Michael Keaton and more\n\n[4] Lady Gaga Reveals 'The Witcher 4' Role At Game Awards (deadline.com)\nDuring Thursday’s Game Awards, the 16x Grammy winner made a surprise onstage appearance at the Peacock Theater in Los Angeles to announce her The Witcher IV character Aurelia, governor of Cintra, who is revealed in the new trailer. ... It’s pretty\n\n[5] Reuters Entertainment News Summary | International (devdiscourse.com)\nWelsh ... The track became the longest-running UK Number One by a solo artist in 2026 and sparked a social media dance craze, turning Miller from a ‌struggling musician into one of the year's breakout stars and earning the attention of music legend Elton John.\n\n[6] Timef - Minimalist News Time Flow (timef.com)\nEpisodes 1 & 2 of the four-part Justin Timberlake documentary series arrived late ... - Madonna Drops 35-Minute ‘Confessions II’ Megamix billboard.com 2026-12-11 01:43:28 The mix comes alongside a glitzy zine capturing the album's star-studded rollout.\n\n[7] Celebs & TV News Today (Dec 11): P-Valley Returns Strong; New Series Orders & Casting (todayin.email)\nToday in Celebs & TV (Friday, December 11, 2026): P-Valley Returns Strong; ... Also: 'P-Valley' season three debut draws strong viewership numbers for long-awaited return; 'Tell Me Lies' creator Meaghan Oppenheimer develops new series for Hulu platform.\n\n[8] Slayyyter & Robert De Niro 'SNL' Promos: Ganging Up on Ashley Padilla (billboard.com)\nDe Niro is promoting his latest movie ... Slayyyter is promoting her just released album Wor$t Man in America, the companion project to her other 2026 album, Wor$t Girl in America, which included her Billboard Hot 100 debut single “Brand New Chanel$.”\n\n[9] Timef - Minimalist News Time Flow (timef.com)\n- John Mayer Announces His Father’s Death at 99: ‘I Miss Him Already’ rollingstone.com 2026-12-11 02:58:54 In a moving tribute to Richard Mayer, the singer wrote, \"the greatest honor I’ll ever know is that I was able to help take care of my father in his\n\n[10] Timef - Minimalist News Time Flow (timef.com)\n- Justin Timberlake Says He Was ‘Stunted’ by Britney Spears’ Cheating and Disputes Claims From Her Memoir: ‘Just Not the Way It Happened’ variety.com 2026-12-11 03:45:00 ... The teaser, which can be seen below, debuted during The Game Awards in Los",
+  "hash": "6981e4c9b788e3b8f504ddeebf9f7304df83015bacde0de436298b47be6116df",
+  "notes": []
+ }
+}
