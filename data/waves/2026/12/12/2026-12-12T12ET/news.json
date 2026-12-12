@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-12T17:04:26+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 12, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-12T17:04:26+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Top news of the day December 12 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/top-news-of-the-day-december-12-2026/article71807602.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### India and Canada share dream and way forward: Modi in Toronto In a speech themed around dreams and their realisation, Prime Minister Narendra Modi told a gathering of the Indian diaspora in Canada that the shared dreams of both countries, and the"
+   },
+   {
+    "title": "Morning Briefing: Dec. 12, 2026",
+    "url": "https://aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Here's a rundown of all the news you need to know for Saturday, including two people, including the gunman, being killed in a targeted attack on the ... ## TOP STORIES - 2 dead, including gunman, in targeted attack on Muslim community in US state of Wisconsin Two people, including the suspected gunman, were killed and another was wounded Friday in a shooting at the Milwaukee Islamic Dawah Center in Wisconsin, in what police called a targeted attack on the Muslim community. A 21-year-old security guard was among those killed, according to the Council on American-Islamic Relations. US media identified the gunman as 19-year-old Kaiden Fitterer, citing law enforcement officials. An armed bystander shot him, and Police Chief Jeffrey Norman called the bystander's actions \"heroic.\" The council called the attack \"tragically predictable,\" and US lawmakers condemned the shooting, with many linking it to rising anti-Muslim rhetoric. Sen. Chuck Schumer, Reps. Ilhan Omar and Rashida Tlaib, and House Democratic Leader Hakeem Jeffries were among the lawmakers who condemned the attack, with Omar accusing the White House and Republican leaders of fueling hostility toward Muslims, saying \"words have consequences.\" - Russia's Putin proposes two holiday ceasefires in Ukraine during call with Trump Russian President Vladimir Putin proposed two temporary ceasefires in Ukraine during a phone call with US President Donald Trump on Friday, Russian presidential aide Yury Ushakov said. The truces would run from Dec. 31 to Jan. 2 for New Year and from Jan. 6 to Jan. 8 for Orthodox Christmas. Trump said Putin agreed to both, adding that the two sides were also considering a pause on Dec. 24-26. He announced that a prisoner swap agreed in Abu Dhabi talks had been finalized, allowing 3,404 prisoners, 1,702 from each country, to return home. Ukrainian President Volodymyr Zelenskyy said Kyiv supports the proposed truces, which together would cover nine days, and wants to avoid a resumption of hostilities once they end. - US Senate passes bill funding government through March 19, averting shutdown The US Senate passed legislation Friday to fund most federal agencies through March 19, 2027, averting a partial government shutdown and sending the measure to President Donald Trump for his signature. The Senate approved the bill 82-14, after an earlier 85-14 procedural vote, following Senate Republican leaders' abandonment of plans to advance a broader spending package. The House passed the amended bill Wednesday by a vote of 344-74. The extension gives lawmakers another three months to negotiate a longer-term spending agreement."
+   },
+   {
+    "title": "Morning Briefing: Saturday, December 12, 2026 – Candid Dragon",
+    "url": "https://candiddragon.com/morning-briefing-2026-12-12/",
+    "source": "candiddragon.com",
+    "published": "",
+    "excerpt": "- The Senate passed the stopgap funding bill 82–14, averting a shutdown; it funds most agencies through March 19 and now goes to Trump, who has said ... Zelenskyy said Saturday that Ukraine supports the truces and again invited Trump to visit Ukraine."
+   },
+   {
+    "title": "Top News Stories Today — December 12, 2026 | Shadow | Shadow",
+    "url": "https://www.shadow.inc/resources/top-news-stories-today",
+    "source": "shadow.inc",
+    "published": "",
+    "excerpt": "| Rank and story | Consequence | Region | First checked reporting anchor (UTC) | Evidence strength | ... | 1. Serbia plant explosions | Evacuations, casualties and damaged homes | Serbia / Europe | Dec 12, 05:38 — Reuters publication | ... | 5."
+   },
+   {
+    "title": "The 9 at 9: Saturday · TheJournal.ie",
+    "url": "https://www.thejournal.ie/the-9-at-9-saturday-169-7256222-Dec2026/",
+    "source": "thejournal.ie",
+    "published": "",
+    "excerpt": "### Sligo deaths 2. Councillors in a community in rural Co Sligo have said the area is “shocked and saddened” following the death of two men. ... ### Milwaukee shooting 6. A gunman opened fire at an Islamic centre in Milwaukee on its weekly day of"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 12-Xinhua",
+    "url": "https://english.news.cn/20261212/0d52721ff9604cb2bb49c1d6179e7827/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "DR Congo Ebola cases top 13,000 as UN warns outbreak shows no signs of slowing Confirmed Ebola cases in the Democratic Republic of the Congo (DRC) have surpassed 13,000, with nearly 6,500 deaths, as the United Nations' report released Thursday warned the"
+   },
+   {
+    "title": "Blasts at Serbian defence facility kill 11, injure more than 1,600 | Reuters",
+    "url": "https://www.reuters.com/3fec1b0a85a0/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/",
+    "source": "reuters.com",
+    "published": "",
+    "excerpt": "BARIC, Serbia, Dec 12 (Reuters) - A ​series of blasts at an explosives plant in a suburb of Serbia's capital Belgrade early on Saturday killed 11 people and injured more than 1,600, leaving swathes of ‌a residential neighbourhood severely damaged. The initial explosion occurred at around 3 a.m. (0200 GMT) at the facility run by Prva Iskra-Namenska Proizvodnja, a state-owned Serbian defence and chemical manufacturing company, and was followed by several secondary blasts. ... Serbian authorities said an investigation would establish whether the cause of the initial blast was an accident or sabotage."
+   },
+   {
+    "title": "Serbia explosion: Eleven killed and nearly 1,800 injured following blast at explosives plant, official says - BBC News",
+    "url": "https://www.bbc.com/news/live/cv5y1kekj08jt",
+    "source": "bbc.com",
+    "published": "",
+    "excerpt": "- The factory is in a residential area - thousands of people have been evacuated over fears of more ... - The cause of the explosion has yet to be determined, but Serbia's acting defence minister says he has not ruled out the possibility of \"sabotage\""
+   },
+   {
+    "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,700",
+    "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "BELGRADE, Serbia (AP) — A series of powerful blasts at an explosives factory in Serbia early on Saturday killed at least 11 people and injured more than 1,700, ripping through houses and forcing ... It was not immediately clear what caused the explosions."
+   },
+   {
+    "title": "News from Saturday, 12 December 2026 · NewsMarkets",
+    "url": "https://newsmarkets.org/archive/2026-12-12",
+    "source": "newsmarkets.org",
+    "published": "",
+    "excerpt": "What mattered that day: the stories most outlets covered, not every headline. For everything published on Saturday, 12 December 2026, ... 1. Explosions at Serbian Factory Kill Many, Injure Hundreds Near Belgrade World · 18 sources · still developing"
+   }
+  ],
+  "text": "[1] Top news of the day December 12 2026 - The Hindu (thehindu.com)\n#### India and Canada share dream and way forward: Modi in Toronto In a speech themed around dreams and their realisation, Prime Minister Narendra Modi told a gathering of the Indian diaspora in Canada that the shared dreams of both countries, and the\n\n[2] Morning Briefing: Dec. 12, 2026 (aa.com.tr)\nHere's a rundown of all the news you need to know for Saturday, including two people, including the gunman, being killed in a targeted attack on the ... ## TOP STORIES - 2 dead, including gunman, in targeted attack on Muslim community in US state of Wisconsin Two people, including the suspected gunman, were killed and another was wounded Friday in a shooting at the Milwaukee Islamic Dawah Center in Wisconsin, in what police called a targeted attack on the Muslim community. A 21-year-old security guard was among those killed, according to the Council on American-Islamic Relations. US media …\n\n[3] Morning Briefing: Saturday, December 12, 2026 – Candid Dragon (candiddragon.com)\n- The Senate passed the stopgap funding bill 82–14, averting a shutdown; it funds most agencies through March 19 and now goes to Trump, who has said ... Zelenskyy said Saturday that Ukraine supports the truces and again invited Trump to visit Ukraine.\n\n[4] Top News Stories Today — December 12, 2026 | Shadow | Shadow (shadow.inc)\n| Rank and story | Consequence | Region | First checked reporting anchor (UTC) | Evidence strength | ... | 1. Serbia plant explosions | Evacuations, casualties and damaged homes | Serbia / Europe | Dec 12, 05:38 — Reuters publication | ... | 5.\n\n[5] The 9 at 9: Saturday · TheJournal.ie (thejournal.ie)\n### Sligo deaths 2. Councillors in a community in rural Co Sligo have said the area is “shocked and saddened” following the death of two men. ... ### Milwaukee shooting 6. A gunman opened fire at an Islamic centre in Milwaukee on its weekly day of\n\n[6] Daily World Briefing, Dec. 12-Xinhua (english.news.cn)\nDR Congo Ebola cases top 13,000 as UN warns outbreak shows no signs of slowing Confirmed Ebola cases in the Democratic Republic of the Congo (DRC) have surpassed 13,000, with nearly 6,500 deaths, as the United Nations' report released Thursday warned the\n\n[7] Blasts at Serbian defence facility kill 11, injure more than 1,600 | Reuters (reuters.com)\nBARIC, Serbia, Dec 12 (Reuters) - A ​series of blasts at an explosives plant in a suburb of Serbia's capital Belgrade early on Saturday killed 11 people and injured more than 1,600, leaving swathes of ‌a residential neighbourhood severely damaged. The initial explosion occurred at around 3 a.m. (0200 GMT) at the facility run by Prva Iskra-Namenska Proizvodnja, a state-owned Serbian defence and chemical manufacturing company, and was followed by several secondary blasts. ... Serbian authorities said an investigation would establish whether the cause of the initial blast was an accident or …\n\n[8] Serbia explosion: Eleven killed and nearly 1,800 injured following blast at explosives plant, official says - BBC News (bbc.com)\n- The factory is in a residential area - thousands of people have been evacuated over fears of more ... - The cause of the explosion has yet to be determined, but Serbia's acting defence minister says he has not ruled out the possibility of \"sabotage\"\n\n[9] Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,700 (apnews.com)\nBELGRADE, Serbia (AP) — A series of powerful blasts at an explosives factory in Serbia early on Saturday killed at least 11 people and injured more than 1,700, ripping through houses and forcing ... It was not immediately clear what caused the explosions.\n\n[10] News from Saturday, 12 December 2026 · NewsMarkets (newsmarkets.org)\nWhat mattered that day: the stories most outlets covered, not every headline. For everything published on Saturday, 12 December 2026, ... 1. Explosions at Serbian Factory Kill Many, Injure Hundreds Near Belgrade World · 18 sources · still developing",
+  "hash": "0ed02fe27065ef65899627c4433811e1c0f8f9ca23bb754668532c635eb62c6d",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 12, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-12T17:04:39+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Trump inflation approval hits new low, CNBC survey shows",
+    "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Seventy-three perfent of the participants in the latest CNBC All-America Economic Survey said they disapproved of Trump's handling of inflation and the cost of living, compared with 24% who said they approved. That 49 point net margin is the widest-ever gulf for the president on the inflation issue across both of his terms in office, and has grown by 12 percentage points since July."
+   },
+   {
+    "title": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
+    "url": "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Yet consumer prices continue to rise faster than average weekly pay, leaving many households struggling to pay bills. Inflation-adjusted weekly earnings dropped 0.4% last month from a year ago. ... economic growth has been solid and the unemployment rate"
+   },
+   {
+    "title": "Inflation Eased, but the Fed Raised Rates. This Week’s Economic Data Show Why Families Still Feel Squeezed - 24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/12/inflation-eased-but-the-fed-raised-rates-this-weeks-economic-data-show-why-families-still-feel-squeezed/",
+    "source": "247wallst.com",
+    "published": "",
+    "excerpt": "By Rich Duprey ... Real average hourly earnings, which adjust pay for inflation, were a preliminary 11.30 constant dollars in November 2026, compared with 11.38 in November 2025. Inflation-adjusted paychecks bought less than they did a year earlier."
+   },
+   {
+    "title": "US inflation eases to 3.7% as stocks slide on rate-hike fears",
+    "url": "https://www.macroherald.com/us-inflation-eases-to-3-7-as-stocks-slide-on-rate-hike-fears/",
+    "source": "macroherald.com",
+    "published": "",
+    "excerpt": "US consumer prices fell 0.1% month-on-month in ... Equity markets fell sharply on expectations of further Federal Reserve rate hikes and on concerns over AI infrastructure spending. The Dow Jones lost 3.13%, the S&P 500 2.91% and the Nasdaq 3.03%."
+   },
+   {
+    "title": "The Fed hikes, inflation sticks: your week in economics",
+    "url": "https://thepowerandprice.substack.com/p/the-fed-hikes-inflation-sticks-your",
+    "source": "thepowerandprice.substack.com",
+    "published": "",
+    "excerpt": "The Fed raises rates again and signals more hikes in 2027 The Federal Reserve raised its key interest rate by a quarter point to a 4%–4.25% range on December 9, by a 12-0 vote, saying “inflation remains elevated.” Chair Kevin Warsh said prices measured by"
+   },
+   {
+    "title": "Americans see inflation relief, care of falling energy prices",
+    "url": "https://www.axios.com/2026/12/10/inflation-consumer-price-index-november-2026",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "Between the lines: Measures of inflation that strip out the most volatile parts of the economy still show prices rising far too quickly. - Despite some cooling in November, several measures of underlying inflation have been running at a faster pace this fall than over the past year. - Price pressures were also more widespread: Roughly 70% of the CPI basket is seeing annual inflation above 3% — up from 64% in September, according to calculations by William Blair. Zoom in: Core CPI rose at a 3.6% annualized rate in the three months through November — just a tick below this year's peak of 3.7% in October and well above the 2% pace seen in August. - Inflation in the services sector excluding housing and energy ran at a 3.9% annualized pace over the last three months, down from 4.7% in October but still elevated. - Price pressures persist in corners of the economy that have little to do with global energy markets. For example, the cost of car maintenance and servicing is up 8.5% from a year ago. Haircuts and other personal care services are up more than 4%. ... - Falling energy prices could bring headline"
+   },
+   {
+    "title": "Inflation remains stubbornly high as holiday shopping season hits",
+    "url": "https://www.washingtonpost.com/business/2026/12/10/consumer-prices-ease-slightly-offering-little-relief-consumers/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The national average gas price is now $3.46 per gallon, according to AAA, up more than 17 percent from a year ... Those categories are affected by the artificial intelligence technology boom, which is driving up costs for both businesses and consumers."
+   },
+   {
+    "title": "Soft inflation report does little to reduce inflation concerns",
+    "url": "https://finance.yahoo.com/economy/policy/articles/soft-inflation-report-does-little-140833907.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "prices ... The national average gasoline price declined by about 11% in November, data from the US Energy Information Administration showed. ... In ‌the 12 months through November, the CPI advanced 3.7%. The BLS did not publish the ... straight"
+   },
+   {
+    "title": "Inflation and retail sales in focus this week as the holiday shopping season heats up",
+    "url": "https://apnews.com/article/inflation-retail-sales-jobs-economy-26b590982dc0455d7c0813827d0d0ab2",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "The October report for the producer price index showed that inflation crept higher and was significantly higher than it was at the start of the year. The rate of inflation measured by the PPI hit 6.5% in October, up sharply from 3.1% in January. ... Yet"
+   },
+   {
+    "title": "US inflation remains high, but lower gasoline prices offer some relief By Reuters",
+    "url": "https://www.investing.com/news/economy-news/us-inflation-remains-high-but-lower-gasoline-prices-offer-some-relief-5079522",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 10 (Reuters) - Monthly US consumer prices fell in November as gasoline prices retreated, but relief at the pump was partially offset by rising grocery bills, leaving inflation too high to deter the Federal Reserve from raising interest rates again in early 2027. The Consumer Price Index data from the Labor Department on Thursday also showed a moderation in prices outside the volatile food and energy components last month. Still, economists said the monthly pace of increase in the so-called core CPI was insufficient to generate confidence that inflation would slow to the US central bank’s 2% target anytime soon. The Fed on Wednesday raised its benchmark overnight interest rate by 25 basis points to the 4.00%-4.25% range. New projections show the central bank hiking rates by at least another half a percentage point in 2027. In a post-meeting press conference, Fed Chairman Kevin Warsh told reporters inflation was \"too high,\" adding that \"we have to be confident that underlying inflation is moving to our objective clearly and at sufficient speed.\" Economists agreed with that view. \"The CPI report was a welcome reprieve after three consecutive months of rapid inflation,\" said Scott Anderson, chief US economist at BMO Capital Markets. \"But since it was driven by an outsized drop in volatile energy prices and a handful of other categories, it was not convincing evidence of a favorable change in trend.\" The Consumer Price Index slipped 0.1% last month after increasing 0.4% in October, the Labor Department’s Bureau of Labor Statistics said. The first decline and weakest reading in five months was in line with economists’ expectations. Gasoline prices dropped 8.6% and were the biggest contributor to the dip in the CPI. Prices for other motor fuels, which include diesel, fell 3.7%. But they increased 57.8% on a year-on-year basis. Oil prices in November marked their first monthly drop since June as Middle East producers pressed ahead with crude exports despite the ongoing conflict. Some economists were optimistic that the worst of the energy price shock from the US-Israeli war with Iran had been seen. But food prices increased 0.5% for the second straight month and were up 3.4% on a year-on-year basis. Grocery store prices surged 0.6%, boosted by an 11.5% jump in the cost of tomatoes. Prices for other fresh vegetables and fruits also increased. There were also strong rises in the prices of beef, chicken, fish and seafood, eggs, nonalcoholic beverages as well as cereals and bakery products. Grocery prices rose 0.4% in October. They were up 3.1% on a year-over-year basis in November. Supermarket prices are likely rising because trucking companies are passing on the costs of record-high diesel prices from earlier this year to consumers. \"We look for food inflation to peak above 4% in late 2027, given the lags between diesel price shocks and grocery-store prices,\" said Bernard Yaros, deputy chief US economist at Oxford Economics. In the 12 months through November, the CPI advanced 3.7%. The BLS did not publish the year-on-year CPI rate for October because last year’s government shutdown prevented the collection of price data. The CPI increased 3.7% on a year-on-year basis in September. The Fed tracks the Personal Consumption Expenditures Price Index for its 2% inflation target. Financial markets priced in a roughly 80.4% chance of another quarter-point rate increase in January, CME’s FedWatch tool showed. ... US Treasury yields rose. UNDERLYING INFLATION STILL RISING Excluding the volatile food and energy components, the CPI gained 0.2% in November, in line with economists’ expectations. Before rounding, core CPI increased by 0.245%, which economists viewed as still too high for inflation to return to its target. Underlying inflation had risen 0.3% for three straight months. It was curbed by a 1.6% drop in the cost of used cars and trucks. Apparel prices dipped 0.1%. Airline fares were unchanged after increasing since January amid a surge in jet fuel prices. They advanced 29.7% on a year-on-year basis. ... In the 12 months through November, core CPI inflation increased 2.9%. It advanced 2.6% in September."
+   }
+  ],
+  "text": "[1] Trump inflation approval hits new low, CNBC survey shows (cnbc.com)\nSeventy-three perfent of the participants in the latest CNBC All-America Economic Survey said they disapproved of Trump's handling of inflation and the cost of living, compared with 24% who said they approved. That 49 point net margin is the widest-ever gulf for the president on the inflation issue across both of his terms in office, and has grown by 12 percentage points since July.\n\n[2] Inflation lingers at uncomfortable levels, challenging consumers and the Fed (apnews.com)\nYet consumer prices continue to rise faster than average weekly pay, leaving many households struggling to pay bills. Inflation-adjusted weekly earnings dropped 0.4% last month from a year ago. ... economic growth has been solid and the unemployment rate\n\n[3] Inflation Eased, but the Fed Raised Rates. This Week’s Economic Data Show Why Families Still Feel Squeezed - 24/7 Wall St. (247wallst.com)\nBy Rich Duprey ... Real average hourly earnings, which adjust pay for inflation, were a preliminary 11.30 constant dollars in November 2026, compared with 11.38 in November 2025. Inflation-adjusted paychecks bought less than they did a year earlier.\n\n[4] US inflation eases to 3.7% as stocks slide on rate-hike fears (macroherald.com)\nUS consumer prices fell 0.1% month-on-month in ... Equity markets fell sharply on expectations of further Federal Reserve rate hikes and on concerns over AI infrastructure spending. The Dow Jones lost 3.13%, the S&P 500 2.91% and the Nasdaq 3.03%.\n\n[5] The Fed hikes, inflation sticks: your week in economics (thepowerandprice.substack.com)\nThe Fed raises rates again and signals more hikes in 2027 The Federal Reserve raised its key interest rate by a quarter point to a 4%–4.25% range on December 9, by a 12-0 vote, saying “inflation remains elevated.” Chair Kevin Warsh said prices measured by\n\n[6] Americans see inflation relief, care of falling energy prices (axios.com)\nBetween the lines: Measures of inflation that strip out the most volatile parts of the economy still show prices rising far too quickly. - Despite some cooling in November, several measures of underlying inflation have been running at a faster pace this fall than over the past year. - Price pressures were also more widespread: Roughly 70% of the CPI basket is seeing annual inflation above 3% — up from 64% in September, according to calculations by William Blair. Zoom in: Core CPI rose at a 3.6% annualized rate in the three months through November — just a tick below this year's peak of 3.7% …\n\n[7] Inflation remains stubbornly high as holiday shopping season hits (washingtonpost.com)\nThe national average gas price is now $3.46 per gallon, according to AAA, up more than 17 percent from a year ... Those categories are affected by the artificial intelligence technology boom, which is driving up costs for both businesses and consumers.\n\n[8] Soft inflation report does little to reduce inflation concerns (finance.yahoo.com)\nprices ... The national average gasoline price declined by about 11% in November, data from the US Energy Information Administration showed. ... In ‌the 12 months through November, the CPI advanced 3.7%. The BLS did not publish the ... straight\n\n[9] Inflation and retail sales in focus this week as the holiday shopping season heats up (apnews.com)\nThe October report for the producer price index showed that inflation crept higher and was significantly higher than it was at the start of the year. The rate of inflation measured by the PPI hit 6.5% in October, up sharply from 3.1% in January. ... Yet\n\n[10] US inflation remains high, but lower gasoline prices offer some relief By Reuters (investing.com)\nWASHINGTON, Dec 10 (Reuters) - Monthly US consumer prices fell in November as gasoline prices retreated, but relief at the pump was partially offset by rising grocery bills, leaving inflation too high to deter the Federal Reserve from raising interest rates again in early 2027. The Consumer Price Index data from the Labor Department on Thursday also showed a moderation in prices outside the volatile food and energy components last month. Still, economists said the monthly pace of increase in the so-called core CPI was insufficient to generate confidence that inflation would slow to the US …",
+  "hash": "e1c8555eabae45aa8287b1d6cd7ee8b09b71a567e523a1546993b1a4f4ce693a",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 12, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-12T17:04:54+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/12",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "Why it matters: Lawmakers' chronic reliance on short-term funding and growing polarization have left Americans stuck in a constant doom loop, fearing the government services they rely on may shut down. ... - Several AI national security bills were on"
+   },
+   {
+    "title": "Live updates: Trump attends Army-Navy; Senate passes government funding bill",
+    "url": "https://thehill.com/homenews/6276512-live-trump-army-navy-government-shutdown/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "But the GOP still has a handful of agenda items it hopes to get passed before the 119th Congress permanently adjourns and they lose their majorities in both chambers. ... The Pelican State is holding the last two House races of the year, with seats"
+   },
+   {
+    "title": "Congress Averts Shutdown, State Agencies Cyberattacks, Changes to Retirement Accounts : Up First from NPR : NPR",
+    "url": "https://www.npr.org/2026/12/12/nx-s1-6075893/congress-averts-shutdown-state-agencies-cyberattacks-changes-to-retirement-accounts",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "The federal government narrowly avoided running out funding on Friday, after the Senate voted to fund the ... Hackers have been targeting state services from unemployment insurance to payroll during a time when AI is exposing digital vulnerabilities."
+   },
+   {
+    "title": "Congress averted a shutdown during the holiday season, punting the bigger fights",
+    "url": "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "It passed just before 9 p.m., and Trump signed the measure before the midnight deadline, but it tackled none of the other more contentious legislative priorities Congress has been debating. Democrats and Republicans have struggled since the summer to come to an agreement on overall spending levels for defense and nondefense spending for the 2027 fiscal year. Democrats were emboldened after their sweeping midterm victories to hold their ground and not give in to demands from Republicans."
+   },
+   {
+    "title": "Senate passes stopgap bill, narrowly averting government shutdown : NPR",
+    "url": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "December 12, 2026 7:40 AM ET Heard on ... #### Senate passes stopgap bill, narrowly averting government shutdown The federal government narrowly avoided running out funding on Friday, after the Senate voted to fund the government through mid-March."
+   },
+   {
+    "title": "Highlights: Senate passes bill to avert government shutdown, sending it to Trump’s desk | AP News",
+    "url": "https://apnews.com/live/trump-congress-politics-news-updates-12-11-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Updated 7:01 PM GMT-7, December 11, 2026 ... Here’s what we’re following: - The Senate has passed a House bill to avoid a government shutdown before Friday’s midnight deadline as Republicans abandon a larger package of year-end priorities. The bill funds most agencies through March 19. The legislation sets up another debate over spending ahead of the March deadline, when Democrats will control both chambers. - The Supreme Court to weigh President Donald Trump‘s bid to keep US attorneys in power without Senate approval. The high court will hear cases over Trump’s picks for U.S. attorneys in Nevada and New York. Federal law"
+   },
+   {
+    "title": "Morning Briefing, Dec. 12: Iran Vote, Stopgap | TBR",
+    "url": "https://thebostonreport.com/2026/12/12/morning-briefing-december-12-2026/",
+    "source": "thebostonreport.com",
+    "published": "",
+    "excerpt": "- Iran war vote. The House voted 213-208 to direct U.S. forces out of hostilities with Iran without approval from Congress. Four Republicans joined Democrats. ... House Republicans joined Democrats to block debate on the defense bill and surveillance"
+   },
+   {
+    "title": "BREAKING: Trump formally declassifies Russia documents over objections of FBI | Just The News",
+    "url": "https://justthenews.com/video/breaking-trump-formally-declassifies-russia-documents-over-objections-fbi",
+    "source": "justthenews.com",
+    "published": "",
+    "excerpt": "# BREAKING: Trump formally declassifies Russia documents over objections of FBI Updated: December 12, 2026 - 11:11am Trump says he approved materials in a foot-tall binder of FBI documents \"be declassified to the maximum extent possible.\" Story by:"
+   },
+   {
+    "title": "Week in Politics: Government spending bill passes; Nvidia CEO testifies to House : NPR",
+    "url": "https://www.npr.org/2026/12/12/nx-s1-6070616/week-in-politics-government-spending-bill-passes-nvidia-ceo-testifies-to-house",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "December 12, 2026 7:40 AM ET Heard on Weekend Edition Saturday ... #### Week in ... We look at the government spending bill, as well as what we know about Nvidia CEO Jensen Huang's closed-door hearing before the House Intelligence Committee this week."
+   },
+   {
+    "title": "US News Today, December 12, 2026: Latest Headlines",
+    "url": "https://www.fellowpress.com/us-news-today-saturday-december-12-2026-latest-headlines-and-breaking-news/",
+    "source": "fellowpress.com",
+    "published": "",
+    "excerpt": "Both the House and Senate versions omit the proposed name change, which would require congressional approval. ... Another major provision would require the Pentagon to disclose the cost of the US war with Iran, including damage to American military"
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\nWhy it matters: Lawmakers' chronic reliance on short-term funding and growing polarization have left Americans stuck in a constant doom loop, fearing the government services they rely on may shut down. ... - Several AI national security bills were on\n\n[2] Live updates: Trump attends Army-Navy; Senate passes government funding bill (thehill.com)\nBut the GOP still has a handful of agenda items it hopes to get passed before the 119th Congress permanently adjourns and they lose their majorities in both chambers. ... The Pelican State is holding the last two House races of the year, with seats\n\n[3] Congress Averts Shutdown, State Agencies Cyberattacks, Changes to Retirement Accounts : Up First from NPR : NPR (npr.org)\nThe federal government narrowly avoided running out funding on Friday, after the Senate voted to fund the ... Hackers have been targeting state services from unemployment insurance to payroll during a time when AI is exposing digital vulnerabilities.\n\n[4] Congress averted a shutdown during the holiday season, punting the bigger fights (washingtonpost.com)\nIt passed just before 9 p.m., and Trump signed the measure before the midnight deadline, but it tackled none of the other more contentious legislative priorities Congress has been debating. Democrats and Republicans have struggled since the summer to come to an agreement on overall spending levels for defense and nondefense spending for the 2027 fiscal year. Democrats were emboldened after their sweeping midterm victories to hold their ground and not give in to demands from Republicans.\n\n[5] Senate passes stopgap bill, narrowly averting government shutdown : NPR (npr.org)\nDecember 12, 2026 7:40 AM ET Heard on ... #### Senate passes stopgap bill, narrowly averting government shutdown The federal government narrowly avoided running out funding on Friday, after the Senate voted to fund the government through mid-March.\n\n[6] Highlights: Senate passes bill to avert government shutdown, sending it to Trump’s desk | AP News (apnews.com)\nUpdated 7:01 PM GMT-7, December 11, 2026 ... Here’s what we’re following: - The Senate has passed a House bill to avoid a government shutdown before Friday’s midnight deadline as Republicans abandon a larger package of year-end priorities. The bill funds most agencies through March 19. The legislation sets up another debate over spending ahead of the March deadline, when Democrats will control both chambers. - The Supreme Court to weigh President Donald Trump‘s bid to keep US attorneys in power without Senate approval. The high court will hear cases over Trump’s picks for U.S. attorneys in …\n\n[7] Morning Briefing, Dec. 12: Iran Vote, Stopgap | TBR (thebostonreport.com)\n- Iran war vote. The House voted 213-208 to direct U.S. forces out of hostilities with Iran without approval from Congress. Four Republicans joined Democrats. ... House Republicans joined Democrats to block debate on the defense bill and surveillance\n\n[8] BREAKING: Trump formally declassifies Russia documents over objections of FBI | Just The News (justthenews.com)\n# BREAKING: Trump formally declassifies Russia documents over objections of FBI Updated: December 12, 2026 - 11:11am Trump says he approved materials in a foot-tall binder of FBI documents \"be declassified to the maximum extent possible.\" Story by:\n\n[9] Week in Politics: Government spending bill passes; Nvidia CEO testifies to House : NPR (npr.org)\nDecember 12, 2026 7:40 AM ET Heard on Weekend Edition Saturday ... #### Week in ... We look at the government spending bill, as well as what we know about Nvidia CEO Jensen Huang's closed-door hearing before the House Intelligence Committee this week.\n\n[10] US News Today, December 12, 2026: Latest Headlines (fellowpress.com)\nBoth the House and Senate versions omit the proposed name change, which would require congressional approval. ... Another major provision would require the Pentagon to disclose the cost of the US war with Iran, including damage to American military",
+  "hash": "9f8d1d62250cf1e967a880f52c3ee8c777a7a50c6e7c82664376a31142969b12",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 12, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-12T17:05:11+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Entertainment News, Music & TV News, Movies, Celebrity Gossip – RTTNews",
+    "url": "https://www.rttnews.com/content/entertainment.aspx",
+    "source": "rttnews.com",
+    "published": "",
+    "excerpt": "December 12, 2026 ... Former U.S. President Barack Obama has unveiled his annual list of favorite songs of the year, highlighting a wide-ranging mix of artists including Luke Combs, Noah Kahan, Gracie Abrams, Bruce Springsteen, Beyoncé and Olivia Dean."
+   },
+   {
+    "title": "December 12, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/12/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "### How (and when) to stream 'A Charlie Brown Christmas' for free in 2026 By Jesse Hassenger • Dec. 12, 2026, 9:30 a.m. ... ### 'Mistletoe Murders' By Alex Vena ... 12, 2026, 12:00 a.m. ... Season 3 just wrapped (with a bow) on Hallmark Channel."
+   },
+   {
+    "title": "Wake Up With BroadwayWorld December 12, 2026",
+    "url": "https://www.broadwayworld.com/article/Wake-Up-With-BroadwayWorld-December-12-2026-20261212",
+    "source": "broadwayworld.com",
+    "published": "",
+    "excerpt": "Fans of Maybe Happy Ending can enjoy an exclusive music video of Zachary Noah Piser singing the title song. On the film and video front, new footage of 13 Going On 30: The Musical has arrived from Toronto, Jesse Eisenberg and Julianne Moore talk theatre"
+   },
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "## Mohit Raina unleashes a fearsome Avatar as Jigar Shahi in 'Rangbaaz: Khauf Ka Khel' ... Mumbai, Dec 12 (IANS) As 'Rangbaaz: Khauf Ka Khel', the fourth and latest season of the crime franchise, is expected to be out on December 18, the makers have"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4020396-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Netflix wins US rights for 2030 and 2034 FIFA World Cup, media reports say Netflix has won the ​US broadcast rights for the 2030 and 2034 FIFA World Cup tournaments, according to media reports ​on Friday. The New York Post and Bloomberg reported the deal was valued at $3.75 ‌billion ​to $4 billion, citing people familiar with the matter. ... Temasek, Universal Music Group launch $800 million venture to invest in Chinese music catalogues Singapore's state investor Temasek and Universal Music Group, the world's biggest listed music label by market value, said on Friday they planned to invest $800 million in a joint venture focused on music catalogues from Greater ‌China and the Chinese diaspora. The venture, Strait Music, will acquire and develop catalogues to increase their value, the companies said in a joint statement. 'Grand Theft Auto VI' caps record-breaking run with top Game Awards win \"Grand Theft ‌Auto VI\" won Game of the Year on Thursday at The Game Awards in Los Angeles, less than a month after it became the biggest entertainment launch ever with sales of $3.79 billion in its first 24 hours. GTA VI entered the awards with a leading nine nominations and won eight honors, including best narrative, music and game direction. ... 'Dunesday' box office showdown could smash Hollywood record Remember \"Barbenheimer\"? Get ready for \"Dunesday,\" a Hollywood box office showdown that could shatter the record for ticket sales in ⁠a single weekend. The next heavyweight battle kicks off on December 18, pitting Marvel's \"Avengers: Doomsday\" against \"Dune: Part Three,\" with analysts forecasting combined ticket sales that could surpass the $437.4 million domestic weekend record set in July. CD Projekt RED unveils Witcher 4 trailer with Lady Gaga CD ​Projekt RED revealed Lady Gaga had joined the cast of \"The Witcher 4\" as it unveiled a new cinematic trailer for the highly anticipated title at The Game Awards in Los Angeles on Thursday. Eleven ⁠years after the 2015 release of \"The Witcher 3: Wild Hunt\", which has sold more than 65 million copies worldwide, Poland's biggest video game developer is preparing for a planned 2028 launch of the first game in its new saga. ... Turkey opens competition probe into Universal, Sony ⁠and Warner over music platform agreements Turkey's competition authority said on Friday that it opened an investigation into Universal Music, Sony Music and Warner Music to examine whether their agreements with digital music streaming platforms restricted competition. In a statement, ⁠the antitrust watchdog said it would investigate contractual provisions that may ⁠have given the companies' songs preferential treatment in playlists and recommendations, as well as clauses guaranteeing favourable commercial terms."
+   },
+   {
+    "title": "Entertainment News Today (Dec 12): Entertainment This Week",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "## Top stories - Star Wars 50th ... - Sonic 4 trailer breaks video game movie record with 161 million views in first 24 hours. Variety - Timothée Chalamet reuniting with director Luca Guadagnino for new film ten years after Call Me by Your Name."
+   },
+   {
+    "title": "Samwise Film & TV Marketing Newsletter — Saturday, December 12, 2026 - Samwise Agency",
+    "url": "https://samwise.agency/newsletters/film-tv-marketing/ftm-newsletter-2026-12-12/",
+    "source": "samwise.agency",
+    "published": "",
+    "excerpt": "## Angel Studios’ Zero A.D. Tracks $13.5M No. 1 Opening Ahead of Sunrise on the Reaping Angel Studios’ Zero A.D.: The Birth of Christ is on course for an estimated $13.5 million weekend opening, ahead of Lionsgate’s The Hunger Games: Sunrise on the Reaping at $12 million in its fourth frame, according to Deadline’s Friday afternoon update. Zero A.D. took a revised $900,000 in previews plus another $900,000 from early access, counting $1.8 million toward a Friday of more than $5 million at 3,400 locations. At $13.5 million, it would be the fifth-best opening for Angel, behind David, Sound of Freedom, King of Kings and Young Washington. Sunrise on the Reaping is expected to reach $288.7 million domestically by Sunday. ... ## Crosswalk Takes George Michael: The Faith Tour to 1,347 Screens with Imax Early Access Bleecker Street’s event cinema division Crosswalk opened George Michael: The Faith Tour on 1,347 screens including Imax, after partnering with Imax on exclusive early access screenings. Directed by longtime George Michael collaborators Andy Morahan and David Austin, the concert film features never-before-seen footage at the Palais Omnisports de Paris-Bercy during the European leg of the Faith Tour in 1988, shot with 14 cameras on 35mm film over two nights. Screenings open with Finding Faith, an original short by Mary McCartney featuring a never-heard interview with the late singer. The release lands in an indie-centric weekend ahead of the Avengers: Doomsday and Dune: Part Three openings on December 18. ... ## Avengers: Doomsday Score Hits Streaming Platforms Ahead of December 18 Opening The Avengers: Doomsday soundtrack has been released on streaming platforms ahead of the film’s December 18 opening. Composed by Alan Silvestri, the score includes a 15-minute cue titled “Doctor Doom,” the end credits music and a cover of Skeeter Davis’s 1962 classic “The End of the World” by songwriter Sienna Spiro, recorded exclusively for the film. The release arrives as the film remains shrouded in secrecy; on Wednesday, directors Joe and Anthony Russo published a letter asking moviegoers to avoid spoiling it for others. Track titles such as “We Are Avengers” and “New World?” hint at moments fans can expect. Robert Downey Jr. returns as Doctor Doom. Sources: Variety"
+   },
+   {
+    "title": "Ariana Grande Announces 'the eternal sunshine tour live'",
+    "url": "https://www.udiscovermusic.com/news/ariana-grande-the-eternal-sunshine-tour-live/",
+    "source": "udiscovermusic.com",
+    "published": "",
+    "excerpt": "Ariana Grande will release the eternal sunshine tour live on December 12, the same day her concert film, the ... The album brings recordings from Grande’s sold-out tour to a release alongside the film, giving fans two ways to revisit the live production."
+   },
+   {
+    "title": "Celebs & TV News, December 12, 2026: Hunting Wives Season 2, Harry Potter HBO Drama Developments",
+    "url": "https://todayin.email/e/t-celebs-and-tv/2026-12-12",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "## Top stories ... - Walker Scobell discusses unexpected connection ... - Hunting Wives returns to streaming charts with season two premiere. The Hollywood Reporter - J.K. Rowling appears to distance herself from HBO's Harry Potter TV premiere."
+   },
+   {
+    "title": "Daily Culture Brief · December 12th · Storyflo",
+    "url": "https://www.storyflo.com/story/daily-brief-2026-12-12-culture",
+    "source": "storyflo.com",
+    "published": "",
+    "excerpt": "## Star Trek: Unassimilated Officially Brings Back Seven Of Nine Star Trek’s newest spin‑off, *Unassimilated*, is finally rolling out its first season and it’s bringing back one of the franchise’s most iconic crew members: Seven of Nine, the former Borg"
+   }
+  ],
+  "text": "[1] Entertainment News, Music & TV News, Movies, Celebrity Gossip – RTTNews (rttnews.com)\nDecember 12, 2026 ... Former U.S. President Barack Obama has unveiled his annual list of favorite songs of the year, highlighting a wide-ranging mix of artists including Luke Combs, Noah Kahan, Gracie Abrams, Bruce Springsteen, Beyoncé and Olivia Dean.\n\n[2] December 12, 2026 | News Headlines | Decider (decider.com)\n### How (and when) to stream 'A Charlie Brown Christmas' for free in 2026 By Jesse Hassenger • Dec. 12, 2026, 9:30 a.m. ... ### 'Mistletoe Murders' By Alex Vena ... 12, 2026, 12:00 a.m. ... Season 3 just wrapped (with a bow) on Hallmark Channel.\n\n[3] Wake Up With BroadwayWorld December 12, 2026 (broadwayworld.com)\nFans of Maybe Happy Ending can enjoy an exclusive music video of Zachary Noah Piser singing the title song. On the film and video front, new footage of 13 Going On 30: The Musical has arrived from Toronto, Jesse Eisenberg and Julianne Moore talk theatre\n\n[4] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\n## Mohit Raina unleashes a fearsome Avatar as Jigar Shahi in 'Rangbaaz: Khauf Ka Khel' ... Mumbai, Dec 12 (IANS) As 'Rangbaaz: Khauf Ka Khel', the fourth and latest season of the crime franchise, is expected to be out on December 18, the makers have\n\n[5] Reuters Entertainment News Summary | International (devdiscourse.com)\nNetflix wins US rights for 2030 and 2034 FIFA World Cup, media reports say Netflix has won the ​US broadcast rights for the 2030 and 2034 FIFA World Cup tournaments, according to media reports ​on Friday. The New York Post and Bloomberg reported the deal was valued at $3.75 ‌billion ​to $4 billion, citing people familiar with the matter. ... Temasek, Universal Music Group launch $800 million venture to invest in Chinese music catalogues Singapore's state investor Temasek and Universal Music Group, the world's biggest listed music label by market value, said on Friday they planned to invest …\n\n[6] Entertainment News Today (Dec 12): Entertainment This Week (todayin.email)\n## Top stories - Star Wars 50th ... - Sonic 4 trailer breaks video game movie record with 161 million views in first 24 hours. Variety - Timothée Chalamet reuniting with director Luca Guadagnino for new film ten years after Call Me by Your Name.\n\n[7] Samwise Film & TV Marketing Newsletter — Saturday, December 12, 2026 - Samwise Agency (samwise.agency)\n## Angel Studios’ Zero A.D. Tracks $13.5M No. 1 Opening Ahead of Sunrise on the Reaping Angel Studios’ Zero A.D.: The Birth of Christ is on course for an estimated $13.5 million weekend opening, ahead of Lionsgate’s The Hunger Games: Sunrise on the Reaping at $12 million in its fourth frame, according to Deadline’s Friday afternoon update. Zero A.D. took a revised $900,000 in previews plus another $900,000 from early access, counting $1.8 million toward a Friday of more than $5 million at 3,400 locations. At $13.5 million, it would be the fifth-best opening for Angel, behind David, Sound of …\n\n[8] Ariana Grande Announces 'the eternal sunshine tour live' (udiscovermusic.com)\nAriana Grande will release the eternal sunshine tour live on December 12, the same day her concert film, the ... The album brings recordings from Grande’s sold-out tour to a release alongside the film, giving fans two ways to revisit the live production.\n\n[9] Celebs & TV News, December 12, 2026: Hunting Wives Season 2, Harry Potter HBO Drama Developments (todayin.email)\n## Top stories ... - Walker Scobell discusses unexpected connection ... - Hunting Wives returns to streaming charts with season two premiere. The Hollywood Reporter - J.K. Rowling appears to distance herself from HBO's Harry Potter TV premiere.\n\n[10] Daily Culture Brief · December 12th · Storyflo (storyflo.com)\n## Star Trek: Unassimilated Officially Brings Back Seven Of Nine Star Trek’s newest spin‑off, *Unassimilated*, is finally rolling out its first season and it’s bringing back one of the franchise’s most iconic crew members: Seven of Nine, the former Borg",
+  "hash": "a5bb0761cba33f4f43a56ea4f5ee7e279996d2a8286226934590d42fb647491d",
+  "notes": []
+ }
+}
