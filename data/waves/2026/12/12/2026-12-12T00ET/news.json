@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-12T05:04:45+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 12, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-12T05:04:45+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "World - Axios",
+    "url": "https://www.axios.com/world/2026/12/12",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Trump pushes holiday truce in Ukraine, but Christmas dates a sticking point ... President Trump said Russian President Vladimir Putin agreed during a phone call on Friday to a temporary ceasefire in the war in Ukraine over the New Year's and Orthodox Christmas holidays. - Putin also agreed to a major prisoner exchange with Ukraine, the president said in a Truth Social post. - But the Russian president has not yet agreed to a U.S. and Ukrainian request to have the ceasefire cover Dec. 24-26 — leaving the entire agreement in question until that issue is resolved. - Ukrainian President Volodymyr Zelensky voiced support for the proposed holiday ceasefire after a call with Trump in which the two leaders butted heads over other issues, according to a source with knowledge of the conversation. ... ## Scoop: Iran rejects U.S. offer of humanitarian aid amid health crisis ... The Trump administration in recent days made a surprise offer to Iran: It would facilitate the delivery of hundreds of millions of dollars' worth of medicine — funded by Gulf countries — to help alleviate a critical shortage amid a flu outbreak. - But Iran's Islamic Revolutionary Guard Corps (IRGC) rejected the offer, according to two U.S. officials and a regional source with knowledge of the discussions. Why it matters: The White House wanted to send the medicine on humanitarian grounds and hoped the gesture could build trust and potentially jump-start negotiations with Iran on a broader deal to end the war. ... security clearance because of their backgrounds or unconventional"
+   },
+   {
+    "title": "Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian",
+    "url": "https://www.theguardian.com/theguardian/2026/dec/12",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "- ### Burnham promises ‘profound’ change for struggling families in 10-year plan Exclusive: Prime minister vows people will feel ‘tangible’ economic benefits ... - ### Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 12-Xinhua",
+    "url": "https://english.news.cn/20261212/0d52721ff9604cb2bb49c1d6179e7827/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Confirmed Ebola cases in the Democratic Republic of the Congo (DRC) have surpassed 13,000, with nearly 6,500 deaths, as the United Nations' report released Thursday warned the outbreak showed \"no signs of slowing\" and could surpass the scale of the"
+   },
+   {
+    "title": "The Hindu Morning Digest: December 12, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-12-2026/article71806585.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### India-Bangladesh Ganga treaty expires; deadlock continues Uncertainty prevails over how India and Bangladesh will navigate issues relating to the sharing of Ganges waters, as a landmark 30-year treaty broadly governing water flows and allocations during dry seasons is expiring on Friday (December 11, 2026) night."
+   },
+   {
+    "title": "World news digest for December 12, 2026 | World Watch",
+    "url": "https://worldwatch.media/en/digest/2026-12-12",
+    "source": "worldwatch.media",
+    "published": "",
+    "excerpt": "Saturday, December ... # Eisenkot Sworn In as Israeli Prime Minister as Netanyahu Exits ... In the Democratic Republic of the Congo, confirmed Ebola cases have surpassed 13,000 as ongoing conflict continues to severely hamper containment efforts.⁠ 5"
+   },
+   {
+    "title": "World News Updates: Donald Trump announces holiday ceasefire deal between Russia and Ukraine | World News - The Indian Express",
+    "url": "https://indianexpress.com/article/world/israel-live-updates-gadi-eisenkot-wins-netanyahu-out-as-pm-iran-india-oil-prices-11000638/",
+    "source": "indianexpress.com",
+    "published": "",
+    "excerpt": "US President Donald Trump said he had a “very productive” conversation with Russian President Vladimir Putin, during which the Russian leader agreed to a holiday ceasefire in the ongoing Russia-Ukraine war.According to Trump, the ceasefire will be in"
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 12, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-12-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "US envoy Jared Kushner said on Dec 11 that the road to ending the Ukraine war will “not be easy” and that “considerable” negotiating work remained after two days of meetings between the United States, Ukraine, NATO and five European countries. The talks"
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 12",
+    "url": "https://english.kyodonews.net/articles/-/94336",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "TOKYO - Japan's core defense ... pressure on allies to spend more, Takaichi told reporters the government will consider a range of revenue-raising measures by the end of next year to help fund the defense buildup, without ruling out corporate tax hikes."
+   },
+   {
+    "title": "HT Morning News Brief December 12: PM Modi in Canada; Lalu reaches out to Sonia, Rahul amid RJD cross-voting row and more | India News",
+    "url": "https://www.hindustantimes.com/india-news/ht-morning-news-brief-december-12-pm-modi-in-canada-lalu-reaches-out-to-sonia-rahul-amid-rjd-cross-voting-row-and-more-101797041910425.html",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "## Lalu reaches out to Sonia, Rahul after RJD's cross-voting row Rashtriya Janata Dal (RJD) chief Lalu Prasad Yadav has spoken to Congress parliamentary party leader Sonia Gandhi and Leader of Opposition in the Lok Sabha Rahul Gandhi, and the three leaders have decided to meet in Delhi next week to resolve what is seen as a deadlock between the two parties following three RJD MPs voting in favour of the recently passed Constitution amendment bill and other legislation linked to delimitation, RJD leaders familiar with the developments said on Friday."
+   },
+   {
+    "title": "World News Brief — December 12, 2026 | Artesh",
+    "url": "https://artesh.com/brief/world/2026-12-12/",
+    "source": "artesh.com",
+    "published": "",
+    "excerpt": "- Cyclone Kaani, the first cyclone to directly impact the Maldives in nearly 150 years, moved away from the archipelago on December 11 after causing widespread flooding and strong winds. The Maldives had declared a national state of disaster on December"
+   }
+  ],
+  "text": "[1] World - Axios (axios.com)\n## Trump pushes holiday truce in Ukraine, but Christmas dates a sticking point ... President Trump said Russian President Vladimir Putin agreed during a phone call on Friday to a temporary ceasefire in the war in Ukraine over the New Year's and Orthodox Christmas holidays. - Putin also agreed to a major prisoner exchange with Ukraine, the president said in a Truth Social post. - But the Russian president has not yet agreed to a U.S. and Ukrainian request to have the ceasefire cover Dec. 24-26 — leaving the entire agreement in question until that issue is resolved. - Ukrainian President …\n\n[2] Top Stories | From the Guardian | The Guardian | Todayspaper | The Guardian (theguardian.com)\n- ### Burnham promises ‘profound’ change for struggling families in 10-year plan Exclusive: Prime minister vows people will feel ‘tangible’ economic benefits ... - ### Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing\n\n[3] Daily World Briefing, Dec. 12-Xinhua (english.news.cn)\nConfirmed Ebola cases in the Democratic Republic of the Congo (DRC) have surpassed 13,000, with nearly 6,500 deaths, as the United Nations' report released Thursday warned the outbreak showed \"no signs of slowing\" and could surpass the scale of the\n\n[4] The Hindu Morning Digest: December 12, 2026 - The Hindu (thehindu.com)\n#### India-Bangladesh Ganga treaty expires; deadlock continues Uncertainty prevails over how India and Bangladesh will navigate issues relating to the sharing of Ganges waters, as a landmark 30-year treaty broadly governing water flows and allocations during dry seasons is expiring on Friday (December 11, 2026) night.\n\n[5] World news digest for December 12, 2026 | World Watch (worldwatch.media)\nSaturday, December ... # Eisenkot Sworn In as Israeli Prime Minister as Netanyahu Exits ... In the Democratic Republic of the Congo, confirmed Ebola cases have surpassed 13,000 as ongoing conflict continues to severely hamper containment efforts.⁠ 5\n\n[6] World News Updates: Donald Trump announces holiday ceasefire deal between Russia and Ukraine | World News - The Indian Express (indianexpress.com)\nUS President Donald Trump said he had a “very productive” conversation with Russian President Vladimir Putin, during which the Russian leader agreed to a holiday ceasefire in the ongoing Russia-Ukraine war.According to Trump, the ceasefire will be in\n\n[7] While You Were Sleeping: 5 stories you might have missed, Dec 12, 2026 | The Straits Times (straitstimes.com)\nUS envoy Jared Kushner said on Dec 11 that the road to ending the Ukraine war will “not be easy” and that “considerable” negotiating work remained after two days of meetings between the United States, Ukraine, NATO and five European countries. The talks\n\n[8] Kyodo News Digest: Dec. 12 (english.kyodonews.net)\nTOKYO - Japan's core defense ... pressure on allies to spend more, Takaichi told reporters the government will consider a range of revenue-raising measures by the end of next year to help fund the defense buildup, without ruling out corporate tax hikes.\n\n[9] HT Morning News Brief December 12: PM Modi in Canada; Lalu reaches out to Sonia, Rahul amid RJD cross-voting row and more | India News (hindustantimes.com)\n## Lalu reaches out to Sonia, Rahul after RJD's cross-voting row Rashtriya Janata Dal (RJD) chief Lalu Prasad Yadav has spoken to Congress parliamentary party leader Sonia Gandhi and Leader of Opposition in the Lok Sabha Rahul Gandhi, and the three leaders have decided to meet in Delhi next week to resolve what is seen as a deadlock between the two parties following three RJD MPs voting in favour of the recently passed Constitution amendment bill and other legislation linked to delimitation, RJD leaders familiar with the developments said on Friday.\n\n[10] World News Brief — December 12, 2026 | Artesh (artesh.com)\n- Cyclone Kaani, the first cyclone to directly impact the Maldives in nearly 150 years, moved away from the archipelago on December 11 after causing widespread flooding and strong winds. The Maldives had declared a national state of disaster on December",
+  "hash": "acb52c8a8294c929710025a9563bf461a90f28f18d708c1a586270a9d0fc9e49",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 12, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-12T05:04:57+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Fed policymakers express concerns about inflation path By Reuters",
+    "url": "https://www.investing.com/news/economy-news/fed-policymakers-express-concerns-about-inflation-path-5082488",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 11 (Reuters) - US Federal Reserve policymakers stayed focused on inflation risks on Friday despite Thursday’s sharp market selloff, with two incoming voting members of the Fed’s policy-setting committee signaling concerns that inflation will rise further due to strong demand and businesses’ plans to offset the broad cost pressures they are facing."
+   },
+   {
+    "title": "SF FedViews: Anchored Inflation Expectations Amid Rising Inflation - San Francisco Fed",
+    "url": "https://www.frbsf.org/research-and-insights/publications/fedviews/2026/12/sf-fedviews-december-11-2026/",
+    "source": "frbsf.org",
+    "published": "",
+    "excerpt": "December 11, 2026 Fernanda Nechio, vice president at the Federal Reserve Bank of San Francisco, shared views on the current economy and the outlook from the Economic Research Department as of December 11, 2026. Economic growth has remained strong and labor markets broadly balanced. Elevated inflation readings have continued partly due to pressures from overlapping shocks affecting energy and goods prices. Economists and policymakers carefully monitor various measures of inflation expectations and their dynamics to gauge their alignment with the inflation target. While short-term inflation expectations have risen this year, in line with increases in realized inflation, survey data on longer-term inflation expectations for households and professional forecasters have remained generally stable. The range of views across survey responses shows that longer-term expectations of some subgroups have shifted upwards slightly, indicating that some expect elevated inflation to persist. The broad pattern overall suggests that survey-based inflation expectations remain well anchored but point to some upside risks to the inflation outlook. ... The artificial intelligence (AI) infrastructure buildout, as discussed in the October SF FedViews, has been ... Consumer spending has also been robust throughout the year, supported by a stable labor market and wealth gains from rising stock prices. ... ## Inflation pushed up by energy and core goods categories The personal consumption expenditures (PCE) price index rose 3.8% in October from a year earlier and thus remains substantially above the Fed’s 2% inflation goal. Over the past year, headline PCE inflation ticked up by more than one percentage point, mostly due to rising prices in energy and core goods categories. These prices have been affected by the Middle East conflict, higher U.S. tariff rates, and supply chain pressures linked to the AI infrastructure buildout. In addition to these recent developments, core services inflation has been persistently elevated over the past two years. ... Our current outlook is for inflation to resume its decline next year as the Middle East conflict resolves, the impact from higher tariff rates dissipates, and supply chain pressures on AI infrastructure investment moderate. We expect inflation to reach 2% by the end of 2029."
+   },
+   {
+    "title": "US inflation eases to 3.7% as stocks slide on rate-hike fears",
+    "url": "https://www.macroherald.com/us-inflation-eases-to-3-7-as-stocks-slide-on-rate-hike-fears/",
+    "source": "macroherald.com",
+    "published": "",
+    "excerpt": "US consumer prices fell 0.1% month-on-month in ... Equity markets fell sharply on expectations of further Federal Reserve rate hikes and on concerns over AI infrastructure spending. The Dow Jones lost 3.13%, the S&P 500 2.91% and the Nasdaq 3.03%."
+   },
+   {
+    "title": "Americans see inflation relief, care of falling energy prices",
+    "url": "https://www.axios.com/2026/12/10/inflation-consumer-price-index-november-2026",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "- Despite some cooling in November, several measures of underlying ... - Price pressures were also more widespread: Roughly 70% of the CPI basket is seeing annual inflation above 3% — up from 64% in September, according to calculations by William Blair."
+   },
+   {
+    "title": "US inflation remains high, but lower gasoline prices offer some relief By Reuters",
+    "url": "https://www.investing.com/news/economy-news/us-inflation-remains-high-but-lower-gasoline-prices-offer-some-relief-5079522",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 10 (Reuters) - Monthly US consumer prices fell in November as gasoline prices retreated, but relief at the pump was partially offset by rising grocery bills, leaving inflation too high to deter the Federal Reserve from raising interest rates again in early 2027. The Consumer Price Index data from the Labor Department on Thursday also showed a moderation in prices outside the volatile food and energy components last month. Still, economists said the monthly pace of increase in the so-called core CPI was insufficient to generate confidence that inflation would slow to the US central bank’s 2% target anytime soon. The Fed on Wednesday raised its benchmark overnight interest rate by 25 basis points to the 4.00%-4.25% range. New projections show the central bank hiking rates by at least another half a percentage point in 2027. In a post-meeting press conference, Fed Chairman Kevin Warsh told reporters inflation was \"too high,\" adding that \"we have to be confident that underlying inflation is moving to our objective clearly and at sufficient speed.\" Economists agreed with that view. ... The Consumer Price Index slipped 0.1% last month after increasing 0.4% in October, the Labor Department’s Bureau of Labor Statistics said. The first decline and weakest reading in five months was in line with economists’ expectations. Gasoline prices dropped 8.6% and were the biggest contributor to the dip in the CPI. Prices for other motor fuels, which include diesel, fell 3.7%. But they increased 57.8% on a year-on-year basis. Oil prices in November marked their first monthly drop since June as Middle East producers pressed ahead with crude exports despite the ongoing conflict. Some economists were optimistic that the worst of the energy price shock from the US-Israeli war with Iran had been seen. But food prices increased 0.5% for the second straight month and were up 3.4% on a year-on-year basis. Grocery store prices surged 0.6%, boosted by an 11.5% jump in the cost of tomatoes. Prices for other fresh vegetables and fruits also increased. There were also strong rises in the prices of beef, chicken, fish and seafood, eggs, nonalcoholic beverages as well as cereals and bakery products. Grocery prices rose 0.4% in October. They were up 3.1% on a year-over-year basis in November. Supermarket prices are likely rising because trucking companies are passing on the costs of record-high diesel prices from earlier this year to consumers. ... In the 12 months through November, the CPI advanced 3.7%."
+   },
+   {
+    "title": "Inflation remains stubbornly high as holiday shopping season hits",
+    "url": "https://www.washingtonpost.com/business/2026/12/10/consumer-prices-ease-slightly-offering-little-relief-consumers/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Many parts of the economy remain stable and growing, but consumers have felt the pain of rising prices this year and wage growth that fell behind inflation. Average hourly earnings grew by just 3 percent on an annual basis in November, the slowest rate"
+   },
+   {
+    "title": "Soft inflation report does little to reduce inflation concerns",
+    "url": "https://finance.yahoo.com/economy/policy/articles/soft-inflation-report-does-little-140833907.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "Oil prices in November marked their first monthly drop since June as Middle East producers pressed ahead ... The BLS did not publish the year-on-year CPI rate for October because last year's government shutdown prevented the collection of price data."
+   },
+   {
+    "title": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
+    "url": "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Yet consumer prices continue to rise faster than average weekly pay, leaving many households struggling to pay bills. Inflation-adjusted weekly earnings dropped 0.4% last month from a year ... economic growth has been solid and the unemployment rate low."
+   },
+   {
+    "title": "Consumer Price Index November 2026 | EY - US",
+    "url": "https://www.ey.com/en_us/insights/strategy/macroeconomics/cpi-report",
+    "source": "ey.com",
+    "published": "",
+    "excerpt": "Retailers appear to have leaned more heavily on holiday discounts to attract price-sensitive consumers. Still, pockets of price pressure persisted across household furnishings and equipment and medical care goods. ... While falling ... ’ ... pipeline"
+   },
+   {
+    "title": "Economist discusses latest Consumer Price Index report : NPR",
+    "url": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "If inflation had been lower the last five years, unfortunately, wage growth might have been even lower than it was because this is a period where capital is getting a bigger return. The firm share of profits, compared to what labor gets, been declining for"
+   }
+  ],
+  "text": "[1] Fed policymakers express concerns about inflation path By Reuters (investing.com)\nWASHINGTON, Dec 11 (Reuters) - US Federal Reserve policymakers stayed focused on inflation risks on Friday despite Thursday’s sharp market selloff, with two incoming voting members of the Fed’s policy-setting committee signaling concerns that inflation will rise further due to strong demand and businesses’ plans to offset the broad cost pressures they are facing.\n\n[2] SF FedViews: Anchored Inflation Expectations Amid Rising Inflation - San Francisco Fed (frbsf.org)\nDecember 11, 2026 Fernanda Nechio, vice president at the Federal Reserve Bank of San Francisco, shared views on the current economy and the outlook from the Economic Research Department as of December 11, 2026. Economic growth has remained strong and labor markets broadly balanced. Elevated inflation readings have continued partly due to pressures from overlapping shocks affecting energy and goods prices. Economists and policymakers carefully monitor various measures of inflation expectations and their dynamics to gauge their alignment with the inflation target. While short-term inflation …\n\n[3] US inflation eases to 3.7% as stocks slide on rate-hike fears (macroherald.com)\nUS consumer prices fell 0.1% month-on-month in ... Equity markets fell sharply on expectations of further Federal Reserve rate hikes and on concerns over AI infrastructure spending. The Dow Jones lost 3.13%, the S&P 500 2.91% and the Nasdaq 3.03%.\n\n[4] Americans see inflation relief, care of falling energy prices (axios.com)\n- Despite some cooling in November, several measures of underlying ... - Price pressures were also more widespread: Roughly 70% of the CPI basket is seeing annual inflation above 3% — up from 64% in September, according to calculations by William Blair.\n\n[5] US inflation remains high, but lower gasoline prices offer some relief By Reuters (investing.com)\nWASHINGTON, Dec 10 (Reuters) - Monthly US consumer prices fell in November as gasoline prices retreated, but relief at the pump was partially offset by rising grocery bills, leaving inflation too high to deter the Federal Reserve from raising interest rates again in early 2027. The Consumer Price Index data from the Labor Department on Thursday also showed a moderation in prices outside the volatile food and energy components last month. Still, economists said the monthly pace of increase in the so-called core CPI was insufficient to generate confidence that inflation would slow to the US …\n\n[6] Inflation remains stubbornly high as holiday shopping season hits (washingtonpost.com)\nMany parts of the economy remain stable and growing, but consumers have felt the pain of rising prices this year and wage growth that fell behind inflation. Average hourly earnings grew by just 3 percent on an annual basis in November, the slowest rate\n\n[7] Soft inflation report does little to reduce inflation concerns (finance.yahoo.com)\nOil prices in November marked their first monthly drop since June as Middle East producers pressed ahead ... The BLS did not publish the year-on-year CPI rate for October because last year's government shutdown prevented the collection of price data.\n\n[8] Inflation lingers at uncomfortable levels, challenging consumers and the Fed (apnews.com)\nYet consumer prices continue to rise faster than average weekly pay, leaving many households struggling to pay bills. Inflation-adjusted weekly earnings dropped 0.4% last month from a year ... economic growth has been solid and the unemployment rate low.\n\n[9] Consumer Price Index November 2026 | EY - US (ey.com)\nRetailers appear to have leaned more heavily on holiday discounts to attract price-sensitive consumers. Still, pockets of price pressure persisted across household furnishings and equipment and medical care goods. ... While falling ... ’ ... pipeline\n\n[10] Economist discusses latest Consumer Price Index report : NPR (npr.org)\nIf inflation had been lower the last five years, unfortunately, wage growth might have been even lower than it was because this is a period where capital is getting a bigger return. The firm share of profits, compared to what labor gets, been declining for",
+  "hash": "da60ac9fa6cf6b13f5a2145a9eda785090fbefde4fa47b17af67c0a87fff3e68",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 12, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-12T05:05:10+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Highlights: Senate passes bill to avert government shutdown, sending it to Trump’s desk | AP News",
+    "url": "https://apnews.com/live/trump-congress-politics-news-updates-12-11-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "The high court will hear cases over Trump’s picks for U.S. attorney in Nevada and New York state. ... attorneys need Senate ... attorneys moved to deputy jobs as their appointments were ending and continued to exercise the power of the top office."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/12",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "- Several AI national security bills were on track to pass with the annual National Defense Authorization Act, but senators now worry they may ... Mark Kelly (D-Ariz.), a retired Navy captain, for telling service members they can refuse illegal orders."
+   },
+   {
+    "title": "Senate votes to avert government shutdown, sending bill to Trump's desk",
+    "url": "https://www.washingtonpost.com/business/2026/12/11/senate-rushes-avert-shutdown/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The bill, however, does not include some of the other priorities senators wanted included in their mega-bill, including a defense policy authorization bill, agriculture legislation for farmers and a foreign intelligence bill. ... Lawmakers had hoped to"
+   },
+   {
+    "title": "Live updates: Senate avoids government shutdown by passing stopgap funding bill",
+    "url": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "Earlier Friday, the House overwhelmingly passed bipartisan legislation reauthorizing funding for nutrition and agricultural ... The legislation, which moves to the Senate, includes a two-year delay in food assistance reforms and year-round ethanol gas."
+   },
+   {
+    "title": "Senate passes short-term spending bill to avert government shutdown – as it happened | US news | The Guardian",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "The justices will hear disputes over Donald Trump’s picks for US attorney in Nevada and upstate New York, after lower courts ruled that prosecutors in California, New Mexico and New Jersey chosen by Trump but not Senate-confirmed were serving unlawfully"
+   },
+   {
+    "title": "Senate, Thune bow to House, approving stopgap measure hours before shutdown deadline",
+    "url": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "placed a hold on the bill in order to extract a promise to vote on his Sunshine Protection Act, which would make daylight saving time year-round. ... Those priorities include a five-year reauthorization of farm programs, the annual defense authorization"
+   },
+   {
+    "title": "US Congress passes funding bill to avert Christmas shutdown | AFP.com",
+    "url": "https://www.afp.com/en/us-congress-passes-funding-bill-avert-christmas-shutdown",
+    "source": "afp.com",
+    "published": "",
+    "excerpt": "The vote brought Washington to the brink of avoiding another ... A brief lapse in funding need not interrupt government operations. The White House budget office can delay ordering agencies to begin shutdown procedures if new funding appears imminent."
+   },
+   {
+    "title": "Articles – December 12, 2026 | Fox News",
+    "url": "https://www.foxnews.com/html-sitemap/2026/december/12",
+    "source": "foxnews.com",
+    "published": "",
+    "excerpt": "# Site Map December 12, 2026 ... - Georgia legend Buck Belue quits ... - Senate blasts through infighting with an assist from Trump to halt shutdown as midnight deadline loomed - Letitia James passes on 2028 Senate run, avoiding primary clash with AOC"
+   },
+   {
+    "title": "US news | US news | The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/12/all",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "- ### Maryland declares state of emergency as cyber-attacks affect government websites across US Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland declares state of emergency as cyber-attacks affect"
+   },
+   {
+    "title": "US News Today, December 12, 2026: Latest Headlines",
+    "url": "https://www.fellowpress.com/us-news-today-saturday-december-12-2026-latest-headlines-and-breaking-news/",
+    "source": "fellowpress.com",
+    "published": "",
+    "excerpt": "## 3. Appeals court blocks Pentagon punishment of Senator Mark Kelly A federal appeals court has ruled that the Pentagon cannot enforce disciplinary measures against Democratic Senator Mark Kelly over a video urging military personnel to reject unlawful orders. The US Court of Appeals for the District of Columbia Circuit upheld an earlier order blocking the Department of Defense from punishing Kelly while his lawsuit continues. Kelly, a retired Navy captain, appeared in a November 2025 video alongside five other Democratic lawmakers. They reminded members of the military of their duty to uphold the US Constitution and refuse unlawful orders. Defence Secretary Pete Hegseth had challenged Kelly’s participation and initiated disciplinary proceedings that could have affected his military retirement rank and pay. Kelly argued that the action violated his First Amendment rights. The Pentagon maintained that retired service members could still face military discipline over conduct that undermines military order. The appeals court’s 2-1 decision leaves the restrictions on the Pentagon in place while the legal dispute continues. ... ## 4. Supreme Court to review Trump’s appointment of US attorneys The US Supreme Court will consider whether President Donald Trump can keep his preferred federal prosecutors in office without Senate confirmation. The dispute involves appointments in Nevada and upstate New York, where courts have questioned the administration’s attempts to retain acting US attorneys beyond the legal appointment period. Federal law generally limits acting US attorneys to 120 days without Senate confirmation. In the cases before the court, prosecutors reportedly moved into deputy positions as their temporary appointments expired but continued exercising the powers of the top office. Lower courts found the arrangements unlawful. The New York dispute also affected investigations involving state Attorney General Letitia James. A court voided subpoenas connected to those investigations after finding that John Sarcone III was serving unlawfully. The Trump administration argues that its arrangements are lawful and necessary to avoid disruption during presidential transitions. The Supreme Court is expected to hear arguments in spring 2027, with a ruling expected by the end of June. Why it matters: The decision could affect presidential appointment powers, Senate oversight and the authority of federal prosecutors handling criminal investigations. ... Trump seeks tougher penalties for violent crimes involving minors President Donald Trump has signed an executive order seeking tougher criminal justice measures, including provisions that would allow states to prosecute minors as adults for serious violent offences. The order, signed on December 10, establishes a proposed National Compact to Defeat Violent Crime. It directs the Justice Department to develop model legislation for state governments to consider. The proposed measures include tougher prison sentences for adults convicted of serious violent crimes, stricter rules on pre-trial detention for certain repeat offenders and stronger action against criminal gangs. The proposals also seek to allow minors accused of serious violent offences to face adult criminal proceedings, subject to constitutional restrictions. Trump announced the initiative during a speech at the FBI Academy in Washington, where he argued that existing criminal justice measures needed reform. The order also proposes incentives for states that adopt the suggested measures, including federal grants, law enforcement support and training. However, the proposals do not automatically change criminal laws across the country. State governments and legislatures would need to consider the recommended changes. ... ## 7. US defence bill challenges Trump’s Department of War rebranding US lawmakers are negotiating a major defence policy bill that would block President Trump’s plan to formally rename the Department of Defense as the Department of War. The proposed National Defense Authorization Act for 2027 includes provisions to increase military pay and strengthen congressional oversight of senior military appointments. Both the House and Senate versions omit the proposed name change, which would require congressional approval. The legislation also seeks to require Defence Secretary Pete Hegseth to provide advance notice and written explanations before removing senior military officers. The proposal follows the departure of nearly two dozen senior military leaders, including generals, admirals and other officials, whose exits have attracted questions from lawmakers. Another major provision would require the Pentagon to disclose the cost of the US war with Iran, including damage to American military installations in the Middle East. The legislation also calls for the release of findings from investigations into deadly attacks during the conflict. Both versions propose a base defence budget of approximately $1.15 trillion. They also retain $400 million in military assistance for Ukraine. The House and Senate must agree on a final version before sending it to Trump."
+   }
+  ],
+  "text": "[1] Highlights: Senate passes bill to avert government shutdown, sending it to Trump’s desk | AP News (apnews.com)\nThe high court will hear cases over Trump’s picks for U.S. attorney in Nevada and New York state. ... attorneys need Senate ... attorneys moved to deputy jobs as their appointments were ending and continued to exercise the power of the top office.\n\n[2] Politics & Policy - Axios (axios.com)\n- Several AI national security bills were on track to pass with the annual National Defense Authorization Act, but senators now worry they may ... Mark Kelly (D-Ariz.), a retired Navy captain, for telling service members they can refuse illegal orders.\n\n[3] Senate votes to avert government shutdown, sending bill to Trump's desk (washingtonpost.com)\nThe bill, however, does not include some of the other priorities senators wanted included in their mega-bill, including a defense policy authorization bill, agriculture legislation for farmers and a foreign intelligence bill. ... Lawmakers had hoped to\n\n[4] Live updates: Senate avoids government shutdown by passing stopgap funding bill (thehill.com)\nEarlier Friday, the House overwhelmingly passed bipartisan legislation reauthorizing funding for nutrition and agricultural ... The legislation, which moves to the Senate, includes a two-year delay in food assistance reforms and year-round ethanol gas.\n\n[5] Senate passes short-term spending bill to avert government shutdown – as it happened | US news | The Guardian (theguardian.com)\nThe justices will hear disputes over Donald Trump’s picks for US attorney in Nevada and upstate New York, after lower courts ruled that prosecutors in California, New Mexico and New Jersey chosen by Trump but not Senate-confirmed were serving unlawfully\n\n[6] Senate, Thune bow to House, approving stopgap measure hours before shutdown deadline (thehill.com)\nplaced a hold on the bill in order to extract a promise to vote on his Sunshine Protection Act, which would make daylight saving time year-round. ... Those priorities include a five-year reauthorization of farm programs, the annual defense authorization\n\n[7] US Congress passes funding bill to avert Christmas shutdown | AFP.com (afp.com)\nThe vote brought Washington to the brink of avoiding another ... A brief lapse in funding need not interrupt government operations. The White House budget office can delay ordering agencies to begin shutdown procedures if new funding appears imminent.\n\n[8] Articles – December 12, 2026 | Fox News (foxnews.com)\n# Site Map December 12, 2026 ... - Georgia legend Buck Belue quits ... - Senate blasts through infighting with an assist from Trump to halt shutdown as midnight deadline loomed - Letitia James passes on 2028 Senate run, avoiding primary clash with AOC\n\n[9] US news | US news | The Guardian (theguardian.com)\n- ### Maryland declares state of emergency as cyber-attacks affect government websites across US Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland declares state of emergency as cyber-attacks affect\n\n[10] US News Today, December 12, 2026: Latest Headlines (fellowpress.com)\n## 3. Appeals court blocks Pentagon punishment of Senator Mark Kelly A federal appeals court has ruled that the Pentagon cannot enforce disciplinary measures against Democratic Senator Mark Kelly over a video urging military personnel to reject unlawful orders. The US Court of Appeals for the District of Columbia Circuit upheld an earlier order blocking the Department of Defense from punishing Kelly while his lawsuit continues. Kelly, a retired Navy captain, appeared in a November 2025 video alongside five other Democratic lawmakers. They reminded members of the military of their duty to …",
+  "hash": "2625fa88e9a80b8ddd6832e01294654b2f2164912ee6e7cbf02a8890a742341d",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 12, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-12T05:05:21+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Justin Timberlake pledges 'the full truth' in new documentary | Philstar.com",
+    "url": "https://www.philstar.com/entertainment/2026/12/12/2576364/justin-timberlake-pledges-the-full-truth-new-documentary",
+    "source": "philstar.com",
+    "published": "",
+    "excerpt": "LOS ANGELES, United States — At the start of Fisher Stevens' new documentary about Justin Timberlake, the pop prince says he is ready to tell \"the full truth.\" \"I'm done waxing poetic,\" the 45-year-old says of a life mostly spent in front of the camera while remaining guarded about the public gaze. The four-episode production recounts the life of the \"SexyBack\" singer from his childhood in Memphis, through his time with boy band *NSYNC, to a solo career that saw him on the front page of the tabloids as one of the most gossiped-about figures of his heyday. ... The Apple TV documentary, which includes interviews with Timberlake's parents and his wife, Jessica Biel, airs its first two episodes on Friday, with the other two available over the next two weeks."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4020273-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Netflix wins US rights to stream FIFA World Cup, NY Post reports Netflix has won the US rights to stream the ​next two FIFA World Cup tournaments in a deal valued at $3.75 billion to $4 billion, the New York Post reported on ​Friday, citing sources familiar with the matter. The streamer already holds the US rights to ‌the ​2027 and 2031 Women's World Cup after agreeing a deal with world soccer's governing body in 2024. ... Temasek, Universal Music Group launch $800 million venture to invest in Chinese music catalogues Singapore's state investor Temasek and Universal Music Group, the world's biggest listed music label by market value, said on Friday they planned to invest $800 million in a joint venture focused on music catalogues from Greater China and the Chinese diaspora. The venture, Strait Music, will ‌acquire and develop catalogues to increase their value, the companies said in a joint statement. 'Grand Theft Auto VI' caps record-breaking run with top Game Awards win \"Grand Theft Auto VI\" won Game of the Year on Thursday at The Game Awards in Los ‌Angeles, less than a month after it became the biggest entertainment launch ever with sales of $3.79 billion in its first 24 hours. GTA VI entered the awards with a leading nine nominations and won eight honors, including best narrative, music and game direction. From Arrakis to 007: Villeneuve and Pattinson eye Bond's next chapter As Denis Villeneuve brought his \"Dune\" trilogy to a close at the London premiere of \"Dune: Part Three\" on Wednesday, attention was already turning to the filmmaker's next blockbuster project: James Bond. Joining him on the sand-inspired carpet was Robert Pattinson, who was announced last month as the next 007, marking the start of a new creative partnership between director and ⁠actor as they ​prepare to leave the desert planet Arrakis behind and enter the ⁠world of Britain's most famous spy. ... CD Projekt RED unveils Witcher 4 trailer ⁠with Lady Gaga CD Projekt RED revealed Lady Gaga had joined the cast of \"The Witcher 4\" as it unveiled a new cinematic trailer for the highly anticipated title at The Game Awards in Los Angeles on Thursday. Eleven years after the 2015 release of \"The Witcher 3: Wild Hunt\", which has sold more than 65 million copies worldwide, ⁠Poland's ​biggest video game developer is preparing for a planned 2028 launch of the first game in its new saga."
+   },
+   {
+    "title": "Music Bank in Tokyo today and tomorrow, seven K-pop albums on the Billboard 200: December 12 news briefing — 노놀 매거진",
+    "url": "https://mag.nonol.co.kr/en/article/20261212-caf5d6",
+    "source": "mag.nonol.co.kr",
+    "published": "",
+    "excerpt": "Music Bank in Tokyo today and tomorrow, SBS Gayo ... KBS's Music Bank Global Festival takes place at MUFG Stadium in Tokyo on the 12th and 13th. On the 12th, 12 acts including MISAMO, NAYEON, ATEEZ, aespa, NiziU, RIIZE, TWS, NCT WISH and Hearts2Hearts take the stage, and on the 13th, 13 acts including Stray Kids, ITZY, IVE, LE SSERAFIM, BOYNEXTDOOR, ZEROBASEONE, RESCENE and CORTIS. The KBS Song Festival at KBS Arena in Seoul airs live on KBS2 at 7 p.m. KST on the 18th. ... BoA, NAYEON, TXT, ENHYPEN, IVE and RIIZE are among those on the 24th, and SHINee, JISOO, Stray Kids, ATEEZ, ITZY, ZEROBASEONE and CORTIS on the 25th, with three former Inkigayo hosts emceeing each day. ... ### 2. Seven K-pop albums on the Billboard 200 On the Billboard 200 dated December 12, TXT's 'PERFECT STORM' fell from No. 3 last week to No. 19, and ATEEZ's 'GOLDEN HOUR : Part.6' from No. 12 to No. 32. Stray Kids' 'This & That' rose from No. 90 to No. 50, BTS's 'ARIRANG' from No. 65 to No. 55 and CORTIS's 'GREENGREEN' from No. 187 to No. 70, while ILLIT's 'BREAK EVEN' is at No. 139 and ENHYPEN's 'THE SIN : BLISS' re-entered at No. 172. On the Billboard Global 200, BTS's 'Swim' is at No. 44 and ILLIT's 'You're Under Arrest' at No. 78. Sources: Billboard 200 · Billboard Global 200 ### 3. BTS's tour gross, and five HYBE acts Outlets reported that BTS topped Billboard's year-end Top Tours ranking, grossing $586.3 million (about 773.6 billion won) from 48 shows in the tracking period. HYBE said five of its acts, BTS, SEVENTEEN, TXT, ENHYPEN and LE SSERAFIM, made Billboard's list of this year's 10 highest-grossing K-pop tours. TXT also spoke on young people's mental health at a UNICEF event in the General Assembly Hall at UN headquarters in New York on the 11th, local time. Sources: Topstarnews (BTS) · Sports Kyunghyang (HYBE) · Star News (TXT) ### 4. Mark Lee's 'WINDMILL' sells 510,000 in week one; title-track video out Outlets reported that Mark Lee's full-length album 'WINDMILL' sold 518,095 copies in its first week on the Hanteo Chart. The music video for the title track “What’s your dream?”, “Don’t have one” came out at midnight on the 12th, and its opening title card reads 'DIRECTED BY DAVE MEYERS'. The photo at the top is the scribbled-over white wall from that video."
+   },
+   {
+    "title": "Entertainment News Today (Dec 12): Entertainment This Week",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "- Star Wars 50th anniversary concert ... - Sonic 4 trailer breaks video game movie record with 161 million views in first 24 hours. ... - Timothée Chalamet reuniting with director Luca Guadagnino for new film ten years after Call Me by Your Name."
+   },
+   {
+    "title": "What to Watch This Weekend: Best New Movies & TV (12/11-13)",
+    "url": "https://www.vulture.com/article/what-to-watch-this-weekend-best-new-movies-and-tv-dec-11-13.html",
+    "source": "vulture.com",
+    "published": "",
+    "excerpt": "➽ The Debut | Julianne Moore delivers a tour de force turn in Jesse Eisenberg’s film, now in select theaters. ➽ Ink | Danny Boyle’s bio-drama on the Murdochs (and maybe his best film in decades) is out in select theaters before it streams on Netflix in"
+   },
+   {
+    "title": "News Archive | December 2026 | Louder",
+    "url": "https://www.loudersound.com/news/archive/2026/12",
+    "source": "loudersound.com",
+    "published": "",
+    "excerpt": "## December 2026 - December 12 - - Cradle Of Filth’s Dani Filth hits out at black metal gatekeepers: “They can’t deny the fact we projected this music into a much bigger gene pool” - December 11 - - Why the world's biggest independent punk rock label"
+   },
+   {
+    "title": "Spotlight - Newspaper - DAWN.COM",
+    "url": "https://www.dawn.com/news/2050142/spotlight",
+    "source": "dawn.com",
+    "published": "",
+    "excerpt": "Puck journalist Matt Belloni said on his podcast, The Town, that Disney wants to make another film with Depp and the studio was waiting to see how audiences responded to the actor’s return to big-screen roles. ... Depp has also expressed interest in"
+   },
+   {
+    "title": "Consequence News: Music, TV, and Film",
+    "url": "https://consequence.net/category/entertainment-news/",
+    "source": "consequence.net",
+    "published": "",
+    "excerpt": "Proving there’s no medium she can’t conquer, Lady Gaga is now set to appear (in digital form) in the upcoming video game The Witcher 4. ... But ... The Witcher 4, a single-player, open-world RPG from CD Projket Red, is set to be released in 2028."
+   },
+   {
+    "title": "Amanda Seyfried to Make SATURDAY NIGHT LIVE Hosting Debut",
+    "url": "https://www.broadwayworld.com/bwwtv/article/Saturday-Night-Live-to-Host-Amanda-Seyfried-Robert-De-Niro-and-Timothe-Chalamet-in-December-20261204",
+    "source": "broadwayworld.com",
+    "published": "",
+    "excerpt": "Dec. 12 - Robert De Niro / Slayyyter ... Robert De Niro will host 'SNL' for the fourth time on Dec. 12. The Academy Award winner stars in 'Focker-in-Law,' the fourth installment of the 'Meet the Parents' franchise, in theaters Nov. 25. Slayyyter will"
+   },
+   {
+    "title": "Ariana Grande’s Eternal Sunshine Tour Becomes a 23-Track Live Album",
+    "url": "https://www.complex.com/music/a/treyalston/ariana-grande-eternal-sunshine-tour-live-album",
+    "source": "complex.com",
+    "published": "",
+    "excerpt": "Grande announced The Eternal Sunshine Tour Live on Monday. The 23-track album hits streaming platforms Dec. 12 alongside her Peacock concert film, and pre-saves are available now. The tracklist follows the tour setlist and covers more than a decade of her"
+   }
+  ],
+  "text": "[1] Justin Timberlake pledges 'the full truth' in new documentary | Philstar.com (philstar.com)\nLOS ANGELES, United States — At the start of Fisher Stevens' new documentary about Justin Timberlake, the pop prince says he is ready to tell \"the full truth.\" \"I'm done waxing poetic,\" the 45-year-old says of a life mostly spent in front of the camera while remaining guarded about the public gaze. The four-episode production recounts the life of the \"SexyBack\" singer from his childhood in Memphis, through his time with boy band *NSYNC, to a solo career that saw him on the front page of the tabloids as one of the most gossiped-about figures of his heyday. ... The Apple TV documentary, which …\n\n[2] Reuters Entertainment News Summary | International (devdiscourse.com)\nNetflix wins US rights to stream FIFA World Cup, NY Post reports Netflix has won the US rights to stream the ​next two FIFA World Cup tournaments in a deal valued at $3.75 billion to $4 billion, the New York Post reported on ​Friday, citing sources familiar with the matter. The streamer already holds the US rights to ‌the ​2027 and 2031 Women's World Cup after agreeing a deal with world soccer's governing body in 2024. ... Temasek, Universal Music Group launch $800 million venture to invest in Chinese music catalogues Singapore's state investor Temasek and Universal Music Group, the world's …\n\n[3] Music Bank in Tokyo today and tomorrow, seven K-pop albums on the Billboard 200: December 12 news briefing — 노놀 매거진 (mag.nonol.co.kr)\nMusic Bank in Tokyo today and tomorrow, SBS Gayo ... KBS's Music Bank Global Festival takes place at MUFG Stadium in Tokyo on the 12th and 13th. On the 12th, 12 acts including MISAMO, NAYEON, ATEEZ, aespa, NiziU, RIIZE, TWS, NCT WISH and Hearts2Hearts take the stage, and on the 13th, 13 acts including Stray Kids, ITZY, IVE, LE SSERAFIM, BOYNEXTDOOR, ZEROBASEONE, RESCENE and CORTIS. The KBS Song Festival at KBS Arena in Seoul airs live on KBS2 at 7 p.m. KST on the 18th. ... BoA, NAYEON, TXT, ENHYPEN, IVE and RIIZE are among those on the 24th, and SHINee, JISOO, Stray Kids, ATEEZ, ITZY, …\n\n[4] Entertainment News Today (Dec 12): Entertainment This Week (todayin.email)\n- Star Wars 50th anniversary concert ... - Sonic 4 trailer breaks video game movie record with 161 million views in first 24 hours. ... - Timothée Chalamet reuniting with director Luca Guadagnino for new film ten years after Call Me by Your Name.\n\n[5] What to Watch This Weekend: Best New Movies & TV (12/11-13) (vulture.com)\n➽ The Debut | Julianne Moore delivers a tour de force turn in Jesse Eisenberg’s film, now in select theaters. ➽ Ink | Danny Boyle’s bio-drama on the Murdochs (and maybe his best film in decades) is out in select theaters before it streams on Netflix in\n\n[6] News Archive | December 2026 | Louder (loudersound.com)\n## December 2026 - December 12 - - Cradle Of Filth’s Dani Filth hits out at black metal gatekeepers: “They can’t deny the fact we projected this music into a much bigger gene pool” - December 11 - - Why the world's biggest independent punk rock label\n\n[7] Spotlight - Newspaper - DAWN.COM (dawn.com)\nPuck journalist Matt Belloni said on his podcast, The Town, that Disney wants to make another film with Depp and the studio was waiting to see how audiences responded to the actor’s return to big-screen roles. ... Depp has also expressed interest in\n\n[8] Consequence News: Music, TV, and Film (consequence.net)\nProving there’s no medium she can’t conquer, Lady Gaga is now set to appear (in digital form) in the upcoming video game The Witcher 4. ... But ... The Witcher 4, a single-player, open-world RPG from CD Projket Red, is set to be released in 2028.\n\n[9] Amanda Seyfried to Make SATURDAY NIGHT LIVE Hosting Debut (broadwayworld.com)\nDec. 12 - Robert De Niro / Slayyyter ... Robert De Niro will host 'SNL' for the fourth time on Dec. 12. The Academy Award winner stars in 'Focker-in-Law,' the fourth installment of the 'Meet the Parents' franchise, in theaters Nov. 25. Slayyyter will\n\n[10] Ariana Grande’s Eternal Sunshine Tour Becomes a 23-Track Live Album (complex.com)\nGrande announced The Eternal Sunshine Tour Live on Monday. The 23-track album hits streaming platforms Dec. 12 alongside her Peacock concert film, and pre-saves are available now. The tracklist follows the tour setlist and covers more than a decade of her",
+  "hash": "54e05b56001fee4642e4c6c2f852ceaec98bd6175aa5fad7b5bd2e07a826a43a",
+  "notes": []
+ }
+}
