@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-13T05:04:31+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 13, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-13T05:04:31+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Daily World Briefing, Dec. 13-Xinhua",
+    "url": "https://english.news.cn/20261213/9d1a32b53a924333880c23372e596fee/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "11 killed in Serbian ... An explosion at a military factory on the outskirts of the Serbian capital of Belgrade on early Saturday has killed 11 people, with 1,772 others seeking medical treatment, Serbian caretaker Prime Minister Djuro Macut said."
+   },
+   {
+    "title": "The Hindu Morning Digest: December 13, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-13-2026/article71809011.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### India, Canada seal mega trade pact following Modi Carney talks India and Canada on Saturday sealed a landmark trade pact that will significantly expand mutual market access and slash tariffs on a range of products, as Prime Minister Narendra Modi and"
+   },
+   {
+    "title": "Reuters World News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4020483-reuters-world-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive Carles Puigdemont, who led Catalonia's failed bid for independence in 2017, returned to Spain on Saturday after nine years of exile ... outside ... and \"Independence!\""
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 13",
+    "url": "https://english.kyodonews.net/articles/-/94368",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "CHONGQING, China - Japanese figure skater Mao Shimada led her country's first sweep of the Grand Prix Final podium in China on Saturday as Ami Nakai and Mone Chiba won the women's silver and bronze, respectively. The 18-year-old Shimada, who won the short"
+   },
+   {
+    "title": "Global morning news wrap: Milwaukee shooting, Ukraine truces",
+    "url": "https://crispng.com/global-morning-news-wrap-december-13-2026/",
+    "source": "crispng.com",
+    "published": "",
+    "excerpt": "## Milwaukee mosque shooting kills one and injures another One person was killed and another wounded on Friday in a shooting outside the Milwaukee Islamic Dawah Center in Wisconsin. Police described it as a targeted attack on the Muslim community. The shooting took place during Friday prayers, according to an Associated Press report. The Council on American-Islamic Relations identified the man killed as David Alston, 21, known in the community as Dawood. It said he was on his first day volunteering as a security guard at the mosque. Milwaukee Police Chief Jeffrey Norman said a person at the ... ## Russia and Ukraine agree to two holiday ceasefires Russia and Ukraine agreed to pause fighting over New Year and Orthodox Christmas after separate calls between Trump and the leaders of both countries. The ceasefire dates are December 31 to January 2 and January 6 to 8. Trump announced the agreement on Friday and Moscow later confirmed it. Ukrainian President Volodymyr Zelenskyy backed the plan. A separate pause covering December 24 to 26 remained under discussion. The announcement followed renewed attacks in Ukraine. The agreement covers six days across two holiday periods. The parties have announced no broader ceasefire. ... ## Canada and India conclude trade deal negotiations Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi announced on Saturday that their countries had concluded negotiations on a trade deal. The Canadian announcement came during Modi’s visit to Toronto and Ottawa, the first bilateral trip to Canada by an Indian prime minister since 2015. Ottawa says the agreement, once fully implemented, will remove or reduce tariffs and other barriers on more than 95% of trade between the two countries. Carney’s office projects that bilateral trade could reach 70 billion Canadian dollars by 2030. The leaders also highlighted agreements and initiatives covering energy, agriculture, emerging technology and security. Implementation dates will determine when businesses can use the new trade terms."
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 13, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-13-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "An infant was delivered by emergency caesarean at a Gaza ... Nabil Abu Gharara, a neonatologist at Nasser Hospital in southern Gaza where the infant was born, said on Dec 12 that the mother had been in her ninth month of pregnancy when she was killed."
+   },
+   {
+    "title": "World News Today: Serbia Blast, Belgium Crisis, G20 Summit | Globe TV",
+    "url": "https://globetv.app/news/world-news-24-hours-december-13-2026",
+    "source": "globetv.app",
+    "published": "",
+    "excerpt": "Doctors at Nasser Hospital in Khan Younis delivered a baby by emergency caesarean section after his mother, Rawya Abu Musa, and father, Tawfiq Abu Musa, were killed in an Israeli air strike on their makeshift home ... by shrapnel, was in critical"
+   },
+   {
+    "title": "World News Brief — December 13, 2026 | Artesh",
+    "url": "https://artesh.com/brief/world/2026-12-13/",
+    "source": "artesh.com",
+    "published": "",
+    "excerpt": "- The 30-year Ganges Water Sharing Treaty between Bangladesh and India expired on December 12, 2026, without renewal or a new agreement, leaving future water distribution arrangements uncertain for the upcoming dry season. Bangladesh is seeking a new"
+   },
+   {
+    "title": "World briefing — December 13, 2026 | Argus",
+    "url": "https://argus.yeomniverse.com/en/archive/2026-12-13/",
+    "source": "argus.yeomniverse.com",
+    "published": "",
+    "excerpt": "### Iran announces 24-month Hormuz ban on ships calling at Israeli ports from 1/1/2027 ... 10, a 24-month Hormuz transit ban on ships ... The ban covers vessels with no Israeli owner or charterer, but no enforcement method was given. On Friday, Dec."
+   },
+   {
+    "title": "The world on 13 December: Trump, Zelensky, Belgium — VRK",
+    "url": "https://vrknews.kz/en/38335-20261213-022700",
+    "source": "vrknews.kz",
+    "published": "",
+    "excerpt": "## Washington and Kyiv: a difficult conversation ... According to the FT, as retold by TASS, Trump insisted that Zelensky go to Moscow for direct talks with Putin. Anadolu, citing American media, adds that Trump ruled out further deliveries of"
+   }
+  ],
+  "text": "[1] Daily World Briefing, Dec. 13-Xinhua (english.news.cn)\n11 killed in Serbian ... An explosion at a military factory on the outskirts of the Serbian capital of Belgrade on early Saturday has killed 11 people, with 1,772 others seeking medical treatment, Serbian caretaker Prime Minister Djuro Macut said.\n\n[2] The Hindu Morning Digest: December 13, 2026 - The Hindu (thehindu.com)\n#### India, Canada seal mega trade pact following Modi Carney talks India and Canada on Saturday sealed a landmark trade pact that will significantly expand mutual market access and slash tariffs on a range of products, as Prime Minister Narendra Modi and\n\n[3] Reuters World News Summary | International (devdiscourse.com)\nCatalan separatist Puigdemont returns from exile, vows to revive independence drive Carles Puigdemont, who led Catalonia's failed bid for independence in 2017, returned to Spain on Saturday after nine years of exile ... outside ... and \"Independence!\"\n\n[4] Kyodo News Digest: Dec. 13 (english.kyodonews.net)\nCHONGQING, China - Japanese figure skater Mao Shimada led her country's first sweep of the Grand Prix Final podium in China on Saturday as Ami Nakai and Mone Chiba won the women's silver and bronze, respectively. The 18-year-old Shimada, who won the short\n\n[5] Global morning news wrap: Milwaukee shooting, Ukraine truces (crispng.com)\n## Milwaukee mosque shooting kills one and injures another One person was killed and another wounded on Friday in a shooting outside the Milwaukee Islamic Dawah Center in Wisconsin. Police described it as a targeted attack on the Muslim community. The shooting took place during Friday prayers, according to an Associated Press report. The Council on American-Islamic Relations identified the man killed as David Alston, 21, known in the community as Dawood. It said he was on his first day volunteering as a security guard at the mosque. Milwaukee Police Chief Jeffrey Norman said a person at the …\n\n[6] While You Were Sleeping: 5 stories you might have missed, Dec 13, 2026 | The Straits Times (straitstimes.com)\nAn infant was delivered by emergency caesarean at a Gaza ... Nabil Abu Gharara, a neonatologist at Nasser Hospital in southern Gaza where the infant was born, said on Dec 12 that the mother had been in her ninth month of pregnancy when she was killed.\n\n[7] World News Today: Serbia Blast, Belgium Crisis, G20 Summit | Globe TV (globetv.app)\nDoctors at Nasser Hospital in Khan Younis delivered a baby by emergency caesarean section after his mother, Rawya Abu Musa, and father, Tawfiq Abu Musa, were killed in an Israeli air strike on their makeshift home ... by shrapnel, was in critical\n\n[8] World News Brief — December 13, 2026 | Artesh (artesh.com)\n- The 30-year Ganges Water Sharing Treaty between Bangladesh and India expired on December 12, 2026, without renewal or a new agreement, leaving future water distribution arrangements uncertain for the upcoming dry season. Bangladesh is seeking a new\n\n[9] World briefing — December 13, 2026 | Argus (argus.yeomniverse.com)\n### Iran announces 24-month Hormuz ban on ships calling at Israeli ports from 1/1/2027 ... 10, a 24-month Hormuz transit ban on ships ... The ban covers vessels with no Israeli owner or charterer, but no enforcement method was given. On Friday, Dec.\n\n[10] The world on 13 December: Trump, Zelensky, Belgium — VRK (vrknews.kz)\n## Washington and Kyiv: a difficult conversation ... According to the FT, as retold by TASS, Trump insisted that Zelensky go to Moscow for direct talks with Putin. Anadolu, citing American media, adds that Trump ruled out further deliveries of",
+  "hash": "c814d65b8533089d505a08f6a398347148644aa11b5a4c3d76c1a01a8c61c8be",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 13, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-13T05:04:40+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Fed policymakers worry about inflation path | The Manila Times",
+    "url": "https://www.manilatimes.net/2026/12/13/business/fed-policymakers-worry-about-inflation-path/2488909",
+    "source": "manilatimes.net",
+    "published": "",
+    "excerpt": "December 13, 2026 WASHINGTON, D.C. — US Federal Reserve (Fed) policymakers stayed focused on inflation risks on Friday (Saturday in the Philippines) despite Thursday’s sharp market sell-off, with two incoming voting members of the Fed’s policy-setting committee signaling concerns that inflation will rise further due to strong demand and businesses’ plans to offset the broad cost pressures they are facing. Separately, Fed Governor Christopher Waller said he supported this week’s quarter-point increase, instead of dissenting in favor of a larger rate hike, because he felt new projections sent appropriately hawkish signals of rates rising further in 2027 and remaining elevated through year’s end. Projections showing two or three quarter-point hikes in 2027 sent “a very hawkish signal. That was what I needed to see ... It did what it was supposed to do” by pinning down market expectations for further rate increases next year and, in particular, another following quickly in January, Waller said at an Atlantic Council event. Neither Waller, Richmond Fed President Thomas Barkin nor Chicago Fed President Austan Goolsbee said they were fazed by the sharp sell-off in US stock markets on Thursday that followed the Fed interest rate hike this week, or by President Donald Trump’s description of Fed policy as “insane” while calling for a rate cut. ... Goolsbee and Barkin said they remained focused on inflation, even as they offered slightly differing takes on how quickly the US central bank may need to react. Goolsbee, speaking during an event at his Fed regional bank, said the situation may “warrant more aggressiveness” from the central bank, while Barkin told reporters at an event in Washington that he favored a “slow-and-steady” approach to any rate adjustments the Fed may decide to make. Both Goolsbee and Barkin will be voting members of the central bank’s rate-setting Federal Open Market Committee in 2027, with their first votes slated for the January 26–27 meeting. The Fed raised rates by a quarter of a percentage point on Wednesday. Updated projections released alongside the policy statement showed that two to three more rate increases are now expected next year, though investors currently anticipate two. Incoming data will help the Fed make a “judgment call” about whether and when to hike further, Barkin said, with officials focused on deciphering how much prices are rising because of strong consumer and business demand. Right now, businesses are facing “broad-based” cost increases that are likely to translate into first-quarter inflation data, Barkin said. “There’s a lot of determination to try to pass those costs .... I suspect in the first quarter you’re going to see a significant amount of effort on price increases.” Barkin said the higher prices would likely occur across a broad swath of sectors. “Gas and diesel. It’s also trucking and ocean freight. It’s construction materials. It’s chips, steel, aluminum [and] health insurance.” Goolsbee, meanwhile, called aspects of recent inflation, particularly the rise in services prices, “borderline disturbing.” He said it was a sign that excess demand is playing a role and may cause inflation to worsen, requiring the Fed to move faster in tightening policy. “I think it may warrant more aggressiveness as we go forward,” said Goolsbee, adding that it’s possible the Fed could be falling behind as it tries to bring down inflation with rate hikes. “How steep should this path be? It is inflation that’s going to determine that.”"
+   },
+   {
+    "title": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
+    "url": "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Yet consumer prices continue to rise faster than average weekly pay, ... Recent consumer confidence surveys show that Americans have developed a gloomy outlook on the economy, even as U.S. economic growth has been solid and the unemployment rate low."
+   },
+   {
+    "title": "Consumer Price Index News Release - 2026 M11 Results",
+    "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+    "source": "bls.gov",
+    "published": "",
+    "excerpt": "CONSUMER PRICE INDEX - NOVEMBER 2026 The Consumer Price Index for All Urban Consumers (CPI-U) decreased 0.1 percent on a seasonally adjusted basis in November after rising 0.4 percent in October and 0.6 percent in September, the U.S. Bureau of Labor Statistics reported today. Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment. The energy index declined 4.6 percent over the month following a 0.7-percent increase in October. The index for gasoline fell 8.6 percent in November and was the largest contributor to the monthly all items decrease, more than offsetting increases in other major indexes. The food index increased 0.5 percent in November, as the food at home index rose 0.6 percent and the food away from home index increased 0.3 percent. The index for all items less food and energy rose 0.2 percent in November after rising 0.3 percent in each of the preceding 3 months. The shelter index rose 0.4 percent over the month. Other indexes that increased in November include household furnishings and operations, motor vehicle insurance, communication, personal care, and new vehicles. Conversely, the index for used cars and trucks and the index for apparel were among the few major indexes that decreased in November. The all items index rose 3.7 percent for the 12 months ending November. The all items less food and energy index rose 2.9 percent over the year. The energy index increased 13.9 percent over the 12 months ending in November. The food index increased 3.4 percent over the last year."
+   },
+   {
+    "title": "Federal reserve gives final interest rate decision of 2026 - BBC News",
+    "url": "https://www.bbc.com/news/live/cwrkg185vgx5t",
+    "source": "bbc.com",
+    "published": "",
+    "excerpt": "- The US central bank has raised interest rates to ... - Following the widely expected decision, Fed Chair Kevin Warsh says economic activity is \"expanding at a strong pace\" but that inflation remains elevated, which is why they decided to hike the rate"
+   },
+   {
+    "title": "PNC Economics - CPI Inflation Chartbook - December 2026",
+    "url": "https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/EconomicReports/EconomicUpdates/2026/PNC_Economics_CPI_Inflation_Chartbook_December_2026.pdf",
+    "source": "pnc.com",
+    "published": "",
+    "excerpt": "will want to see more than one month of it. ... FOMC meeting climbed ... recent years of inflation reaccelerating at the start of the year, as firms that were reluctant to pass along price increases during the holiday shopping season resume doing so."
+   },
+   {
+    "title": "Consumer Price Index November 2026 | EY - US",
+    "url": "https://www.ey.com/en_us/insights/strategy/macroeconomics/cpi-report",
+    "source": "ey.com",
+    "published": "",
+    "excerpt": "Beyond March, we expect the Fed to pause and assess how tighter financial conditions are affecting demand, inflation and the labor market. The case for additional tightening rests on broadening inflation pressures with resilient demand allowing businesses"
+   },
+   {
+    "title": "GMT EIGHT - Latest - Federal Reserve Beige Book: U.S. economy expands modestly but inflationary pressures intensify; AI boosts productivity while dampening hiring demand at some firms",
+    "url": "https://www.gmt8press.com/flash/detail/1557012",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "economic activity generally continued to grow, but performance varied across regions, consumer spending was broadly weak, and the labor market changed little. At the same time, rising energy prices, tariffs, and climbing insurance costs continued to push"
+   },
+   {
+    "title": "GMT EIGHT - Latest - Federal Reserve's Hammack: A succession of supply shocks could trigger inflation psychology.",
+    "url": "http://www.gmt8press.com/flash/detail/1558861",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "\"One of the things I worry about is that because we've had these successive supply shocks, at some point businesses will start to develop an expectation that there will be more of these shocks coming and that prices will just keep going up,\" Hammack said."
+   },
+   {
+    "title": "Inflation eased in November, but not everywhere | The Real Economy Blog",
+    "url": "https://realeconomy.rsmus.com/inflation-eased-in-november-but-not-everywhere/",
+    "source": "realeconomy.rsmus.com",
+    "published": "",
+    "excerpt": "Using a weighted CPI, 20% of the inflation components inside the Consumer Price Index rose by more than 4% and 70% increased by more than 3% from one year ago. The diffusion of inflation increases in the CPI strongly implies that inflation in both goods"
+   },
+   {
+    "title": "GMT EIGHT - Latest - U.S. PPI posts largest increase since 2022, energy shock continues to pass through",
+    "url": "https://www.gmt8press.com/flash/detail/1558476",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "U.S. producer prices rose in September at the fastest pace in more than four years, as the impact of higher energy costs rippled further through the economy. Data released Thursday by the U.S. Bureau of Labor Statistics showed that the producer price index rose 1.3% month over month in September, the largest increase since March 2022, and was up 6.3% year over year. Excluding food and energy, core PPI rose 0.7% month over month and 5% year over year. Both exceeded the expectations of all economists surveyed by Bloomberg. The report shows that while fuel prices are rising, underlying"
+   }
+  ],
+  "text": "[1] Fed policymakers worry about inflation path | The Manila Times (manilatimes.net)\nDecember 13, 2026 WASHINGTON, D.C. — US Federal Reserve (Fed) policymakers stayed focused on inflation risks on Friday (Saturday in the Philippines) despite Thursday’s sharp market sell-off, with two incoming voting members of the Fed’s policy-setting committee signaling concerns that inflation will rise further due to strong demand and businesses’ plans to offset the broad cost pressures they are facing. Separately, Fed Governor Christopher Waller said he supported this week’s quarter-point increase, instead of dissenting in favor of a larger rate hike, because he felt new projections sent …\n\n[2] Inflation lingers at uncomfortable levels, challenging consumers and the Fed (apnews.com)\nYet consumer prices continue to rise faster than average weekly pay, ... Recent consumer confidence surveys show that Americans have developed a gloomy outlook on the economy, even as U.S. economic growth has been solid and the unemployment rate low.\n\n[3] Consumer Price Index News Release - 2026 M11 Results (bls.gov)\nCONSUMER PRICE INDEX - NOVEMBER 2026 The Consumer Price Index for All Urban Consumers (CPI-U) decreased 0.1 percent on a seasonally adjusted basis in November after rising 0.4 percent in October and 0.6 percent in September, the U.S. Bureau of Labor Statistics reported today. Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment. The energy index declined 4.6 percent over the month following a 0.7-percent increase in October. The index for gasoline fell 8.6 percent in November and was the largest contributor to the monthly all items decrease, more than …\n\n[4] Federal reserve gives final interest rate decision of 2026 - BBC News (bbc.com)\n- The US central bank has raised interest rates to ... - Following the widely expected decision, Fed Chair Kevin Warsh says economic activity is \"expanding at a strong pace\" but that inflation remains elevated, which is why they decided to hike the rate\n\n[5] PNC Economics - CPI Inflation Chartbook - December 2026 (pnc.com)\nwill want to see more than one month of it. ... FOMC meeting climbed ... recent years of inflation reaccelerating at the start of the year, as firms that were reluctant to pass along price increases during the holiday shopping season resume doing so.\n\n[6] Consumer Price Index November 2026 | EY - US (ey.com)\nBeyond March, we expect the Fed to pause and assess how tighter financial conditions are affecting demand, inflation and the labor market. The case for additional tightening rests on broadening inflation pressures with resilient demand allowing businesses\n\n[7] GMT EIGHT - Latest - Federal Reserve Beige Book: U.S. economy expands modestly but inflationary pressures intensify; AI boosts productivity while dampening hiring demand at some firms (gmt8press.com)\neconomic activity generally continued to grow, but performance varied across regions, consumer spending was broadly weak, and the labor market changed little. At the same time, rising energy prices, tariffs, and climbing insurance costs continued to push\n\n[8] GMT EIGHT - Latest - Federal Reserve's Hammack: A succession of supply shocks could trigger inflation psychology. (gmt8press.com)\n\"One of the things I worry about is that because we've had these successive supply shocks, at some point businesses will start to develop an expectation that there will be more of these shocks coming and that prices will just keep going up,\" Hammack said.\n\n[9] Inflation eased in November, but not everywhere | The Real Economy Blog (realeconomy.rsmus.com)\nUsing a weighted CPI, 20% of the inflation components inside the Consumer Price Index rose by more than 4% and 70% increased by more than 3% from one year ago. The diffusion of inflation increases in the CPI strongly implies that inflation in both goods\n\n[10] GMT EIGHT - Latest - U.S. PPI posts largest increase since 2022, energy shock continues to pass through (gmt8press.com)\nU.S. producer prices rose in September at the fastest pace in more than four years, as the impact of higher energy costs rippled further through the economy. Data released Thursday by the U.S. Bureau of Labor Statistics showed that the producer price index rose 1.3% month over month in September, the largest increase since March 2022, and was up 6.3% year over year. Excluding food and energy, core PPI rose 0.7% month over month and 5% year over year. Both exceeded the expectations of all economists surveyed by Bloomberg. The report shows that while fuel prices are rising, underlying",
+  "hash": "a6781f9d4ea0f33168f7b3d3caa80c80620e82e4ecbc2ff4b9b6253e90cd3dee",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 13, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-13T05:04:51+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/13",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "Israeli Prime Minister Gadi Eisenkot on Saturday appointed Ron Prosor, the country's current ambassador to Germany, as the next ambassador to the U.S. ... parties, but especially Democrats. His arrival comes as President Trump enters his final two years"
+   },
+   {
+    "title": "Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp",
+    "url": "https://apnews.com/article/trump-golf-court-dc-judge-potomac-cdf90840e8183f47f1f45d690ce84c7d",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "“The purpose of a preliminary injunction is merely to preserve the relative positions of the parties until a trial on the merits can be held,” U.S. ... 7 revealed that the ... They also say that only Congress can order the changes Trump has demanded."
+   },
+   {
+    "title": "President Trump Signs Stopgap Funding Bill After Senate Beats Midnight Deadline, Averting a Shutdown",
+    "url": "https://www.twstar.com/p/president-trump-signs-stopgap-funding",
+    "source": "twstar.com",
+    "published": "",
+    "excerpt": "Dec 13, 2026 “There’ll be no shutdown,” President Trump said Saturday after signing a stopgap bill the Senate passed Friday night that keeps most of the government open through March 19. The upper chamber passed the legislation 82-14 hours after Senate Majority Leader John Thune said yesterday that “time’s up,” with federal funding set to run dry at midnight. The House approved the measure, which also carries full-year funding for military construction, the Department of Veterans Affairs, and the legislative branch, 344-74 Wednesday. Senator Susan Collins, the Maine Republican who chairs the Appropriations Committee, urged passage of the continuing resolution in a floor speech: “First, and most crucially, this CR will keep the federal government open, federal workers paid, and essential programs for American families operating until March 19, 2027.” The Military Construction and Veterans Affairs measure carries a base discretionary total of $173.2 billion, according to a committee summary. It provides $144.2 billion in discretionary money for the VA, 8.3 percent above the 2026 enacted level, and $28.6 billion for military construction, a 45 percent increase, for ... The war with Iran shadowed the debate. Democratic Senator Tammy Duckworth asked unanimous consent for a vote on her amendment, and GOP Senator John Barrasso objected. Ms. Duckworth had warned on X Thursday night: “I’ve been clear for weeks that I will vote against any government funding bill if it doesn’t cut off funding for offensive operations against Iran.” She said she refused “to be complicit” in letting the war continue without a vote. ... Senate Minority Leader Chuck Schumer nonetheless backed the bill. “The bipartisan funding legislation that the Senate will vote on today is the only way to prevent a devastating, avoidable government shutdown,” he said on the floor. ... Mr. Thune faulted Democrats for sinking a broader package, which failed a 45-50 procedural vote Wednesday. He said Democrats “voted in lockstep — lockstep — to tank this legislation.” The no votes came from 10 Democrats and four Republicans, matching the cloture vote earlier Friday."
+   },
+   {
+    "title": "Reuters US Domestic News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4020482-reuters-us-domestic-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "US House passes five-year farm bill, including food-aid provision backed by Democrats The US House of Representatives on Friday passed a bipartisan farm bill, including a provision backed by Democrats that delays costly changes to the nation's largest food aid program. The Senate will now take up the bill, and if it passes there it will advance to President Donald Trump for his signature. The Senate will be in session next week ​before adjourning for the year. ... Trump’s DOJ clears path to exclude migrants without legal status from US census The US government is not required to count migrants in the country illegally in its decennial census, according to a ‌Friday memo from the Justice Department's ​Office of Legal Counsel. The memo, which serves as guidance for federal agencies, withdrew a Justice Department memo from 1988 that required counting individuals in the US illegally in the census. ... US judge blocks Trump rule ending housing aid for mixed immigration status families A federal judge on Friday blocked US President Donald Trump's administration from implementing a new rule that would end government housing subsidies for thousands of families with mixed immigration status nationwide. US District Judge Brian Murphy in Boston prevented the US Department of Housing and Urban Development's (HUD) rule from taking effect on Monday as scheduled, at the behest of tenant and immigrant rights groups that argued it would put thousands of people including children at risk of eviction. ... 'Lock the clock' effort to make daylight saving time permanent slows passage of US government funding bill A last-minute move to get rid of daylight saving time complicated efforts in Congress on Friday to avert a government shutdown, delaying a vote that would extend funding past a midnight deadline. Republican and Democratic leaders said ‌they wanted to quickly pass the spending bill and send it on to President Donald Trump to sign into law. But Republican Senator Rick Scott of Florida was pushing to attach his \"Sunshine Protection Act,\" which would make daylight saving time permanent throughout the year, eliminating the twice-yearly switch to and from standard time. US court blocks punishment of Senator Mark Kelly over troop remarks A federal appeals court on Friday blocked President Donald Trump's administration from punishing Democratic US Senator Mark Kelly over his remarks urging service members to refuse unlawful orders, finding the move likely violated constitutional free speech protections. A three-judge panel of the US Court of Appeals for the District of Columbia Circuit ruled 2-1 ‌to keep in place a lower court's order that barred the US Defense Department from censuring and demoting the retired Navy captain. ... Supreme Court maintains Trump decision to end Venezuelan deportation protections, for now The US Supreme Court temporarily maintained on Friday a decision by President Donald Trump's administration to strip humanitarian deportation protections from 600,000 Venezuelan migrants in the United States. Liberal Justice Elena Kagan issued an interim order pausing a judge's ruling that administration officials lacked the authority to end the Temporary Protected Status, or TPS, granted to the migrants under Trump's Democratic predecessor Joe Biden."
+   },
+   {
+    "title": "Republicans win last 2 House seats of midterms in Louisiana runoffs, CBS News projects - CBS News",
+    "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/",
+    "source": "cbsnews.com",
+    "published": "",
+    "excerpt": "Democrats will now enter the new Congress in January with 260 seats, compared to 175 for Republicans. The wins result in a net GOP gain of one seat from Louisiana after Republicans redrew the boundaries in May to eliminate one of the state's two"
+   },
+   {
+    "title": "Republicans win two House runoffs in Louisiana",
+    "url": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "Republicans won a pair of House runoffs in Louisiana Saturday, NBC News projects, flipping a seat they redrew earlier this year in redistricting and staving off any potential upset after a disappointing midterm cycle. ... But one month after Democrats"
+   },
+   {
+    "title": "Highlights: Republicans win Louisiana runoff races in final 2026 House elections",
+    "url": "https://www.nbcnews.com/politics/2026-election/live-blog/live-updates-louisiana-runoff-races-complete-2026-house-elections-rcna614244",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "Gabe Firment defeated ... Pat Moore in Louisiana's 5th District, while GOP state Sen. ... - FINAL 2026 RESULTS: Democrats have 260 House seats to 175 for Republicans. Democrats ended up gaining nine Senate seats for a 56-44 split in the chamber."
+   },
+   {
+    "title": "Republicans win 2 runoffs in Louisiana in final 2026 House races - ABC News",
+    "url": "https://abcnews.com/Politics/republicans-win-2-runoffs-louisiana-final-2026-house/story?id=138880603",
+    "source": "abcnews.com",
+    "published": "",
+    "excerpt": "December 12, 2026, 10:25 PM Republican candidate Blake Miguez will win the runoff election in Louisiana’s 6th Congressional district, the Associated Press projected on Saturday, flipping a Democratic-held district for Republicans and notching the GOP a"
+   },
+   {
+    "title": "Republicans stave off Democratic challenges in two Louisiana congressional runoffs | Louisiana | The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "The Republicans were heavily favored to retain both districts, both of which were redrawn after a landmark supreme court ruling ... Under the new boundaries, both would have been won by at least 30% by Donald Trump in the 2024 presidential election."
+   },
+   {
+    "title": "Trump's approval fell below 40 percent as shutdowns were avoided — Ahead of Print",
+    "url": "https://1y.aheadofprint.com/article/us-political-climate-end-2026",
+    "source": "1y.aheadofprint.com",
+    "published": "",
+    "excerpt": "President Donald Trump's approval rating registered between 38.0 and 38.4 percent, slipping below the 40-percent mark. At the same time, the federal government and NASA both remained operational, Democratic prospects for the 2028 presidential race"
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\nIsraeli Prime Minister Gadi Eisenkot on Saturday appointed Ron Prosor, the country's current ambassador to Germany, as the next ambassador to the U.S. ... parties, but especially Democrats. His arrival comes as President Trump enters his final two years\n\n[2] Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp (apnews.com)\n“The purpose of a preliminary injunction is merely to preserve the relative positions of the parties until a trial on the merits can be held,” U.S. ... 7 revealed that the ... They also say that only Congress can order the changes Trump has demanded.\n\n[3] President Trump Signs Stopgap Funding Bill After Senate Beats Midnight Deadline, Averting a Shutdown (twstar.com)\nDec 13, 2026 “There’ll be no shutdown,” President Trump said Saturday after signing a stopgap bill the Senate passed Friday night that keeps most of the government open through March 19. The upper chamber passed the legislation 82-14 hours after Senate Majority Leader John Thune said yesterday that “time’s up,” with federal funding set to run dry at midnight. The House approved the measure, which also carries full-year funding for military construction, the Department of Veterans Affairs, and the legislative branch, 344-74 Wednesday. Senator Susan Collins, the Maine Republican who chairs the …\n\n[4] Reuters US Domestic News Summary | International (devdiscourse.com)\nUS House passes five-year farm bill, including food-aid provision backed by Democrats The US House of Representatives on Friday passed a bipartisan farm bill, including a provision backed by Democrats that delays costly changes to the nation's largest food aid program. The Senate will now take up the bill, and if it passes there it will advance to President Donald Trump for his signature. The Senate will be in session next week ​before adjourning for the year. ... Trump’s DOJ clears path to exclude migrants without legal status from US census The US government is not required to count …\n\n[5] Republicans win last 2 House seats of midterms in Louisiana runoffs, CBS News projects - CBS News (cbsnews.com)\nDemocrats will now enter the new Congress in January with 260 seats, compared to 175 for Republicans. The wins result in a net GOP gain of one seat from Louisiana after Republicans redrew the boundaries in May to eliminate one of the state's two\n\n[6] Republicans win two House runoffs in Louisiana (nbcnews.com)\nRepublicans won a pair of House runoffs in Louisiana Saturday, NBC News projects, flipping a seat they redrew earlier this year in redistricting and staving off any potential upset after a disappointing midterm cycle. ... But one month after Democrats\n\n[7] Highlights: Republicans win Louisiana runoff races in final 2026 House elections (nbcnews.com)\nGabe Firment defeated ... Pat Moore in Louisiana's 5th District, while GOP state Sen. ... - FINAL 2026 RESULTS: Democrats have 260 House seats to 175 for Republicans. Democrats ended up gaining nine Senate seats for a 56-44 split in the chamber.\n\n[8] Republicans win 2 runoffs in Louisiana in final 2026 House races - ABC News (abcnews.com)\nDecember 12, 2026, 10:25 PM Republican candidate Blake Miguez will win the runoff election in Louisiana’s 6th Congressional district, the Associated Press projected on Saturday, flipping a Democratic-held district for Republicans and notching the GOP a\n\n[9] Republicans stave off Democratic challenges in two Louisiana congressional runoffs | Louisiana | The Guardian (theguardian.com)\nThe Republicans were heavily favored to retain both districts, both of which were redrawn after a landmark supreme court ruling ... Under the new boundaries, both would have been won by at least 30% by Donald Trump in the 2024 presidential election.\n\n[10] Trump's approval fell below 40 percent as shutdowns were avoided — Ahead of Print (1y.aheadofprint.com)\nPresident Donald Trump's approval rating registered between 38.0 and 38.4 percent, slipping below the 40-percent mark. At the same time, the federal government and NASA both remained operational, Democratic prospects for the 2028 presidential race",
+  "hash": "02d9f5afe71df6226074b4e6c18bc32769db2ca60f3ac1741928b873d04e7402",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 13, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-13T05:05:01+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "## Simu Liu croons ‘Iris’ by Goo Goo Dolls with Jonathan Tilkin to celebrate ‘Avengers: Doomsday’ IANS | December 13, 2026 8:42 AM Mumbai, Dec 13 (IANS) Actor Simu Liu, best known for playing Shang-Chi in the Marvel Cinematic Universe, joined singer Jonathan Tilkin for a musical moment as they crooned the popular Goo Goo Dolls track ‘Iris’."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4020505-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "CD Projekt RED unveils Witcher 4 trailer with Lady Gaga CD Projekt RED revealed Lady Gaga had joined the cast ⁠of \"The Witcher 4\" as it unveiled a new cinematic trailer for the highly anticipated title at The Game Awards in Los Angeles on Thursday."
+   },
+   {
+    "title": "Entertainment news, celebrity news, celebrity pics, entertainment stories - UPI.com",
+    "url": "https://www.upi.com/Entertainment_News/",
+    "source": "upi.com",
+    "published": "",
+    "excerpt": "Culkin bonded with Graham while filming their thriller 'Nocturne' ... 12 (UPI) -- Rory Culkin says he bonded with his \"Nocturne\" co-star Stephen Graham as soon as they ... Music // 12 hours ago 'Grand Theft Auto VI' tops U.S. album chart for 2nd week"
+   },
+   {
+    "title": "Entertainment News of Sunday, 13 December 2026",
+    "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/browse.archive.php",
+    "source": "ghanaweb.com",
+    "published": "",
+    "excerpt": "'I ... Bisa Kdei pays courtesy call on French Ambassador ahead of maiden Convention ... Ghana’s film industry urgently needs fresh faces - Selassie Ibrahim - Dopenation celebrates as GTA 6, featuring their hit 'Kakalika', sweeps the 2026 Game Awards"
+   },
+   {
+    "title": "Entertainment News Today (Dec 13): Entertainment News: Music, Movies & Streaming",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Today in Entertainment (Sunday, December 13, 2026): Entertainment News: Music, Movies & Streaming. ... ## Top stories - Black Sabbath's Tony Iommi, 78, releases first solo album in decades called 'From the Dark'. NPR - Christmas movie filmed at Punderson Manor in Ohio now streams on Amazon Prime. News 5 Cleveland WEWS - Azealia Banks' Manhattan concert postponed following outrage over racist remarks about murdered chef. Variety - OneRepublic and Zedd announce exclusive concert performance for Super Bowl in Los Angeles. Complex - Steven Spielberg's military sci-fi series making a streaming comeback on new platform. Collider"
+   },
+   {
+    "title": "Entertainment news | Balitang Marino",
+    "url": "https://www.balitangmarino.com/entertainment-news",
+    "source": "balitangmarino.com",
+    "published": "",
+    "excerpt": "## IV of Spades embrace creative freedom in 'Tropical Dream' December 13 ------ IV of Spades has officially released their third studio album. Dubbed \"Tropical Dream,\" it finds the band taking a different approach to songwriting. Instead of bringing mostly completed compositions into the studio, the members chose to start with jams, musical fragments and unfinished ideas, allowing the songs to develop through their interactions. “For this album, our approach was different,” the band said."
+   },
+   {
+    "title": "Consequence News: Music, TV, and Film",
+    "url": "https://consequence.net/category/entertainment-news/",
+    "source": "consequence.net",
+    "published": "",
+    "excerpt": "Dead Man’s Bones, the duo of Ryan Gosling and Zach Shields, have revealed their new song “Blue Light.” “Blue Light” follows October’s “Lost in the Night,” which served as the horror-inspired band’s first new song in 17 years. ... Shields and Gosling sing"
+   },
+   {
+    "title": "Entertainment Buzz | The Shillong Times",
+    "url": "https://theshillongtimes.com/2026/12/13/entertainment-buzz-598/",
+    "source": "theshillongtimes.com",
+    "published": "",
+    "excerpt": "Janet Jackson says Justin Timberlake was treated unfairly Singer Janet Jackson has defended Justin Timberlake over their controversial 2004 Super Bowl halftime performance, saying both were treated unfairly and that Timberlake continues to face criticism more than two decades later. Speaking in Apple TV’s four-part documentary series Timberlake, which premiered on December 10, Jackson said the media exaggerated the incident and neither performer deserved the backlash. Jackson also advised Timberlake to remain true to himself and avoid being affected by public criticism. The controversy resurfaced in the documentary as Timberlake reflected on the incident, admitting he could have handled the situation differently. He recalled how Jackson had discouraged him from making a public statement at the time to prevent further criticism. Timberlake also acknowledged his mistakes and revealed that he had apologised privately to Jackson. In 2021, he publicly apologised to both Jackson and Britney Spears."
+   },
+   {
+    "title": "THE GRAPEVINE - Newspaper - DAWN.COM",
+    "url": "https://www.dawn.com/news/2050597/the-grapevine",
+    "source": "dawn.com",
+    "published": "",
+    "excerpt": "PYT Published December 13, 2026 Updated December 13, 2026 04:45am ... On the day of the scheduled performance, the hosts were informed that the vocalist was in the US and could not make it to the event. ... Rahat FAK, on the other hand, has denied that"
+   },
+   {
+    "title": "NewsStore - Entertainment",
+    "url": "https://newsstore.swbdigital.com/entertainment.php",
+    "source": "newsstore.swbdigital.com",
+    "published": "",
+    "excerpt": "## 'Doomsday' advance booking: Film sells 38.41 lakh tickets Avengers: Doomsday has amassed Rs 183.42 crore in Indian advance bookings, with four days left before release. Excluding blocked seats, sales total Rs 163.39 crore across 34.09 lakh tickets and 49,882 shows. Opening-day bookings stand at Rs 80.15 crore, led by English-language screenings at 69%. Hindi contributes 23%, Tamil 5%, and Telugu 3%; the ensemble faces Doctor Doom. Source: timesofindia.indiatimes.com Date: 13-12-2026"
+   }
+  ],
+  "text": "[1] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\n## Simu Liu croons ‘Iris’ by Goo Goo Dolls with Jonathan Tilkin to celebrate ‘Avengers: Doomsday’ IANS | December 13, 2026 8:42 AM Mumbai, Dec 13 (IANS) Actor Simu Liu, best known for playing Shang-Chi in the Marvel Cinematic Universe, joined singer Jonathan Tilkin for a musical moment as they crooned the popular Goo Goo Dolls track ‘Iris’.\n\n[2] Reuters Entertainment News Summary | International (devdiscourse.com)\nCD Projekt RED unveils Witcher 4 trailer with Lady Gaga CD Projekt RED revealed Lady Gaga had joined the cast ⁠of \"The Witcher 4\" as it unveiled a new cinematic trailer for the highly anticipated title at The Game Awards in Los Angeles on Thursday.\n\n[3] Entertainment news, celebrity news, celebrity pics, entertainment stories - UPI.com (upi.com)\nCulkin bonded with Graham while filming their thriller 'Nocturne' ... 12 (UPI) -- Rory Culkin says he bonded with his \"Nocturne\" co-star Stephen Graham as soon as they ... Music // 12 hours ago 'Grand Theft Auto VI' tops U.S. album chart for 2nd week\n\n[4] Entertainment News of Sunday, 13 December 2026 (ghanaweb.com)\n'I ... Bisa Kdei pays courtesy call on French Ambassador ahead of maiden Convention ... Ghana’s film industry urgently needs fresh faces - Selassie Ibrahim - Dopenation celebrates as GTA 6, featuring their hit 'Kakalika', sweeps the 2026 Game Awards\n\n[5] Entertainment News Today (Dec 13): Entertainment News: Music, Movies & Streaming (todayin.email)\nToday in Entertainment (Sunday, December 13, 2026): Entertainment News: Music, Movies & Streaming. ... ## Top stories - Black Sabbath's Tony Iommi, 78, releases first solo album in decades called 'From the Dark'. NPR - Christmas movie filmed at Punderson Manor in Ohio now streams on Amazon Prime. News 5 Cleveland WEWS - Azealia Banks' Manhattan concert postponed following outrage over racist remarks about murdered chef. Variety - OneRepublic and Zedd announce exclusive concert performance for Super Bowl in Los Angeles. Complex - Steven Spielberg's military sci-fi series making a streaming …\n\n[6] Entertainment news | Balitang Marino (balitangmarino.com)\n## IV of Spades embrace creative freedom in 'Tropical Dream' December 13 ------ IV of Spades has officially released their third studio album. Dubbed \"Tropical Dream,\" it finds the band taking a different approach to songwriting. Instead of bringing mostly completed compositions into the studio, the members chose to start with jams, musical fragments and unfinished ideas, allowing the songs to develop through their interactions. “For this album, our approach was different,” the band said.\n\n[7] Consequence News: Music, TV, and Film (consequence.net)\nDead Man’s Bones, the duo of Ryan Gosling and Zach Shields, have revealed their new song “Blue Light.” “Blue Light” follows October’s “Lost in the Night,” which served as the horror-inspired band’s first new song in 17 years. ... Shields and Gosling sing\n\n[8] Entertainment Buzz | The Shillong Times (theshillongtimes.com)\nJanet Jackson says Justin Timberlake was treated unfairly Singer Janet Jackson has defended Justin Timberlake over their controversial 2004 Super Bowl halftime performance, saying both were treated unfairly and that Timberlake continues to face criticism more than two decades later. Speaking in Apple TV’s four-part documentary series Timberlake, which premiered on December 10, Jackson said the media exaggerated the incident and neither performer deserved the backlash. Jackson also advised Timberlake to remain true to himself and avoid being affected by public criticism. The controversy …\n\n[9] THE GRAPEVINE - Newspaper - DAWN.COM (dawn.com)\nPYT Published December 13, 2026 Updated December 13, 2026 04:45am ... On the day of the scheduled performance, the hosts were informed that the vocalist was in the US and could not make it to the event. ... Rahat FAK, on the other hand, has denied that\n\n[10] NewsStore - Entertainment (newsstore.swbdigital.com)\n## 'Doomsday' advance booking: Film sells 38.41 lakh tickets Avengers: Doomsday has amassed Rs 183.42 crore in Indian advance bookings, with four days left before release. Excluding blocked seats, sales total Rs 163.39 crore across 34.09 lakh tickets and 49,882 shows. Opening-day bookings stand at Rs 80.15 crore, led by English-language screenings at 69%. Hindi contributes 23%, Tamil 5%, and Telugu 3%; the ensemble faces Doctor Doom. Source: timesofindia.indiatimes.com Date: 13-12-2026",
+  "hash": "7413767c97749ec08c226663310d29d0dfb15ecf200bf0e7ee2aa8c5034e2544",
+  "notes": []
+ }
+}
