@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-14T13:03:51+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 14, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-14T13:03:51+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "AP Top Stories December 14 | AP News",
+    "url": "https://apnews.com/video/ap-top-stories-december-14-bd75cbfbf3e44259b13a67dd70d719a6",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Here’s the latest for Monday, December 14: World leaders arrives in Miami ahead of G20 summit; Australia marks first Hanukkah attack anniversary as fear and trauma"
+   },
+   {
+    "title": "Cost of living tops Americans’ priorities for 2027, a new AP-NORC poll finds, Saudi crown prince skips G20 | AP News",
+    "url": "https://apnews.com/newsletter/morning-wire/december-14-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "## Americans’ frustration with elevated prices hits a year-end high, a new AP-NORC poll finds About two-thirds of U.S. adults want Washington to prioritize lowering costs in 2027, according to a new survey from The Associated Press-NORC Center for Public Affairs Research that asked people to share up to five priorities for the government in their own words. Read more. What to know: - Concerns over prices — a broad category that included general mentions of personal finance as well as more specific expenses for housing, food, gas and healthcare — increased from 57% to 66% in the last year and now vastly overshadow"
+   },
+   {
+    "title": "Morning Briefing: Dec. 14, 2026",
+    "url": "https://aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "- Indiana University Bloomington issues emergency alert following ... Authorities reported a shooting at College Mall in Bloomington in the US state of Indiana, prompting Indiana University to issue an emergency alert, according to local media reports."
+   },
+   {
+    "title": "The 7 things to know for Monday, December 14 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/14/7-things-know-monday-december-14/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: China earthquake; a common sleep mistake; potential new dwarf planet Today’s seven most important and interesting stories. Today at 6:30 a.m. EST By Izin Akhabau ## 1 An earthquake has killed at least 61 in China. Footage shown"
+   },
+   {
+    "title": "Top news of the day: December 14, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/top-news-of-the-day-december-14-2026/article71813979.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Two dead, over 50 people feared trapped underground in West Bengal mine explosion Rescue operations continued at the Chinakuri No. 3 Colliery in West Bengal’s Paschim Bardhaman district on Monday (December 14, 2026), after a coal mine explosion left 48 workers feared trapped underground. Two workers have been confirmed dead. Toxic and flammable gases, dense smoke and damaged ventilation systems initially hampered rescue efforts. However, the restoration of the ventilation fan has allowed rescue teams to advance further into the mine, reaching 13 pillars from six earlier."
+   },
+   {
+    "title": "Morning Edition for December 14, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6036397/morning-edition-for-december-14-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Trump to host G20 global summit in Doral ... ### Recent fatal NYC subway beating fuels debate over hate crime data by ... ### Milwaukee's Muslim community recount mosque shooting ... ### White House to hold 'hearing' on charges against Lisa Cook"
+   },
+   {
+    "title": "10 Things Global News - 14th December 2026",
+    "url": "https://www.10things.news/p/10-things-global-news-14th-december",
+    "source": "10things.news",
+    "published": "",
+    "excerpt": "1. Netanyahu Mobilises Opposition To ... 2. ... 3. Serbian Explosions Threaten Europe’s Ammunition Supply (Europe) 4. Canada And India Agree Sweeping Trade Deal (Trade) 5. British Intelligence Warns Of More Russian Hybrid Attacks (UK) 6. ... 8."
+   },
+   {
+    "title": "China earthquake, Serbia blasts aftermath",
+    "url": "https://share.snipd.com/episode/a90daa46-b68c-4eb1-ad6c-710bbc542742",
+    "source": "share.snipd.com",
+    "published": "",
+    "excerpt": "- A magnitude 5.8 earthquake killed at least 61 people in northwestern China and damaged several buildings. - The quake struck Bayan City in Gansu province at a depth of 10 kilometres, injuring many others. ... - Snowy weather and icy roads could slow"
+   },
+   {
+    "title": "Ongoing small detonations hinder access to Serbia explosives factory blast site",
+    "url": "https://apnews.com/article/serbia-blast-explosives-plant-investigation-e863fdfe3fa9574e386c323a07be8461",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Authorities, however, said there was no longer a risk of large explosions after the blasts early Saturday leveled the Prva Iskra plant in Baric and ravaged the surrounding area. Officials have not ruled out sabotage but have warned against premature"
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 14, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-14-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "Flags flew at half-mast as rescuers gathered to pay tribute at the world-famous Bondi Beach on Dec 14, one ... The 2025 attack, allegedly by a father and son, was one of the worst on Jews worldwide since the Oct 7, 2023, killings by Hamas in Israel."
+   }
+  ],
+  "text": "[1] AP Top Stories December 14 | AP News (apnews.com)\nHere’s the latest for Monday, December 14: World leaders arrives in Miami ahead of G20 summit; Australia marks first Hanukkah attack anniversary as fear and trauma\n\n[2] Cost of living tops Americans’ priorities for 2027, a new AP-NORC poll finds, Saudi crown prince skips G20 | AP News (apnews.com)\n## Americans’ frustration with elevated prices hits a year-end high, a new AP-NORC poll finds About two-thirds of U.S. adults want Washington to prioritize lowering costs in 2027, according to a new survey from The Associated Press-NORC Center for Public Affairs Research that asked people to share up to five priorities for the government in their own words. Read more. What to know: - Concerns over prices — a broad category that included general mentions of personal finance as well as more specific expenses for housing, food, gas and healthcare — increased from 57% to 66% in the last year and …\n\n[3] Morning Briefing: Dec. 14, 2026 (aa.com.tr)\n- Indiana University Bloomington issues emergency alert following ... Authorities reported a shooting at College Mall in Bloomington in the US state of Indiana, prompting Indiana University to issue an emergency alert, according to local media reports.\n\n[4] The 7 things to know for Monday, December 14 - The Washington Post (washingtonpost.com)\n# Catch up quickly: China earthquake; a common sleep mistake; potential new dwarf planet Today’s seven most important and interesting stories. Today at 6:30 a.m. EST By Izin Akhabau ## 1 An earthquake has killed at least 61 in China. Footage shown\n\n[5] Top news of the day: December 14, 2026 - The Hindu (thehindu.com)\n#### Two dead, over 50 people feared trapped underground in West Bengal mine explosion Rescue operations continued at the Chinakuri No. 3 Colliery in West Bengal’s Paschim Bardhaman district on Monday (December 14, 2026), after a coal mine explosion left 48 workers feared trapped underground. Two workers have been confirmed dead. Toxic and flammable gases, dense smoke and damaged ventilation systems initially hampered rescue efforts. However, the restoration of the ventilation fan has allowed rescue teams to advance further into the mine, reaching 13 pillars from six earlier.\n\n[6] Morning Edition for December 14, 2026 : NPR (npr.org)\n### Trump to host G20 global summit in Doral ... ### Recent fatal NYC subway beating fuels debate over hate crime data by ... ### Milwaukee's Muslim community recount mosque shooting ... ### White House to hold 'hearing' on charges against Lisa Cook\n\n[7] 10 Things Global News - 14th December 2026 (10things.news)\n1. Netanyahu Mobilises Opposition To ... 2. ... 3. Serbian Explosions Threaten Europe’s Ammunition Supply (Europe) 4. Canada And India Agree Sweeping Trade Deal (Trade) 5. British Intelligence Warns Of More Russian Hybrid Attacks (UK) 6. ... 8.\n\n[8] China earthquake, Serbia blasts aftermath (share.snipd.com)\n- A magnitude 5.8 earthquake killed at least 61 people in northwestern China and damaged several buildings. - The quake struck Bayan City in Gansu province at a depth of 10 kilometres, injuring many others. ... - Snowy weather and icy roads could slow\n\n[9] Ongoing small detonations hinder access to Serbia explosives factory blast site (apnews.com)\nAuthorities, however, said there was no longer a risk of large explosions after the blasts early Saturday leveled the Prva Iskra plant in Baric and ravaged the surrounding area. Officials have not ruled out sabotage but have warned against premature\n\n[10] While You Were Sleeping: 5 stories you might have missed, Dec 14, 2026 | The Straits Times (straitstimes.com)\nFlags flew at half-mast as rescuers gathered to pay tribute at the world-famous Bondi Beach on Dec 14, one ... The 2025 attack, allegedly by a father and son, was one of the worst on Jews worldwide since the Oct 7, 2023, killings by Hamas in Israel.",
+  "hash": "aafae1d3b92a138c682316f1590d0d44d0f03dff89ea6a0a46f0d7be858832e8",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 14, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-14T13:04:04+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "U.S. Treasury yields waver as investors weigh further rates hikes",
+    "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Treasury yields wavered on Monday, as the gap between the 2-year and the 10-year reached its narrowest in two years, while investors weighed the prospect of further Federal Reserve rate hikes in 2027. The yield on the 30-year Add To Watchlist was flat at"
+   },
+   {
+    "title": "FOMC Summary of Economic Projections, December 2026 | FRED Blog",
+    "url": "https://fred.stlouisfed.org/blog/2026/12/fomc-summary-of-economic-projections-december-2026",
+    "source": "fred.stlouisfed.org",
+    "published": "",
+    "excerpt": "Posted on December 14, 2026 In a previous FRED Blog post, we discussed the Summary of Economic Projections (SEP) released by the FOMC this past September. In this blog post, we will again use ALFRED to compare the latest set of projections released in December 2026 with several of the recent projections for the unemployment rate, core personal consumption expenditures (PCE) inflation, real GDP growth, and the federal funds rate. It’s important to note that these projections represent neither a committee plan nor a decision on future policy. The first ALFRED graph, above, shows the unemployment rate projections for the fourth quarters of 2026, 2027, 2028, and 2029 according to the four most recent SEPs. Most recently, as shown by the blue bar, the median FOMC participant projects that the unemployment rate will average 4.1% in Q4 2026 and tick up to 4.2% by Q4 2027 where they expect it to remain through 2029. The projections show a labor market path that is very similar to the median projections from September. The second graph shows the median projections for core PCE inflation over the same period. Inflation projections for 2026 were generally unchanged, while the median FOMC participant now projects inflation to slow to 2.4% by 2027 and 2.2% by 2028, which is a slightly higher path than the September projection. The third graph, above, shows the median projections for real GDP growth. Growth projections for 2026 have been revised upward since September, from 2.3% to 2.9%. The projection for real GDP growth in 2027 is also slightly higher than it was in September, revised upward from 2.4% to 2.5%. Long-run growth was revised up to 2.2% from 2.0% in September. Our final graph shows the median participant’s projections of the federal funds rate. The median projection for the federal funds rate at the end of this year remains unchanged, but the for the end of 2027, the projected rate was revised to 4.6%, which is now 1.5% higher than what was projected in March of this year. The 2028 projection was revised up 0.2% to 4.1%, which is 1% higher than the projection in March. The long-run rate was also revised higher by 0.2% since September to 3.4%."
+   },
+   {
+    "title": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
+    "url": "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Yet consumer prices continue to rise faster than average weekly pay, leaving many households struggling to pay bills. Inflation-adjusted weekly earnings dropped 0.4% last month from a year ago. Recent consumer confidence surveys show that Americans have"
+   },
+   {
+    "title": "US inflation remains high, but lower gasoline prices offer some relief By Reuters",
+    "url": "https://www.investing.com/news/economy-news/us-inflation-remains-high-but-lower-gasoline-prices-offer-some-relief-5079522",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 10 (Reuters) - Monthly US consumer prices fell in November as gasoline prices retreated, but relief at the pump was partially offset by rising grocery bills, leaving inflation too high to deter the Federal Reserve from raising interest rates again in early 2027. The Consumer Price Index data from the Labor Department on Thursday also showed a moderation in prices outside the volatile food and energy components last month. Still, economists said the monthly pace of increase in the so-called core CPI was insufficient to generate confidence that inflation would slow to the US central bank’s 2% target anytime soon. ... The Consumer Price Index slipped 0.1% last month after increasing 0.4% in October, the Labor Department’s Bureau of Labor Statistics said. The first decline and weakest reading in five months was in line with economists’ expectations. Gasoline prices dropped 8.6% and were the biggest contributor to the dip in the CPI. Prices for other motor fuels, which include diesel, fell 3.7%. But they increased 57.8% on a year-on-year basis. Oil prices in November marked their first monthly drop since June as Middle East producers pressed ahead with crude exports despite the ongoing conflict. Some economists were optimistic that the worst of the energy price shock from the US-Israeli war with Iran had been seen. But food prices increased 0.5% for the second straight month and were up 3.4% on a year-on-year basis. Grocery store prices surged 0.6%, boosted by an 11.5% jump in the cost of tomatoes. Prices for other fresh vegetables and fruits also increased. There were also strong rises in the prices of beef, chicken, fish and seafood, eggs, nonalcoholic beverages as well as cereals and bakery products. Grocery prices rose 0.4% in October. They were up 3.1% on a year-over-year basis in November. Supermarket prices are likely rising because trucking companies are passing on the costs of record-high diesel prices from earlier this year to consumers. ... Excluding the volatile food and energy components, the CPI gained 0.2% in November, in line with economists’ expectations. Before rounding, core CPI increased by 0.245%, which economists viewed as still too high for inflation to return to its target. Underlying inflation had risen 0.3% for three straight months."
+   },
+   {
+    "title": "Inflation and retail sales in focus this week as the holiday shopping season heats up - ABC News",
+    "url": "https://abcnews.com/Business/wireStory/inflation-retail-sales-focus-week-holiday-shopping-season-138867928",
+    "source": "abcnews.com",
+    "published": "",
+    "excerpt": "Rising prices for everything from food to clothing will be in focus again this week with a key inflation report arriving Tuesday, when the U.S. releases the producer price index for November. The report, which captures inflation before it reaches"
+   },
+   {
+    "title": "Inflation remains stubbornly high as holiday shopping season hits",
+    "url": "https://www.washingtonpost.com/business/2026/12/10/consumer-prices-ease-slightly-offering-little-relief-consumers/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Despite the drop in prices at the pump, ... Software prices also continued to shoot up, rising more than 25 percent. Those categories are affected by the artificial intelligence technology boom, which is driving up costs for both businesses and consumers."
+   },
+   {
+    "title": "December 14 | Fed Weekly: A 25-Basis-Point December Increase, with 17 Officials Projecting a Net Two or Three Next Year · Goodman Macro",
+    "url": "https://www.goodman-macro.com/en/articles/20261214-fed/",
+    "source": "goodman-macro.com",
+    "published": "",
+    "excerpt": "On December 9, 2026, the Federal Reserve voted unanimously, 12–0, to raise the target range for the federal funds rate by 25 basis points to 4%–4.25%. During the week of December 7–13, the Fed not only delivered that increase but also sharply raised its"
+   },
+   {
+    "title": "What to Look Out for in Economic Data This Week (December 14-18) | Kiplinger",
+    "url": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar",
+    "source": "kiplinger.com",
+    "published": "",
+    "excerpt": "Street ... PPI is tracking to 5.7% year over year, slowing from 6.5%. Core PPI, which excludes volatile food and energy prices, is expected to be up 0.2% MoM, slowing from 0.3%. According to the Bureau of Labor Statistics (BLS), core PPI registered 5.0%"
+   },
+   {
+    "title": "GMT EIGHT - Latest - Federal Reserve's Hammack: A succession of supply shocks could trigger inflation psychology.",
+    "url": "http://www.gmt8press.com/flash/detail/1558861",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "Cleveland Fed President Beth Hammack said she worries that a succession of supply shocks could cause businesses to develop an inflationary mindset, making it harder for policymakers to contain price pressures. \"Businesses are feeling a lot of input cost pressure. They're seeing prices continue to rise more quickly than they've been used to,\" Hammack said at an event hosted by Goldman Sachs in New York. \"One of the things I worry about is that because we've had these successive supply shocks, at some point businesses will start to develop an expectation that there will be more of these shocks coming and that prices will just keep going up,\" Hammack said. \"If expectations develop that these price pressures are going to become more persistent, it will be much harder for monetary policy to do the work we need to do. We may need to take more significant action than would be the case without an inflationary mindset forming,\" Hammack said."
+   },
+   {
+    "title": "U.S. PPI Preview: November 2026 Wholesale Inflation & Fed",
+    "url": "https://www.bydfi.com/market-intelligence/article/us-november-2026-ppi-preview-producer-prices-inflation-rate-expectations-1-2611",
+    "source": "bydfi.com",
+    "published": "",
+    "excerpt": "Buyer-Side Coverage: The PPI tracks prices received by domestic producers for their output (a seller-side ... Because supply-chain pass-through and retail markup adjustments vary over time, PPI should not be treated as a direct substitute for CPI."
+   }
+  ],
+  "text": "[1] U.S. Treasury yields waver as investors weigh further rates hikes (cnbc.com)\nTreasury yields wavered on Monday, as the gap between the 2-year and the 10-year reached its narrowest in two years, while investors weighed the prospect of further Federal Reserve rate hikes in 2027. The yield on the 30-year Add To Watchlist was flat at\n\n[2] FOMC Summary of Economic Projections, December 2026 | FRED Blog (fred.stlouisfed.org)\nPosted on December 14, 2026 In a previous FRED Blog post, we discussed the Summary of Economic Projections (SEP) released by the FOMC this past September. In this blog post, we will again use ALFRED to compare the latest set of projections released in December 2026 with several of the recent projections for the unemployment rate, core personal consumption expenditures (PCE) inflation, real GDP growth, and the federal funds rate. It’s important to note that these projections represent neither a committee plan nor a decision on future policy. The first ALFRED graph, above, shows the …\n\n[3] Inflation lingers at uncomfortable levels, challenging consumers and the Fed (apnews.com)\nYet consumer prices continue to rise faster than average weekly pay, leaving many households struggling to pay bills. Inflation-adjusted weekly earnings dropped 0.4% last month from a year ago. Recent consumer confidence surveys show that Americans have\n\n[4] US inflation remains high, but lower gasoline prices offer some relief By Reuters (investing.com)\nWASHINGTON, Dec 10 (Reuters) - Monthly US consumer prices fell in November as gasoline prices retreated, but relief at the pump was partially offset by rising grocery bills, leaving inflation too high to deter the Federal Reserve from raising interest rates again in early 2027. The Consumer Price Index data from the Labor Department on Thursday also showed a moderation in prices outside the volatile food and energy components last month. Still, economists said the monthly pace of increase in the so-called core CPI was insufficient to generate confidence that inflation would slow to the US …\n\n[5] Inflation and retail sales in focus this week as the holiday shopping season heats up - ABC News (abcnews.com)\nRising prices for everything from food to clothing will be in focus again this week with a key inflation report arriving Tuesday, when the U.S. releases the producer price index for November. The report, which captures inflation before it reaches\n\n[6] Inflation remains stubbornly high as holiday shopping season hits (washingtonpost.com)\nDespite the drop in prices at the pump, ... Software prices also continued to shoot up, rising more than 25 percent. Those categories are affected by the artificial intelligence technology boom, which is driving up costs for both businesses and consumers.\n\n[7] December 14 | Fed Weekly: A 25-Basis-Point December Increase, with 17 Officials Projecting a Net Two or Three Next Year · Goodman Macro (goodman-macro.com)\nOn December 9, 2026, the Federal Reserve voted unanimously, 12–0, to raise the target range for the federal funds rate by 25 basis points to 4%–4.25%. During the week of December 7–13, the Fed not only delivered that increase but also sharply raised its\n\n[8] What to Look Out for in Economic Data This Week (December 14-18) | Kiplinger (kiplinger.com)\nStreet ... PPI is tracking to 5.7% year over year, slowing from 6.5%. Core PPI, which excludes volatile food and energy prices, is expected to be up 0.2% MoM, slowing from 0.3%. According to the Bureau of Labor Statistics (BLS), core PPI registered 5.0%\n\n[9] GMT EIGHT - Latest - Federal Reserve's Hammack: A succession of supply shocks could trigger inflation psychology. (gmt8press.com)\nCleveland Fed President Beth Hammack said she worries that a succession of supply shocks could cause businesses to develop an inflationary mindset, making it harder for policymakers to contain price pressures. \"Businesses are feeling a lot of input cost pressure. They're seeing prices continue to rise more quickly than they've been used to,\" Hammack said at an event hosted by Goldman Sachs in New York. \"One of the things I worry about is that because we've had these successive supply shocks, at some point businesses will start to develop an expectation that there will be more of these shocks …\n\n[10] U.S. PPI Preview: November 2026 Wholesale Inflation & Fed (bydfi.com)\nBuyer-Side Coverage: The PPI tracks prices received by domestic producers for their output (a seller-side ... Because supply-chain pass-through and retail markup adjustments vary over time, PPI should not be treated as a direct substitute for CPI.",
+  "hash": "f9adcdd9e8f0f4ab8962caaa5c640e0a632c52d1979ef69db859b88109304e0f",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 14, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-14T13:04:19+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Live updates: Trump hosts G20 leaders in Florida",
+    "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-russia-putin-china-xi-democrats-congress-live-updates-rcna614429",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "adults, conducted from Nov. 16 to Dec. 7, finds sizable majorities of Americans want to end the war with Iran, roll back some of Trump’s tariffs, and support the general idea of “Medicare for All,” though the survey didn’t delve into the details and trade-offs involved in any healthcare policy changes."
+   },
+   {
+    "title": "Morning Edition for December 14, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6036397/morning-edition-for-december-14-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Recent fatal NYC subway beating fuels debate over hate crime data ... ### Judge blocks Trump's DC golf course redo by Ava Pukatch ... ### Milwaukee's Muslim community recount mosque shooting by Jimmy Gutierrez 1 min ... ### Father remembers"
+   },
+   {
+    "title": "Year-end bills wait on defense deal - POLITICO",
+    "url": "https://www.politico.com/newsletters/inside-congress/2026/12/14/year-end-bills-wait-on-defense-deal-01209111",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "Lawmakers are staring down a looming pileup of legislation and a dwindling timeline as they enter their last scheduled week of the year. Congress is struggling to pass the annual defense policy bill and a slew of other measures that may ride on it after members cleared another year-end vehicle — government funding — on Friday. Potential guardrails on Iran war funding, a renewal of government spy powers and a long-delayed aviation safety bill are all caught up in the National Defense Authorization Act’s fate. And lawmakers are also trying to finalize the farm bill, college athletics legislation and a year-end health care package. Here’s what we’re watching: — NDAA: House Rules meets this afternoon to set up floor debate on the measure, which could put the NDAA on track for a floor vote by tomorrow. Negotiators over the weekend traded offers on combining Republicans’ desires for emergency military funding with Democrats’ Iran demands — which President Donald Trump signaled Sunday"
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/14",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "A federal board created under a law President Trump signed is weeks from shutting down, with records from hundreds of civil rights cold cases awaiting review. Why it matters: Unless Congress acts, families denied justice could lose a dedicated avenue for"
+   },
+   {
+    "title": "Trump's G20 At Doral, Congress' Unfinished Business, WH Hearing On Fed Governor Cook : Up First from NPR : NPR",
+    "url": "https://www.npr.org/2026/12/14/nx-s1-6077990/trumps-g20-at-doral-congress-unfinished-business-wh-hearing-on-fed-governor-cook",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "President Trump hosts world leaders at his Florida golf club for the G20 summit this week, where he’s expected to extend a trade truce with China as his administration faces bipartisan criticism over its handling of AI chip exports. Congress has one final"
+   },
+   {
+    "title": "This week: Congress looks for exit plan | Roll Call",
+    "url": "https://rollcall.com/2026/12/14/this-week-congress-looks-for-exit-plan",
+    "source": "rollcall.com",
+    "published": "",
+    "excerpt": "President Donald Trump signed into law a ... funding ... massive ... That means Senate Majority Leader John Thune, R-S.D., has to navigate competing demands for floor time ahead of the end of the 119th Congress. ... 19 to complete their work."
+   },
+   {
+    "title": "What now? Congress’ last week",
+    "url": "https://punchbowl.news/article/washington/what-now-congress-last-week/",
+    "source": "punchbowl.news",
+    "published": "",
+    "excerpt": "Last week, hardline House GOP conservatives sank the rule that would have let ... Their frustration with Republican leadership was part of the reason, but conservatives also have long-standing substantive objections to the warrantless wiretapping law."
+   },
+   {
+    "title": "Up First briefing: G20 in Florida; Congress' agenda; Lisa Cook hearing : NPR",
+    "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "World leaders this week are meeting at President Trump's Doral golf club in Florida for the G20 summit. They are expected to discuss energy supply chains and artificial intelligence. Trump is also expected to meet with Chinese President Xi Jinping, and will likely extend the trade truce between the U.S. and China. ... - 🎧 China played its cards well with the truce after Trump threatened 125% tariffs on Chinese goods last year, NPR's Mara Liasson tells Up First. But the agreement didn't tackle significant issues between the two countries, such as the trade imbalance, AI or nuclear weapons. AI plays a key role in the economy and national security, and Congress increasingly questions whether Trump prioritizes the stock market over national security in his decisions on advanced chip exports, Liasson says. Congress narrowly avoided a government shutdown after the Senate approved stopgap legislation funding the government through March 19. With one week left on the legislative calendar before Democrats take majority control next year, Republicans must now resolve their differences over other issues, including spy powers. - 🎧 Some Republicans are seeking the requirement of a warrant for reviewing Americans' communications intercepted while targeting foreign nationals. Others oppose this, arguing it adds unnecessary burdens. Congressional power experts tell NPR's Eric McDaniel that Congress has been reluctant to challenge the executive branch's assertion of authority, which has led to internal disagreements. The White House is holding a \"hearing\" today to provide due process to Federal Reserve governor Lisa Cook. This is part of Trump's campaign to exert control over the central bank and lower interest rates. Last year, Trump attempted to fire Cook over mortgage fraud allegations, which she claims resulted from an innocent error. The Supreme Court weighed in, saying that the president must allow Cook to respond to the charges before making any decision to dismiss. - 🎧 Cook and her legal team view the proceedings as a show trial, believing Trump has already decided to fire her, NPR's Scott Horsley says. If she doesn't show up, the White House says it is entitled to draw adverse conclusions. Horsley adds that if Trump was able to fire Cook last year, he might have been able to replace her with someone malleable. But with Democrats gaining control of the Senate, that is now less likely."
+   },
+   {
+    "title": "White House to hold 'hearing' on charges against Lisa Cook : NPR",
+    "url": "https://www.npr.org/2026/12/14/nx-s1-6073526/white-house-to-hold-hearing-on-charges-against-lisa-cook",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "#### White House to hold 'hearing' on charges against ... The latest push in President Trump's effort to bend the Federal Reserve to his will comes today when the White House holds an unusual \"hearing\" to weigh charges against a sitting Fed governor."
+   },
+   {
+    "title": "Headlines for December 14, 2026 - by Allison Gill",
+    "url": "https://www.muellershewrote.com/p/headlines-for-december-14-2026",
+    "source": "muellershewrote.com",
+    "published": "",
+    "excerpt": "Today, House Democrats restore SNAP cuts from the Big Ugly Bill, Republicans in Mississippi eliminate majority black districts with a redrawn map, a 19 year old white supremacists opened fire at a Milwaukee mosque killing one and wounding another, a"
+   }
+  ],
+  "text": "[1] Live updates: Trump hosts G20 leaders in Florida (nbcnews.com)\nadults, conducted from Nov. 16 to Dec. 7, finds sizable majorities of Americans want to end the war with Iran, roll back some of Trump’s tariffs, and support the general idea of “Medicare for All,” though the survey didn’t delve into the details and trade-offs involved in any healthcare policy changes.\n\n[2] Morning Edition for December 14, 2026 : NPR (npr.org)\n### Recent fatal NYC subway beating fuels debate over hate crime data ... ### Judge blocks Trump's DC golf course redo by Ava Pukatch ... ### Milwaukee's Muslim community recount mosque shooting by Jimmy Gutierrez 1 min ... ### Father remembers\n\n[3] Year-end bills wait on defense deal - POLITICO (politico.com)\nLawmakers are staring down a looming pileup of legislation and a dwindling timeline as they enter their last scheduled week of the year. Congress is struggling to pass the annual defense policy bill and a slew of other measures that may ride on it after members cleared another year-end vehicle — government funding — on Friday. Potential guardrails on Iran war funding, a renewal of government spy powers and a long-delayed aviation safety bill are all caught up in the National Defense Authorization Act’s fate. And lawmakers are also trying to finalize the farm bill, college athletics …\n\n[4] Politics & Policy - Axios (axios.com)\nA federal board created under a law President Trump signed is weeks from shutting down, with records from hundreds of civil rights cold cases awaiting review. Why it matters: Unless Congress acts, families denied justice could lose a dedicated avenue for\n\n[5] Trump's G20 At Doral, Congress' Unfinished Business, WH Hearing On Fed Governor Cook : Up First from NPR : NPR (npr.org)\nPresident Trump hosts world leaders at his Florida golf club for the G20 summit this week, where he’s expected to extend a trade truce with China as his administration faces bipartisan criticism over its handling of AI chip exports. Congress has one final\n\n[6] This week: Congress looks for exit plan | Roll Call (rollcall.com)\nPresident Donald Trump signed into law a ... funding ... massive ... That means Senate Majority Leader John Thune, R-S.D., has to navigate competing demands for floor time ahead of the end of the 119th Congress. ... 19 to complete their work.\n\n[7] What now? Congress’ last week (punchbowl.news)\nLast week, hardline House GOP conservatives sank the rule that would have let ... Their frustration with Republican leadership was part of the reason, but conservatives also have long-standing substantive objections to the warrantless wiretapping law.\n\n[8] Up First briefing: G20 in Florida; Congress' agenda; Lisa Cook hearing : NPR (npr.org)\nWorld leaders this week are meeting at President Trump's Doral golf club in Florida for the G20 summit. They are expected to discuss energy supply chains and artificial intelligence. Trump is also expected to meet with Chinese President Xi Jinping, and will likely extend the trade truce between the U.S. and China. ... - 🎧 China played its cards well with the truce after Trump threatened 125% tariffs on Chinese goods last year, NPR's Mara Liasson tells Up First. But the agreement didn't tackle significant issues between the two countries, such as the trade imbalance, AI or nuclear weapons. AI …\n\n[9] White House to hold 'hearing' on charges against Lisa Cook : NPR (npr.org)\n#### White House to hold 'hearing' on charges against ... The latest push in President Trump's effort to bend the Federal Reserve to his will comes today when the White House holds an unusual \"hearing\" to weigh charges against a sitting Fed governor.\n\n[10] Headlines for December 14, 2026 - by Allison Gill (muellershewrote.com)\nToday, House Democrats restore SNAP cuts from the Big Ugly Bill, Republicans in Mississippi eliminate majority black districts with a redrawn map, a 19 year old white supremacists opened fire at a Milwaukee mosque killing one and wounding another, a",
+  "hash": "ac1cc83899bbb40ef876a527a116d401823e803247f197eb59285eeaf218ccbf",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 14, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-14T13:04:33+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Rosalía Announces LUX Tour Concert Film for Christmas Eve on Prime Video",
+    "url": "https://consequence.net/2026/12/rosalia-lux-tour-concert-film-premiere/",
+    "source": "consequence.net",
+    "published": "",
+    "excerpt": "December 14, 2026 | 7:00am ET Rosalía has a Christmas gift in store for fans around the world. The Spanish superstar has announced a new concert film documenting her ambitious “LUX Tour,” set to premiere on Christmas Eve via Amazon Music and Prime Video. Titled Amazon Music presents: ROSALÍA – The LUX Tour – Live from Miami, the film was captured during her sold-out September 16th performance at Miami’s Kaseya Center. The concert film will offer fans a chance to immerse themselves in the elaborate theatrical universe Rosalía created for her acclaimed fourth studio album, LUX, bringing together elements of ballet, opera, pop, and electronic music on an arena stage. The film will be available on demand worldwide via Amazon Music, Prime Video, and Amazon Live beginning December 24th at 9:00 p.m. PT (midnight ET on Christmas Day). Fans can also tune in via Amazon Music’s Twitch channel, while US viewers will be able to watch on Prime Video immediately following the Christmas Eve edition of Thursday Night Football. Spanning 57 arena shows across 17 countries, the “LUX Tour” marked Rosalía’s most extensive headlining tour to date, with every stop selling out. The concert film also marks the culmination of the streaming platform’s yearlong “Women Shaping Music” campaign."
+   },
+   {
+    "title": "Entertainment Updates Live News: Eetha Records 2nd Weekend Jump; King Trailer To Be Dropped Today | Entertainment Live News Updates Today In India (December 14) | Shraddha Kapoor Eetha Second Weekend Collection | Shah Rukh Khan King Trailer Out Today - Filmibeat",
+    "url": "https://www.filmibeat.com/bollywood/news/2026/entertainment-updates-live-news-eetha-records-2nd-weekend-jump-king-trailer-out-dropped-today-541155.html",
+    "source": "filmibeat.com",
+    "published": "",
+    "excerpt": "Imran Khan is returning to the romantic comedy space with Netflix's upcoming film Adhure Hum Adhure Tum, which also ... The project brings him back together with director Danish Aslam, reuniting the duo over a decade after they worked on Break Ke Baad."
+   },
+   {
+    "title": "Entertainment News (12/14/26) - BusinessWorld Online",
+    "url": "https://bworldonline.com/arts-and-leisure/2026/12/14/800853/entertainment-news-12-14-26/",
+    "source": "bworldonline.com",
+    "published": "",
+    "excerpt": "## IV OF SPADES releases third studio album OPM band IV OF SPADES has released Tropical Dream, their third studio album, via Sony Music Entertainment. The 14-track collection finds the four-piece band building on their psychedelic and indie rock foundations while also maintaining a classic pop sound. It marks a departure from the band’s usual songwriting process, coming to the studio and improvising their compositions. IV OF SPADES’ Tropical Dream is out now on all digital music platforms worldwide. ... ## JADE reworks old track to feature Lara Raj from KATSEYE POP star JADE has dropped a brand-new version of her hit “Angel of My Dreams,” now featuring Lara Raj from the global girl group KATSEYE. Reworked by JADE with long-time collaborator Mike Sabath, Steph Jones, Pablo Bowman, and Lara Raj, the new version offers a fresh take on the original, with a slower pace, significantly reimagined verses, and brand-new lyrics and melodies. The release follows a viral moment for “Angel of My Dreams’” in October, when Kylie Jenner walked the Victoria’s Secret runway to the track. The new version is out now on all digital music streaming platforms. ## Leanne, Mariah Deborah team up for a sapphic music video FILIPINO singer-songwriter Leanne has released the music video for her latest single, “Pakiusap Ko,” starring chart-topping newcomer Mariah Deborah. Marking the first official collaboration between the two sapphic artists, the music video brings to life a story of romantic affection and the desire for a new connection to last."
+   },
+   {
+    "title": "Entertainment News Today (Dec 14): Entertainment This Week",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "- Mick Jagger and Bruce Springsteen performed together at an all-star concert in New York. Variety - Don Toliver's album 'NITROUS' debuted at number one on the Billboard 200 chart. Billboard ... - Netflix's new anti-Cinderella film dominated streaming"
+   },
+   {
+    "title": "Music News Today — December 14, 2026 — MusicNewsletter.com",
+    "url": "https://musicnewsletter.com/news/daily-signal-20261214",
+    "source": "musicnewsletter.com",
+    "published": "",
+    "excerpt": "As the holiday season gets into full swing, Christmas music is dominating the charts, with Don Toliver's 'Nitrous' surprisingly becoming his second No. 1 album of 2026, despite not being a traditional holiday release. Meanwhile, a slew of artists including Olivia Rodrigo, Alanis Morissette, and Lana Del Rey are getting into the holiday spirit with new pop offerings. In other news, the music community is mourning the loss of Deen Castronovo, the longtime drummer for Journey, who passed away at 62. On a more celebratory note, rock legends Mick Jagger and Bruce Springsteen recently took to the stage together at a New York show, with Jagger gyrating and Springsteen singing from the balcony."
+   },
+   {
+    "title": "Celebs & TV News, December 14, 2026: Lee Majors, 'Six Million Dollar Man' Star, Dies at 87",
+    "url": "https://todayin.email/e/t-celebs-and-tv/2026-12-14",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "In Celebs & TV on Monday, December 14, 2026: Lee Majors, 'Six Million Dollar Man' Star, Dies at 87. Also: Apple TV's 'Slow Horses' reaches 700-day streaming milestone on the platform; Dick Van Dyke celebrates his 101st birthday with wife Arlene Silver."
+   },
+   {
+    "title": "#ICYMI: A Heated Rivalry holiday movie is in the works; Millie Bobby Brown announces her latest rom-com",
+    "url": "https://www.socialketchup.in/global/icymi-december-14-12907607",
+    "source": "socialketchup.in",
+    "published": "",
+    "excerpt": "**Sashwat Sachdev composes a Hindi anthem for Avengers: Doomsday** Shashwat Sachdev composed * 'Vailiyaan De Sardaar,' *an India-exclusive promotional anthem for Marvel Studios' Avengers: Doomsday featuring **Jasmine Sandlas, Token**, and **Ellisar**, ahead of the film's December 17, 2026 theatrical release. The track is already topping charts and has become a fan favourite amongst Indian audiences. ... **You Deserve Each Other starring Penn Badgley and Meghann Fahy trailer released ** ... Directed by **Abby Kohn** and **Mark Silverstein**, You Deserve Each Other will be streaming globally on Prime Video. **Millie Bobby Brown and Gabriel LaBelle starrer Netflix rom-com to drop January 29** **Just Picture It** is an upcoming romantic comedy directed by **Lee Toland Krieger** and starring **Millie Bobby Brown** and **Gabriel LaBelle**, set to release globally on Netflix on January 29, 2027. College students *Bea***(Millie Bobby Brown) **and *Sam***(Gabriel LaBelle) **have a strange glitch happen on their phones that starts showing photos from 10 years in the future. ... **Panic Carefully**is an upcoming American thriller written and directed by **Sam Esmail**, scheduled for theatrical release by Warner Bros. Pictures on April 9, 2027. ... **Heated Rivalry has wrapped filming season 2 and 3 and we have a movie in the works featuring Scott and Kip** *Shane *and *Ilya* are ready to be back on our screens with season 2 and 3 back to back. The show has wrapped filming for both seasons as confirmed by author **Rachel Reid** and that’s not all, a holiday film titled **‘A Kingfisher Christmas’ **is in production with *Scott Hunter* and *Kip Grady *as they navigate Christmas for the first time together. ... **Netflix announces Adhure Hum Adhure Tum starring Imran Khan, Bhumi Pednekar and Gurfateh Pirzada ** Some love stories stand the test of time. Others get complicated after the *‘I dos’*. This Christmas, Netflix brings audiences **Adhure Hum Adhure Tum**, a modern-day romantic comedy starring **Imran Khan, Bhumi Pednekar **and **Gurfateh Pirzada.** The film marks Imran's comeback with the genre that made him Bollywood's boy-next-door heartthrob, and pairs him with Bhumi and Gurfateh in an unconventional love triangle. It premieres on December 24, only on Netflix."
+   },
+   {
+    "title": "December 14, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/14/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "December 14, 2026 | News ... # December 14, 2026 - ### 'Misty Green' By Anna Menta • Dec. 14, 2026, 12:00 a.m. ET Chris Rock's new drama is worth a watch, even if it's not in the Oscar race. © 2026 NYP Holdings, Inc. All rights reserved"
+   },
+   {
+    "title": "Bandwagon Nerds News Report 12/14/2026: Lee Majors & More",
+    "url": "https://thechairshot.com/2026/12/bandwagon-nerds-news-report-12-14-2026-remembering-lee-majors-dunesday-more/",
+    "source": "thechairshot.com",
+    "published": "",
+    "excerpt": "### Ray Gunn Brings Brad ... Brad Bird’s Ray Gunn arrives on Netflix December 18, giving animation fans another major release during an already crowded movie week. The film is currently playing in select theaters, with its streaming debut coming Friday."
+   },
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "Mumbai, Dec 14 (IANS) Music composer and singer Vishal Mishra, who has composed and sung the song ‘Aankhein’ from the upcoming season of the streaming series ‘Call Me Bae’, has said that he wanted to explore the innocent, and childlike happiness that"
+   }
+  ],
+  "text": "[1] Rosalía Announces LUX Tour Concert Film for Christmas Eve on Prime Video (consequence.net)\nDecember 14, 2026 | 7:00am ET Rosalía has a Christmas gift in store for fans around the world. The Spanish superstar has announced a new concert film documenting her ambitious “LUX Tour,” set to premiere on Christmas Eve via Amazon Music and Prime Video. Titled Amazon Music presents: ROSALÍA – The LUX Tour – Live from Miami, the film was captured during her sold-out September 16th performance at Miami’s Kaseya Center. The concert film will offer fans a chance to immerse themselves in the elaborate theatrical universe Rosalía created for her acclaimed fourth studio album, LUX, bringing …\n\n[2] Entertainment Updates Live News: Eetha Records 2nd Weekend Jump; King Trailer To Be Dropped Today | Entertainment Live News Updates Today In India (December 14) | Shraddha Kapoor Eetha Second Weekend Collection | Shah Rukh Khan King Trailer Out Today - Filmibeat (filmibeat.com)\nImran Khan is returning to the romantic comedy space with Netflix's upcoming film Adhure Hum Adhure Tum, which also ... The project brings him back together with director Danish Aslam, reuniting the duo over a decade after they worked on Break Ke Baad.\n\n[3] Entertainment News (12/14/26) - BusinessWorld Online (bworldonline.com)\n## IV OF SPADES releases third studio album OPM band IV OF SPADES has released Tropical Dream, their third studio album, via Sony Music Entertainment. The 14-track collection finds the four-piece band building on their psychedelic and indie rock foundations while also maintaining a classic pop sound. It marks a departure from the band’s usual songwriting process, coming to the studio and improvising their compositions. IV OF SPADES’ Tropical Dream is out now on all digital music platforms worldwide. ... ## JADE reworks old track to feature Lara Raj from KATSEYE POP star JADE has dropped a …\n\n[4] Entertainment News Today (Dec 14): Entertainment This Week (todayin.email)\n- Mick Jagger and Bruce Springsteen performed together at an all-star concert in New York. Variety - Don Toliver's album 'NITROUS' debuted at number one on the Billboard 200 chart. Billboard ... - Netflix's new anti-Cinderella film dominated streaming\n\n[5] Music News Today — December 14, 2026 — MusicNewsletter.com (musicnewsletter.com)\nAs the holiday season gets into full swing, Christmas music is dominating the charts, with Don Toliver's 'Nitrous' surprisingly becoming his second No. 1 album of 2026, despite not being a traditional holiday release. Meanwhile, a slew of artists including Olivia Rodrigo, Alanis Morissette, and Lana Del Rey are getting into the holiday spirit with new pop offerings. In other news, the music community is mourning the loss of Deen Castronovo, the longtime drummer for Journey, who passed away at 62. On a more celebratory note, rock legends Mick Jagger and Bruce Springsteen recently took to the …\n\n[6] Celebs & TV News, December 14, 2026: Lee Majors, 'Six Million Dollar Man' Star, Dies at 87 (todayin.email)\nIn Celebs & TV on Monday, December 14, 2026: Lee Majors, 'Six Million Dollar Man' Star, Dies at 87. Also: Apple TV's 'Slow Horses' reaches 700-day streaming milestone on the platform; Dick Van Dyke celebrates his 101st birthday with wife Arlene Silver.\n\n[7] #ICYMI: A Heated Rivalry holiday movie is in the works; Millie Bobby Brown announces her latest rom-com (socialketchup.in)\n**Sashwat Sachdev composes a Hindi anthem for Avengers: Doomsday** Shashwat Sachdev composed * 'Vailiyaan De Sardaar,' *an India-exclusive promotional anthem for Marvel Studios' Avengers: Doomsday featuring **Jasmine Sandlas, Token**, and **Ellisar**, ahead of the film's December 17, 2026 theatrical release. The track is already topping charts and has become a fan favourite amongst Indian audiences. ... **You Deserve Each Other starring Penn Badgley and Meghann Fahy trailer released ** ... Directed by **Abby Kohn** and **Mark Silverstein**, You Deserve Each Other will be streaming globally on …\n\n[8] December 14, 2026 | News Headlines | Decider (decider.com)\nDecember 14, 2026 | News ... # December 14, 2026 - ### 'Misty Green' By Anna Menta • Dec. 14, 2026, 12:00 a.m. ET Chris Rock's new drama is worth a watch, even if it's not in the Oscar race. © 2026 NYP Holdings, Inc. All rights reserved\n\n[9] Bandwagon Nerds News Report 12/14/2026: Lee Majors & More (thechairshot.com)\n### Ray Gunn Brings Brad ... Brad Bird’s Ray Gunn arrives on Netflix December 18, giving animation fans another major release during an already crowded movie week. The film is currently playing in select theaters, with its streaming debut coming Friday.\n\n[10] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\nMumbai, Dec 14 (IANS) Music composer and singer Vishal Mishra, who has composed and sung the song ‘Aankhein’ from the upcoming season of the streaming series ‘Call Me Bae’, has said that he wanted to explore the innocent, and childlike happiness that",
+  "hash": "a04b2049d8c740dbc5cbd9ebf02842597b3bcb29b38ffe7737f59f238a9cf44a",
+  "notes": []
+ }
+}
