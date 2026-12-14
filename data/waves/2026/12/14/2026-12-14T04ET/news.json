@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-14T09:03:51+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 14, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-14T09:03:51+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Briefing: Dec. 14, 2026",
+    "url": "https://aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "- Iran says it destroyed US ... Iran's Islamic Revolutionary Guard Corps (IRGC) said Monday that it destroyed a US drone communications center at Ali Al Salem Air Base in Kuwait. ... IRGC said in a statement carried by the state-run broadcaster IRIB."
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 14, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-14-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Dec 13, ... “NO ships have ever hit sea mines while transiting internationally recognised traffic lanes in the Strait of Hormuz,” the command said on X."
+   },
+   {
+    "title": "10 Things Global News - 14th December 2026",
+    "url": "https://www.10things.news/p/10-things-global-news-14th-december",
+    "source": "10things.news",
+    "published": "",
+    "excerpt": "1. Netanyahu Mobilises Opposition To Israel’s New Government (Middle East) 2. Israeli Strikes Continue In Gaza Under New Government (Conflict) 3. Serbian Explosions Threaten Europe’s Ammunition Supply (Europe) 4. Canada And India Agree Sweeping Trade Deal (Trade) 5. British Intelligence Warns Of More Russian Hybrid Attacks (UK) 6. Putin Says Russia’s Sarmat Missile Is On Combat Duty (Russia) ... 8. ... Canada and India have concluded negotiations on a trade agreement that will eliminate or reduce tariffs on 95% of bilateral trade, as Ottawa seeks to reduce its dependence on the United States. Canadian Prime Minister Mark Carney announced the deal while hosting Indian Prime Minister Narendra Modi in Ottawa. The agreement still requires legal review and parliamentary ratification. India will allow specified volumes of Canadian lentils and yellow peas to enter duty-free, while tariffs on aerospace exports and several other agricultural products will fall to zero. The agreement also envisages Canadian pension fund investment in Indian projects, with interest in nuclear energy and airports. Both countries aim to more than double bilateral trade by 2030."
+   },
+   {
+    "title": "Top 10 Global News Headlines for December 14, 2026 | El Fadaly News",
+    "url": "https://elfadalynews.com/en/news/20261214-0832-top-10-global-news-december-14/",
+    "source": "elfadalynews.com",
+    "published": "",
+    "excerpt": "In humanitarian news, the death toll from the earthquake in China has risen to 61, and six individuals were killed in Indonesia following a military helicopter crash. ... Technologically, Meta platforms experienced a sudden global outage affecting"
+   },
+   {
+    "title": "World news digest for December 14, 2026 | World Watch",
+    "url": "https://worldwatch.media/en/digest/2026-12-14",
+    "source": "worldwatch.media",
+    "published": "",
+    "excerpt": "Iran's Revolutionary Guards said five tankers hit naval mines in the Strait of Hormuz on Sunday, after two were engulfed in flames and explosions, raising the risk to shipping through the waterway.⁠ 1 2 ... Inside Iran, the national gas company has"
+   },
+   {
+    "title": "China: 61 dead in earthquake in Gansu, state media report",
+    "url": "https://www.bbc.com/news/articles/c6p9d30727jro",
+    "source": "bbc.com",
+    "published": "",
+    "excerpt": "At least 61 people have died and more than 100 others are injured after a magnitude 5.8 earthquake struck the mountainous province of Gansu in ... The quake hit Huining county in Baiyin city at 05:13 local time (21:13 GMT) Monday. It had a depth of 10km, Chinese authorities say."
+   },
+   {
+    "title": "Daily World Briefing, Dec. 14-Xinhua",
+    "url": "https://english.news.cn/20261214/53afb8ed20b147a0ba9f612d8bfbf760/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Kremlin says Putin to attend G20 summit remotely Russian President Vladimir Putin will participate in the G20 Summit remotely, with technical arrangements currently being worked out, Kremlin spokesperson Dmitry Peskov said on Sunday. ... Israel's new"
+   },
+   {
+    "title": "Serbia mourns factory blast victims as death toll rises | AFP.com",
+    "url": "https://www.afp.com/en/serbia-mourns-factory-blast-victims-death-toll-rises",
+    "source": "afp.com",
+    "published": "",
+    "excerpt": "Serbia began three days of national mourning on Sunday for the victims of massive blasts at an explosives factory near Belgrade that killed 14 people and injured more than 1,700, according to the latest official toll. The pre-dawn explosions on Saturday at the Prva Iskra factory in the town of Baric levelled homes and buildings, lighting up the night sky and registering as a 2.8-magnitude earthquake. Authorities were hunting for the cause of the disaster and at this stage, it is impossible \"to say with certainty whether this was an act of sabotage, an isolated accident caused by technical or technological factors or the result of human error\", said Nenad Nesovic, the head of the national military security agency VBA."
+   },
+   {
+    "title": "Big News Stories Overnight - Monday, December 14, 2026 | Go Local Prov",
+    "url": "https://www.golocalprov.com/news/big-news-stories-overnight-monday-december-14-2026",
+    "source": "golocalprov.com",
+    "published": "",
+    "excerpt": "Philadelphia will host the 2028 Democratic National Convention, the second time the city has been selected to ... The city beat Denver and Boston after a monthslong campaign by Philadelphia’s top elected officials and boosters to lure the convention back."
+   },
+   {
+    "title": "Europe Today: Serbia tightens security after deadly factory blast | Euronews",
+    "url": "https://www.euronews.com/2026/12/14/europe-today-serbia-tightens-security-after-deadly-factory-blast",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "## Serbian authorities say they have stepped up security at defence facilities after a series of blasts killed at least 14 people and injured nearly 1,800 others. They have not ruled out “the ... The country began three days of national mourning yesterday."
+   }
+  ],
+  "text": "[1] Morning Briefing: Dec. 14, 2026 (aa.com.tr)\n- Iran says it destroyed US ... Iran's Islamic Revolutionary Guard Corps (IRGC) said Monday that it destroyed a US drone communications center at Ali Al Salem Air Base in Kuwait. ... IRGC said in a statement carried by the state-run broadcaster IRIB.\n\n[2] While You Were Sleeping: 5 stories you might have missed, Dec 14, 2026 | The Straits Times (straitstimes.com)\nFive tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Dec 13, ... “NO ships have ever hit sea mines while transiting internationally recognised traffic lanes in the Strait of Hormuz,” the command said on X.\n\n[3] 10 Things Global News - 14th December 2026 (10things.news)\n1. Netanyahu Mobilises Opposition To Israel’s New Government (Middle East) 2. Israeli Strikes Continue In Gaza Under New Government (Conflict) 3. Serbian Explosions Threaten Europe’s Ammunition Supply (Europe) 4. Canada And India Agree Sweeping Trade Deal (Trade) 5. British Intelligence Warns Of More Russian Hybrid Attacks (UK) 6. Putin Says Russia’s Sarmat Missile Is On Combat Duty (Russia) ... 8. ... Canada and India have concluded negotiations on a trade agreement that will eliminate or reduce tariffs on 95% of bilateral trade, as Ottawa seeks to reduce its dependence on the United States. …\n\n[4] Top 10 Global News Headlines for December 14, 2026 | El Fadaly News (elfadalynews.com)\nIn humanitarian news, the death toll from the earthquake in China has risen to 61, and six individuals were killed in Indonesia following a military helicopter crash. ... Technologically, Meta platforms experienced a sudden global outage affecting\n\n[5] World news digest for December 14, 2026 | World Watch (worldwatch.media)\nIran's Revolutionary Guards said five tankers hit naval mines in the Strait of Hormuz on Sunday, after two were engulfed in flames and explosions, raising the risk to shipping through the waterway.⁠ 1 2 ... Inside Iran, the national gas company has\n\n[6] China: 61 dead in earthquake in Gansu, state media report (bbc.com)\nAt least 61 people have died and more than 100 others are injured after a magnitude 5.8 earthquake struck the mountainous province of Gansu in ... The quake hit Huining county in Baiyin city at 05:13 local time (21:13 GMT) Monday. It had a depth of 10km, Chinese authorities say.\n\n[7] Daily World Briefing, Dec. 14-Xinhua (english.news.cn)\nKremlin says Putin to attend G20 summit remotely Russian President Vladimir Putin will participate in the G20 Summit remotely, with technical arrangements currently being worked out, Kremlin spokesperson Dmitry Peskov said on Sunday. ... Israel's new\n\n[8] Serbia mourns factory blast victims as death toll rises | AFP.com (afp.com)\nSerbia began three days of national mourning on Sunday for the victims of massive blasts at an explosives factory near Belgrade that killed 14 people and injured more than 1,700, according to the latest official toll. The pre-dawn explosions on Saturday at the Prva Iskra factory in the town of Baric levelled homes and buildings, lighting up the night sky and registering as a 2.8-magnitude earthquake. Authorities were hunting for the cause of the disaster and at this stage, it is impossible \"to say with certainty whether this was an act of sabotage, an isolated accident caused by technical or …\n\n[9] Big News Stories Overnight - Monday, December 14, 2026 | Go Local Prov (golocalprov.com)\nPhiladelphia will host the 2028 Democratic National Convention, the second time the city has been selected to ... The city beat Denver and Boston after a monthslong campaign by Philadelphia’s top elected officials and boosters to lure the convention back.\n\n[10] Europe Today: Serbia tightens security after deadly factory blast | Euronews (euronews.com)\n## Serbian authorities say they have stepped up security at defence facilities after a series of blasts killed at least 14 people and injured nearly 1,800 others. They have not ruled out “the ... The country began three days of national mourning yesterday.",
+  "hash": "04032cdef37a21288c08e50beccd6485d20fac68fd249b497cd811b79a2ea8c3",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 14, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-14T09:04:03+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "FOMC Summary of Economic Projections, December 2026 | FRED Blog",
+    "url": "https://fred.stlouisfed.org/blog/2026/12/fomc-summary-of-economic-projections-december-2026",
+    "source": "fred.stlouisfed.org",
+    "published": "",
+    "excerpt": "Posted on December 14, 2026 In a previous FRED Blog post, we discussed the Summary of Economic Projections (SEP) released by the FOMC this past September. In this blog post, we will again use ALFRED to compare the latest set of projections released in December 2026 with several of the recent projections for the unemployment rate, core personal consumption expenditures (PCE) inflation, real GDP growth, and the federal funds rate. It’s important to note that these projections represent neither a committee plan nor a decision on future policy. The first ALFRED graph, above, shows the unemployment rate projections for the fourth quarters of 2026, 2027, 2028, and 2029 according to the four most recent SEPs. Most recently, as shown by the blue bar, the median FOMC participant projects that the unemployment rate will average 4.1% in Q4 2026 and tick up to 4.2% by Q4 2027 where they expect it to remain through 2029. The projections show a labor market path that is very similar to the median projections from September. The second graph shows the median projections for core PCE inflation over the same period. Inflation projections for 2026 were generally unchanged, while the median FOMC participant now projects inflation to slow to 2.4% by 2027 and 2.2% by 2028, which is a slightly higher path than the September projection. The third graph, above, shows the median projections for real GDP growth. Growth projections for 2026 have been revised upward since September, from 2.3% to 2.9%. The projection for real GDP growth in 2027 is also slightly higher than it was in September, revised upward from 2.4% to 2.5%. Long-run growth was revised up to 2.2% from 2.0% in September. Our final graph shows the median participant’s projections of the federal funds rate. The median projection for the federal funds rate at the end of this year remains unchanged, but the for the end of 2027, the projected rate was revised to 4.6%, which is now 1.5% higher than what was projected in March of this year. The 2028 projection was revised up 0.2% to 4.1%, which is 1% higher than the projection in March. The long-run rate was also revised higher by 0.2% since September to 3.4%."
+   },
+   {
+    "title": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
+    "url": "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Yet consumer prices continue to rise faster than average weekly pay, ... Recent consumer confidence surveys show that Americans have developed a gloomy outlook on the economy, even as U.S. economic growth has been solid and the unemployment rate low."
+   },
+   {
+    "title": "Soft inflation report does little to reduce inflation concerns",
+    "url": "https://finance.yahoo.com/economy/policy/articles/soft-inflation-report-does-little-140833907.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "The BLS did not ... STOCKS: US indexes opened lower, with the Nasdaq Composite down 0.6% and the S&P 500 down 0.7%. BONDS: Treasury yields were higher, with the 2-year yield up 6 basis points at 4.84% and the 10-year yield up 3 basis point at 4.97%."
+   },
+   {
+    "title": "Americans see inflation relief, care of falling energy prices",
+    "url": "https://www.axios.com/2026/12/10/inflation-consumer-price-index-november-2026",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "- Despite some cooling in November, several measures of ... year. - Price pressures were also more widespread: Roughly 70% of the CPI basket is seeing annual inflation above 3% — up from 64% in September, according to calculations by William Blair."
+   },
+   {
+    "title": "Inflation remains stubbornly high as holiday shopping season hits",
+    "url": "https://www.washingtonpost.com/business/2026/12/10/consumer-prices-ease-slightly-offering-little-relief-consumers/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Despite the drop in prices at the pump, ... Software prices also continued to shoot up, rising more than 25 percent. Those categories are affected by the artificial intelligence technology boom, which is driving up costs for both businesses and consumers."
+   },
+   {
+    "title": "GMT EIGHT - Latest - Federal Reserve's Hammack: A succession of supply shocks could trigger inflation psychology.",
+    "url": "http://www.gmt8press.com/flash/detail/1558861",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "Cleveland Fed President Beth Hammack said she worries that a succession of supply shocks could cause businesses to develop an inflationary mindset, making it harder for policymakers to contain price pressures. ... They're seeing ... \"One of the things I worry about is that because we've had these successive supply shocks, at some point businesses will start to develop an expectation that there will be more of these shocks coming and that prices will just keep going up,\" Hammack said."
+   },
+   {
+    "title": "GMT EIGHT - Latest - Fed Vice Chair Jefferson States: Inflation Has Become the Most Important Reference Indicator for Interest Rates",
+    "url": "https://www.gmt8press.com/flash/detail/1608542",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "Jefferson said recent economic activity and labor market conditions have been solid, price pressures persist, and October price data show inflation is well above target. \"Accordingly, I see the trajectory of inflation as the core signal for judging the"
+   },
+   {
+    "title": "GMT EIGHT - Latest - U.S. PPI posts largest increase since 2022, energy shock continues to pass through",
+    "url": "https://www.gmt8press.com/flash/detail/1558476",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "14/12/2026 U.S. producer prices rose in September at the fastest pace in more than four years, as the impact of higher energy costs rippled further through the economy. Data released Thursday by the U.S. Bureau of Labor Statistics showed that the producer price index rose 1.3% month over month in September, the largest increase since March 2022, and was up 6.3% year over year. Excluding food and energy, core PPI rose 0.7% month over month and 5% year over year. Both exceeded the expectations of all economists surveyed by Bloomberg. The report shows that while fuel prices are rising, underlying inflationary pressures remain firm. With the November midterm elections approaching, the cost of living is becoming a central issue for voters. The report may also keep Federal Reserve officials on a path of further interest rate hikes in the coming months, especially after another report on Wednesday showed that a key consumer price gauge rose more than expected in September."
+   },
+   {
+    "title": "Consumer Price Index News Release - 2026 M11 Results",
+    "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+    "source": "bls.gov",
+    "published": "",
+    "excerpt": "CONSUMER PRICE INDEX - NOVEMBER 2026 The Consumer Price Index for All Urban Consumers (CPI-U) decreased 0.1 percent on a seasonally adjusted basis in November after rising 0.4 percent in October and 0.6 percent in September, the U.S. Bureau of Labor Statistics reported today. Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment. The energy index declined 4.6 percent over the month following a 0.7-percent increase in October. The index for gasoline fell 8.6 percent in November and was the largest contributor to the monthly all items decrease, more than offsetting increases in other major indexes. The food index increased 0.5 percent in November, as the food at home index rose 0.6 percent and the food away from home index increased 0.3 percent. The index for all items less food and energy rose 0.2 percent in November after rising 0.3 percent in each of the preceding 3 months. The shelter index rose 0.4 percent over the month. Other indexes that increased in November include household furnishings and operations, motor vehicle insurance, communication, personal care, and new vehicles. Conversely, the index for used cars and trucks and the index for apparel were among the few major indexes that decreased in November. The all items index rose 3.7 percent for the 12 months ending November. The all items less food and energy index rose 2.9 percent over the year. The energy index increased 13.9 percent over the 12 months ending in November. The food index increased 3.4 percent over the last year."
+   },
+   {
+    "title": "GMT EIGHT - Latest - Federal Reserve Beige Book: U.S. economy expands modestly but inflationary pressures intensify; AI boosts productivity while dampening hiring demand at some firms",
+    "url": "http://www.gmt8press.com/flash/detail/1557012",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "Zhito Finance APP has learned that the latest Beige Book on economic conditions released by the Federal Reserve on Wednesday shows that U.S. economic activity generally continued to grow, but performance varied across regions, consumer spending was broadly weak, and the labor market changed little. At the same time, rising energy prices, tariffs, and climbing insurance costs continued to push up business operating costs, further intensifying inflationary pressure in some regions."
+   }
+  ],
+  "text": "[1] FOMC Summary of Economic Projections, December 2026 | FRED Blog (fred.stlouisfed.org)\nPosted on December 14, 2026 In a previous FRED Blog post, we discussed the Summary of Economic Projections (SEP) released by the FOMC this past September. In this blog post, we will again use ALFRED to compare the latest set of projections released in December 2026 with several of the recent projections for the unemployment rate, core personal consumption expenditures (PCE) inflation, real GDP growth, and the federal funds rate. It’s important to note that these projections represent neither a committee plan nor a decision on future policy. The first ALFRED graph, above, shows the …\n\n[2] Inflation lingers at uncomfortable levels, challenging consumers and the Fed (apnews.com)\nYet consumer prices continue to rise faster than average weekly pay, ... Recent consumer confidence surveys show that Americans have developed a gloomy outlook on the economy, even as U.S. economic growth has been solid and the unemployment rate low.\n\n[3] Soft inflation report does little to reduce inflation concerns (finance.yahoo.com)\nThe BLS did not ... STOCKS: US indexes opened lower, with the Nasdaq Composite down 0.6% and the S&P 500 down 0.7%. BONDS: Treasury yields were higher, with the 2-year yield up 6 basis points at 4.84% and the 10-year yield up 3 basis point at 4.97%.\n\n[4] Americans see inflation relief, care of falling energy prices (axios.com)\n- Despite some cooling in November, several measures of ... year. - Price pressures were also more widespread: Roughly 70% of the CPI basket is seeing annual inflation above 3% — up from 64% in September, according to calculations by William Blair.\n\n[5] Inflation remains stubbornly high as holiday shopping season hits (washingtonpost.com)\nDespite the drop in prices at the pump, ... Software prices also continued to shoot up, rising more than 25 percent. Those categories are affected by the artificial intelligence technology boom, which is driving up costs for both businesses and consumers.\n\n[6] GMT EIGHT - Latest - Federal Reserve's Hammack: A succession of supply shocks could trigger inflation psychology. (gmt8press.com)\nCleveland Fed President Beth Hammack said she worries that a succession of supply shocks could cause businesses to develop an inflationary mindset, making it harder for policymakers to contain price pressures. ... They're seeing ... \"One of the things I worry about is that because we've had these successive supply shocks, at some point businesses will start to develop an expectation that there will be more of these shocks coming and that prices will just keep going up,\" Hammack said.\n\n[7] GMT EIGHT - Latest - Fed Vice Chair Jefferson States: Inflation Has Become the Most Important Reference Indicator for Interest Rates (gmt8press.com)\nJefferson said recent economic activity and labor market conditions have been solid, price pressures persist, and October price data show inflation is well above target. \"Accordingly, I see the trajectory of inflation as the core signal for judging the\n\n[8] GMT EIGHT - Latest - U.S. PPI posts largest increase since 2022, energy shock continues to pass through (gmt8press.com)\n14/12/2026 U.S. producer prices rose in September at the fastest pace in more than four years, as the impact of higher energy costs rippled further through the economy. Data released Thursday by the U.S. Bureau of Labor Statistics showed that the producer price index rose 1.3% month over month in September, the largest increase since March 2022, and was up 6.3% year over year. Excluding food and energy, core PPI rose 0.7% month over month and 5% year over year. Both exceeded the expectations of all economists surveyed by Bloomberg. The report shows that while fuel prices are rising, …\n\n[9] Consumer Price Index News Release - 2026 M11 Results (bls.gov)\nCONSUMER PRICE INDEX - NOVEMBER 2026 The Consumer Price Index for All Urban Consumers (CPI-U) decreased 0.1 percent on a seasonally adjusted basis in November after rising 0.4 percent in October and 0.6 percent in September, the U.S. Bureau of Labor Statistics reported today. Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment. The energy index declined 4.6 percent over the month following a 0.7-percent increase in October. The index for gasoline fell 8.6 percent in November and was the largest contributor to the monthly all items decrease, more than …\n\n[10] GMT EIGHT - Latest - Federal Reserve Beige Book: U.S. economy expands modestly but inflationary pressures intensify; AI boosts productivity while dampening hiring demand at some firms (gmt8press.com)\nZhito Finance APP has learned that the latest Beige Book on economic conditions released by the Federal Reserve on Wednesday shows that U.S. economic activity generally continued to grow, but performance varied across regions, consumer spending was broadly weak, and the labor market changed little. At the same time, rising energy prices, tariffs, and climbing insurance costs continued to push up business operating costs, further intensifying inflationary pressure in some regions.",
+  "hash": "be57ae45a1e3922ce648672710692dd5340185fc9af0510b72f2593654b3d064",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 14, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-14T09:04:11+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/14",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## White House counsel clears Grenell of wrongdoing in pay-for-play case ... The White House counsel's office couldn't verify an explosive multimillion-dollar pay-for-play allegation that pitted two of President Trump's advisers against one another, Axios has learned. Why it matters: The finding is a win for Trump's former acting intelligence director Ric Grenell, who was accused in October by Alina Habba — the president's former U.S. attorney for New Jersey — of swindling her new husband. ... ## Unions warn Dems weighing '28 campaigns: Don't ban data centers ... Some union leaders are warning potential 2028 Democratic candidates to resist progressives' calls to stop data center development — or risk losing union workers' support. Why it matters: It's part of a larger fight among Democrats over how candidates in the next presidential election should confront concerns about data centers and AI. ... ## Congress poised to abandon hundreds of civil rights cold cases A man reading funeral announcements of four victims of a lynching in Monroe, Georgia, a notice from the US government threatens prosecution for anyone attempting to prevent a black person from voting, August 1946. The four victims were Roger and Dorothy Malcolm and George and Mae Murray Dorsey. A federal board created under a law President Trump signed is weeks from shutting down, with records from hundreds of civil rights cold cases awaiting review. Why it matters: Unless Congress acts, families denied justice could lose a dedicated avenue for discovering what authorities knew about racist killings — and why investigations failed to produce accountability."
+   },
+   {
+    "title": "Monday, December 14, 2026 · Both Sides First",
+    "url": "https://bothsidesfirst.com/archive/2026-12-14/",
+    "source": "bothsidesfirst.com",
+    "published": "",
+    "excerpt": "# Monday, December 14, 2026 These stories ran on this day. Each one still ... ## National - Democrats pick Philadelphia to host their 2028 national convention ... - Trump says he may veto the defense bill if it limits military action against Iran"
+   },
+   {
+    "title": "Trump's Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
+    "url": "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Trump has barred South African President Cyril Ramaphosa from this year's summit, a decision stemming in part from the U.S. president's baseless claim that South Africa is allowing a genocide to happen against white minority farmers. ... The personal"
+   },
+   {
+    "title": "Articles – December 14, 2026 | Fox News",
+    "url": "https://www.foxnews.com/html-sitemap/2026/december/14/",
+    "source": "foxnews.com",
+    "published": "",
+    "excerpt": "# Site Map December 14, 2026 ... - Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes - Tim Walz to join Harvard’s Institute of ... - Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom"
+   },
+   {
+    "title": "BREAKING: Trump formally declassifies Russia documents over objections of FBI | Just The News",
+    "url": "https://justthenews.com/video/breaking-trump-formally-declassifies-russia-documents-over-objections-fbi",
+    "source": "justthenews.com",
+    "published": "",
+    "excerpt": "# BREAKING: Trump formally declassifies Russia documents over objections of FBI Updated: December 14, 2026 - 12:45am Trump says he approved materials in a foot-tall binder of FBI documents \"be declassified to the maximum extent possible.\" Story by:"
+   },
+   {
+    "title": "Reuters US Domestic News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4020637-reuters-us-domestic-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "'Lock the clock' effort to make daylight saving time permanent slows passage of US government funding bill A last-minute move to get rid ‌of daylight saving time complicated efforts in Congress on Friday to avert a government shutdown, delaying a vote that would extend funding past a midnight deadline. Republican and Democratic leaders said they wanted to quickly pass the spending bill and send it on to President Donald Trump to sign into law. But Republican Senator Rick Scott of Florida was pushing to attach ‌his \"Sunshine Protection Act,\" which would make daylight saving time permanent throughout the year, eliminating the twice-yearly switch to and from standard time. ... US House to consider measures to fix 'problems' with farm bill, Speaker Johnson says Republican US House Speaker Mike Johnson plans to hold votes early this week on legislation to \"fix problems\" in the farm bill recently passed by the ⁠chamber, he said on ​Sunday. The House of Representatives on Friday passed a farm bill negotiated by the House and Senate agriculture ⁠committees. Although the measure was approved by a wide margin, some conservatives opposed the bill in part because it lacked a provision to bar Chinese entities from buying US farmland. Judge deals blow to Trump's Washington golf course project A federal judge on Saturday indefinitely blocked President Donald Trump's plan to close a recreation area near the White House so he can turn it into a championship-style golf course, the latest setback for his campaign to redevelop the nation's capital. ⁠In a 67-page ruling, US District Judge Ana Reyes ordered Trump's administration to keep East Potomac Park, which includes a public golf course and a popular recreation track, open to the public while litigation over Trump's proposed construction project is pending. ... US judge blocks Trump rule ending housing aid for mixed immigration status families A federal judge on Friday blocked US President Donald Trump's administration from implementing a new rule that would end government housing subsidies for thousands of families with mixed immigration status nationwide. US District Judge Brian Murphy in Boston prevented the US Department of Housing and Urban Development's (HUD) rule from taking effect on Monday as scheduled, at the behest of tenant and immigrant rights groups that argued it would put thousands of people including children at risk of eviction. Republicans win Louisiana runoffs to settle final balance in US House Republicans won two runoff elections ⁠on Saturday for US House seats in Louisiana, settling the chamber's final partisan balance at an 85-seat majority for Democrats. US media projected victories for state Representative Gabe Firment in Louisiana's largely rural 5th Congressional District and state Senator Blake Miguez in the 6th Congressional District, which includes Baton Rouge. Both men had been favored to win their runoffs against Democratic opponents ⁠Patricia Moore and Chauna Banks."
+   },
+   {
+    "title": "Trump gathers world leaders in south Florida for G20 summit By Reuters",
+    "url": "https://www.investing.com/news/world-news/trump-gathers-world-leaders-in-south-florida-for-g20-summit-5084398",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "With the Republican US president politically weakened after last month’s midterm election losses and hopes for a breakthrough low, he will be looking for a positive summit at Trump National Doral Miami despite tensions over his tariff policies in many"
+   },
+   {
+    "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+    "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "President Donald Trump on Sunday said the U.S. was \"very close\" to a deal with India as Prime Minister Narendra Modi arrived in Miami for a Group of 20 leaders' summit, soon after clinching a trade pact with Canada. On Saturday, Canada and India finalized a trade deal that will \"eliminate or reduce tariff and non-tariff barriers on over 95% of trade\" and would double bilateral trade between the two countries to 70 billion Canadian dollars ($48.6 billion) by 2030, the office of the Prime Minister of Canada said in a statement. The Comprehensive Economic Partnership Agreement will \"add nearly 1.5"
+   },
+   {
+    "title": "Big News Stories Overnight - Monday, December 14, 2026 | Go Local Prov",
+    "url": "https://www.golocalprov.com/news/big-news-stories-overnight-monday-december-14-2026",
+    "source": "golocalprov.com",
+    "published": "",
+    "excerpt": "Philadelphia will host the 2028 Democratic National Convention, the second time the city has been selected to hold the presidential nominating convention in just 12 years, the national party announced Sunday. The city beat Denver and Boston after a"
+   },
+   {
+    "title": "A weakened Trump seeks to flex his muscles on the world stage at Florida G20 summit | U.S. | EL PAÍS English",
+    "url": "https://english.elpais.com/usa/2026-12-14/a-weakened-trump-seeks-to-flex-his-muscles-on-the-world-stage-at-florida-g20-summit.html",
+    "source": "english.elpais.com",
+    "published": "",
+    "excerpt": "In response to the scandal, Washington has introduced a new ... Congress also wants to pass three bills that would restrict which countries can acquire the technology and require tracking devices to be installed in cutting-edge AI chips sold abroad."
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\n## White House counsel clears Grenell of wrongdoing in pay-for-play case ... The White House counsel's office couldn't verify an explosive multimillion-dollar pay-for-play allegation that pitted two of President Trump's advisers against one another, Axios has learned. Why it matters: The finding is a win for Trump's former acting intelligence director Ric Grenell, who was accused in October by Alina Habba — the president's former U.S. attorney for New Jersey — of swindling her new husband. ... ## Unions warn Dems weighing '28 campaigns: Don't ban data centers ... Some union leaders are …\n\n[2] Monday, December 14, 2026 · Both Sides First (bothsidesfirst.com)\n# Monday, December 14, 2026 These stories ran on this day. Each one still ... ## National - Democrats pick Philadelphia to host their 2028 national convention ... - Trump says he may veto the defense bill if it limits military action against Iran\n\n[3] Trump's Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders (apnews.com)\nTrump has barred South African President Cyril Ramaphosa from this year's summit, a decision stemming in part from the U.S. president's baseless claim that South Africa is allowing a genocide to happen against white minority farmers. ... The personal\n\n[4] Articles – December 14, 2026 | Fox News (foxnews.com)\n# Site Map December 14, 2026 ... - Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes - Tim Walz to join Harvard’s Institute of ... - Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom\n\n[5] BREAKING: Trump formally declassifies Russia documents over objections of FBI | Just The News (justthenews.com)\n# BREAKING: Trump formally declassifies Russia documents over objections of FBI Updated: December 14, 2026 - 12:45am Trump says he approved materials in a foot-tall binder of FBI documents \"be declassified to the maximum extent possible.\" Story by:\n\n[6] Reuters US Domestic News Summary | International (devdiscourse.com)\n'Lock the clock' effort to make daylight saving time permanent slows passage of US government funding bill A last-minute move to get rid ‌of daylight saving time complicated efforts in Congress on Friday to avert a government shutdown, delaying a vote that would extend funding past a midnight deadline. Republican and Democratic leaders said they wanted to quickly pass the spending bill and send it on to President Donald Trump to sign into law. But Republican Senator Rick Scott of Florida was pushing to attach ‌his \"Sunshine Protection Act,\" which would make daylight saving time permanent …\n\n[7] Trump gathers world leaders in south Florida for G20 summit By Reuters (investing.com)\nWith the Republican US president politically weakened after last month’s midterm election losses and hopes for a breakthrough low, he will be looking for a positive summit at Trump National Doral Miami despite tensions over his tariff policies in many\n\n[8] Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins (cnbc.com)\nPresident Donald Trump on Sunday said the U.S. was \"very close\" to a deal with India as Prime Minister Narendra Modi arrived in Miami for a Group of 20 leaders' summit, soon after clinching a trade pact with Canada. On Saturday, Canada and India finalized a trade deal that will \"eliminate or reduce tariff and non-tariff barriers on over 95% of trade\" and would double bilateral trade between the two countries to 70 billion Canadian dollars ($48.6 billion) by 2030, the office of the Prime Minister of Canada said in a statement. The Comprehensive Economic Partnership Agreement will \"add nearly …\n\n[9] Big News Stories Overnight - Monday, December 14, 2026 | Go Local Prov (golocalprov.com)\nPhiladelphia will host the 2028 Democratic National Convention, the second time the city has been selected to hold the presidential nominating convention in just 12 years, the national party announced Sunday. The city beat Denver and Boston after a\n\n[10] A weakened Trump seeks to flex his muscles on the world stage at Florida G20 summit | U.S. | EL PAÍS English (english.elpais.com)\nIn response to the scandal, Washington has introduced a new ... Congress also wants to pass three bills that would restrict which countries can acquire the technology and require tracking devices to be installed in cutting-edge AI chips sold abroad.",
+  "hash": "ece7296965e9db116ce7a311f1bdc42854029e8c846f29d7c3f04561a6bc49cc",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 14, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-14T09:04:25+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "Chennai, Dec 14 (IANS) Popular actress Anjali, who has made her mark in both Tamil and Telugu cinema, on Monday released 'Yaaru Yaaru', the first single from director Nazur's eagerly awaited horror comedy 'Kalyanam Aagiyum Brammachari', featuring actor"
+   },
+   {
+    "title": "Entertainment Updates Live News: Eetha Records 2nd Weekend Jump; King Trailer To Be Dropped Today | Entertainment Live News Updates Today In India (December 14) | Shraddha Kapoor Eetha Second Weekend Collection | Shah Rukh Khan King Trailer Out Today - Filmibeat",
+    "url": "https://www.filmibeat.com/bollywood/news/2026/entertainment-updates-live-news-eetha-records-2nd-weekend-jump-king-trailer-out-dropped-today-541155.html",
+    "source": "filmibeat.com",
+    "published": "",
+    "excerpt": "## Eetha Weekend 2 Box Office Collection: Nett Numbers Inches Closer To 100 Cr Shraddha Kapoor's Eetha continues its impressive run at the Indian box office, staying ahead of other releases. According to Sacnilk, the film collected a net of ₹13.75 cr on Day 10 across 8,246 shows, taking its total domestic gross to ₹102.69 cr and India net collection to ₹86.25 cr so far. Overseas, the film added another ₹1.50 cr on Day 10, pushing its cumulative overseas gross to ₹12 cr. With this, Eetha's worldwide gross collection has reached ₹114.69 cr."
+   },
+   {
+    "title": "The MENA Pop Culture Moments You Might Have Missed - Cosmopolitan Middle East",
+    "url": "https://www.cosmopolitanme.com/cosmo/middle-east-pop-culture-round-up-december-14-2026",
+    "source": "cosmopolitanme.com",
+    "published": "",
+    "excerpt": "Joshua Hong from SEVENTEEN made his first F1 appearance, and no less in Abu Dhabi. ... Brazilian footballer Neymar was another celebrity to stun the Abu Dhabi 2026 F1 Grand Prix season finale. He took it to IG to show off his time amongst other famous"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 12:36 a.m. EST - Central News Channel Nebraska",
+    "url": "https://central.newschannelnebraska.com/story/370536223/ap-entertainment-summarybrief-at-1236-am-est",
+    "source": "central.newschannelnebraska.com",
+    "published": "",
+    "excerpt": "LOS ANGELES (AP) — Gotye has sued Doechii and her record labels, claiming he hasn't been paid for the sampling of his hit song ... The lawsuit, filed in California, seeks at least $10 million. It argues this is a clear case of copyright infringement."
+   },
+   {
+    "title": "December 14, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/14/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "December 14, 2026 | News ... # December 14, 2026 - ### 'Misty Green' By Anna Menta • Dec. 14, 2026, 12:00 a.m. ET Chris Rock's new drama is worth a watch, even if it's not in the Oscar race. © 2026 NYP Holdings, Inc. All rights reserved"
+   },
+   {
+    "title": "Entertainment News Today (Dec 14): Entertainment This Week",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "## Top stories - Mick Jagger and Bruce Springsteen performed together at an all-star concert in New York. Variety - Don Toliver's album 'NITROUS' debuted at number one on the Billboard 200 chart. Billboard ... - Netflix's new anti-Cinderella film"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4020617-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Rage ... US guitarist and songwriter Tom Morello, known for his work with rock bands ⁠Rage Against the Machine and Audioslave, will perform at Brazilian President Luiz Inacio ​Lula da Silva's inauguration, the country's first lady announced on Saturday."
+   },
+   {
+    "title": "Pop culture in 2026: A year of big comebacks, big weddings, a lonely monkey and a beloved hippo",
+    "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/14/pop-culture-in-2026-a-year-of-big-comebacks-big-weddings-a-lonely-monkey-and-a-beloved-hippo",
+    "source": "ny1.com",
+    "published": "",
+    "excerpt": "PUBLISHED 12:01 AM ET Dec. 14, 2026 PUBLISHED December 14, 2026 @12:01 AM There are pop culture comebacks every year. But in 2026, they arrived with rather striking frequency. Miranda Priestly. Beyoncé at the Met Gala. ... John F. ... and Carolyn"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 12:53 a.m. EST | Features | rutlandherald.com",
+    "url": "https://www.rutlandherald.com/features/ap-entertainment/ap-entertainment-summarybrief-at-12-53-a-m-est/article_9df26cc0-4f5c-5d0f-9a36-5f23b429a585.html",
+    "source": "rutlandherald.com",
+    "published": "",
+    "excerpt": "What to Stream: 'Coyote vs. Acme,' Jingle Ball, 'Frisco King' “Coyote vs. Acme” and the Jingle Ball show are among the new entertainment options streaming this week. The film “Coyote vs. Acme” starts streaming Friday on Paramount+. It features a live-action-animation hybrid with Will Forte and John Cena. Brad Bird’s “Ray Gunn” and Boots Riley’s “I Love Boosters” also debut on Netflix and Hulu, respectively. The iHeartRadio Jingle Ball 2026 holiday special airs Thursday on ABC. Seth MacFarlane’s “Ted: The Animated Series” and “Frisco King” starring Samuel L. Jackson are new series to stream. And the video game “Silver Palace” launches Monday on multiple platforms. Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87 LOS ANGELES (AP) — Lee Majors, who as “The Six Million Dollar Man” and “The Fall Guy” was among the biggest stars in television and American pop culture in the 1970s and '80s, has died. He was 87. His wife says in a statement that Majors died while surrounded by love on Saturday. The cause of death was not announced. Majors became a major star as the title character in “The Six Million Dollar Man,” playing Steve Austin, an injured astronaut who becomes a superpowered cyborg. His stardom continued into the 1980s when he played the lead role in the ABC hit “The Fall Guy.” Yo-Yo Ma brings a cello and whiteboard to surprise concert in Michigan ANN ARBOR, Mich. (AP) — Yo-Yo Ma played a surprise concert on the University of Michigan campus. The renowned 71-year-old cellist also produced a whiteboard and fielded a number of questions Friday as part of an impromptu “ask me anything” session. Ma has a history of these kinds of appearances. He's played surprise pop-up concerts and livestreamed virtual shows for essential workers and first responders during the COVID-19 pandemic. The University Musical Society recently announced a three-season partnership with Ma. He will serve as a civic artist and creative partner. NBC celebrates its 100th birthday party with reunions, skits, music and a pony NBC celebrated its 100th birthday with a star-studded live event featuring reunions, performances and tributes. The celebration, aired from the Dolby Theatre in Los Angeles, includes appearances by Tina Fey, Amy Poehler, and Mel Brooks. The night highlights iconic shows like \"Friends,\" \"ER,\" and \"The Office,\" with special tributes to Matthew Perry. Hoda Kotb interviews \"ER\" cast members, while Jimmy Fallon and The Roots perform TV theme songs. The event also features reunions from \"Seinfeld,\" \"Parks and Recreation,\" and \"Cheers.\" Queen Latifah and others perform to close the show, celebrating NBC's legacy."
+   },
+   {
+    "title": "Entertainment News, Bollywood News, Top Celebrity Entertainment TV News & Gossip",
+    "url": "https://www.timesnownews.com/entertainment-news",
+    "source": "timesnownews.com",
+    "published": "",
+    "excerpt": "- ### Dune Part Three Runtime, Certification, IMAX Screens And Ticket Prices In India: Everything To Know About Timothee Chalamet ... - ### Dune Part Three | Jason Momoa Returns To Dune: Who Is Hayt And Why Is His Character So Important? ... - ###"
+   }
+  ],
+  "text": "[1] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\nChennai, Dec 14 (IANS) Popular actress Anjali, who has made her mark in both Tamil and Telugu cinema, on Monday released 'Yaaru Yaaru', the first single from director Nazur's eagerly awaited horror comedy 'Kalyanam Aagiyum Brammachari', featuring actor\n\n[2] Entertainment Updates Live News: Eetha Records 2nd Weekend Jump; King Trailer To Be Dropped Today | Entertainment Live News Updates Today In India (December 14) | Shraddha Kapoor Eetha Second Weekend Collection | Shah Rukh Khan King Trailer Out Today - Filmibeat (filmibeat.com)\n## Eetha Weekend 2 Box Office Collection: Nett Numbers Inches Closer To 100 Cr Shraddha Kapoor's Eetha continues its impressive run at the Indian box office, staying ahead of other releases. According to Sacnilk, the film collected a net of ₹13.75 cr on Day 10 across 8,246 shows, taking its total domestic gross to ₹102.69 cr and India net collection to ₹86.25 cr so far. Overseas, the film added another ₹1.50 cr on Day 10, pushing its cumulative overseas gross to ₹12 cr. With this, Eetha's worldwide gross collection has reached ₹114.69 cr.\n\n[3] The MENA Pop Culture Moments You Might Have Missed - Cosmopolitan Middle East (cosmopolitanme.com)\nJoshua Hong from SEVENTEEN made his first F1 appearance, and no less in Abu Dhabi. ... Brazilian footballer Neymar was another celebrity to stun the Abu Dhabi 2026 F1 Grand Prix season finale. He took it to IG to show off his time amongst other famous\n\n[4] AP Entertainment SummaryBrief at 12:36 a.m. EST - Central News Channel Nebraska (central.newschannelnebraska.com)\nLOS ANGELES (AP) — Gotye has sued Doechii and her record labels, claiming he hasn't been paid for the sampling of his hit song ... The lawsuit, filed in California, seeks at least $10 million. It argues this is a clear case of copyright infringement.\n\n[5] December 14, 2026 | News Headlines | Decider (decider.com)\nDecember 14, 2026 | News ... # December 14, 2026 - ### 'Misty Green' By Anna Menta • Dec. 14, 2026, 12:00 a.m. ET Chris Rock's new drama is worth a watch, even if it's not in the Oscar race. © 2026 NYP Holdings, Inc. All rights reserved\n\n[6] Entertainment News Today (Dec 14): Entertainment This Week (todayin.email)\n## Top stories - Mick Jagger and Bruce Springsteen performed together at an all-star concert in New York. Variety - Don Toliver's album 'NITROUS' debuted at number one on the Billboard 200 chart. Billboard ... - Netflix's new anti-Cinderella film\n\n[7] Reuters Entertainment News Summary | International (devdiscourse.com)\nRage ... US guitarist and songwriter Tom Morello, known for his work with rock bands ⁠Rage Against the Machine and Audioslave, will perform at Brazilian President Luiz Inacio ​Lula da Silva's inauguration, the country's first lady announced on Saturday.\n\n[8] Pop culture in 2026: A year of big comebacks, big weddings, a lonely monkey and a beloved hippo (ny1.com)\nPUBLISHED 12:01 AM ET Dec. 14, 2026 PUBLISHED December 14, 2026 @12:01 AM There are pop culture comebacks every year. But in 2026, they arrived with rather striking frequency. Miranda Priestly. Beyoncé at the Met Gala. ... John F. ... and Carolyn\n\n[9] AP Entertainment SummaryBrief at 12:53 a.m. EST | Features | rutlandherald.com (rutlandherald.com)\nWhat to Stream: 'Coyote vs. Acme,' Jingle Ball, 'Frisco King' “Coyote vs. Acme” and the Jingle Ball show are among the new entertainment options streaming this week. The film “Coyote vs. Acme” starts streaming Friday on Paramount+. It features a live-action-animation hybrid with Will Forte and John Cena. Brad Bird’s “Ray Gunn” and Boots Riley’s “I Love Boosters” also debut on Netflix and Hulu, respectively. The iHeartRadio Jingle Ball 2026 holiday special airs Thursday on ABC. Seth MacFarlane’s “Ted: The Animated Series” and “Frisco King” starring Samuel L. Jackson are new series to stream. …\n\n[10] Entertainment News, Bollywood News, Top Celebrity Entertainment TV News & Gossip (timesnownews.com)\n- ### Dune Part Three Runtime, Certification, IMAX Screens And Ticket Prices In India: Everything To Know About Timothee Chalamet ... - ### Dune Part Three | Jason Momoa Returns To Dune: Who Is Hayt And Why Is His Character So Important? ... - ###",
+  "hash": "8b7991eb646884736c61169f2738a534e96f91dd04744c38649852b3978239b2",
+  "notes": []
+ }
+}
