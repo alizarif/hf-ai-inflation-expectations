@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-14T01:03:55+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 13, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-14T01:03:55+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Morning Briefing: 13 December, 2026",
+    "url": "https://aa.com.tr/en/world/morning-briefing-13-december-2026-/4157159",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "- Belgian prime minister resigns after failing to break budget deadlock ... - Netanyahu supporters block Tel Aviv highway in protest against Eisenkot’s new government Hundreds of right-wing protesters blocked Tel Aviv’s Ayalon Highway in both directions"
+   },
+   {
+    "title": "Top News Stories Today — December 13, 2026 | Shadow | Shadow",
+    "url": "https://www.shadow.inc/resources/top-news-stories-today",
+    "source": "shadow.inc",
+    "published": "",
+    "excerpt": "Benefits-system cyber disruption | Claims and verification access | ... | 6. Telangana Nipah response | Containment and hospital readiness | India | Dec 12, 17:21 UTC (PTI report used) | PTI, Deccan Chronicle and Economic Times; bulletin attributed |"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 13-Xinhua",
+    "url": "https://english.news.cn/20261213/9d1a32b53a924333880c23372e596fee/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Senate passes ... Senate passed a stopgap funding bill Friday night to avoid a government shutdown just hours before the funding deadline. Approved by a vote of 82 to 14, the bill would keep most of the federal government funded through March 19, 2027."
+   },
+   {
+    "title": "Global News Brief: December 13, 2026 | Open Chronicle",
+    "url": "https://openchronicle.org/2026/12/13/global-news-brief-december-13-2026-open-chronicle/",
+    "source": "openchronicle.org",
+    "published": "",
+    "excerpt": "Sunday, December 13, 2026 | Evening Edition | Updates through 21:46 UTC ... ### Putin announces Sarmat nuclear missile deployment Russian ... The declaration represents another milestone in Russia’s strategic nuclear modernisation programme."
+   },
+   {
+    "title": "World Brief: December 13, 2026 -- Journal Of Occurrences",
+    "url": "https://www.journalofoccurrences.com/world-brief-december-13-2026/",
+    "source": "journalofoccurrences.com",
+    "published": "",
+    "excerpt": "## 1. Baric, Serbia: factory blast toll rises to 13 as mourning begins Rescuers found two more bodies on Sunday in houses near the Prva Iskra explosives plant in Baric, just outside Belgrade, raising the death toll to 13. At least 1,772 people were injured and thousands were evacuated. Acting Prime Minister Duro Macut declared three days of national mourning, which began Sunday (Al Jazeera). The cause still isn’t known. Acting President Aleksandar Cupic convened the National Security Council and asked people not to speculate; caretaker defence minister Bratislav Gasic says sabotage hasn’t been ruled out, and organised-crime prosecutors are investigating. Residents still haven’t been allowed back into their homes (BBC; BBC video). ## 2. Strait of Hormuz: Iran says five tankers hit mines Iran’s Revolutionary Guards navy says five tankers have struck naval mines and caught fire in the strait since the early hours of Sunday: one in the eastern part of the strait, two north of Ghannam Island off Oman’s Musandam Peninsula, one north of Qeshm Island and one more in the east. The Guards say the ships were using “unauthorised” routes, some with US aircraft escorting them, and claim the US also lost another MQ-9 drone. Reuters couldn’t independently verify any of it (Reuters via The Straits Times). For context: on Thursday the head of US Central Command, Adm. Brad Cooper, said the main lanes were clear of mines. The UN’s maritime agency says at least 66 vessels, mostly tankers, have been hit since October (CNBC). ## 3. Jerusalem and Tel Aviv: Eisenkot moves to set up an October 7 inquiry; Netanyahu takes to the streets Israel’s new prime minister, Gadi Eisenkot, told Supreme Court President Yitzhak Amit he’ll approve a state commission of inquiry into the October 7, 2023 attack at Monday’s government meeting. The Supreme Court picks the panel, and both Eisenkot and Netanyahu could be called to testify. Netanyahu had resisted an independent inquiry (Al Jazeera). Overnight, thousands of right-wing protesters answered Netanyahu’s call and blocked a Tel Aviv highway; police say about 30 people were detained and five officers were hurt. Netanyahu’s message: “We’ve only just begun” (Reuters). In Gaza, Al Jazeera counts 25 Palestinians killed since Eisenkot took over on Thursday (Al Jazeera). ## 4. Miami, Florida: G20 leaders arrive, with Putin on “Zoom” Leaders including Xi Jinping and Emmanuel Macron fly into Miami tonight for the G20 at Donald Trump’s Doral golf club on Monday and Tuesday. Trump says Vladimir Putin “will be going through Zoom,” and Volodymyr Zelensky isn’t invited: “Zelensky is not a member of the G20,” Trump said. A small Trump–Xi dinner closes things out Tuesday, with no announcements expected; a trade deal with Vietnam is due to be signed. Saudi Crown Prince Mohammed bin Salman cancelled his trip, and storms could disrupt plans (France 24). ## 5. Kyiv: Zelenskyy warns against welcoming Russia back Volodymyr Zelenskyy on Sunday urged Ukraine’s partners not to let Russia back onto the international stage while it keeps hammering Ukraine’s power grid. It came after Trump said he’d told Zelenskyy he has “got to make a deal” with Moscow, as US-brokered talks offer little sign of an end to the nearly five-year war (AP). ## 6. Ottawa: Canada and India close a trade deal Mark Carney and Narendra Modi say they’ve concluded negotiations on a Comprehensive Economic Partnership Agreement that would cut or eliminate tariffs on 95% of the goods and services the two countries trade. It still has to be finalised and signed. Modi says it should help get trade to C$70bn by 2030, and the two also announced a joint security task force. Talks had frozen after allegations linking Indian agents to the 2023 killing of a Sikh separatist leader in Canada (BBC; Al Jazeera)."
+   },
+   {
+    "title": "Sunday (12/13) News Roundup: \"Video game or reality? Grift and pomp as Trump hosts G20 in south Florida\" - Blue Virginia",
+    "url": "https://bluevirginia.us/2026/12/sunday-12-13-news-roundup-video-game-or-reality-grift-and-pomp-as-trump-hosts-g20-in-south-florida/",
+    "source": "bluevirginia.us",
+    "published": "",
+    "excerpt": "- How much warming would tip Antarctica’s largest ice shelves? (“Antarctica’s two largest ice shelves, the Ross and Filchner-Ronne, could reach tipping points at around 4°C and 5.5°C of warming, new research finds, but rapid emissions cuts could prevent"
+   },
+   {
+    "title": "KVCR Public Media",
+    "url": "https://kvcr.org/news/npr-top-stories",
+    "source": "kvcr.org",
+    "published": "",
+    "excerpt": "## After 8 days on the lam in an Indian forest, an escaped tiger has been captured Chandelis Duster | Dec 13, 2026, 10:28 PM UTC The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials. ... A"
+   },
+   {
+    "title": "The Brief, 13 December 2026 | Kairos Reports",
+    "url": "https://kairosreports.com/brief/2026-12-13",
+    "source": "kairosreports.com",
+    "published": "",
+    "excerpt": "According to Bloomberg Politics, President Donald Trump signed federal spending legislation that avoids a US government shutdown and funds most agencies through March 19. Al Jazeera English described it as a three-month ... The story is developing."
+   },
+   {
+    "title": "World roundup: Trump’s G20 opens in Miami as Russia hits Ukraine’s power grid – kassmtvusa.com",
+    "url": "https://kassmtvusa.com/world-roundup-g20-miami-ukraine-strikes/",
+    "source": "kassmtvusa.com",
+    "published": "",
+    "excerpt": "Russian drones and missiles damaged critical infrastructure in six Ukrainian regions overnight into Sunday, Zelenskyy said. The Zhytomyr region lost power completely and eight other regions had local cuts, Reuters reported. ... Zelenskyy said Russia had"
+   },
+   {
+    "title": "Argus Overwatch · 13 Dec 2026",
+    "url": "https://argusoverwatch.com/editions/2026-12-13/",
+    "source": "argusoverwatch.com",
+    "published": "",
+    "excerpt": "Serbia began three days of national mourning on Sunday after a series of explosions at an explosives factory near Belgrade killed 13 people and injured more than 1,700. ... The dead included a police officer and a firefighter. Officials reported 1,772"
+   }
+  ],
+  "text": "[1] Morning Briefing: 13 December, 2026 (aa.com.tr)\n- Belgian prime minister resigns after failing to break budget deadlock ... - Netanyahu supporters block Tel Aviv highway in protest against Eisenkot’s new government Hundreds of right-wing protesters blocked Tel Aviv’s Ayalon Highway in both directions\n\n[2] Top News Stories Today — December 13, 2026 | Shadow | Shadow (shadow.inc)\nBenefits-system cyber disruption | Claims and verification access | ... | 6. Telangana Nipah response | Containment and hospital readiness | India | Dec 12, 17:21 UTC (PTI report used) | PTI, Deccan Chronicle and Economic Times; bulletin attributed |\n\n[3] Daily World Briefing, Dec. 13-Xinhua (english.news.cn)\nSenate passes ... Senate passed a stopgap funding bill Friday night to avoid a government shutdown just hours before the funding deadline. Approved by a vote of 82 to 14, the bill would keep most of the federal government funded through March 19, 2027.\n\n[4] Global News Brief: December 13, 2026 | Open Chronicle (openchronicle.org)\nSunday, December 13, 2026 | Evening Edition | Updates through 21:46 UTC ... ### Putin announces Sarmat nuclear missile deployment Russian ... The declaration represents another milestone in Russia’s strategic nuclear modernisation programme.\n\n[5] World Brief: December 13, 2026 -- Journal Of Occurrences (journalofoccurrences.com)\n## 1. Baric, Serbia: factory blast toll rises to 13 as mourning begins Rescuers found two more bodies on Sunday in houses near the Prva Iskra explosives plant in Baric, just outside Belgrade, raising the death toll to 13. At least 1,772 people were injured and thousands were evacuated. Acting Prime Minister Duro Macut declared three days of national mourning, which began Sunday (Al Jazeera). The cause still isn’t known. Acting President Aleksandar Cupic convened the National Security Council and asked people not to speculate; caretaker defence minister Bratislav Gasic says sabotage hasn’t …\n\n[6] Sunday (12/13) News Roundup: \"Video game or reality? Grift and pomp as Trump hosts G20 in south Florida\" - Blue Virginia (bluevirginia.us)\n- How much warming would tip Antarctica’s largest ice shelves? (“Antarctica’s two largest ice shelves, the Ross and Filchner-Ronne, could reach tipping points at around 4°C and 5.5°C of warming, new research finds, but rapid emissions cuts could prevent\n\n[7] KVCR Public Media (kvcr.org)\n## After 8 days on the lam in an Indian forest, an escaped tiger has been captured Chandelis Duster | Dec 13, 2026, 10:28 PM UTC The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials. ... A\n\n[8] The Brief, 13 December 2026 | Kairos Reports (kairosreports.com)\nAccording to Bloomberg Politics, President Donald Trump signed federal spending legislation that avoids a US government shutdown and funds most agencies through March 19. Al Jazeera English described it as a three-month ... The story is developing.\n\n[9] World roundup: Trump’s G20 opens in Miami as Russia hits Ukraine’s power grid – kassmtvusa.com (kassmtvusa.com)\nRussian drones and missiles damaged critical infrastructure in six Ukrainian regions overnight into Sunday, Zelenskyy said. The Zhytomyr region lost power completely and eight other regions had local cuts, Reuters reported. ... Zelenskyy said Russia had\n\n[10] Argus Overwatch · 13 Dec 2026 (argusoverwatch.com)\nSerbia began three days of national mourning on Sunday after a series of explosions at an explosives factory near Belgrade killed 13 people and injured more than 1,700. ... The dead included a police officer and a firefighter. Officials reported 1,772",
+  "hash": "37899c131e0214c77c49df9f91ffbe3d195a0e72a9bf19aebeb5d38ff8cab64a",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 13, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-14T01:04:08+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Fed chair says inflation erodes consumers’ 'sense of well-being' as central bank moves to curb price growth | Fox Business",
+    "url": "https://www.foxbusiness.com/economy/fed-chair-kevin-warsh-says-rate-hike-aims-protect-americans-buying-power",
+    "source": "foxbusiness.com",
+    "published": "",
+    "excerpt": "The Fed hiked the benchmark federal funds rate by 25 basis points on Wednesday as policymakers focus on bringing inflation back to its 2% target. The most recent ... \"Inflation erodes people's sense of well-being. That's what I said in my remarks. To make it concrete for the economists among us, it erodes their purchasing power,\" Warsh said."
+   },
+   {
+    "title": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
+    "url": "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "WASHINGTON (AP) — U.S. inflation remained elevated last month as the cost of food and rent rose, keeping pressure on household budgets and the Federal Reserve. The consumer price index increased 3.7% in November from a year ago, the Labor Department said Thursday. That was down from about 4% in October. An 8.6% drop in gasoline prices helped pull the overall consumer price index down 0.1% from October to November. Prices for used cars and clothing also fell. Yet consumer prices continue to rise faster than average weekly pay, leaving many households struggling to pay bills. Inflation-adjusted weekly earnings dropped 0.4%"
+   },
+   {
+    "title": "Inflation stays elevated in November, Dow plunges 1,500 points - ABC News",
+    "url": "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443",
+    "source": "abcnews.com",
+    "published": "",
+    "excerpt": "Gross domestic product ... annualized rate of 4.3% over the three months ending in September, according to a revised estimate issued by the U.S. Commerce Department last month. That latest figure amounted to a sharp acceleration from solid annualized GDP"
+   },
+   {
+    "title": "US Inflation Cools as Energy Prices Weigh on Headline Figure - News and Statistics - IndexBox",
+    "url": "https://www.indexbox.io/blog/us-inflation-cools-as-energy-prices-weigh-on-headline-figure/",
+    "source": "indexbox.io",
+    "published": "",
+    "excerpt": "US consumer price inflation for November came in line with ... Apparel and medical care services each fell 0.1%. Upside pressure came from shelter, the largest component by weight, which rose 0.4% despite private-sector surveys pointing to cooling."
+   },
+   {
+    "title": "US consumer prices dip 0.1% month-on-month in November, up 3.7% year-on-year",
+    "url": "https://www.aa.com.tr/en/americas/us-consumer-prices-dip-01-month-on-month-in-november-up-37-year-on-year/4154681",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "The energy index fell 4.6% on the month after a 0.7% gain in October, led by an 8.6% drop in gasoline prices that more than offset increases in other major categories. ... The food index rose 0.5% in November, matching October's pace, as food at home"
+   },
+   {
+    "title": "Gasoline Price Drop Drives First Decline in US Consumer Prices Since June",
+    "url": "https://informationpress.net/newsfeed/gasoline-price-drop-drives-first-decline-in-us-consumer-prices-since-june-131535/",
+    "source": "informationpress.net",
+    "published": "",
+    "excerpt": "gasoline ... The Bureau of Labor Statistics noted gasoline prices fell 8.6% in November on a seasonally adjusted basis, after a 1.0% rise in October. On an unadjusted basis, ... , making it the largest driver of the overall decline in the all-items index."
+   },
+   {
+    "title": "US inflation eases to 3.7% as stocks slide on rate-hike fears",
+    "url": "https://www.macroherald.com/us-inflation-eases-to-3-7-as-stocks-slide-on-rate-hike-fears/",
+    "source": "macroherald.com",
+    "published": "",
+    "excerpt": "Equity markets fell sharply on expectations of further Federal Reserve rate hikes and on concerns over AI infrastructure spending. The Dow Jones lost 3.13%, the S&P 500 2.91% and the Nasdaq 3.03%. ... US household and nonprofit net worth fell by 1.3"
+   },
+   {
+    "title": "US CPI Falls 0.1% in November as Gasoline Drops 8.6% | FX Recap",
+    "url": "https://fxrecap.com/forex-news/top-stories/us-cpi-november-3-7-percent-gasoline-falls",
+    "source": "fxrecap.com",
+    "published": "",
+    "excerpt": "The BLS energy index dropped 4.6% in November after a 0.7% rise in October, and before seasonal adjustment petrol prices fell 11.3%. ... Households therefore saw cheaper fuel and dearer groceries at the same time, which is why the annual rate stayed at"
+   },
+   {
+    "title": "US November core CPI +0.2% vs +0.2% expected",
+    "url": "https://investinglive.com/news/us-november-core-cpi-vs-0-2-expected/",
+    "source": "investinglive.com",
+    "published": "",
+    "excerpt": "- Core CPI m/m vs +0.2% expected (prior +0.3%) - Core unrounded ... - Core CPI y/y 2.9% vs 2.8% expected (prior 2.6%) - Headline CPI -0.1% m/m vs -0.1% expected (prior +0.4%) - Unrounded -0.083% - Headline CPI 3.7% y/y vs 3.7% expected (prior 3.7%)"
+   },
+   {
+    "title": "BREAKING: US prices fell for the first time since June, but the dollar remains strong | XTB",
+    "url": "https://www.xtb.com/en/market-analysis/breaking-us-prices-fell-for-the-first-time-since-june-but-the-dollar-remains-strong",
+    "source": "xtb.com",
+    "published": "",
+    "excerpt": "The drop in prices is entirely due to energy. The energy index fell 4.6% MoM, with gasoline alone dropping 8.6% (and 11.3% without seasonal adjustment). Outside of fuel, price pressures have not eased. Food prices rose 0.5% MoM, including a 0.6% increase"
+   }
+  ],
+  "text": "[1] Fed chair says inflation erodes consumers’ 'sense of well-being' as central bank moves to curb price growth | Fox Business (foxbusiness.com)\nThe Fed hiked the benchmark federal funds rate by 25 basis points on Wednesday as policymakers focus on bringing inflation back to its 2% target. The most recent ... \"Inflation erodes people's sense of well-being. That's what I said in my remarks. To make it concrete for the economists among us, it erodes their purchasing power,\" Warsh said.\n\n[2] Inflation lingers at uncomfortable levels, challenging consumers and the Fed (apnews.com)\nWASHINGTON (AP) — U.S. inflation remained elevated last month as the cost of food and rent rose, keeping pressure on household budgets and the Federal Reserve. The consumer price index increased 3.7% in November from a year ago, the Labor Department said Thursday. That was down from about 4% in October. An 8.6% drop in gasoline prices helped pull the overall consumer price index down 0.1% from October to November. Prices for used cars and clothing also fell. Yet consumer prices continue to rise faster than average weekly pay, leaving many households struggling to pay bills. Inflation-adjusted …\n\n[3] Inflation stays elevated in November, Dow plunges 1,500 points - ABC News (abcnews.com)\nGross domestic product ... annualized rate of 4.3% over the three months ending in September, according to a revised estimate issued by the U.S. Commerce Department last month. That latest figure amounted to a sharp acceleration from solid annualized GDP\n\n[4] US Inflation Cools as Energy Prices Weigh on Headline Figure - News and Statistics - IndexBox (indexbox.io)\nUS consumer price inflation for November came in line with ... Apparel and medical care services each fell 0.1%. Upside pressure came from shelter, the largest component by weight, which rose 0.4% despite private-sector surveys pointing to cooling.\n\n[5] US consumer prices dip 0.1% month-on-month in November, up 3.7% year-on-year (aa.com.tr)\nThe energy index fell 4.6% on the month after a 0.7% gain in October, led by an 8.6% drop in gasoline prices that more than offset increases in other major categories. ... The food index rose 0.5% in November, matching October's pace, as food at home\n\n[6] Gasoline Price Drop Drives First Decline in US Consumer Prices Since June (informationpress.net)\ngasoline ... The Bureau of Labor Statistics noted gasoline prices fell 8.6% in November on a seasonally adjusted basis, after a 1.0% rise in October. On an unadjusted basis, ... , making it the largest driver of the overall decline in the all-items index.\n\n[7] US inflation eases to 3.7% as stocks slide on rate-hike fears (macroherald.com)\nEquity markets fell sharply on expectations of further Federal Reserve rate hikes and on concerns over AI infrastructure spending. The Dow Jones lost 3.13%, the S&P 500 2.91% and the Nasdaq 3.03%. ... US household and nonprofit net worth fell by 1.3\n\n[8] US CPI Falls 0.1% in November as Gasoline Drops 8.6% | FX Recap (fxrecap.com)\nThe BLS energy index dropped 4.6% in November after a 0.7% rise in October, and before seasonal adjustment petrol prices fell 11.3%. ... Households therefore saw cheaper fuel and dearer groceries at the same time, which is why the annual rate stayed at\n\n[9] US November core CPI +0.2% vs +0.2% expected (investinglive.com)\n- Core CPI m/m vs +0.2% expected (prior +0.3%) - Core unrounded ... - Core CPI y/y 2.9% vs 2.8% expected (prior 2.6%) - Headline CPI -0.1% m/m vs -0.1% expected (prior +0.4%) - Unrounded -0.083% - Headline CPI 3.7% y/y vs 3.7% expected (prior 3.7%)\n\n[10] BREAKING: US prices fell for the first time since June, but the dollar remains strong | XTB (xtb.com)\nThe drop in prices is entirely due to energy. The energy index fell 4.6% MoM, with gasoline alone dropping 8.6% (and 11.3% without seasonal adjustment). Outside of fuel, price pressures have not eased. Food prices rose 0.5% MoM, including a 0.6% increase",
+  "hash": "8dcbddfd08ba184bc77bd41d7c266c6cd2484663c01d97123ee407866fb9facf",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 13, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-14T01:04:22+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/13",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "A federal board created under a law President Trump signed is weeks from shutting down, with records from hundreds of civil rights cold cases awaiting review. Why it matters: Unless Congress acts, families denied justice could lose a dedicated avenue for"
+   },
+   {
+    "title": "What America wants from the new Congress, and thousands march for slain NYC chef: Weekend Rundown",
+    "url": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-13-rcna614090",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "Americans want the new Congress to bring change and a greater willingness to compromise to Washington, but disagree on what policies matter most, according to a new national NBC News Decision Desk Poll powered by SurveyMonkey. The new poll of U.S. adults, conducted from Nov. 16 to Dec. 7, finds sizable majorities of Americans want to end the war with Iran, roll back some of President Donald Trump’s tariffs, and support the general idea of “Medicare for All.” President Donald Trump's approval rating in the poll sat at 36%. NBC News But when asked to pick the top priority for Congress to address next year, five issues effectively tied: investigating Trump and his administration, limiting Trump’s executive powers, ending the war with Iran, reducing the federal deficit and immigration enforcement. Members of both political parties also want their leaders to find common ground. A majority of self-identified Republicans (56%) and an even higher share of Democrats (66%) say their own parties in Congress should compromise some of their positions to get things done."
+   },
+   {
+    "title": "Bipartisan megabill plan fails as lawmakers pass narrow spending bill",
+    "url": "https://thehill.com/homenews/senate/6276185-democrats-eye-new-victories/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "An ambitious bipartisan plan to attach multiple large legislative packages to a stopgap spending bill officially ended Friday, with Democrats forgoing smaller compromises with an eye toward bigger victories next year. The Senate passed a narrow continuing resolution (CR), extending government funding until mid-March but without adding any extra bills or policies that appealed to both parties. Negotiations on a larger package started out in good faith but fizzled throughout the week as Republicans and Democrats could not agree on language restricting funds going to President Trump’s war in Iran or how much to boost defense spending. The narrow package means Democrats did not get those restrictions written into law. But they also rejected the defense spending that Republicans wanted. It was a calculated risk, and while some members aren’t thrilled with the process, party leaders feel confident they will be able to get those same priorities and more next year."
+   },
+   {
+    "title": "Morning News Brief - The Center Voter",
+    "url": "https://centervoter.com/p/morning-news-brief-13f",
+    "source": "centervoter.com",
+    "published": "",
+    "excerpt": "The ... A spokesperson said the agency took “preventative action” and is looking for ways to restore access for state systems that have not been hit or are confirmed secure. ... The federal government has opened a criminal investigation into the attacks."
+   },
+   {
+    "title": "US news | US news | The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/13/all",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "- ### Democrats choose Philadelphia to host the party's 2028 national convention Democratic presidential pick will accept official nomination in city known as birthplace of American independence ... - - ### Judge blocks Trump’s DC golf course redo in"
+   },
+   {
+    "title": "Sunday, December 13, 2026 · Both Sides First",
+    "url": "https://bothsidesfirst.com/archive/2026-12-13/",
+    "source": "bothsidesfirst.com",
+    "published": "",
+    "excerpt": "- Gunman kills volunteer guard at Milwaukee mosque in what police call a targeted attack on Muslims ... - Federal prosecutors ask judge to ... - Trump to host Xi for dinner at end of Miami G20 summit; White House says it expects no announcements"
+   },
+   {
+    "title": "December 13, 2026",
+    "url": "https://politicalwire.com/2026/12/13/",
+    "source": "politicalwire.com",
+    "published": "",
+    "excerpt": "## Congress Poised to Abandon Hundreds of Civil Rights Cases ... “A federal board created under a law President Trump signed is weeks from shutting down, with records from hundreds of civil rights cold cases awaiting review,” Axios reports. “Unless"
+   },
+   {
+    "title": "Political news for Sunday, December 13, 2026 | Jamoke News",
+    "url": "https://jamoke.news/archive/2026-12-13",
+    "source": "jamoke.news",
+    "published": "",
+    "excerpt": "91 stories, ranked by how many outlets across the spectrum covered each one · Updated Dec 13, 2026, 7:27 PM ET 1. Judge orders D.C. golf course and park to remain open indefinitely 8 outlets ... Democrats choose Philadelphia to host the party's 2028"
+   },
+   {
+    "title": "How midterm losses are emboldening Republicans to push back against Trump : NPR",
+    "url": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "LIASSON: Right. It was struck in South Korea last year. And basically Trump had been threatening big 125% tariffs against Chinese goods. But then it turned out China had a lot of cards to play, and they played them. They said, OK, if you're going to raise tariffs, we are going to restrict our exports of rare-earth minerals to you. Rare-earth minerals are very important for a lot of things, including batteries. China has a corner on the rare-earth market. So at that point, Donald Trump backed down and decided not to put big tariffs on. But this truce did not address other, bigger problems between the two countries, like the trade imbalance or AI or nuclear weapons. RASCOE: AI and China are both things the current Congress and the incoming one are very interested in, as you mentioned before, and in a bipartisan way. LIASSON: That's right. Jensen Huang, the CEO of Nvidia, was fired, then reinstated at Trump's request. He had some very contentious hearings last week. He didn't satisfy anyone on either side of the aisle with his explanations of what he did or didn't know about the way his highly advanced chips had made their way to China. And just to give you an example of how unhappy members of Congress were with him, Pat Fallon of Texas - a Republican who's been very supportive of the president in the past - came out of the hearing saying he was sick to his stomach listening to Huang. He said, nothing in here made me feel better. It made me feel a lot worse. So Huang had his turn in the hot seat. Now it's Howard Lutnick's turn, the commerce secretary. He's going to have to explain why it took him so long to put certain companies on a blacklist or put export restrictions on high-quality chips. And remember, this is the Republicans holding these hearings. The Democrats don't even come into office till January. And I think Huang and Lutnick have both become proxies for Donald Trump's China policies, which now both Democrats and Republicans say is too accommodating to China. RASCOE: Well - and we seem to be hearing a lot more outspoken criticism of these policies from Republican lawmakers. LIASSON: That's right. I think it's an example of how, since the big losses in the midterms, Republicans have been more willing to push back against the president. The China hawks are coming out of the closet. They're - now that President Trump has been weakened, Republicans are sounding a lot more like Democrats. There's not a whole lot of daylight between the two parties on this. They want further restrictions on these high-powered chips to China. RASCOE: And do you think this will extend beyond China and AI - the criticisms, the willingness of Republicans to do that? LIASSON: I think it already has. You see Republicans pushing back against the war in Iran. Vice President Vance famously blamed the war for Republican losses in the midterms. You also see it at the Federal Reserve. Trump's own appointments have pushed back against him. He demanded that they lower rates. Instead, they raised them. There's also something else happening in Congress around corruption. Republicans have been pushing back for the first time against Trump's own family. The defense policy bill now includes a measure that would bar President Trump and his family from holding more than a 20% stake in projects that are financed by the export-import bank. So that's a real shift for Republicans. It tells you they got the message of the midterms. Voters said prices are very important, but so is corruption."
+   },
+   {
+    "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+    "url": "https://www.bbc.com/news/articles/cky86e85y1p2o",
+    "source": "bbc.com",
+    "published": "",
+    "excerpt": "T ... All 435 seats were up for election. The Democrats also won the Senate with a majority of 56-44 after picking up a string of victories in Republican strongholds, including Texas, Ohio, and Kansas - which last elected a Democrat almost 100 years ago."
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\nA federal board created under a law President Trump signed is weeks from shutting down, with records from hundreds of civil rights cold cases awaiting review. Why it matters: Unless Congress acts, families denied justice could lose a dedicated avenue for\n\n[2] What America wants from the new Congress, and thousands march for slain NYC chef: Weekend Rundown (nbcnews.com)\nAmericans want the new Congress to bring change and a greater willingness to compromise to Washington, but disagree on what policies matter most, according to a new national NBC News Decision Desk Poll powered by SurveyMonkey. The new poll of U.S. adults, conducted from Nov. 16 to Dec. 7, finds sizable majorities of Americans want to end the war with Iran, roll back some of President Donald Trump’s tariffs, and support the general idea of “Medicare for All.” President Donald Trump's approval rating in the poll sat at 36%. NBC News But when asked to pick the top priority for Congress to …\n\n[3] Bipartisan megabill plan fails as lawmakers pass narrow spending bill (thehill.com)\nAn ambitious bipartisan plan to attach multiple large legislative packages to a stopgap spending bill officially ended Friday, with Democrats forgoing smaller compromises with an eye toward bigger victories next year. The Senate passed a narrow continuing resolution (CR), extending government funding until mid-March but without adding any extra bills or policies that appealed to both parties. Negotiations on a larger package started out in good faith but fizzled throughout the week as Republicans and Democrats could not agree on language restricting funds going to President Trump’s war in …\n\n[4] Morning News Brief - The Center Voter (centervoter.com)\nThe ... A spokesperson said the agency took “preventative action” and is looking for ways to restore access for state systems that have not been hit or are confirmed secure. ... The federal government has opened a criminal investigation into the attacks.\n\n[5] US news | US news | The Guardian (theguardian.com)\n- ### Democrats choose Philadelphia to host the party's 2028 national convention Democratic presidential pick will accept official nomination in city known as birthplace of American independence ... - - ### Judge blocks Trump’s DC golf course redo in\n\n[6] Sunday, December 13, 2026 · Both Sides First (bothsidesfirst.com)\n- Gunman kills volunteer guard at Milwaukee mosque in what police call a targeted attack on Muslims ... - Federal prosecutors ask judge to ... - Trump to host Xi for dinner at end of Miami G20 summit; White House says it expects no announcements\n\n[7] December 13, 2026 (politicalwire.com)\n## Congress Poised to Abandon Hundreds of Civil Rights Cases ... “A federal board created under a law President Trump signed is weeks from shutting down, with records from hundreds of civil rights cold cases awaiting review,” Axios reports. “Unless\n\n[8] Political news for Sunday, December 13, 2026 | Jamoke News (jamoke.news)\n91 stories, ranked by how many outlets across the spectrum covered each one · Updated Dec 13, 2026, 7:27 PM ET 1. Judge orders D.C. golf course and park to remain open indefinitely 8 outlets ... Democrats choose Philadelphia to host the party's 2028\n\n[9] How midterm losses are emboldening Republicans to push back against Trump : NPR (npr.org)\nLIASSON: Right. It was struck in South Korea last year. And basically Trump had been threatening big 125% tariffs against Chinese goods. But then it turned out China had a lot of cards to play, and they played them. They said, OK, if you're going to raise tariffs, we are going to restrict our exports of rare-earth minerals to you. Rare-earth minerals are very important for a lot of things, including batteries. China has a corner on the rare-earth market. So at that point, Donald Trump backed down and decided not to put big tariffs on. But this truce did not address other, bigger problems …\n\n[10] Republicans win last two House seats of midterms following Louisiana runoffs (bbc.com)\nT ... All 435 seats were up for election. The Democrats also won the Senate with a majority of 56-44 after picking up a string of victories in Republican strongholds, including Texas, Ohio, and Kansas - which last elected a Democrat almost 100 years ago.",
+  "hash": "d6c713118fcea02ae4aab96d0d31cb968c5781b1cff611a723fe631911564bcf",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 13, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-14T01:04:38+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Entertainment news, celebrity news, celebrity pics, entertainment stories - UPI.com",
+    "url": "https://www.upi.com/Entertainment_News/",
+    "source": "upi.com",
+    "published": "",
+    "excerpt": "Dermot Mulroney happy to reunite with old 'Young Guns,' 'Family Stone' friends NEW YORK, Dec. 13 (UPI) -- 2026 has been a year of re-connection for Hollywood actor Dermot Mulroney. ... 'Zero A.D.: The Birth of Christ' tops North American box office"
+   },
+   {
+    "title": "December 13, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/13/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "### What time does 'The Gilded Age' come out? ... ### When does 'Harry Potter and the Philosopher's Stone' come out on HBO? ... ### Charlie Bushnell ... ### Where to watch Season 4 of 'From': Netflix/MGM+ streaming info By Josh Sorokach • Dec."
+   },
+   {
+    "title": "Entertainment News Today (Dec 13): Entertainment News: Music, Movies & Streaming",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "## Top stories - Black Sabbath's Tony Iommi, 78, releases first solo album in decades called 'From the Dark'. ... - Christmas movie filmed at ... - Azealia Banks' Manhattan concert postponed following outrage over racist remarks about murdered chef."
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 11:57 a.m. EST | Entertainment | cadillacnews.com",
+    "url": "https://www.cadillacnews.com/ap/entertainment/ap-entertainment-summarybrief-at-11-57-a-m-est/article_bf36f472-3217-5106-ae52-4a1f6c3d4285.html",
+    "source": "cadillacnews.com",
+    "published": "",
+    "excerpt": "- Dec 13, 2026 - Dec 13, 2026 Updated 1 hr ago Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87 LOS ANGELES (AP) — Lee Majors, who as “The Six Million Dollar Man” and “The Fall Guy” was among the biggest stars in television and American pop culture in the 1970s and '80s, has died. He was 87. His wife says in a statement that Majors died while surrounded by love on Saturday. The cause of death was not announced. Majors became a major star as the title character in “The Six Million Dollar Man,” playing Steve Austin, an injured astronaut who becomes a superpowered cyborg. His stardom continued into the 1980s when he played the lead role in the ABC hit “The Fall Guy.” Yo-Yo Ma brings a cello and whiteboard to surprise concert in Michigan ANN ARBOR, Mich. (AP) — Yo-Yo Ma played a surprise concert on the University of Michigan campus. The renowned 71-year-old cellist also produced a whiteboard and fielded a number of questions Friday as part of an impromptu “ask me anything” session. ... NBC celebrates its 100th birthday party with reunions, skits, music and a pony NBC celebrated its 100th birthday with a star-studded live event featuring reunions, performances and tributes. The celebration, aired from the Dolby Theatre in Los Angeles, includes appearances by Tina Fey, Amy Poehler, and Mel Brooks. The night highlights iconic shows like \"Friends,\" \"ER,\" and \"The Office,\" with special tributes to Matthew Perry. Hoda Kotb interviews \"ER\" cast members, while Jimmy Fallon and The Roots perform TV theme songs. The event also features reunions from \"Seinfeld,\" \"Parks and Recreation,\" and \"Cheers.\" Queen Latifah and others perform to close the show, celebrating NBC's legacy. ... LOS ANGELES (AP) — The iconic 1931 films “Dracula” and “Frankenstein” are set to enter the U.S. public domain in 2027. ... Doechii sued by singer Gotye, who says in $10M suit he hasn't been paid for sample on her 'Anxiety' LOS ANGELES (AP) — Gotye has sued Doechii and her record labels, claiming he hasn't been paid for the sampling of his hit song “Somebody That I Used To Know” in her track “Anxiety.” The lawsuit, filed in California, seeks at least $10 million. It argues this is a clear case of copyright infringement. Despite claims that the sample was legally cleared, Gotye says he hasn't received any payment. Doechii's song, which features the central riff from Gotye's hit, was re-released in 2025 and became a success. The lawsuit alleges that negotiations for a license were incomplete, and financial terms were never finalized."
+   },
+   {
+    "title": "Entertainment | winchesterstar.com",
+    "url": "https://www.winchesterstar.com/wire/entertainment/",
+    "source": "winchesterstar.com",
+    "published": "",
+    "excerpt": "### On cusp of 'Dunesday,' 'Zero A.D.' ends No. 1 reign of 'Hunger Games' at box office - By JAKE COYLE - AP Film Writer The Christian drama “Zero A.D.: The Birth of Christ” unseated “The Hunger Games: Sunrise on the Reaping” atop the box office over the weekend, ending the dystopian prequel’s three-week reign as the No. 1 movie. According to studio estimates Sunday, the Angel Studios release opened with $14 million and topped ticket sales. But most eyes weren’t on this weekend’s relatively minor offerings. Theaters are bracing for the coming releases of “Avengers: Doomsday” and “Dune: Part Three” next weekend. It's a confluence expected to produce a historically massive moviegoing weekend."
+   },
+   {
+    "title": "Entertainment | FOX 29 Philadelphia",
+    "url": "https://www.fox29.com/tag/entertainment",
+    "source": "fox29.com",
+    "published": "",
+    "excerpt": "December 13, 2026 3:51pm EST ... ### Deen Castronovo, longtime drummer for Journey, dies at 62 December 13, 2026 12:39pm EST Deen Castronovo, the longtime drummer for Journey who announced his departure from the band just days ago, has died. ... ###"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4020505-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Temasek, Universal Music Group launch $800 ‌million venture to invest in Chinese music catalogues Singapore's state ... The venture, Strait Music, will acquire and develop catalogues to increase their value, the companies said in a joint statement."
+   },
+   {
+    "title": "Celebs & TV News, December 13, 2026: TV & Celebrity News",
+    "url": "https://todayin.email/e/t-celebs-and-tv/2026-12-13",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "## Top stories - BuzzFeed TV launches free streaming service with new content lineup available now. BuzzFeed - BBC claims seven of UK's ten most-watched series in 2026, dominating viewership rankings. Broadband TV News ... - Justin Timberlake doc"
+   },
+   {
+    "title": "Prince Mario-Max Schaumburg-Lippe: Newsroom Wire - 21 Confirmed Entertainment Developments for December 13 - The American Newsroom",
+    "url": "https://theamericannewsroom.com/hottest-entertainment-celebrity-news-december-13-2026/",
+    "source": "theamericannewsroom.com",
+    "published": "",
+    "excerpt": "## Avengers: Doomsday presales pass $400 million worldwide Avengers: Doomsday presales have passed $400 million worldwide ahead of the December 18 opening, with North American presales past $150 million. The world premiere is Monday, December 14 at the Intuit Dome in Los Angeles, exhibitors are programming 36-hour marathon blocks, and Robert Downey Jr. returns as Doctor Doom for directors Anthony and Joe Russo. ## Dune: Part Three tracks toward a franchise-best opening Dune: Part Three tracks at $91 million to $109 million for its December 18 domestic opening, a franchise best past Dune: Part Two’s $82.5 million. Denis Villeneuve’s finale holds an exclusive three-week IMAX window on 1,887 screens, and more than $30 million of IMAX tickets are already sold in the United States. ## Beyond the Spider-Verse trailer sets the animated record The first trailer for Spider-Man: Beyond the Spider-Verse drew 272.5 million views in 24 hours, the biggest animated trailer launch ever, passing Moana 2 and Inside Out 2. Shameik Moore leads the voice cast, and the trilogy finale, the first animated film shot for IMAX, opens June 18, 2027. ## Cate Blanchett steps into live action in the Dragon 2 trailer The live-action How to Train Your Dragon 2 trailer, released December 10, runs 2 minutes 22 seconds and introduces Cate Blanchett as Valka in person, the role she voiced in the animated films. Mason Thames, Gerard Butler and Nico Parker star for director Dean DeBlois, and the sequel opens June 11, 2027. ## Toy Story 5 crosses $1.15 billion worldwide Toy Story 5 has crossed $1.15 billion worldwide on a $250 million budget, Disney’s biggest release of 2026. Its song I Knew It, I Knew You, by Taylor Swift and Jack Antonoff, holds a Golden Globe nomination, and the film is also nominated for Cinematic and Box Office Achievement. ... ## Eetha passes $11.3 million worldwide in ten days Shraddha Kapoor’s Eetha has passed $11.3 million worldwide in ten days, $10 million of it in India, becoming the 12th film of 2026 to reach that mark and the biggest solo-led theatrical release of Kapoor’s career. ... Houston singer Keara Alyse released Inner Loop on December 12, her first"
+   },
+   {
+    "title": "Entertainment News | ArcaMax Publishing",
+    "url": "https://www.arcamax.com/entertainment/entertainmenttoday/",
+    "source": "arcamax.com",
+    "published": "",
+    "excerpt": "J.K. Rowling says she will not be attending the premiere of the Harry Potter and the Philosopher's Stone TV series due to \"family stuff\". ... ## ... Denis Villeneuve is \"deeply happy and deeply excited\" about Robert Pattinson's casting as James Bond."
+   }
+  ],
+  "text": "[1] Entertainment news, celebrity news, celebrity pics, entertainment stories - UPI.com (upi.com)\nDermot Mulroney happy to reunite with old 'Young Guns,' 'Family Stone' friends NEW YORK, Dec. 13 (UPI) -- 2026 has been a year of re-connection for Hollywood actor Dermot Mulroney. ... 'Zero A.D.: The Birth of Christ' tops North American box office\n\n[2] December 13, 2026 | News Headlines | Decider (decider.com)\n### What time does 'The Gilded Age' come out? ... ### When does 'Harry Potter and the Philosopher's Stone' come out on HBO? ... ### Charlie Bushnell ... ### Where to watch Season 4 of 'From': Netflix/MGM+ streaming info By Josh Sorokach • Dec.\n\n[3] Entertainment News Today (Dec 13): Entertainment News: Music, Movies & Streaming (todayin.email)\n## Top stories - Black Sabbath's Tony Iommi, 78, releases first solo album in decades called 'From the Dark'. ... - Christmas movie filmed at ... - Azealia Banks' Manhattan concert postponed following outrage over racist remarks about murdered chef.\n\n[4] AP Entertainment SummaryBrief at 11:57 a.m. EST | Entertainment | cadillacnews.com (cadillacnews.com)\n- Dec 13, 2026 - Dec 13, 2026 Updated 1 hr ago Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87 LOS ANGELES (AP) — Lee Majors, who as “The Six Million Dollar Man” and “The Fall Guy” was among the biggest stars in television and American pop culture in the 1970s and '80s, has died. He was 87. His wife says in a statement that Majors died while surrounded by love on Saturday. The cause of death was not announced. Majors became a major star as the title character in “The Six Million Dollar Man,” playing Steve Austin, an injured astronaut who becomes a superpowered …\n\n[5] Entertainment | winchesterstar.com (winchesterstar.com)\n### On cusp of 'Dunesday,' 'Zero A.D.' ends No. 1 reign of 'Hunger Games' at box office - By JAKE COYLE - AP Film Writer The Christian drama “Zero A.D.: The Birth of Christ” unseated “The Hunger Games: Sunrise on the Reaping” atop the box office over the weekend, ending the dystopian prequel’s three-week reign as the No. 1 movie. According to studio estimates Sunday, the Angel Studios release opened with $14 million and topped ticket sales. But most eyes weren’t on this weekend’s relatively minor offerings. Theaters are bracing for the coming releases of “Avengers: Doomsday” and “Dune: Part …\n\n[6] Entertainment | FOX 29 Philadelphia (fox29.com)\nDecember 13, 2026 3:51pm EST ... ### Deen Castronovo, longtime drummer for Journey, dies at 62 December 13, 2026 12:39pm EST Deen Castronovo, the longtime drummer for Journey who announced his departure from the band just days ago, has died. ... ###\n\n[7] Reuters Entertainment News Summary | International (devdiscourse.com)\nTemasek, Universal Music Group launch $800 ‌million venture to invest in Chinese music catalogues Singapore's state ... The venture, Strait Music, will acquire and develop catalogues to increase their value, the companies said in a joint statement.\n\n[8] Celebs & TV News, December 13, 2026: TV & Celebrity News (todayin.email)\n## Top stories - BuzzFeed TV launches free streaming service with new content lineup available now. BuzzFeed - BBC claims seven of UK's ten most-watched series in 2026, dominating viewership rankings. Broadband TV News ... - Justin Timberlake doc\n\n[9] Prince Mario-Max Schaumburg-Lippe: Newsroom Wire - 21 Confirmed Entertainment Developments for December 13 - The American Newsroom (theamericannewsroom.com)\n## Avengers: Doomsday presales pass $400 million worldwide Avengers: Doomsday presales have passed $400 million worldwide ahead of the December 18 opening, with North American presales past $150 million. The world premiere is Monday, December 14 at the Intuit Dome in Los Angeles, exhibitors are programming 36-hour marathon blocks, and Robert Downey Jr. returns as Doctor Doom for directors Anthony and Joe Russo. ## Dune: Part Three tracks toward a franchise-best opening Dune: Part Three tracks at $91 million to $109 million for its December 18 domestic opening, a franchise best past Dune: Part …\n\n[10] Entertainment News | ArcaMax Publishing (arcamax.com)\nJ.K. Rowling says she will not be attending the premiere of the Harry Potter and the Philosopher's Stone TV series due to \"family stuff\". ... ## ... Denis Villeneuve is \"deeply happy and deeply excited\" about Robert Pattinson's casting as James Bond.",
+  "hash": "3a13ff7146c12c9eaa832f33770c6b6d051b06b77a07a5e82dc2d1f63fa04b59",
+  "notes": []
+ }
+}
