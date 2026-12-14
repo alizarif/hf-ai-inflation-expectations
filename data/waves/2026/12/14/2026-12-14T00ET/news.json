@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-14T05:04:53+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 14, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-14T05:04:53+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "The Hindu Morning Digest: December 14, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-14-2026/article71812507.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "Two workers have died and several others are feared trapped after an explosion occurred inside an underground coal mine on Sunday in the Asansol area in Pashchim Bardhaman district of West Bengal. Asansol Dakshin MLA and West Bengal Minister Agnimitra Paul"
+   },
+   {
+    "title": "Globe at a glance: From G-20 Summit at Trump’s home turf to US-China tensions",
+    "url": "https://www.firstpost.com/world/globe-at-a-glance-g-20-summit-trump-xi-meeting-us-china-tensions-india-canada-trade-deal-israel-netanyahu-protests-west-asia-crisis-14066480.html",
+    "source": "firstpost.com",
+    "published": "",
+    "excerpt": "India-Canada trade breakthrough: India and Canada announced the conclusion of trade talks over the weekend. The Comprehensive Economic Partnership Agreement (Cepa) would reduce or eliminate tariffs on 95 per cent of bilateral trade. As part of a broader"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 14-Xinhua",
+    "url": "https://english.news.cn/20261214/53afb8ed20b147a0ba9f612d8bfbf760/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "The death toll from an explosion at a Serbian military factory has risen to 13, local media reported on Sunday. Head of the Fire and Rescue Management Department Dragan Mikovic told reporters in Baric, a riverside settlement southwest of Belgrade, that"
+   },
+   {
+    "title": "Reuters World News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4020638-reuters-world-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Magnitude 5.6 earthquake hits Gansu in China, GFZ says An earthquake measuring 5.6 magnitude struck Gansu in China on Monday, the German Research Centre for Geosciences said. The quake hit at a depth of 10 km (6.21 miles), according to GFZ. Armed clashes disrupt MSF operations at Congo displacement camp Médecins Sans Frontières said on Sunday fighting between armed groups had reached its health post in Plaine ​Savo displacement camp in northeastern Democratic Republic of Congo, disrupting the charity's work and preventing the evacuation of two patients who later died. ... Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, Iran's Revolutionary Guards navy said in two separate statements, although the US Central Command said no ships were hit. \"NO ships have ever hit sea mines while transiting internationally recognised traffic lanes in the Strait of Hormuz,\" the command said on X. Serbia tightens security as death toll from blasts rises to 14 Serbian authorities said on Sunday that they had tightened security at key defence facilities after a series of blasts at an explosives factory killed 14 people, injured more than 1,700 and severely damaged hundreds of homes in a Belgrade suburb. The cause of the disaster at a facility run by a state-owned munitions and chemical manufacturing company was unclear, and authorities did not rule out sabotage, turning the investigation over to prosecutors for organised crime."
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 14",
+    "url": "https://english.kyodonews.net/articles/-/94401",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "TOKYO - Business confidence among major Japanese manufacturers improved to 27 in December from 24 three months earlier, the Bank of Japan's Tankan survey showed Monday. The ... It is expected to fall to 23 in three months, the central bank said."
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 14, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-14-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "a ... authorities ... Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Dec 13, Iran’s Revolutionary Guards navy said in two separate statements, although the US Central Command said no ships were hit."
+   },
+   {
+    "title": "International | Bangladesh Sangbad Sangstha (BSS)",
+    "url": "https://www.bssnews.net/international",
+    "source": "bssnews.net",
+    "published": "",
+    "excerpt": "#### Putin to expand hybrid attacks on NATO countries in 2027: UK forces chief ... #### 14 dead in earthquake in northwest China: state media ... #### Gaza civil defence ... #### Six soldiers killed in drone attack in Colombia amid wave of violence"
+   },
+   {
+    "title": "Morning Briefing: 5 Things to Know Today — December 14, 2026",
+    "url": "https://amk.news/article/morning-briefing-2026-12-14",
+    "source": "amk.news",
+    "published": "",
+    "excerpt": "British intelligence has issued an urgent warning that Russia is highly likely to intensify its war in Ukraine and launch a campaign of aggressive cyberattacks, sabotage, and kinetic actions against the United Kingdom and fellow NATO members in the coming"
+   },
+   {
+    "title": "World News Today: Serbia Blast, China Quake, Israel Protests | Globe TV",
+    "url": "https://globetv.app/news/world-news-24-hours-december-14-2026",
+    "source": "globetv.app",
+    "published": "",
+    "excerpt": "A 5.8-magnitude earthquake struck Huining county in Gansu province at 5:13 a.m. local time on Monday, killing at least 39 people and ... Thirty-seven died in Gansu and two in neighbouring Ningxia. Rescuers are searching for 41 people believed trapped."
+   },
+   {
+    "title": "Yonhap News Summary | Yonhap News Agency",
+    "url": "https://en.yna.co.kr/view/AEN20261214006100315",
+    "source": "en.yna.co.kr",
+    "published": "",
+    "excerpt": "SEOUL -- The Supreme Court on Monday finalized a nine-year prison sentence for former Interior Minister Lee Sang-min over his involvement in former President Yoon Suk Yeol's failed martial law bid. Lee was found guilty of playing a key role in an"
+   }
+  ],
+  "text": "[1] The Hindu Morning Digest: December 14, 2026 - The Hindu (thehindu.com)\nTwo workers have died and several others are feared trapped after an explosion occurred inside an underground coal mine on Sunday in the Asansol area in Pashchim Bardhaman district of West Bengal. Asansol Dakshin MLA and West Bengal Minister Agnimitra Paul\n\n[2] Globe at a glance: From G-20 Summit at Trump’s home turf to US-China tensions (firstpost.com)\nIndia-Canada trade breakthrough: India and Canada announced the conclusion of trade talks over the weekend. The Comprehensive Economic Partnership Agreement (Cepa) would reduce or eliminate tariffs on 95 per cent of bilateral trade. As part of a broader\n\n[3] Daily World Briefing, Dec. 14-Xinhua (english.news.cn)\nThe death toll from an explosion at a Serbian military factory has risen to 13, local media reported on Sunday. Head of the Fire and Rescue Management Department Dragan Mikovic told reporters in Baric, a riverside settlement southwest of Belgrade, that\n\n[4] Reuters World News Summary | International (devdiscourse.com)\nMagnitude 5.6 earthquake hits Gansu in China, GFZ says An earthquake measuring 5.6 magnitude struck Gansu in China on Monday, the German Research Centre for Geosciences said. The quake hit at a depth of 10 km (6.21 miles), according to GFZ. Armed clashes disrupt MSF operations at Congo displacement camp Médecins Sans Frontières said on Sunday fighting between armed groups had reached its health post in Plaine ​Savo displacement camp in northeastern Democratic Republic of Congo, disrupting the charity's work and preventing the evacuation of two patients who later died. ... Five tankers have …\n\n[5] Kyodo News Digest: Dec. 14 (english.kyodonews.net)\nTOKYO - Business confidence among major Japanese manufacturers improved to 27 in December from 24 three months earlier, the Bank of Japan's Tankan survey showed Monday. The ... It is expected to fall to 23 in three months, the central bank said.\n\n[6] While You Were Sleeping: 5 stories you might have missed, Dec 14, 2026 | The Straits Times (straitstimes.com)\na ... authorities ... Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Dec 13, Iran’s Revolutionary Guards navy said in two separate statements, although the US Central Command said no ships were hit.\n\n[7] International | Bangladesh Sangbad Sangstha (BSS) (bssnews.net)\n#### Putin to expand hybrid attacks on NATO countries in 2027: UK forces chief ... #### 14 dead in earthquake in northwest China: state media ... #### Gaza civil defence ... #### Six soldiers killed in drone attack in Colombia amid wave of violence\n\n[8] Morning Briefing: 5 Things to Know Today — December 14, 2026 (amk.news)\nBritish intelligence has issued an urgent warning that Russia is highly likely to intensify its war in Ukraine and launch a campaign of aggressive cyberattacks, sabotage, and kinetic actions against the United Kingdom and fellow NATO members in the coming\n\n[9] World News Today: Serbia Blast, China Quake, Israel Protests | Globe TV (globetv.app)\nA 5.8-magnitude earthquake struck Huining county in Gansu province at 5:13 a.m. local time on Monday, killing at least 39 people and ... Thirty-seven died in Gansu and two in neighbouring Ningxia. Rescuers are searching for 41 people believed trapped.\n\n[10] Yonhap News Summary | Yonhap News Agency (en.yna.co.kr)\nSEOUL -- The Supreme Court on Monday finalized a nine-year prison sentence for former Interior Minister Lee Sang-min over his involvement in former President Yoon Suk Yeol's failed martial law bid. Lee was found guilty of playing a key role in an",
+  "hash": "e5d884e8befa80276dd1ffb969edf8bffa020c2000bccf6208bfff9e921ef3e4",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 14, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-14T05:05:05+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "FOMC Summary of Economic Projections, December 2026 | FRED Blog",
+    "url": "https://fred.stlouisfed.org/blog/2026/12/fomc-summary-of-economic-projections-december-2026",
+    "source": "fred.stlouisfed.org",
+    "published": "",
+    "excerpt": "Posted on December 14, 2026 In a previous FRED Blog post, we discussed the Summary of Economic Projections (SEP) released by the FOMC this past September. In this blog post, we will again use ALFRED to compare the latest set of projections released in December 2026 with several of the recent projections for the unemployment rate, core personal consumption expenditures (PCE) inflation, real GDP growth, and the federal funds rate. It’s important to note that these projections represent neither a committee plan nor a decision on future policy. The first ALFRED graph, above, shows the unemployment rate projections for the fourth quarters of 2026, 2027, 2028, and 2029 according to the four most recent SEPs. Most recently, as shown by the blue bar, the median FOMC participant projects that the unemployment rate will average 4.1% in Q4 2026 and tick up to 4.2% by Q4 2027 where they expect it to remain through 2029. The projections show a labor market path that is very similar to the median projections from September. The second graph shows the median projections for core PCE inflation over the same period. Inflation projections for 2026 were generally unchanged, while the median FOMC participant now projects inflation to slow to 2.4% by 2027 and 2.2% by 2028, which is a slightly higher path than the September projection. The third graph, above, shows the median projections for real GDP growth. Growth projections for 2026 have been revised upward since September, from 2.3% to 2.9%. The projection for real GDP growth in 2027 is also slightly higher than it was in September, revised upward from 2.4% to 2.5%. Long-run growth was revised up to 2.2% from 2.0% in September. Our final graph shows the median participant’s projections of the federal funds rate. The median projection for the federal funds rate at the end of this year remains unchanged, but the for the end of 2027, the projected rate was revised to 4.6%, which is now 1.5% higher than what was projected in March of this year. The 2028 projection was revised up 0.2% to 4.1%, which is 1% higher than the projection in March. The long-run rate was also revised higher by 0.2% since September to 3.4%."
+   },
+   {
+    "title": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
+    "url": "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Inflation-adjusted weekly earnings dropped 0.4% last month from a year ago. Recent consumer confidence surveys show that Americans have developed a gloomy outlook on the economy, even as U.S. economic growth has been solid and the unemployment rate low."
+   },
+   {
+    "title": "Soft inflation report does little to reduce inflation concerns",
+    "url": "https://finance.yahoo.com/economy/policy/articles/soft-inflation-report-does-little-140833907.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "The national average gasoline price declined by about 11% in November, data from the US Energy Information Administration showed. ... The BLS did not publish the year-on-year CPI rate for October because last year's government shutdown prevented the"
+   },
+   {
+    "title": "Americans see inflation relief, care of falling energy prices",
+    "url": "https://www.axios.com/2026/12/10/inflation-consumer-price-index-november-2026",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "- Despite some cooling in November, several measures of underlying ... - Price pressures were also more widespread: Roughly 70% of the CPI basket is seeing annual inflation above 3% — up from 64% in September, according to calculations by William Blair."
+   },
+   {
+    "title": "Inflation remains stubbornly high as holiday shopping season hits",
+    "url": "https://www.washingtonpost.com/business/2026/12/10/consumer-prices-ease-slightly-offering-little-relief-consumers/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Despite the drop in prices at the pump, ... Software prices also continued to shoot up, rising more than 25 percent. Those categories are affected by the artificial intelligence technology boom, which is driving up costs for both businesses and consumers."
+   },
+   {
+    "title": "Consumer Price Index News Release - 2026 M11 Results",
+    "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+    "source": "bls.gov",
+    "published": "",
+    "excerpt": "CONSUMER PRICE INDEX - NOVEMBER 2026 The Consumer Price Index for All Urban Consumers (CPI-U) decreased 0.1 percent on a seasonally adjusted basis in November after rising 0.4 percent in October and 0.6 percent in September, the U.S. Bureau of Labor Statistics reported today. Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment. The energy index declined 4.6 percent over the month following a 0.7-percent increase in October. The index for gasoline fell 8.6 percent in November and was the largest contributor to the monthly all items decrease, more than offsetting increases in other major indexes. The food index increased 0.5 percent in November, as the food at home index rose 0.6 percent and the food away from home index increased 0.3 percent. The index for all items less food and energy rose 0.2 percent in November after rising 0.3 percent in each of the preceding 3 months. The shelter index rose 0.4 percent over the month. Other indexes that increased in November include household furnishings and operations, motor vehicle insurance, communication, personal care, and new vehicles. Conversely, the index for used cars and trucks and the index for apparel were among the few major indexes that decreased in November. The all items index rose 3.7 percent for the 12 months ending November. The all items less food and energy index rose 2.9 percent over the year. The energy index increased 13.9 percent over the 12 months ending in November. The food index increased 3.4 percent over the last year."
+   },
+   {
+    "title": "US inflation remains high, but lower gasoline prices offer some relief By Reuters",
+    "url": "https://www.investing.com/news/economy-news/us-inflation-remains-high-but-lower-gasoline-prices-offer-some-relief-5079522",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 10 (Reuters) - Monthly US consumer prices fell in November as gasoline prices retreated, but relief at the pump was partially offset by rising grocery bills, leaving inflation too high to deter the Federal Reserve from raising interest"
+   },
+   {
+    "title": "GMT EIGHT - Latest - Federal Reserve's Hammack: A succession of supply shocks could trigger inflation psychology.",
+    "url": "http://www.gmt8press.com/flash/detail/1558861",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "Cleveland Fed President Beth Hammack said she worries that a succession of supply shocks could cause businesses to develop an inflationary mindset, making it harder for policymakers to contain price pressures. ... \"One of the things I worry about is that because we've had these successive supply shocks, at some point businesses will start to develop an expectation that there will be more of these shocks coming and that prices will just keep going up,\" Hammack said."
+   },
+   {
+    "title": "GMT EIGHT - Latest - U.S. PPI posts largest increase since 2022, energy shock continues to pass through",
+    "url": "https://www.gmt8press.com/flash/detail/1558476",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "14/12/2026 U.S. producer prices rose in September at the fastest pace in more than four years, as the impact of higher energy costs rippled further through the economy. Data released Thursday by the U.S. Bureau of Labor Statistics showed that the producer price index rose 1.3% month over month in September, the largest increase since March 2022, and was up 6.3% year over year. Excluding food and energy, core PPI rose 0.7% month over month and 5% year over year. Both exceeded the expectations of all economists surveyed by Bloomberg. The report shows that while fuel prices are rising, underlying inflationary pressures remain firm. With the November midterm elections approaching, the cost of living is becoming a central issue for voters. The report may also keep Federal Reserve officials on a path of further interest rate hikes in the coming months, especially after another report on Wednesday showed that a key consumer price gauge rose more than expected in September."
+   },
+   {
+    "title": "GMT EIGHT - Latest - Federal Reserve Beige Book: U.S. economy expands modestly but inflationary pressures intensify; AI boosts productivity while dampening hiring demand at some firms",
+    "url": "http://www.gmt8press.com/flash/detail/1557012",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "Zhito Finance APP has learned that the latest Beige Book on economic conditions released by the Federal Reserve on Wednesday shows that U.S. economic activity generally continued to grow, but performance varied across regions, consumer spending was broadly weak, and the labor market changed little. At the same time, rising energy prices, tariffs, and climbing insurance costs continued to push up business operating costs, further intensifying inflationary pressure in some regions."
+   }
+  ],
+  "text": "[1] FOMC Summary of Economic Projections, December 2026 | FRED Blog (fred.stlouisfed.org)\nPosted on December 14, 2026 In a previous FRED Blog post, we discussed the Summary of Economic Projections (SEP) released by the FOMC this past September. In this blog post, we will again use ALFRED to compare the latest set of projections released in December 2026 with several of the recent projections for the unemployment rate, core personal consumption expenditures (PCE) inflation, real GDP growth, and the federal funds rate. It’s important to note that these projections represent neither a committee plan nor a decision on future policy. The first ALFRED graph, above, shows the …\n\n[2] Inflation lingers at uncomfortable levels, challenging consumers and the Fed (apnews.com)\nInflation-adjusted weekly earnings dropped 0.4% last month from a year ago. Recent consumer confidence surveys show that Americans have developed a gloomy outlook on the economy, even as U.S. economic growth has been solid and the unemployment rate low.\n\n[3] Soft inflation report does little to reduce inflation concerns (finance.yahoo.com)\nThe national average gasoline price declined by about 11% in November, data from the US Energy Information Administration showed. ... The BLS did not publish the year-on-year CPI rate for October because last year's government shutdown prevented the\n\n[4] Americans see inflation relief, care of falling energy prices (axios.com)\n- Despite some cooling in November, several measures of underlying ... - Price pressures were also more widespread: Roughly 70% of the CPI basket is seeing annual inflation above 3% — up from 64% in September, according to calculations by William Blair.\n\n[5] Inflation remains stubbornly high as holiday shopping season hits (washingtonpost.com)\nDespite the drop in prices at the pump, ... Software prices also continued to shoot up, rising more than 25 percent. Those categories are affected by the artificial intelligence technology boom, which is driving up costs for both businesses and consumers.\n\n[6] Consumer Price Index News Release - 2026 M11 Results (bls.gov)\nCONSUMER PRICE INDEX - NOVEMBER 2026 The Consumer Price Index for All Urban Consumers (CPI-U) decreased 0.1 percent on a seasonally adjusted basis in November after rising 0.4 percent in October and 0.6 percent in September, the U.S. Bureau of Labor Statistics reported today. Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment. The energy index declined 4.6 percent over the month following a 0.7-percent increase in October. The index for gasoline fell 8.6 percent in November and was the largest contributor to the monthly all items decrease, more than …\n\n[7] US inflation remains high, but lower gasoline prices offer some relief By Reuters (investing.com)\nWASHINGTON, Dec 10 (Reuters) - Monthly US consumer prices fell in November as gasoline prices retreated, but relief at the pump was partially offset by rising grocery bills, leaving inflation too high to deter the Federal Reserve from raising interest\n\n[8] GMT EIGHT - Latest - Federal Reserve's Hammack: A succession of supply shocks could trigger inflation psychology. (gmt8press.com)\nCleveland Fed President Beth Hammack said she worries that a succession of supply shocks could cause businesses to develop an inflationary mindset, making it harder for policymakers to contain price pressures. ... \"One of the things I worry about is that because we've had these successive supply shocks, at some point businesses will start to develop an expectation that there will be more of these shocks coming and that prices will just keep going up,\" Hammack said.\n\n[9] GMT EIGHT - Latest - U.S. PPI posts largest increase since 2022, energy shock continues to pass through (gmt8press.com)\n14/12/2026 U.S. producer prices rose in September at the fastest pace in more than four years, as the impact of higher energy costs rippled further through the economy. Data released Thursday by the U.S. Bureau of Labor Statistics showed that the producer price index rose 1.3% month over month in September, the largest increase since March 2022, and was up 6.3% year over year. Excluding food and energy, core PPI rose 0.7% month over month and 5% year over year. Both exceeded the expectations of all economists surveyed by Bloomberg. The report shows that while fuel prices are rising, …\n\n[10] GMT EIGHT - Latest - Federal Reserve Beige Book: U.S. economy expands modestly but inflationary pressures intensify; AI boosts productivity while dampening hiring demand at some firms (gmt8press.com)\nZhito Finance APP has learned that the latest Beige Book on economic conditions released by the Federal Reserve on Wednesday shows that U.S. economic activity generally continued to grow, but performance varied across regions, consumer spending was broadly weak, and the labor market changed little. At the same time, rising energy prices, tariffs, and climbing insurance costs continued to push up business operating costs, further intensifying inflationary pressure in some regions.",
+  "hash": "3bad1a4ed8c6e5b152eda2cc51b6208a7b4eaeb15544b70b2862b3e87bd2d0db",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 14, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-14T05:05:18+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/14",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## White House counsel clears Grenell of wrongdoing in pay-for-play case ... The White House counsel's office couldn't verify an explosive multimillion-dollar pay-for-play allegation that pitted two of President Trump's advisers against one another, Axios has learned. Why it matters: The finding is a win for Trump's former acting intelligence director Ric Grenell, who was accused in October by Alina Habba — the president's former U.S. attorney for New Jersey — of swindling her new husband. ... Some union leaders are warning potential 2028 Democratic candidates to resist progressives' calls to stop data center development — or risk losing union workers' support. Why it matters: It's part of a larger fight among Democrats over how candidates in the next presidential election should confront concerns about data centers and AI. ... ## Congress poised to abandon hundreds of civil rights cold cases A man reading funeral announcements of four victims of a lynching in Monroe, Georgia, a notice from the US government threatens prosecution for anyone attempting to prevent a black person from voting, August 1946. The four victims were Roger and Dorothy Malcolm and George and Mae Murray Dorsey. A federal board created under a law President Trump signed is weeks from shutting down, with records from hundreds of civil rights cold cases awaiting review. Why it matters: Unless Congress acts, families denied justice could lose a dedicated avenue for discovering what authorities knew about racist killings — and why investigations failed to produce accountability."
+   },
+   {
+    "title": "Trump says U.S. could go on the 'offensive' against Iran",
+    "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "defense bill. ... Trump signed a stopgap bill on Saturday that averted a government shutdown, which left out the amendments advocated by Democrats to end funding for offensive military actions against Iran. ... forces involved in hostilities against Iran, unless authorized by Congress. Four Republicans joined in support of the"
+   },
+   {
+    "title": "Trump threatens to veto defense spending bill if ‘unpatriotic’ Democrats push to restrict Iran war funding | The Independent",
+    "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-veto-defense-bill-democrats-iran-war-b3101992.html",
+    "source": "independent.co.uk",
+    "published": "",
+    "excerpt": "Trump’s comments come as the House and Senate are poised to continue their year-end efforts to pass the annual National Defense Authorization Act, including a proposed amendment authored by Democratic Senators Tammy Duckworth, Tim Kaine, and Jeff Merkley"
+   },
+   {
+    "title": "Reuters US Domestic News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4020637-reuters-us-domestic-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Weakened Trump goes to G20 in Florida in search of win When US President Donald Trump hosts the G20 summit in Florida this week, there will be plenty of the imagery he savors: dining with world leaders, strolling with Chinese President Xi Jinping and projecting an aura of power. But behind the scenes Trump is in need of a headline-grabbing summit after devastating midterm election results left him weakened politically and cemented his standing as a lame-duck president with a hostile Democratic-controlled Congress looming. ... 'Lock the clock' effort to make daylight saving time permanent slows passage of US government funding bill A last-minute move to get rid ‌of daylight saving time complicated efforts in Congress on Friday to avert a government shutdown, delaying a vote that would extend funding past a midnight deadline. Republican and Democratic leaders said they wanted to quickly pass the spending bill and send it on to President Donald Trump to sign into law. But Republican Senator Rick Scott of Florida was pushing to attach ‌his \"Sunshine Protection Act,\" which would make daylight saving time permanent throughout the year, eliminating the twice-yearly switch to and from standard time. ... US House to consider measures to fix 'problems' with farm bill, Speaker Johnson says Republican US House Speaker Mike Johnson plans to hold votes early this week on legislation to \"fix problems\" in the farm bill recently passed by the ⁠chamber, he said on ​Sunday. The House of Representatives on Friday passed a farm bill negotiated by the House and Senate agriculture ⁠committees. Although the measure was approved by a wide margin, some conservatives opposed the bill in part because it lacked a provision to bar Chinese entities from buying US farmland. Judge deals blow to Trump's Washington golf course project A federal judge on Saturday indefinitely blocked President Donald Trump's plan to close a recreation area near the White House so he can turn it into a championship-style golf course, the latest setback for his campaign to redevelop the nation's capital. ⁠In a 67-page ruling, US District Judge Ana Reyes ordered Trump's administration to keep East Potomac Park, which includes a public golf course and a popular recreation track, open to the public while litigation over Trump's proposed construction project is pending. ... US judge blocks Trump rule ending housing aid for mixed immigration status families A federal judge on Friday blocked US President Donald Trump's administration from implementing a new rule that would end government housing subsidies for thousands of families with mixed immigration status nationwide. US District Judge Brian Murphy in Boston prevented the US Department of Housing and Urban Development's (HUD) rule from taking effect on Monday as scheduled, at the behest of tenant and immigrant rights groups that argued it would put thousands of people including children at risk of eviction. Republicans win Louisiana runoffs to settle final balance in US House Republicans won two runoff elections ⁠on Saturday for US House seats in Louisiana, settling the chamber's final partisan balance at an 85-seat majority for Democrats. US media projected victories for state Representative Gabe Firment in Louisiana's largely rural 5th Congressional District and state Senator Blake Miguez in the 6th Congressional District, which includes Baton Rouge. Both men had been favored to win their runoffs against Democratic opponents ⁠Patricia Moore and Chauna Banks."
+   },
+   {
+    "title": "Trump says he may veto defense spending bill if it restricts military action in Iran",
+    "url": "https://www.yahoo.com/news/articles/trump-says-may-veto-defense-021210093.html",
+    "source": "yahoo.com",
+    "published": "",
+    "excerpt": "DORAL, Florida, Dec 13 (Reuters) - US President Donald Trump said on Sunday he may veto a ‌defense authorization bill if it were to include restrictions ‌on the use of money for the war against Iran. This year's ​National Defense Authorization Act"
+   },
+   {
+    "title": "Live - IRGC claims attack on US base in Kuwait, Trump warns of new Iran strikes | Iran International",
+    "url": "https://www.iranintl.news/en/liveblog/202612126297",
+    "source": "iranintl.news",
+    "published": "",
+    "excerpt": "“The American-Zionist enemy, which has not learned from its repeated and heavy defeats, violated the airspace of Hengam Island late last night and carried out an unsuccessful airstrike against one of the island’s telecommunications towers,” the IRGC said."
+   },
+   {
+    "title": "Trump says US 'may go offensive' against Iran, 'finish it all off'",
+    "url": "https://aa.com.tr/en/americas/trump-says-us-may-go-offensive-against-iran-finish-it-all-off/4157751",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "US President Donald Trump said Sunday that he would likely veto a defense bill if it includes restrictions on military operations against Iran. Asked ... \"Why would the Democrats want us to lose a war that it's like impossible to lose?\" he added."
+   },
+   {
+    "title": "GMT EIGHT - Latest - US media: Trump responds to agents searching Omar's residence, says 'has nothing to do with me'",
+    "url": "https://gmteight.com/flash/detail/1553282",
+    "source": "gmteight.com",
+    "published": "",
+    "excerpt": "federal agents raiding the residence of Somali-born Democratic Representative Ilhan Omar,\" saying the matter \"has nothing to do with me.\" ... The reason for the search was a \"criminal fraud investigation\" into Omar's immigration documents, and the relevant"
+   },
+   {
+    "title": "New York Time Politics – MxInet.com",
+    "url": "https://www.mxinet.com/new-york-time-politics/",
+    "source": "mxinet.com",
+    "published": "",
+    "excerpt": "28 Democratic National Convention ... - Trump and ... by William J. ... As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup."
+   },
+   {
+    "title": "Senate Republicans Exempt Iran Blockade From Spending Bill, Thune Says - US News Pulse",
+    "url": "https://usnewspulse.com/congress/senate-republicans-exempt-iran-blockade-from-spending-bill-thune-says",
+    "source": "usnewspulse.com",
+    "published": "",
+    "excerpt": "Senate Majority Leader John Thune has refused to include limits on the Iran blockade in the government spending bill, killing the last legislative lever Congress had to force President Donald Trump to end the nearly five-month naval blockade of Iran. Thune"
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\n## White House counsel clears Grenell of wrongdoing in pay-for-play case ... The White House counsel's office couldn't verify an explosive multimillion-dollar pay-for-play allegation that pitted two of President Trump's advisers against one another, Axios has learned. Why it matters: The finding is a win for Trump's former acting intelligence director Ric Grenell, who was accused in October by Alina Habba — the president's former U.S. attorney for New Jersey — of swindling her new husband. ... Some union leaders are warning potential 2028 Democratic candidates to resist progressives' calls to …\n\n[2] Trump says U.S. could go on the 'offensive' against Iran (cnbc.com)\ndefense bill. ... Trump signed a stopgap bill on Saturday that averted a government shutdown, which left out the amendments advocated by Democrats to end funding for offensive military actions against Iran. ... forces involved in hostilities against Iran, unless authorized by Congress. Four Republicans joined in support of the\n\n[3] Trump threatens to veto defense spending bill if ‘unpatriotic’ Democrats push to restrict Iran war funding | The Independent (independent.co.uk)\nTrump’s comments come as the House and Senate are poised to continue their year-end efforts to pass the annual National Defense Authorization Act, including a proposed amendment authored by Democratic Senators Tammy Duckworth, Tim Kaine, and Jeff Merkley\n\n[4] Reuters US Domestic News Summary | International (devdiscourse.com)\nWeakened Trump goes to G20 in Florida in search of win When US President Donald Trump hosts the G20 summit in Florida this week, there will be plenty of the imagery he savors: dining with world leaders, strolling with Chinese President Xi Jinping and projecting an aura of power. But behind the scenes Trump is in need of a headline-grabbing summit after devastating midterm election results left him weakened politically and cemented his standing as a lame-duck president with a hostile Democratic-controlled Congress looming. ... 'Lock the clock' effort to make daylight saving time permanent …\n\n[5] Trump says he may veto defense spending bill if it restricts military action in Iran (yahoo.com)\nDORAL, Florida, Dec 13 (Reuters) - US President Donald Trump said on Sunday he may veto a ‌defense authorization bill if it were to include restrictions ‌on the use of money for the war against Iran. This year's ​National Defense Authorization Act\n\n[6] Live - IRGC claims attack on US base in Kuwait, Trump warns of new Iran strikes | Iran International (iranintl.news)\n“The American-Zionist enemy, which has not learned from its repeated and heavy defeats, violated the airspace of Hengam Island late last night and carried out an unsuccessful airstrike against one of the island’s telecommunications towers,” the IRGC said.\n\n[7] Trump says US 'may go offensive' against Iran, 'finish it all off' (aa.com.tr)\nUS President Donald Trump said Sunday that he would likely veto a defense bill if it includes restrictions on military operations against Iran. Asked ... \"Why would the Democrats want us to lose a war that it's like impossible to lose?\" he added.\n\n[8] GMT EIGHT - Latest - US media: Trump responds to agents searching Omar's residence, says 'has nothing to do with me' (gmteight.com)\nfederal agents raiding the residence of Somali-born Democratic Representative Ilhan Omar,\" saying the matter \"has nothing to do with me.\" ... The reason for the search was a \"criminal fraud investigation\" into Omar's immigration documents, and the relevant\n\n[9] New York Time Politics – MxInet.com (mxinet.com)\n28 Democratic National Convention ... - Trump and ... by William J. ... As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.\n\n[10] Senate Republicans Exempt Iran Blockade From Spending Bill, Thune Says - US News Pulse (usnewspulse.com)\nSenate Majority Leader John Thune has refused to include limits on the Iran blockade in the government spending bill, killing the last legislative lever Congress had to force President Donald Trump to end the nearly five-month naval blockade of Iran. Thune",
+  "hash": "c66fda3881fed333dd06d0001348f62636c3222137cce01f71677039d79721b1",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 14, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-14T05:05:30+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Marvel Studios Releases 'Avengers: Doomsday' Official Score Featuring 15-Minute \"Doctor Doom\" Track | Hypebeast",
+    "url": "https://hypebeast.com/2026/12/marvel-studios-avengers-doomsday-soundtrack-streaming-release",
+    "source": "hypebeast.com",
+    "published": "",
+    "excerpt": "Marvel Studios has officially dropped the *Avengers: Doomsday* soundtrack on streaming platforms ahead of the film’s debut. Composed by longtime Marvel Cinematic Universe veteran Alan Silvestri—whose previous franchise credits include *Captain America: The First Avenger*, *The Avengers*, *Avengers: Infinity War*, and *Avengers: Endgame*—the score offers an early musical preview of the upcoming release. “A palette of epic proportions and a creative team (Joe and Anthony Russo) who supported and encouraged me to ‘let my mind run wild.’ What could be better?” Silvestri said of the project. Notably, the soundtrack features a 15-minute cue titled “Doctor Doom” alongside the “Avengers: Doomsday End Credits” music and tracks like “We Are Avengers” and “New World?” Songwriter Sienna Spiro also contributes a haunting cover of Skeeter Davis’s 1962 classic “The End of the World,” recorded exclusively for the film."
+   },
+   {
+    "title": "Harry Styles Visits Sydney Opera House Ahead of Tour Finale",
+    "url": "https://au.rollingstone.com/music/music-news/harry-styles-enjoyed-a-sydney-opera-house-christmas-concert-ahead-of-his-final-australian-shows-104378/",
+    "source": "au.rollingstone.com",
+    "published": "",
+    "excerpt": "Harry Styles and Zoë Kravitz were among the audience members celebrating one of Sydney’s longest-running Christmas musical traditions over the weekend, attending a performance of Handel’s Messiah at the Sydney Opera House. Before taking to the stage himself at Accor Stadium on Saturday and Sunday night, Styles spent Friday evening on the other side of the stage, taking in a performance by Sydney Philharmonia Choirs alongside Kravitz. The concert brought together more than 700 performers under the baton of conductor and Associate Music Director Elizabeth Scott. Following the performance, which featured the iconic “Hallelujah” chorus, Styles and Kravitz headed backstage to meet Scott. ... Styles’ two stadium shows in Sydney brought the 2026 leg of his ‘Together, Together’ tour to a close, following a four-night run at Melbourne’s Marvel Stadium."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4020617-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "US guitarist and songwriter Tom Morello, known for his work with rock bands ⁠Rage Against the Machine and Audioslave, will perform at Brazilian President Luiz Inacio ​Lula da Silva's inauguration, the country's first lady announced on Saturday. ... Actor Lee Majors, who became one of the biggest stars in 1970s US television with ⁠the action series \"The Six Million Dollar Man\" and also scored TV successes in \"The ⁠Fall Guy\" and \"The ⁠Big Valley,\" has died at age 87. Majors \"passed away peacefully\" on Saturday, his wife Faith Majors said in ‌a statement ‌to US media outlets, without specifying ​a cause of death."
+   },
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "## Dwayne ... Mumbai, Dec 14 (IANS) Hollywood star Dwayne Johnson has described the upcoming final instalment of the ‘Jumanji’ franchise as an emotional farewell, saying the film pays tribute to late actor Robin Williams and the original ‘Jumanji’."
+   },
+   {
+    "title": "scenestr - This Week In Pop – 14 December 2026",
+    "url": "https://scenestr.com.au/music/this-week-in-pop-14-december-2026-20261214",
+    "source": "scenestr.com.au",
+    "published": "",
+    "excerpt": "This week, Olivia Rodrigo’s 'You Seem Pretty Sad For A Girl So In Love' scores its ninth non-consecutive week at #1 on the ARIA Albums Chart, making it her longest-running chart topper, while Parkway Drive land in the top 5. Three-time ARIA Award winners Parkway Drive debut at #3 with 'HOME – Live At The Sydney Opera House'. Recorded during a one-night-only show featuring a 70-piece orchestra in June 2025, it’s the Byron Bay metalcore band’s sixth top 10 album. On the Singles Chart, Jamie Miller’s 'Babydoll' spends its third non-consecutive week at #1. He is one of the few Welsh singers to reach the upper echelon of the charts, joining the likes of Tom Jones, Shirley Bassey, Duffy and Bonnie Tyler. ## Top 10 Albums 1. 'You Seem Pretty Sad For A Girl So In Love' – Olivia Rodrigo 2. 'The Art Of Loving' – Olivia Dean 3. 'Home – Live At The Sydney Opera House' – Parkway Drive 4. 'Kiss All The Time. Disco, Occasionally.' – Harry Styles 5. 'The Great Divide' – Noah Kahan 6. 'Don't Be Dumb' – A$AP Rocky 7. 'Visitor' – Sienna Spiro 8. 'Grand Theft Auto VI – The Album' – Soundtrack 9. 'Oh My Beloved' – Kings Of Leon 10. 'Dandelion' – Ella Langley ## Top 10 Singles 1. 'Babydoll' – Jamie Miller 2. 'Choosin' Texas' – Ella Langley 3. 'Man I Need' – Olivia Dean 4. 'Rein Me In' – Sam Fender, Olivia Dean 5. 'Stop The Wedding!' – Ashe 6. 'Housewife' – Tate McRae 7. 'Flower In A Hurricane' – Justice, Tame Impala, SZA, King Gizzard & The Lizard Wizard 8. 'Ordinary' – Alex Warren 9. 'Boston' – Stella Lefty 10. 'Nicole Kidman' – Adela"
+   },
+   {
+    "title": "Entertainment News Live Updates: शाहरुख खान की किंग के ट्रेलर को लेकर अपडेट, कोहली के शतक पर अनुष्का ने लुटाया प्यार",
+    "url": "https://www.newsnationtv.com/entertainment/entertainment-news-live-updates-shah-rukh-khan-king-bigg-boss-20-avengers-doomsday-14-december-2026-latest-news-in-hindi-12905750",
+    "source": "newsnationtv.com",
+    "published": "",
+    "excerpt": "शाहरुख खान की अपकमिंग फिल्म 'किंग' के ट्रेलर का फैंस बेसब्री से इंतजार कर रहे हैं. वहीं फिल्म के डायरेक्टर सिद्धार्थ आनंद ने ने एक्स पर पोस्ट कर ट्रेलर का काउंटडाउन शुरू कर दिया है. संडे को 'एक्सपर सिद्धार्थ आनंद ने एक पोस्ट शेयर किया, जिसमें लिखा था, \"O N"
+   },
+   {
+    "title": "Entertainment News Today (Dec 14): Entertainment This Week",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "## Top stories - Mick Jagger and Bruce Springsteen performed together at an all-star concert in New York. Variety - Don Toliver's album 'NITROUS' debuted at number one on the Billboard 200 chart. Billboard - Concert tour sales reached record levels in"
+   },
+   {
+    "title": "Song Hye-kyo, Gong Yoo Chase Success in 'Tantara' Part 2 Trailer - MK",
+    "url": "https://www.mk.co.kr/en/hot-issues/12233357",
+    "source": "mk.co.kr",
+    "published": "",
+    "excerpt": "Song Hye-kyo and Gong Yoo push relentlessly toward success, overcoming poverty and wounds. After releasing Part 1, Netflix has unveiled the trailer and press stills for Part 2 of its series \"Tantara.\" Set in South Korea's entertainment industry from the 1960s through the 1980s, when brutality and violence ran rampant, \"Tantara\" follows people who had little but dreamed of dazzling success and gave everything they had to pursue it. ... Minja decides to make Minhee, with ... Part 2 of \"Tantara\" will be released on Netflix on Dec. 18."
+   },
+   {
+    "title": "Shiloh Jolie makes surprising career move as she lands major new role",
+    "url": "https://www.hellomagazine.com/us/940642/shiloh-jolie-makes-surprising-career-move-as-she-lands-major-new-role/",
+    "source": "hellomagazine.com",
+    "published": "",
+    "excerpt": "Shiloh Jolie has stepped into the spotlight in recent days to take on the starring role in a new theatre production, following in the footsteps of her famous parents, Angelina Jolie and Brad Pitt. The 20-year-old took to the stage on December 11 and 12 at the Eastwood Performing Arts Center in Los Angeles to perform in a dance showcase titled *I Hope You Come With Me*, produced by her friend and classmate, Keoni. ... Shiloh, who has been working hard to further her dance career, performed in the music video for K-pop singer Dayoung's track \"What's A Girl To Do\" in 2026."
+   },
+   {
+    "title": "Celebs & TV News Today (Dec 14): Lee Majors, 'Six Million Dollar Man' Star, Dies at 87",
+    "url": "https://todayin.email/e/t-celebs-and-tv",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "## Top stories ... Yahoo - Apple TV's 'Slow Horses' reaches 700-day streaming milestone on the platform. Peradaban.id - Dick Van Dyke celebrates his 101st birthday with wife Arlene Silver. Yahoo - Apple TV's 'Widow's Bay' cast discuss finding audience"
+   }
+  ],
+  "text": "[1] Marvel Studios Releases 'Avengers: Doomsday' Official Score Featuring 15-Minute \"Doctor Doom\" Track | Hypebeast (hypebeast.com)\nMarvel Studios has officially dropped the *Avengers: Doomsday* soundtrack on streaming platforms ahead of the film’s debut. Composed by longtime Marvel Cinematic Universe veteran Alan Silvestri—whose previous franchise credits include *Captain America: The First Avenger*, *The Avengers*, *Avengers: Infinity War*, and *Avengers: Endgame*—the score offers an early musical preview of the upcoming release. “A palette of epic proportions and a creative team (Joe and Anthony Russo) who supported and encouraged me to ‘let my mind run wild.’ What could be better?” Silvestri said of the project. …\n\n[2] Harry Styles Visits Sydney Opera House Ahead of Tour Finale (au.rollingstone.com)\nHarry Styles and Zoë Kravitz were among the audience members celebrating one of Sydney’s longest-running Christmas musical traditions over the weekend, attending a performance of Handel’s Messiah at the Sydney Opera House. Before taking to the stage himself at Accor Stadium on Saturday and Sunday night, Styles spent Friday evening on the other side of the stage, taking in a performance by Sydney Philharmonia Choirs alongside Kravitz. The concert brought together more than 700 performers under the baton of conductor and Associate Music Director Elizabeth Scott. Following the performance, which …\n\n[3] Reuters Entertainment News Summary | International (devdiscourse.com)\nUS guitarist and songwriter Tom Morello, known for his work with rock bands ⁠Rage Against the Machine and Audioslave, will perform at Brazilian President Luiz Inacio ​Lula da Silva's inauguration, the country's first lady announced on Saturday. ... Actor Lee Majors, who became one of the biggest stars in 1970s US television with ⁠the action series \"The Six Million Dollar Man\" and also scored TV successes in \"The ⁠Fall Guy\" and \"The ⁠Big Valley,\" has died at age 87. Majors \"passed away peacefully\" on Saturday, his wife Faith Majors said in ‌a statement ‌to US media outlets, without specifying …\n\n[4] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\n## Dwayne ... Mumbai, Dec 14 (IANS) Hollywood star Dwayne Johnson has described the upcoming final instalment of the ‘Jumanji’ franchise as an emotional farewell, saying the film pays tribute to late actor Robin Williams and the original ‘Jumanji’.\n\n[5] scenestr - This Week In Pop – 14 December 2026 (scenestr.com.au)\nThis week, Olivia Rodrigo’s 'You Seem Pretty Sad For A Girl So In Love' scores its ninth non-consecutive week at #1 on the ARIA Albums Chart, making it her longest-running chart topper, while Parkway Drive land in the top 5. Three-time ARIA Award winners Parkway Drive debut at #3 with 'HOME – Live At The Sydney Opera House'. Recorded during a one-night-only show featuring a 70-piece orchestra in June 2025, it’s the Byron Bay metalcore band’s sixth top 10 album. On the Singles Chart, Jamie Miller’s 'Babydoll' spends its third non-consecutive week at #1. He is one of the few Welsh singers to …\n\n[6] Entertainment News Live Updates: शाहरुख खान की किंग के ट्रेलर को लेकर अपडेट, कोहली के शतक पर अनुष्का ने लुटाया प्यार (newsnationtv.com)\nशाहरुख खान की अपकमिंग फिल्म 'किंग' के ट्रेलर का फैंस बेसब्री से इंतजार कर रहे हैं. वहीं फिल्म के डायरेक्टर सिद्धार्थ आनंद ने ने एक्स पर पोस्ट कर ट्रेलर का काउंटडाउन शुरू कर दिया है. संडे को 'एक्सपर सिद्धार्थ आनंद ने एक पोस्ट शेयर किया, जिसमें लिखा था, \"O N\n\n[7] Entertainment News Today (Dec 14): Entertainment This Week (todayin.email)\n## Top stories - Mick Jagger and Bruce Springsteen performed together at an all-star concert in New York. Variety - Don Toliver's album 'NITROUS' debuted at number one on the Billboard 200 chart. Billboard - Concert tour sales reached record levels in\n\n[8] Song Hye-kyo, Gong Yoo Chase Success in 'Tantara' Part 2 Trailer - MK (mk.co.kr)\nSong Hye-kyo and Gong Yoo push relentlessly toward success, overcoming poverty and wounds. After releasing Part 1, Netflix has unveiled the trailer and press stills for Part 2 of its series \"Tantara.\" Set in South Korea's entertainment industry from the 1960s through the 1980s, when brutality and violence ran rampant, \"Tantara\" follows people who had little but dreamed of dazzling success and gave everything they had to pursue it. ... Minja decides to make Minhee, with ... Part 2 of \"Tantara\" will be released on Netflix on Dec. 18.\n\n[9] Shiloh Jolie makes surprising career move as she lands major new role (hellomagazine.com)\nShiloh Jolie has stepped into the spotlight in recent days to take on the starring role in a new theatre production, following in the footsteps of her famous parents, Angelina Jolie and Brad Pitt. The 20-year-old took to the stage on December 11 and 12 at the Eastwood Performing Arts Center in Los Angeles to perform in a dance showcase titled *I Hope You Come With Me*, produced by her friend and classmate, Keoni. ... Shiloh, who has been working hard to further her dance career, performed in the music video for K-pop singer Dayoung's track \"What's A Girl To Do\" in 2026.\n\n[10] Celebs & TV News Today (Dec 14): Lee Majors, 'Six Million Dollar Man' Star, Dies at 87 (todayin.email)\n## Top stories ... Yahoo - Apple TV's 'Slow Horses' reaches 700-day streaming milestone on the platform. Peradaban.id - Dick Van Dyke celebrates his 101st birthday with wife Arlene Silver. Yahoo - Apple TV's 'Widow's Bay' cast discuss finding audience",
+  "hash": "aa96eea633f2579fa90e775fcf69534e39d5c0fc0e03c456a13972bc3dac623e",
+  "notes": []
+ }
+}
