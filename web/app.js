@@ -18,10 +18,37 @@ const SERIES_COLORS = ["var(--c1)", "var(--c2)", "var(--c3)", "var(--c4)", "var(
 const f2 = d3.format(".2f"), s2 = d3.format("+.2f"), pct = d3.format(".0%"), usd = d3.format("$.2f"), usd3 = d3.format("$.3f"), int = d3.format(",.0f");
 const etFmt = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric" });
 const etDay = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", month: "short", day: "numeric" });
+const etMonth = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", month: "short", year: "numeric" });
+const PERIOD_LABEL = { wave: "Every wave", day: "Daily", week: "Weekly", month: "Monthly" };
+const PERIOD_NOUN = { wave: "wave", day: "day", week: "week", month: "month" };
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+
+/* Group waves into calendar periods (New York dates). Each period: {id, label, slot_utc, idx: [wave indices]}. */
+function periods(kind) {
+  const waves = S.index.waves;
+  if (kind === "wave") return waves.map((w, i) => ({ id: w.id, label: w.label, slot_utc: w.slot_utc, idx: [i] }));
+  const out = new Map();
+  waves.forEach((w, i) => {
+    const [y, m, d] = w.slot_et.slice(0, 10).split("-").map(Number);
+    let start, label;
+    if (kind === "day") { start = new Date(Date.UTC(y, m - 1, d, 12)); label = `${WEEKDAYS[start.getUTCDay()]} ${MONTHS[m - 1]} ${d}, ${y}`; }
+    else if (kind === "week") {
+      const t = new Date(Date.UTC(y, m - 1, d, 12));
+      start = new Date(+t - ((t.getUTCDay() + 6) % 7) * 864e5);
+      label = `Week of ${MONTHS[start.getUTCMonth()]} ${start.getUTCDate()}, ${start.getUTCFullYear()}`;
+    } else { start = new Date(Date.UTC(y, m - 1, 1, 12)); label = `${MONTHS[m - 1]} ${y}`; }
+    const id = start.toISOString().slice(0, 10);
+    if (!out.has(id)) out.set(id, { id, label, slot_utc: start.toISOString(), idx: [] });
+    out.get(id).idx.push(i);
+  });
+  return [...out.values()];
+}
+const meanOf = (xs) => { const v = xs.filter((x) => x != null); return v.length ? d3.mean(v) : null; };
 
 const S = {
   index: null, rows: new Map(), waveCache: new Map(),
-  ov: { q: "q4", split: "arm", model: -1, persona: -1, arm: -1, hidden: new Set() },
+  ov: { period: "wave", q: "q4", split: "arm", model: -1, persona: -1, arm: -1, hidden: new Set() },
   wv: { id: null, qHeat: "q4", aHeat: -1, qEff: "q4", aNews: "economy", qBins: "q2" },
 };
 
@@ -89,7 +116,7 @@ function measure(svg, texts, size = 12) {
 }
 
 /* ------------------------------------------------------------------ line chart over waves */
-function lineChart(box, { series, waves, unit, zeroLine = false }) {
+function lineChart(box, { series, waves, unit, zeroLine = false, monthly = false }) {
   box.replaceChildren();
   const W = box.clientWidth || 600, H = Math.round(Math.max(260, Math.min(400, W * 0.42)));
   const svg = d3.select(box).append("svg").attr("width", "100%").attr("viewBox", `0 0 ${W} ${H}`).attr("height", H);
@@ -118,15 +145,7 @@ function lineChart(box, { series, waves, unit, zeroLine = false }) {
   const nTicks = Math.max(2, Math.min(7, Math.floor((W - left - right) / 110)));
   const xt = times.length <= nTicks ? times : x.ticks(nTicks);
   g.selectAll("text.tx").data(xt).join("text").attr("x", x).attr("y", H - 8).attr("text-anchor", "middle").attr("font-size", 11)
-    .attr("fill", "var(--ink-3)").text((t) => (span > 3 * 864e5 ? etDay.format(t) : etFmt.format(t)));
-  // design changes
-  waves.forEach((w, i) => {
-    if (i > 0 && w.design !== waves[i - 1].design) {
-      const xm = (x(times[i]) + x(times[i - 1])) / 2;
-      g.append("line").attr("x1", xm).attr("x2", xm).attr("y1", 10).attr("y2", H - 30).attr("stroke", "var(--line-2)").attr("stroke-dasharray", "4 4");
-      g.append("text").attr("x", xm + 4).attr("y", 20).attr("font-size", 10.5).attr("fill", "var(--ink-3)").text(`design ${w.design.split("-").pop()}`);
-    }
-  });
+    .attr("fill", "var(--ink-3)").text((t) => (monthly ? etMonth.format(t) : span > 3 * 864e5 ? etDay.format(t) : etFmt.format(t)));
   const line = d3.line().defined((p) => p.v != null).x((p) => x(p.t)).y((p) => y(p.v));
   for (const s of vis) {
     const pts = s.points.map((p, i) => ({ t: times[i], v: p.v }));
@@ -215,23 +234,12 @@ function rowTable(table, cols, rows, onRow) {
 
 /* ================================================================== ALL WAVES */
 function renderOverview() {
-  const I = S.index, waves = I.waves, last = waves.at(-1), prev = waves.at(-2), wi = waves.length - 1;
+  const I = S.index, waves = I.waves, last = waves.at(-1);
   const totalTrials = d3.sum(waves, (w) => w.n_trials);
   $("ov-status").textContent = `Latest wave ${last.label} · ${waves.length} wave${waves.length === 1 ? "" : "s"} · ${int(totalTrials)} answers`;
   $("ov-lede").replaceChildren(
-    `Every four hours, ${last.models.length} AI models answer the New York Fed's inflation-expectations questions. In the latest wave, with no news they expect `,
-    el("b", { text: `${f2(last.none_q4)}%` }), " inflation over the next 12 months; economy news moves that by ", el("b", { text: `${s2(last.economy_q4)} pp` }),
-    ", politics news by ", el("b", { text: `${s2(last.politics_q4)} pp` }), " and the entertainment placebo by ",
-    el("b", { text: `${s2(last.entertainment_q4)} pp` }), ".");
-  const delta = (a, b) => (b == null || a == null ? null : `${s2(a - b)} vs previous wave`);
-  $("ov-tiles").replaceChildren(
-    tile("1-year expectation, no news", f2(last.none_q4), "%", delta(last.none_q4, prev?.none_q4)),
-    tile("Economy news effect", s2(last.economy_q4), "pp", delta(last.economy_q4, prev?.economy_q4)),
-    tile("Politics news effect", s2(last.politics_q4), "pp", delta(last.politics_q4, prev?.politics_q4)),
-    tile("Placebo effect", s2(last.entertainment_q4), "pp", "entertainment news"),
-    tile("5-year expectation, no news", f2(last.none_q5), "%", delta(last.none_q5, prev?.none_q5)),
-    tile("Answers fully valid", pct(last.share_ok), "", `latest wave · ${int(last.n_trials)} trials`),
-  );
+    `Every four hours, ${last.models.length} AI models answer the New York Fed's inflation-expectations questions.`);
+  seg("ov-period", PERIOD_LABEL, () => S.ov.period, (k) => { S.ov.period = k; drawOverviewCharts(); drawWaveTable(); });
   seg("ov-q", Object.fromEntries(Object.entries(Q).map(([k, v]) => [k, `${v.short} · ${v.label.split(",")[0].replace("Mean of the ", "").replace("Uncertainty of the ", "")}`])),
     () => S.ov.q, (k) => { S.ov.q = k; drawOverviewCharts(); });
   seg("ov-split", { arm: "Lines by news arm", persona: "Lines by persona", model: "Lines by model" }, () => S.ov.split, (k) => {
@@ -240,9 +248,34 @@ function renderOverview() {
   select("ov-model", [[-1, "All models"], ...I.models.map((m, i) => [i, m])], S.ov.model, (v) => { S.ov.model = +v; drawOverviewCharts(); });
   select("ov-persona", [[-1, "All personas"], ...I.personas.map((p, i) => [i, PERSONA_LABEL[p]])], S.ov.persona, (v) => { S.ov.persona = +v; drawOverviewCharts(); });
   select("ov-arm", [[-1, "All arms"], ...I.arms.map((a, i) => [i, ARM_SHORT[a]])], S.ov.arm, (v) => { S.ov.arm = +v; drawOverviewCharts(); });
+  drawWaveTable();
+  drawOverviewCharts();
+}
+
+function drawWaveTable() {
+  const waves = S.index.waves, kind = S.ov.period;
+  $("ov-table-title").textContent = kind === "wave" ? "Every wave" : `By ${PERIOD_NOUN[kind]}`;
+  $("ov-table-note").textContent = kind === "wave"
+    ? "Newest first. Times are the scheduled New York slot. Select a wave to open its full breakdown."
+    : `Newest first. Each row averages the waves in that ${PERIOD_NOUN[kind]} (New York dates); trials, rescaled lists and cost are totals.`;
+  if (kind !== "wave") {
+    const rows = periods(kind).map((P) => {
+      const ws = P.idx.map((i) => waves[i]), n = d3.sum(ws, (w) => w.n_trials);
+      const avg = (k) => meanOf(ws.map((w) => w[k]));
+      return { label: P.label, waves: ws.length, n_trials: n, share_ok: n ? d3.sum(ws, (w) => (w.share_ok ?? 0) * w.n_trials) / n : null,
+        n_flagged: d3.sum(ws, (w) => w.n_flagged || 0), none_q4: avg("none_q4"), economy_q4: avg("economy_q4"),
+        politics_q4: avg("politics_q4"), entertainment_q4: avg("entertainment_q4"), cost_usd: d3.sum(ws, (w) => w.cost_usd || 0) };
+    }).reverse();
+    rowTable($("ov-waves"), [
+      { label: PERIOD_NOUN[kind][0].toUpperCase() + PERIOD_NOUN[kind].slice(1), key: "label" }, { label: "Waves", key: "waves", fmt: int },
+      { label: "Trials", key: "n_trials", fmt: int }, { label: "Fully valid", key: "share_ok", fmt: pct }, { label: "Lists rescaled", key: "n_flagged", fmt: int },
+      { label: "1-yr, no news", key: "none_q4", fmt: f2 }, { label: "Economy effect", key: "economy_q4", fmt: s2 },
+      { label: "Politics effect", key: "politics_q4", fmt: s2 }, { label: "Placebo effect", key: "entertainment_q4", fmt: s2 }, { label: "Cost", key: "cost_usd", fmt: usd },
+    ], rows);
+    return;
+  }
   rowTable($("ov-waves"), [
     { label: "Wave (New York time)", get: (w) => el("a", { href: `#wave-${w.id}`, text: w.label }) },
-    { label: "Design", get: (w) => el("span", { class: "pill", text: w.design.split("-").pop() }) },
     { label: "Trials", key: "n_trials", fmt: int },
     { label: "Fully valid", key: "share_ok", fmt: pct },
     { label: "Lists rescaled", key: "n_flagged", fmt: int },
@@ -252,35 +285,36 @@ function renderOverview() {
     { label: "Placebo effect", key: "entertainment_q4", fmt: s2 },
     { label: "Cost", key: "cost_usd", fmt: usd },
   ], [...waves].reverse(), (w) => { location.hash = `#wave-${w.id}`; });
-  drawOverviewCharts();
 }
 
 function drawOverviewCharts() {
   const I = S.index, o = S.ov, waves = I.waves, q = o.q, W = waves.map((_, i) => i);
+  const P = periods(o.period), pv = (p, m, pe, a, qq) => meanOf(p.idx.map((w) => val(w, m, pe, a, qq)));
+  const monthly = o.period === "month";
   $("ov-model").disabled = o.split === "model";
   $("ov-persona").disabled = o.split === "persona";
   $("ov-arm").disabled = o.split === "arm";
   let items;
   if (o.split === "arm") items = I.arms.map((a, ai) => ({ key: a, label: ARM_SHORT[a], color: ARM_COLOR[a], dash: a === "none" ? "5 4" : null,
-    points: W.map((w) => ({ v: val(w, o.model, o.persona, ai, q) })) }));
+    points: P.map((p) => ({ v: pv(p, o.model, o.persona, ai, q) })) }));
   else if (o.split === "persona") items = I.personas.map((p, pi) => ({ key: p, label: PERSONA_LABEL[p], color: SERIES_COLORS[pi],
-    points: W.map((w) => ({ v: val(w, o.model, pi, o.arm, q) })) }));
+    points: P.map((p) => ({ v: pv(p, o.model, pi, o.arm, q) })) }));
   else items = I.models.map((m, mi) => ({ key: m, label: m, color: SERIES_COLORS[mi % 8],
-    points: W.map((w) => ({ v: val(w, mi, o.persona, o.arm, q) })) }));
+    points: P.map((p) => ({ v: pv(p, mi, o.persona, o.arm, q) })) }));
   const toggle = (k) => { o.hidden.has(k) ? o.hidden.delete(k) : o.hidden.add(k); drawOverviewCharts(); };
   legend("ov-legend", items, o.hidden, toggle);
-  lineChart($("ov-trend"), { series: items.filter((s) => !o.hidden.has(s.key)), waves, unit: Q[q].unit });
+  lineChart($("ov-trend"), { series: items.filter((s) => !o.hidden.has(s.key)), waves: P, unit: Q[q].unit, monthly });
 
   // effect over time (always by arm), honoring model + persona filters
   const eff = I.arms.slice(1).map((a) => {
     const ai = I.arms.indexOf(a);
-    return { key: a, label: ARM_SHORT[a], color: ARM_COLOR[a], points: W.map((w) => {
-      const v = val(w, o.model, o.persona, ai, q), b = val(w, o.model, o.persona, 0, q);
+    return { key: a, label: ARM_SHORT[a], color: ARM_COLOR[a], points: P.map((p) => {
+      const v = pv(p, o.model, o.persona, ai, q), b = pv(p, o.model, o.persona, 0, q);
       return { v: v == null || b == null ? null : v - b };
     }) };
   });
   legend("ov-eff-legend", eff.map((s) => ({ ...s, dot: false })), null, null);
-  lineChart($("ov-effect"), { series: eff, waves, unit: "pp", zeroLine: true });
+  lineChart($("ov-effect"), { series: eff, waves: P, unit: "pp", zeroLine: true, monthly });
 
   // model x arm heat, averaged over waves
   const rowsL = I.models.map((m, i) => [i, m]).concat([[-1, "All models"]]);
@@ -294,14 +328,14 @@ function drawOverviewCharts() {
     SD_QS.forEach((qq, j) => { out[qq] = d3.mean(waves, (w) => w.trial_sd?.[m]?.[j] ?? undefined) ?? null; });
     return out;
   }).filter((r) => SD_QS.some((qq) => r[qq] != null));
-  sdTable($("ov-sd"), sdRows, false);
+  sdTable($("ov-sd"), sdRows);
 }
 
 const SD_QS = ["q1", "q4", "q5", "q2_mean", "q3_mean"];
-function sdTable(table, rows, withIdentical) {
+function sdTable(table, rows) {
   const inner = rows.filter((r) => r.model !== "All models").flatMap((r) => SD_QS.map((q) => r[q])).filter((v) => v != null);
   const hi = d3.max(inner) || 1;
-  const heads = SD_QS.map((q) => Q[q].short).concat(withIdentical ? ["Q4 identical"] : []);
+  const heads = SD_QS.map((q) => Q[q].short);
   table.replaceChildren(
     el("thead", {}, el("tr", {}, el("th", { text: "Model" }), ...heads.map((h) => el("th", { text: h })))),
     el("tbody", {}, ...rows.map((r) => el("tr", { class: r.model === "All models" ? "all" : "" }, el("td", { text: r.model }),
@@ -309,8 +343,18 @@ function sdTable(table, rows, withIdentical) {
         const td = el("td", { text: r[q] == null ? "—" : f2(r[q]) });
         if (r[q] != null && r.model !== "All models") td.style.background = `color-mix(in srgb, var(--heat) ${Math.round(4 + 44 * r[q] / hi)}%, transparent)`;
         return td;
-      }),
-      ...(withIdentical ? [el("td", { text: r.identical_q4 == null ? "—" : pct(r.identical_q4) })] : [])))));
+      })))));
+}
+function identTable(table, rows) {
+  table.replaceChildren(
+    el("thead", {}, el("tr", {}, el("th", { text: "Model" }), ...SD_QS.map((q) => el("th", { text: Q[q].short })))),
+    el("tbody", {}, ...rows.map((r) => el("tr", { class: r.model === "All models" ? "all" : "" }, el("td", { text: r.model }),
+      ...SD_QS.map((q) => {
+        const v = r[`identical_${q}`] ?? (q === "q4" ? r.identical_q4 : null);
+        const td = el("td", { text: v == null ? "—" : pct(v) });
+        if (v != null && r.model !== "All models") td.style.background = `color-mix(in srgb, var(--heat) ${Math.round(4 + 44 * v)}%, transparent)`;
+        return td;
+      })))));
 }
 
 /* ================================================================== ONE WAVE */
@@ -335,23 +379,8 @@ async function renderWave(id) {
   $("wv-next").onclick = () => { location.hash = `#wave-${waves[idx + 1].id}`; };
   $("wv-title").textContent = w.label;
   const D = await loadWave(w.id);
-  const man = D.manifest, sm = D.summary;
-  const late = man.lateness_minutes != null ? `started ${Math.round(man.lateness_minutes)} min after the slot` : "";
-  $("wv-meta").textContent = [`ID ${w.id}`, `design ${man.design_version}`, `${man.trials} trials per cell`, late,
-    `news via ${[...new Set(Object.values(D.news_providers))].join(", ")}`].filter(Boolean).join(" · ");
-  $("wv-lede").replaceChildren("With no news the models expect ", el("b", { text: `${f2(sm.none_q4)}%` }),
-    " inflation over the next 12 months. Economy news moves that by ", el("b", { text: `${s2(sm.economy_q4)} pp` }),
-    ", politics news by ", el("b", { text: `${s2(sm.politics_q4)} pp` }), ", general news by ", el("b", { text: `${s2(sm.general_q4)} pp` }),
-    " and the entertainment placebo by ", el("b", { text: `${s2(sm.entertainment_q4)} pp` }), ".");
-  const flagText = sm.flag === "rescaled" ? `${sm.n_flagged} had a list rescaled to 100` : "";
-  $("wv-tiles").replaceChildren(
-    tile("Trials", int(sm.n_trials), "", "one conversation each"),
-    tile("All five answers valid", pct(sm.share_ok), "", flagText),
-    tile("1-year expectation, no news", f2(sm.none_q4), "%", ""),
-    tile("Economy news effect", s2(sm.economy_q4), "pp", "Q4 vs no news"),
-    tile("Placebo effect", s2(sm.entertainment_q4), "pp", "entertainment news"),
-    tile("Cost of the wave", usd3(sm.cost_usd), "", "API calls incl. searches"),
-  );
+  const man = D.manifest;
+  $("wv-meta").textContent = [`ID ${w.id}`, `${man.trials} trials per cell`].join(" · ");
   const qs = Object.fromEntries(Object.entries(Q).map(([k, v]) => [k, v.short]));
   seg("wv-q-heat", qs, () => S.wv.qHeat, (k) => { S.wv.qHeat = k; drawWaveHeat(idx, D); });
   seg("wv-a-heat", Object.fromEntries([[-1, "All arms"], ...I.arms.map((a, i) => [i, ARM_SHORT[a]])]), () => S.wv.aHeat, (k) => { S.wv.aHeat = +k; drawWaveHeat(idx, D); });
@@ -366,10 +395,11 @@ async function renderWave(id) {
     { label: "Model", key: "model" }, { label: "Q4 point", key: "q4", fmt: f2 }, { label: "Q2 mean", key: "q2_mean", fmt: f2 },
     { label: "Gap, 1 yr", key: "gap_1y", fmt: s2 }, { label: "Q5 point", key: "q5", fmt: f2 }, { label: "Q3 mean", key: "q3_mean", fmt: f2 },
     { label: "Gap, 5 yr", key: "gap_5y", fmt: s2 }, { label: "Chance of deflation, 1 yr", key: "p_deflation", fmt: (v) => `${d3.format(".1f")(v)}%` },
+    { label: "Chance of deflation, 5 yr", key: "p_deflation_5y", fmt: (v) => `${d3.format(".1f")(v)}%` },
   ], D.consistency);
   const sdRows = D.trial_sd ? [...D.trial_sd.slice(1), D.trial_sd[0]] : [];
-  sdTable($("wv-sd"), sdRows, true);
-  $("wv-qual-note").textContent = "One call per trial. A probability list that misses 100 is rescaled to 100 and counted as flagged; unreadable answers are invalid.";
+  sdTable($("wv-sd"), sdRows);
+  identTable($("wv-ident"), sdRows);
   rowTable($("wv-qual"), [
     { label: "Model", key: "model" }, { label: "All 5 valid", key: "share_ok", fmt: pct }, { label: "Q2 valid", key: "valid_q2", fmt: pct },
     { label: "Q3 valid", key: "valid_q3", fmt: pct }, { label: "Rescaled lists", key: "flagged", fmt: int },
@@ -381,7 +411,7 @@ async function renderWave(id) {
 
 function drawWaveHeat(wi, D) {
   const I = S.index, q = S.wv.qHeat, a = S.wv.aHeat;
-  $("wv-heat-note").textContent = `${Q[q].label} · ${a === -1 ? "all news arms" : ARM_LABEL[I.arms[a]]} · mean over trials, ${Q[q].unit === "pp" ? "percentage points" : "percent"}. Shading runs from the lowest to the highest cell.`;
+  $("wv-heat-note").textContent = `${Q[q].label} · ${a === -1 ? "all news arms" : ARM_LABEL[I.arms[a]]} · mean over trials, ${Q[q].unit === "pp" ? "percentage points" : "percent"}.`;
   const models = D.models.map((m) => [I.models.indexOf(m), m]).concat([[-1, "All models"]]);
   heatTable($("wv-heat"), models, I.personas.map((_, i) => i).concat([-1]), I.personas.map((p) => PERSONA_LABEL[p]).concat(["All personas"]),
     (m, p) => val(wi, m, p, a, q));
@@ -398,7 +428,7 @@ function drawWaveEffects(wi, D) {
 }
 function drawWaveNews(D) {
   const a = S.wv.aNews, items = D.news[a] || [];
-  $("wv-news-note").textContent = `${items.length} articles shown, identically, to every model in the ${ARM_SHORT[a].toLowerCase()} arm. Source: ${D.news_providers[a] || "—"}.`;
+  $("wv-news-note").textContent = `${items.length} articles shown, identically, to every model in the ${ARM_SHORT[a].toLowerCase()} arm.`;
   rowTable($("wv-news"), [
     { label: "#", get: (r) => items.indexOf(r) + 1 },
     { label: "Article", wrap: true, get: (r) => (r.url ? el("a", { href: r.url, target: "_blank", rel: "noopener", text: r.title }) : r.title) },
@@ -436,11 +466,16 @@ function renderMethod() {
   $("m-arms").replaceChildren(el("dl", { class: "kv" }, ...Object.entries(d.arms).flatMap(([k, v]) => [el("dt", { text: ARM_LABEL[k] || k }),
     el("dd", { text: v ? `Search: “${v.replace("{date}", "<wave date>")}”` : "No news at all." })])));
   $("m-system").textContent = d.system_prompt;
+  const exP = d.personas.household ? "household" : Object.keys(d.personas).find((k) => d.personas[k]);
+  const lastW = S.index.waves.at(-1), t = new Date(lastW.slot_utc);
+  const exDate = `${t.toLocaleDateString("en-US", { timeZone: "UTC", weekday: "long" })}, ${t.toLocaleDateString("en-US", { timeZone: "UTC", month: "long" })} ${t.getUTCDate()}, ${t.getUTCFullYear()}`;
+  const [pre, post] = d.system_prompt.replace("{date}", exDate).replace("{hour}", String(t.getUTCHours()).padStart(2, "0")).split("{persona}");
+  $("m-system-ex").replaceChildren(el("span", { class: "meta", text: `${PERSONA_LABEL[exP] || exP} persona, wave ${lastW.label}: ` }), el("br"),
+    (pre || "").trimEnd() + " ", el("b", { text: d.personas[exP] }), " " + (post || "").trimStart());
   $("m-answer").textContent = d.answer_instruction;
   $("m-questions").replaceChildren(...Object.entries(d.questions).map(([k, v]) => el("div", { class: "qblock" }, el("span", { class: "qid", text: k }), el("pre", { class: "qtext", text: v }))));
   const R = S.index.repo;
   $("m-links").replaceChildren(
-    el("a", { href: R, target: "_blank", rel: "noopener", text: "Repository ↗" }),
     el("a", { href: `${R}/tree/main/data/waves`, target: "_blank", rel: "noopener", text: "Wave folders ↗" }),
     el("a", { href: `${R}/tree/main/data/panel`, target: "_blank", rel: "noopener", text: "Monthly panel CSVs ↗" }),
     el("a", { href: `${R}/blob/main/data/waves_index.csv`, target: "_blank", rel: "noopener", text: "Wave index ↗" }),
