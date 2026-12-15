@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-15T13:04:27+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 15, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-15T13:04:27+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Putin faces European ire at G20, Judge orders FEMA to remove immigration enforcement rules in grants | AP News",
+    "url": "https://apnews.com/newsletter/morning-wire/december-15-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "A federal judge in Rhode ... * The order comes roughly one year after the same court deemed a nearly identical attempt to implement the conditions unlawful. In a 29-page order granting plaintiffs’ request for summary judgment, District Judge Mary S."
+   },
+   {
+    "title": "The 7 things to know for Tuesday December 15 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/15/7-things-know-tuesday-december-15/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: Kamala Harris poll; G-20 clashes; energy bill savings Today’s seven most important and ... **Most Democratic voters say Kamala Harris shouldn’t run in 2028. ** If Kamala Harris ran again, it would be her third try for the Oval Office."
+   },
+   {
+    "title": "AP Top Stories December 15",
+    "url": "https://www.yahoo.com/news/videos/ap-top-stories-december-15-104701228.html",
+    "source": "yahoo.com",
+    "published": "",
+    "excerpt": "President Donald Trump shrugged off criticism of Russian President Vladimir Putin at a news conference in Florida; People displaced by deadly earthquake in northwest China face freezing temperatures; Rescuers in India race to reach dozens of workers"
+   },
+   {
+    "title": "Morning Edition for December 15, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6031723/morning-edition-for-december-15-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### New York City subway attack arraignment ... ### Explosions in explosives factory in Serbia kill 14, displace thousands by Nick Thorpe, Leila Fadel 4 min ... ### California's Supreme Court set to reject Gov. ... ### Supreme Court leaves in"
+   },
+   {
+    "title": "Morning Briefing: Dec. 15, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "- Qatar-linked LNG carrier hit by unidentified object in Strait of Hormuz Qatar Gas Transport Company, Nakilat, said Tuesday its jointly owned liquefied natural gas carrier Al Kharsaah was hit by an unidentified object while transiting the Strait of Hormuz on Monday. No crew members were injured, the company on Tuesday shared a statement dated Dec. 14 on its website. The vessel sustained damage, with assessments underway to determine its extent. Checks for potential pollution or other environmental impacts were also continuing. Nakilat said it was in direct contact with the vessel’s ship manager to monitor the situation."
+   },
+   {
+    "title": "Up First briefing: G20; James Comey; Ten Commandments; Liang Jiecai : NPR",
+    "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "A federal judge has dismissed a criminal case against former FBI Director James Comey. He faced two counts of mishandling national defense information from his time as FBI director a decade ago. This was the third attempt by Trump's Justice Department to prosecute Comey, a vocal critic of Trump. ... The Supreme Court left Texas and Louisiana laws in place requiring the posting of the Ten Commandments in public school classrooms. Some parents have challenged the law, citing a 1980 Supreme Court ruling against such displays on the grounds of the Constitution's mandate for separation of church and state. The court did not provide an explanation, and there were no noted dissents. Similar laws in other states may be reviewed by the Supreme Court next term. ... Naizaya Gaddist is facing adult charges of second-degree murder as well as other charges. Prosecutors say Gaddist and another teen, who was 12 at the time, beat Liang, who died from his injuries on Dec. ... A 15-year-old girl was also arrested in connection with the fatal encounter and will remain"
+   },
+   {
+    "title": "Trump Xi Meeting At G20, Comey Prosecution Fails Again, SCOTUS Ten Commandments : Up First from NPR : NPR",
+    "url": "https://www.npr.org/2026/12/15/nx-s1-6079599/trump-xi-meeting-at-g20-comey-prosecution-fails-again-scotus-ten-commandments",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "A federal judge dismissed another criminal case against former FBI Director James Comey, marking the latest setback in the Trump Justice Department’s efforts to prosecute one of the president’s outspoken critics. The Supreme Court declined to hear"
+   },
+   {
+    "title": "Putin rejects criticism of Russian invasion of Ukraine | Morning News Bulletin 15 December 2026 | SBS News",
+    "url": "https://www.sbs.com.au/news/podcast-episode/putin-rejects-criticism-of-russian-invasion-of-ukraine-morning-news-bulletin-15-december-2026/ykhdcpgj8",
+    "source": "sbs.com.au",
+    "published": "",
+    "excerpt": "Snow and icy roads are making it difficult to reach ... But Chinese authorities say the main search operation is largely complete, with 99 people rescued from damaged buildings and more than 7-thousand-500 people provided with temporary shelter."
+   },
+   {
+    "title": "NEWSBRIEF: G20, COMEY PROSECUTION FAILS, SCOTUS 10 COMMANDMENTS : NPR",
+    "url": "https://www.npr.org/2026/12/15/nx-s1-6075964/newsbrief-g20-comey-prosecution-fails-scotus-10-commandments",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "December 15, 2026 4:08 AM ET By Michel Martin Trump is set to meet China's Xi in the second day of G20 summit, Judge dismisses case against ex-FBI director Comey, Supreme Court leaves in place laws requiring Ten Commandments in public schools."
+   },
+   {
+    "title": "Putin tells the G20 that Russia is open to peace with Ukraine : NPR",
+    "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "— Russian President Vladimir Putin told the world's top economies Monday that Moscow is open to a peaceful settlement with Ukraine, but he faced harsh criticism from European leaders who charged that he is the sole person responsible for the nearly"
+   }
+  ],
+  "text": "[1] Putin faces European ire at G20, Judge orders FEMA to remove immigration enforcement rules in grants | AP News (apnews.com)\nA federal judge in Rhode ... * The order comes roughly one year after the same court deemed a nearly identical attempt to implement the conditions unlawful. In a 29-page order granting plaintiffs’ request for summary judgment, District Judge Mary S.\n\n[2] The 7 things to know for Tuesday December 15 - The Washington Post (washingtonpost.com)\n# Catch up quickly: Kamala Harris poll; G-20 clashes; energy bill savings Today’s seven most important and ... **Most Democratic voters say Kamala Harris shouldn’t run in 2028. ** If Kamala Harris ran again, it would be her third try for the Oval Office.\n\n[3] AP Top Stories December 15 (yahoo.com)\nPresident Donald Trump shrugged off criticism of Russian President Vladimir Putin at a news conference in Florida; People displaced by deadly earthquake in northwest China face freezing temperatures; Rescuers in India race to reach dozens of workers\n\n[4] Morning Edition for December 15, 2026 : NPR (npr.org)\n### New York City subway attack arraignment ... ### Explosions in explosives factory in Serbia kill 14, displace thousands by Nick Thorpe, Leila Fadel 4 min ... ### California's Supreme Court set to reject Gov. ... ### Supreme Court leaves in\n\n[5] Morning Briefing: Dec. 15, 2026 (aa.com.tr)\n- Qatar-linked LNG carrier hit by unidentified object in Strait of Hormuz Qatar Gas Transport Company, Nakilat, said Tuesday its jointly owned liquefied natural gas carrier Al Kharsaah was hit by an unidentified object while transiting the Strait of Hormuz on Monday. No crew members were injured, the company on Tuesday shared a statement dated Dec. 14 on its website. The vessel sustained damage, with assessments underway to determine its extent. Checks for potential pollution or other environmental impacts were also continuing. Nakilat said it was in direct contact with the vessel’s ship …\n\n[6] Up First briefing: G20; James Comey; Ten Commandments; Liang Jiecai : NPR (npr.org)\nA federal judge has dismissed a criminal case against former FBI Director James Comey. He faced two counts of mishandling national defense information from his time as FBI director a decade ago. This was the third attempt by Trump's Justice Department to prosecute Comey, a vocal critic of Trump. ... The Supreme Court left Texas and Louisiana laws in place requiring the posting of the Ten Commandments in public school classrooms. Some parents have challenged the law, citing a 1980 Supreme Court ruling against such displays on the grounds of the Constitution's mandate for separation of church …\n\n[7] Trump Xi Meeting At G20, Comey Prosecution Fails Again, SCOTUS Ten Commandments : Up First from NPR : NPR (npr.org)\nA federal judge dismissed another criminal case against former FBI Director James Comey, marking the latest setback in the Trump Justice Department’s efforts to prosecute one of the president’s outspoken critics. The Supreme Court declined to hear\n\n[8] Putin rejects criticism of Russian invasion of Ukraine | Morning News Bulletin 15 December 2026 | SBS News (sbs.com.au)\nSnow and icy roads are making it difficult to reach ... But Chinese authorities say the main search operation is largely complete, with 99 people rescued from damaged buildings and more than 7-thousand-500 people provided with temporary shelter.\n\n[9] NEWSBRIEF: G20, COMEY PROSECUTION FAILS, SCOTUS 10 COMMANDMENTS : NPR (npr.org)\nDecember 15, 2026 4:08 AM ET By Michel Martin Trump is set to meet China's Xi in the second day of G20 summit, Judge dismisses case against ex-FBI director Comey, Supreme Court leaves in place laws requiring Ten Commandments in public schools.\n\n[10] Putin tells the G20 that Russia is open to peace with Ukraine : NPR (npr.org)\n— Russian President Vladimir Putin told the world's top economies Monday that Moscow is open to a peaceful settlement with Ukraine, but he faced harsh criticism from European leaders who charged that he is the sole person responsible for the nearly",
+  "hash": "d69fc9d2b77617149be49ed0227fd4c00657ab397cae4f5bfd9514e96b66ef66",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 15, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-15T13:04:41+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Inflation looms over holiday shopping, CNBC survey finds",
+    "url": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "The sound of jingle bells ringing this season for many shoppers may instead be cash registers tallying higher prices for holiday goods, according to the latest CNBC All-America Economic Survey. The survey of 1,000 registered voters nationwide found 71% saying they have already found or expect to find higher prices for their gifts this Christmas. That's up from 68% a year ago and 64% in 2024, though those earlier surveys were of all adults rather than registered voters. The survey, conducted Dec. 4 thru Dec. 8 with a margin of error of plus or minus 3.1 percentage points, found 16% of shoppers saying they expect to spend more this year, the same as last year. Meanwhile, 49% report plans to keep their spending for the season even with their spending from 2025 – up from 42% last year. The percentage spending less dropped to 34% from 41%. Among those spending more, 46% say it's because prices are higher. That's 10 percentage points more than a year ago. In 2019, before the pandemic, the number was just 6%. In fact, this is the first time that higher prices were cited in nearly equal measure by the survey respondents who named it as a reason they were spending less and among those who said they were spending more. Among those spending less, 45% say it's because of inflation, followed by 20% who say it's because they are being paid less. Before the pandemic, being paid less had been the top reason for reduced spending. \"People are starting to kind of build inflation into their thinking and into their habits in a way that was difficult for them to do for a long time,\" said Jay Campbell, partner at Hart Associates, the Democratic pollster for the survey. \"It's a little more baked into the cake now, perhaps than it was even as recently as last year.\" ... One upside for consumer spending this holiday season ... Still, the survey showed considerable concern about high prices, especially among lower-income households. Just 10% of households with incomes below $30,000 plan to spend more, compared with 19% of those with incomes greater than $100,000."
+   },
+   {
+    "title": "Treasury yields steady as traders brace for wholesale inflation data",
+    "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Treasury yields ... The latest monthly PPI print — which tracks wholesale prices, offering a snapshot of early-stage price pressures — is predicted to have fallen 0.2% last month, according to consensus estimates, having risen by 0.3% the previous month."
+   },
+   {
+    "title": "US Consumer Prices Dip 0.1% in November, but Annual Inflation Holds at 3.7% After Fed Hike",
+    "url": "https://www.vcpost.com/articles/131306/20261215/us-consumer-prices-dip-01-november-annual-inflation-holds-37-after-fed-hike.htm",
+    "source": "vcpost.com",
+    "published": "",
+    "excerpt": "Two details matter for reading the numbers correctly. The monthly change is seasonally adjusted, which smooths out normal patterns such as holiday shopping. The annual rate is not ... They measure different things and should not be compared directly."
+   },
+   {
+    "title": "US Producer Prices Set to Fall",
+    "url": "https://tradingeconomics.com/united-states/producer-price-inflation-mom/news/609766",
+    "source": "tradingeconomics.com",
+    "published": "",
+    "excerpt": "On an annual basis, headline PPI inflation is forecast to ease to 5.9%, its lowest level in three months, from 6.5% in ... Core PPI, which excludes food and energy, is expected to rise by 0.2% month-over-month, slowing from a 0.3% increase in October."
+   },
+   {
+    "title": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
+    "url": "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "The consumer price index increased 3.7% in November from a year ago, the Labor Department said ... That was down from about 4% in October. An 8.6% drop in gasoline prices helped pull the overall consumer price index down 0.1% from October to November."
+   },
+   {
+    "title": "U.S. Producer Prices Are Expected to Drop 0.2% Today While Core Inflation Rises to 5.1% - TipRanks.com",
+    "url": "https://www.tipranks.com/news/u-s-producer-prices-are-expected-to-drop-0-2-today-while-core-inflation-rises-to-5-1",
+    "source": "tipranks.com",
+    "published": "",
+    "excerpt": "Forecasters project a 0.2% monthly drop in headline November producer prices ... That monthly pullback would lower the index to 160 and trim annual headline wholesale inflation to 5.9% from October’s four-year high of 6.5%, TipRanks and BLS figures show."
+   },
+   {
+    "title": "US inflation remains high, but lower gasoline prices offer some relief By Reuters",
+    "url": "https://www.investing.com/news/economy-news/us-inflation-remains-high-but-lower-gasoline-prices-offer-some-relief-5079522",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 10 (Reuters) - Monthly US consumer prices fell in November as gasoline prices retreated, but relief at the pump was partially offset by rising grocery bills, leaving inflation too high to deter the Federal Reserve from raising interest rates again in early 2027. The Consumer Price Index data from the Labor Department on Thursday also showed a moderation in prices outside the volatile food and energy components last month. Still, economists said the monthly pace of increase in the so-called core CPI was insufficient to generate confidence that inflation would slow to the US central bank’s 2% target anytime soon. The Fed on Wednesday raised its benchmark overnight interest rate by 25 basis points to the 4.00%-4.25% range. New projections show the central bank hiking rates by at least another half a percentage point in 2027. In a post-meeting press conference, Fed Chairman Kevin Warsh told reporters inflation was \"too high,\" adding that \"we have to be confident that underlying inflation is moving to our objective clearly and at sufficient speed.\" Economists agreed with that view. \"The CPI report was a welcome reprieve after three consecutive months of rapid inflation,\" said Scott Anderson, chief US economist at BMO Capital Markets. \"But since it was driven by an outsized drop in volatile energy prices and a handful of other categories, it was not convincing evidence of a favorable change in trend.\" The Consumer Price Index slipped 0.1% last month after increasing 0.4% in October, the Labor Department’s Bureau of Labor Statistics said. The first decline and weakest reading in five months was in line with economists’ expectations. Gasoline prices dropped 8.6% and were the biggest contributor to the dip in the CPI. Prices for other motor fuels, which include diesel, fell 3.7%. But they increased 57.8% on a year-on-year basis. Oil prices in November marked their first monthly drop since June as Middle East producers pressed ahead with crude exports despite the ongoing conflict. Some economists were optimistic that the worst of the energy price shock from the US-Israeli war with Iran had been seen. But food prices increased 0.5% for the second straight month and were up 3.4% on a year-on-year basis. Grocery store prices surged 0.6%, boosted by an 11.5% jump in the cost of tomatoes. Prices for other fresh vegetables and fruits also increased. There were also strong rises in the prices of beef, chicken, fish and seafood, eggs, nonalcoholic beverages as well as cereals and bakery products. Grocery prices rose 0.4% in October. They were up 3.1% on a year-over-year basis in November. Supermarket prices are likely rising because trucking companies are passing on the costs of record-high diesel prices from earlier this year to consumers. ... In the 12 months through November, the CPI advanced 3.7%. The BLS did not publish the year-on-year CPI rate for October because last year’s government shutdown prevented the collection of price data. The CPI increased 3.7% on a year-on-year basis in September. ... Excluding the volatile food and energy components, the CPI gained 0.2% in November, in line with economists’ expectations. Before rounding, core CPI increased by 0.245%, which economists viewed as still too high for inflation to return to its target. Underlying inflation had risen 0.3% for three straight months."
+   },
+   {
+    "title": "US PPI Preview: Energy Drag Could Hide Sticky Core Prices | Investing.com",
+    "url": "https://www.investing.com/analysis/us-ppi-preview-energy-drag-could-hide-sticky-core-prices-200693596",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "Consensus, per bank research compiled ahead of the release, expects headline PPI to fall 0.2% month-on-month in November, reversing October’s 0.3% gain, as gasoline prices shed 8.6% last month. Deutsche Bank forecasts no change in the headline; Goldman"
+   },
+   {
+    "title": "U.S. November Producer Inflation Forecast to Ease to 5.9%; Core Rate Seen at 5.1% | EconoTimes",
+    "url": "https://econotimes.com/U-S-November-Producer-Inflation-Forecast-to-Ease-to-5-9-Core-Rate-Seen-at-5-1-1786559",
+    "source": "econotimes.com",
+    "published": "",
+    "excerpt": "producer-price growth to slow in November while the core measure rises, with the report due after ... Economists expect annual producer-price growth to ease to 5.9%, compared with 6.5% previously, while the core measure is forecast at 5.1%, up from 5%."
+   },
+   {
+    "title": "Inflation remains stubbornly high as holiday shopping season hits",
+    "url": "https://www.washingtonpost.com/business/2026/12/10/consumer-prices-ease-slightly-offering-little-relief-consumers/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "High ... attacks on Iran and the ongoing war in Ukraine. ... The national average gas price is now $3.46 per gallon, according to AAA, up more than 17 percent from a year earlier. Still, that’s down more than a dollar from Memorial Day weekend highs."
+   }
+  ],
+  "text": "[1] Inflation looms over holiday shopping, CNBC survey finds (cnbc.com)\nThe sound of jingle bells ringing this season for many shoppers may instead be cash registers tallying higher prices for holiday goods, according to the latest CNBC All-America Economic Survey. The survey of 1,000 registered voters nationwide found 71% saying they have already found or expect to find higher prices for their gifts this Christmas. That's up from 68% a year ago and 64% in 2024, though those earlier surveys were of all adults rather than registered voters. The survey, conducted Dec. 4 thru Dec. 8 with a margin of error of plus or minus 3.1 percentage points, found 16% of shoppers …\n\n[2] Treasury yields steady as traders brace for wholesale inflation data (cnbc.com)\nTreasury yields ... The latest monthly PPI print — which tracks wholesale prices, offering a snapshot of early-stage price pressures — is predicted to have fallen 0.2% last month, according to consensus estimates, having risen by 0.3% the previous month.\n\n[3] US Consumer Prices Dip 0.1% in November, but Annual Inflation Holds at 3.7% After Fed Hike (vcpost.com)\nTwo details matter for reading the numbers correctly. The monthly change is seasonally adjusted, which smooths out normal patterns such as holiday shopping. The annual rate is not ... They measure different things and should not be compared directly.\n\n[4] US Producer Prices Set to Fall (tradingeconomics.com)\nOn an annual basis, headline PPI inflation is forecast to ease to 5.9%, its lowest level in three months, from 6.5% in ... Core PPI, which excludes food and energy, is expected to rise by 0.2% month-over-month, slowing from a 0.3% increase in October.\n\n[5] Inflation lingers at uncomfortable levels, challenging consumers and the Fed (apnews.com)\nThe consumer price index increased 3.7% in November from a year ago, the Labor Department said ... That was down from about 4% in October. An 8.6% drop in gasoline prices helped pull the overall consumer price index down 0.1% from October to November.\n\n[6] U.S. Producer Prices Are Expected to Drop 0.2% Today While Core Inflation Rises to 5.1% - TipRanks.com (tipranks.com)\nForecasters project a 0.2% monthly drop in headline November producer prices ... That monthly pullback would lower the index to 160 and trim annual headline wholesale inflation to 5.9% from October’s four-year high of 6.5%, TipRanks and BLS figures show.\n\n[7] US inflation remains high, but lower gasoline prices offer some relief By Reuters (investing.com)\nWASHINGTON, Dec 10 (Reuters) - Monthly US consumer prices fell in November as gasoline prices retreated, but relief at the pump was partially offset by rising grocery bills, leaving inflation too high to deter the Federal Reserve from raising interest rates again in early 2027. The Consumer Price Index data from the Labor Department on Thursday also showed a moderation in prices outside the volatile food and energy components last month. Still, economists said the monthly pace of increase in the so-called core CPI was insufficient to generate confidence that inflation would slow to the US …\n\n[8] US PPI Preview: Energy Drag Could Hide Sticky Core Prices | Investing.com (investing.com)\nConsensus, per bank research compiled ahead of the release, expects headline PPI to fall 0.2% month-on-month in November, reversing October’s 0.3% gain, as gasoline prices shed 8.6% last month. Deutsche Bank forecasts no change in the headline; Goldman\n\n[9] U.S. November Producer Inflation Forecast to Ease to 5.9%; Core Rate Seen at 5.1% | EconoTimes (econotimes.com)\nproducer-price growth to slow in November while the core measure rises, with the report due after ... Economists expect annual producer-price growth to ease to 5.9%, compared with 6.5% previously, while the core measure is forecast at 5.1%, up from 5%.\n\n[10] Inflation remains stubbornly high as holiday shopping season hits (washingtonpost.com)\nHigh ... attacks on Iran and the ongoing war in Ukraine. ... The national average gas price is now $3.46 per gallon, according to AAA, up more than 17 percent from a year earlier. Still, that’s down more than a dollar from Memorial Day weekend highs.",
+  "hash": "4021475ee785280b3db069da5bbab74fe57415bb0769ab9286425e179c69c730",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 15, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-15T13:05:00+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Live updates: Trump to meet with Xi at G20 summit",
+    "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-xi-china-ai-russia-ukraine-congress-live-updates-rcna614621",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "- G20 SUMMIT: President Donald Trump hosted a group dinner with world leaders last night and offered both compliments and insults after a day that highlighted global divisions over the war in Ukraine, trade and AI governance. - TRUMP-XI MEETING: The summit"
+   },
+   {
+    "title": "The 7 things to know for Tuesday December 15 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/15/7-things-know-tuesday-december-15/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: Kamala Harris poll; G-20 clashes; energy bill savings ... ## 1 **Most Democratic voters say Kamala Harris shouldn’t run in 2028. ** If Kamala Harris ran again, it would be her third try for the Oval Office. (Marvin Joseph/The Post)"
+   },
+   {
+    "title": "Trump chides world leaders at G20 dinner and 2 planes collide at JFK: Morning Rundown",
+    "url": "https://www.nbcnews.com/news/us-news/republican-congress-priorities-james-comey-case-dropped-morning-rundow-rcna614668",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "## GOP Congress limps to the finish line with unfinished business ... The Republican-led Congress yesterday began what is scheduled to be its last week in session before adjourning for the holidays. Afterwards, it’ll be Democrats’ turn to lead, with the party taking control on Jan. 3. So what’s on the agenda? The biggest priority, seemingly, is a five-year bipartisan farm bill. But there’s also the annual National Defense Authorization Act to consider and a stock trading ban — just to name a few items. Here’s where things stand: - Both parties want to resolve the farm bill, as Congress hasn’t approved a new one since the last one expired in 2023. The bill includes a two-year delay for a major change to the SNAP program, part of President Donald Trump’s “big, beautiful bill.” Senate Majority Leader John Thune identified the bill as a top priority. - The NDAA, which sets Pentagon policy, has been tied together with Trump’s request for $67.1 billion in supplementary funds for the Defense Department, largely to replace munitions and fund operational war costs. Democrats have made it clear they won’t provide votes for either unless the administration agrees to at least some restrictions on the Iran war. It’s unclear whether Congress will break the stalemate. - A stock trading bill banning the purchase of stocks by lawmakers, the president, vice president and Supreme Court justices is now in the Senate. Whether the Senate takes up the measure this week remains to be seen. And Trump has yet to weigh in on the bill’s updated language, which covers the executive and judicial branches."
+   },
+   {
+    "title": "G20 summit day 2 live updates: Trump plans to press leaders for more energy production | AP News",
+    "url": "https://apnews.com/live/trump-g20-politics-news-updates-12-15-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "- President Donald Trump is convening the second day of the Group of 20 ... The morning session on the closing day of the summit is meant to establish a clear commitment among the leaders to increase energy production and strengthen energy industries."
+   },
+   {
+    "title": "What to know to start your day - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/15/what-know-start-your-day/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Earlier that day, FEMA officials informed their teams in correspondence seen by The Post that the disaster response agency was temporarily pausing all payments to Minnesota, while, as one message states, “it reviews allegations of ... We need answers.”"
+   },
+   {
+    "title": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders – US politics live",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "US president Donald Trump is set to host day two of the G20 summit at his Florida golf course after saying he ... Trump, in a speech on Monday night, said the summit provided “a precious opportunity to … bring everyone together – keep peace”. ... >"
+   },
+   {
+    "title": "Up First briefing: G20; James Comey; Ten Commandments; Liang Jiecai : NPR",
+    "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "Some parents have challenged the law, citing a 1980 Supreme Court ruling against such displays on the grounds of the Constitution's mandate for separation of church and state. ... Similar laws in other states may be reviewed by the Supreme Court next term."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/15",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "OpenAI CEO Sam Altman and President Greg Brockman will be in Washington on Tuesday to pitch Congress and the Trump administration on considering a new, AI-focused federal agency that would work alongside a companion international body, a top executive"
+   },
+   {
+    "title": "Capitol agenda: Mike Johnson’s final floor test - Live Updates - POLITICO",
+    "url": "https://www.politico.com/live-updates/2026/12/15/congress/mike-johnson-final-floor-test-01211393",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "(R-La.) ... Before the legislation can even reach a floor vote, Johnson will have to eke out wins on three separate procedural votes to open up the floor to debate for the annual defense policy bill, a renewal of government spy powers and a college"
+   },
+   {
+    "title": "Republicans fight through their final days in power",
+    "url": "https://www.axios.com/2026/12/15/republicans-congress-ethanol-college-sports-fisa",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "oil: Senate Majority Leader John Thune (R-S.D.) and Majority Whip John Barrasso (R-Wyo.) are at odds over year-round sales of E15 gasoline, a fight that pits the ... (Barrasso was one of six Republicans who voted Monday against advancing the bill)."
+   }
+  ],
+  "text": "[1] Live updates: Trump to meet with Xi at G20 summit (nbcnews.com)\n- G20 SUMMIT: President Donald Trump hosted a group dinner with world leaders last night and offered both compliments and insults after a day that highlighted global divisions over the war in Ukraine, trade and AI governance. - TRUMP-XI MEETING: The summit\n\n[2] The 7 things to know for Tuesday December 15 - The Washington Post (washingtonpost.com)\n# Catch up quickly: Kamala Harris poll; G-20 clashes; energy bill savings ... ## 1 **Most Democratic voters say Kamala Harris shouldn’t run in 2028. ** If Kamala Harris ran again, it would be her third try for the Oval Office. (Marvin Joseph/The Post)\n\n[3] Trump chides world leaders at G20 dinner and 2 planes collide at JFK: Morning Rundown (nbcnews.com)\n## GOP Congress limps to the finish line with unfinished business ... The Republican-led Congress yesterday began what is scheduled to be its last week in session before adjourning for the holidays. Afterwards, it’ll be Democrats’ turn to lead, with the party taking control on Jan. 3. So what’s on the agenda? The biggest priority, seemingly, is a five-year bipartisan farm bill. But there’s also the annual National Defense Authorization Act to consider and a stock trading ban — just to name a few items. Here’s where things stand: - Both parties want to resolve the farm bill, as Congress hasn’t …\n\n[4] G20 summit day 2 live updates: Trump plans to press leaders for more energy production | AP News (apnews.com)\n- President Donald Trump is convening the second day of the Group of 20 ... The morning session on the closing day of the summit is meant to establish a clear commitment among the leaders to increase energy production and strengthen energy industries.\n\n[5] What to know to start your day - The Washington Post (washingtonpost.com)\nEarlier that day, FEMA officials informed their teams in correspondence seen by The Post that the disaster response agency was temporarily pausing all payments to Minnesota, while, as one message states, “it reviews allegations of ... We need answers.”\n\n[6] Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders – US politics live (theguardian.com)\nUS president Donald Trump is set to host day two of the G20 summit at his Florida golf course after saying he ... Trump, in a speech on Monday night, said the summit provided “a precious opportunity to … bring everyone together – keep peace”. ... >\n\n[7] Up First briefing: G20; James Comey; Ten Commandments; Liang Jiecai : NPR (npr.org)\nSome parents have challenged the law, citing a 1980 Supreme Court ruling against such displays on the grounds of the Constitution's mandate for separation of church and state. ... Similar laws in other states may be reviewed by the Supreme Court next term.\n\n[8] Politics & Policy - Axios (axios.com)\nOpenAI CEO Sam Altman and President Greg Brockman will be in Washington on Tuesday to pitch Congress and the Trump administration on considering a new, AI-focused federal agency that would work alongside a companion international body, a top executive\n\n[9] Capitol agenda: Mike Johnson’s final floor test - Live Updates - POLITICO (politico.com)\n(R-La.) ... Before the legislation can even reach a floor vote, Johnson will have to eke out wins on three separate procedural votes to open up the floor to debate for the annual defense policy bill, a renewal of government spy powers and a college\n\n[10] Republicans fight through their final days in power (axios.com)\noil: Senate Majority Leader John Thune (R-S.D.) and Majority Whip John Barrasso (R-Wyo.) are at odds over year-round sales of E15 gasoline, a fight that pits the ... (Barrasso was one of six Republicans who voted Monday against advancing the bill).",
+  "hash": "a9be7b2560efd958575ad58496114b6b2cd816c83fb467bfd44bc1f32af2aa83",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 15, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-15T13:05:18+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Entertainment news, celebrity news, celebrity pics, entertainment stories - UPI.com",
+    "url": "https://www.upi.com/Entertainment_News/",
+    "source": "upi.com",
+    "published": "",
+    "excerpt": "Movies ... 2026's best movies: Profound docs, witty satire, moving dramas LOS ANGELES, Dec. 15 (UPI) -- The best movies of 2026 include documentaries, Sundance Film Festival entries, big blockbusters and more, dealing with truth, grief, greed and power."
+   },
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "## Tiger Shroff's 'Hitman' gets a new release date, to be out on 19 February 2027 IANS | December 15, 2026 4:58 PM Mumbai, Dec 15 (IANS) The upcoming romantic drama starring Tiger Shroff, 'Hitman: Ek Andekhi Love Story', has now received a new release date. ... ## Prabhas's spy thriller Fauzi to now hit screens on April 14 next year! IANS | ... Hyderabad, Dec 15 (IANS) The makers of director Hanu Raghavapudi's eagerly awaited action entertainer 'Fauzi', featuring Pan Indian star Prabhas in the lead, on Tuesday announced that the film would now hit screens on April 14 next year."
+   },
+   {
+    "title": "Culture News Today — December 15, 2026 — CultureNews.com",
+    "url": "https://culturenews.com/news/daily-signal-20261215",
+    "source": "culturenews.com",
+    "published": "",
+    "excerpt": "Today's signal: • Jimmy Kimmel Highlights Trump’s Marital Tension: ‘That Woman Has Had Enough’ (rollingstone.com) • Dionne Warwick Retires From Performing at 86 Years Old: ‘My Feet Are Getting a Little Tired’ (variety.com) • Andy Cohen and Anderson Cooper"
+   },
+   {
+    "title": "Culture, Style & Media News Today — December 15, 2026 — PartyWire.com",
+    "url": "https://partywire.com/news/daily-signal-20261215",
+    "source": "partywire.com",
+    "published": "",
+    "excerpt": "Scores Best-Ever Ratings, Narrowly Edges Out ‘General Hospital’ for the First Time (EXCLUSIVE) (variety.com) • Penélope Cruz and Pedro Pascal on Watching ‘The Invite’ Together, Her Brain Aneurysm Scare on the ‘La Bola Negra’ Set and More: ‘I Was Praying"
+   },
+   {
+    "title": "Music News Today — December 15, 2026 — MusicNewsletter.com",
+    "url": "https://musicnewsletter.com/news/daily-signal-20261215",
+    "source": "musicnewsletter.com",
+    "published": "",
+    "excerpt": "In the music world, legendary singer Dionne Warwick has announced what appears to be her retirement, expressing her gratitude to fans ... In other news, Yes rocker Steve Howe has settled a copyright infringement lawsuit related to his book \"Dare to Know\"."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4021153-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Disney, TikTok ‌to ​bring short-form creator videos to Disney+ streaming service Walt Disney ‌and TikTok said on Monday they would team up to bring short-form videos created by TikTok ‌users to the Disney+ streaming service later ‌this week. The global partnership comes as streaming services seek new ways to attract and retain subscribers ⁠amid growing ​competition ⁠from social media platforms. Lee Majors, star of TV's 'Six Million ⁠Dollar Man' and 'Fall Guy,' dies at 87 Actor Lee Majors, ​who became one of the biggest ⁠stars in 1970s US television with the action series \"The ⁠Six ​Million Dollar Man\" and also scored TV successes in \"The Fall Guy\" and \"The Big ⁠Valley,\" has died at age 87. Majors \"passed away peacefully\" ⁠on ⁠Saturday, his wife Faith Majors said in a statement to US ‌media ‌outlets, without specifying a ​cause of death."
+   },
+   {
+    "title": "Cinemas are 'Dunesday' prepping for what could be the biggest box office weekend ever | CBC News",
+    "url": "https://www.cbc.ca/news/entertainment/avengers-doomsday-dune-prep-9.7461292",
+    "source": "cbc.ca",
+    "published": "",
+    "excerpt": "Dec. 15, 2026 The \"Dunesday\" prep has begun for what could be the most successful weekend in box office history, with theatre companies already reporting record sales for the dual release of Avengers: Doomsday and Dune: Part Three. \"Hollywood's term for a big blockbuster supporting the whole industry for a weekend is a tentpole movie,\" said Paul Moore, a sociology professor at Toronto Metropolitan University who studies moviegoing. \"This is a three-ring circus, with more than one tent pole holding up the apparatus.\" The two movies both come out on Friday, with preview screenings for the films happening on Thursday. Cineplex said it had already made $20 million in advance box office sales from the two movies, in a report for November published on Dec. 10. \"We expect this holiday season to be one of the best we've ever had,\" said Kevin Watts, Cineplex executive vice-president of exhibition and location-based entertainment. The U.S.-based AMC Theatres, which operates theatres globally, has made $100 million US in advanced ticket sales, it announced on Monday morning. Landmark Cinemas, which operates over 30 theatres in Canada, says the dual release has drawn the largest presale tickets in its history. \"I'm going to call it and say it'll be the No. 1 picture of all time, I think, for Avengers: Doomsday,\" said operations president Ryan Dion. \"The projections for the film are astronomical right now, so I think it's going to be a record-breaking weekend.\" ... Analysts forecast combined ticket sales could beat the $437.4 million US domestic weekend record set in July earlier this year, driven by the release of Spider-Man: Brand New Day as well as The Odyssey, which had come out two weeks prior. ... In fact, Avengers: Doomsday could make over $400 million US on its own, with Dune: Part Three projected to make over $100 million US, according to Daniel Loria, a senior vice-president at ​the BoxOffice Company, an analytics firm for the cinema industry."
+   },
+   {
+    "title": "Vibe News Today — December 15, 2026 — VibeNews.com",
+    "url": "https://vibenews.com/news/daily-signal-20261215",
+    "source": "vibenews.com",
+    "published": "",
+    "excerpt": "In a harrowing incident, The Killers' guitarist Dave Keuning made a heart-stopping revelation, sharing a video after his wife jumped from a window with their baby to escape burglars at their home. ... Lastly, film enthusiasts are looking forward to"
+   },
+   {
+    "title": "Think 'Barbenheimer' was big? 'Dunesday' may produce the biggest moviegoing weekend ever",
+    "url": "https://apnews.com/article/dunesday-doomsday-dune-box-office-5e3ebdd116ec2bdeeca98af529776035",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Ju ... Analysts think Marvel’s “Doomsday” will open with around $400 million domestically, while Warner Bros.’ “Dune: Part Three” may start off with $100 million. Global tallies for the weekend could exceed $1 billion. But the numbers could be even higher."
+   },
+   {
+    "title": "Entertainment News Today (Dec 15): Star Trek, Batman, Walking Dead spinoffs lead week",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "## Top stories - HBO developing new Star Trek series for future broadcast. Deadline - Hallmark Christmas movie achieves ratings record this season. KTLA - Walking Dead: Dead City concludes; multiple spinoffs in development. Deadline - Streaming revenue reaches $175 billion, surpassing traditional pay TV. The Hollywood Reporter - Batman: Knightfall Part 2 delivers DC's most brutal Batman film yet. Collider - Taraji P. Henson stars in film adaptation of Chicago bakery owner's story. ABC7 Chicago - BMI honors Brandi Carlile's Grammy-nominated album with conversation event. Broadcast Music, Inc."
+   }
+  ],
+  "text": "[1] Entertainment news, celebrity news, celebrity pics, entertainment stories - UPI.com (upi.com)\nMovies ... 2026's best movies: Profound docs, witty satire, moving dramas LOS ANGELES, Dec. 15 (UPI) -- The best movies of 2026 include documentaries, Sundance Film Festival entries, big blockbusters and more, dealing with truth, grief, greed and power.\n\n[2] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\n## Tiger Shroff's 'Hitman' gets a new release date, to be out on 19 February 2027 IANS | December 15, 2026 4:58 PM Mumbai, Dec 15 (IANS) The upcoming romantic drama starring Tiger Shroff, 'Hitman: Ek Andekhi Love Story', has now received a new release date. ... ## Prabhas's spy thriller Fauzi to now hit screens on April 14 next year! IANS | ... Hyderabad, Dec 15 (IANS) The makers of director Hanu Raghavapudi's eagerly awaited action entertainer 'Fauzi', featuring Pan Indian star Prabhas in the lead, on Tuesday announced that the film would now hit screens on April 14 next year.\n\n[3] Culture News Today — December 15, 2026 — CultureNews.com (culturenews.com)\nToday's signal: • Jimmy Kimmel Highlights Trump’s Marital Tension: ‘That Woman Has Had Enough’ (rollingstone.com) • Dionne Warwick Retires From Performing at 86 Years Old: ‘My Feet Are Getting a Little Tired’ (variety.com) • Andy Cohen and Anderson Cooper\n\n[4] Culture, Style & Media News Today — December 15, 2026 — PartyWire.com (partywire.com)\nScores Best-Ever Ratings, Narrowly Edges Out ‘General Hospital’ for the First Time (EXCLUSIVE) (variety.com) • Penélope Cruz and Pedro Pascal on Watching ‘The Invite’ Together, Her Brain Aneurysm Scare on the ‘La Bola Negra’ Set and More: ‘I Was Praying\n\n[5] Music News Today — December 15, 2026 — MusicNewsletter.com (musicnewsletter.com)\nIn the music world, legendary singer Dionne Warwick has announced what appears to be her retirement, expressing her gratitude to fans ... In other news, Yes rocker Steve Howe has settled a copyright infringement lawsuit related to his book \"Dare to Know\".\n\n[6] Reuters Entertainment News Summary | International (devdiscourse.com)\nDisney, TikTok ‌to ​bring short-form creator videos to Disney+ streaming service Walt Disney ‌and TikTok said on Monday they would team up to bring short-form videos created by TikTok ‌users to the Disney+ streaming service later ‌this week. The global partnership comes as streaming services seek new ways to attract and retain subscribers ⁠amid growing ​competition ⁠from social media platforms. Lee Majors, star of TV's 'Six Million ⁠Dollar Man' and 'Fall Guy,' dies at 87 Actor Lee Majors, ​who became one of the biggest ⁠stars in 1970s US television with the action series \"The ⁠Six ​Million …\n\n[7] Cinemas are 'Dunesday' prepping for what could be the biggest box office weekend ever | CBC News (cbc.ca)\nDec. 15, 2026 The \"Dunesday\" prep has begun for what could be the most successful weekend in box office history, with theatre companies already reporting record sales for the dual release of Avengers: Doomsday and Dune: Part Three. \"Hollywood's term for a big blockbuster supporting the whole industry for a weekend is a tentpole movie,\" said Paul Moore, a sociology professor at Toronto Metropolitan University who studies moviegoing. \"This is a three-ring circus, with more than one tent pole holding up the apparatus.\" The two movies both come out on Friday, with preview screenings for the films …\n\n[8] Vibe News Today — December 15, 2026 — VibeNews.com (vibenews.com)\nIn a harrowing incident, The Killers' guitarist Dave Keuning made a heart-stopping revelation, sharing a video after his wife jumped from a window with their baby to escape burglars at their home. ... Lastly, film enthusiasts are looking forward to\n\n[9] Think 'Barbenheimer' was big? 'Dunesday' may produce the biggest moviegoing weekend ever (apnews.com)\nJu ... Analysts think Marvel’s “Doomsday” will open with around $400 million domestically, while Warner Bros.’ “Dune: Part Three” may start off with $100 million. Global tallies for the weekend could exceed $1 billion. But the numbers could be even higher.\n\n[10] Entertainment News Today (Dec 15): Star Trek, Batman, Walking Dead spinoffs lead week (todayin.email)\n## Top stories - HBO developing new Star Trek series for future broadcast. Deadline - Hallmark Christmas movie achieves ratings record this season. KTLA - Walking Dead: Dead City concludes; multiple spinoffs in development. Deadline - Streaming revenue reaches $175 billion, surpassing traditional pay TV. The Hollywood Reporter - Batman: Knightfall Part 2 delivers DC's most brutal Batman film yet. Collider - Taraji P. Henson stars in film adaptation of Chicago bakery owner's story. ABC7 Chicago - BMI honors Brandi Carlile's Grammy-nominated album with conversation event. Broadcast Music, Inc.",
+  "hash": "52542f7fc99922dac72038792a51ad2dd3300a2e811deff71c872adc04a56d16",
+  "notes": []
+ }
+}
