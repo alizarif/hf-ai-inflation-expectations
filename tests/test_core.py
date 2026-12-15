@@ -102,9 +102,10 @@ def test_run_calendar(tmp_path):
         p = tmp_path / "waves" / "2026" / "10" / w[8:10] / w
         p.mkdir(parents=True)
         (p / "responses.csv").write_text("x")
-    now = datetime(2026, 10, 19, 8, 45, tzinfo=timezone.utc)          # 04:45 New York, 12:15 Tehran
+    now = datetime(2026, 10, 19, 8, 45, tzinfo=timezone.utc)          # 04:45 New York
     out = render(tmp_path, now)
-    assert "| Sun Oct 18 | · | · | 🟢 15:30 | 🟢 19:30 | 🔴 23:30 | 🔴 03:30 (+1d) |" in out
-    assert "| Mon Oct 19 | 🟢 07:30 | 🟡 11:30 | ⏳ 15:30 | ⚪ 19:30 |" in out
-    assert "Running or due now:** **Mon Oct 19, 04:00 New York** (EDT) = **Mon Oct 19, 11:30 Tehran**" in out
-    assert "Next scheduled wave:** **Mon Oct 19, 08:00 New York** (EDT) = **Mon Oct 19, 15:30 Tehran**" in out
+    assert "| Sun Oct 18 | · | · | 🟢 | 🟢 | 🔴 | 🔴 |" in out
+    assert "| Mon Oct 19 | 🟢 | 🟡 | ⏳ | ⚪ |" in out
+    assert "Running or due now:** **Mon Oct 19, 04:00 New York** (EDT)" in out
+    assert "Next scheduled wave:** **Mon Oct 19, 08:00 New York** (EDT)" in out
+    assert "Tehran" not in out

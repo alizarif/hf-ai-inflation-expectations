@@ -1,6 +1,6 @@
 """Run calendar for the README: one row per New York day, one column per wave slot.
 
-Cells show the slot's time in Tehran and its status:
+Each cell shows the slot's status:
 🟢 completed · 🔴 missed (slot window passed without a wave) · 🟡 due now · ⏳ next · ⚪ scheduled.
 Rebuilt after every wave by hfie.charts.
 """
@@ -12,18 +12,11 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 NY = ZoneInfo("America/New_York")
-TEH = ZoneInfo("Asia/Tehran")
 SLOTS = (0, 4, 8, 12, 16, 20)
 
 
 def _slot(day, hour):
     return datetime(day.year, day.month, day.day, hour, tzinfo=NY)
-
-
-def _teh(t: datetime, ny_day) -> str:
-    local = t.astimezone(TEH)
-    shift = (local.date() - ny_day).days
-    return f"{local:%H:%M}" + (f" (+{shift}d)" if shift > 0 else "")
 
 
 def render(data_dir: Path, now: datetime | None = None, max_days: int = 14) -> str:
@@ -49,7 +42,6 @@ def render(data_dir: Path, now: datetime | None = None, max_days: int = 14) -> s
         for h in SLOTS:
             t = _slot(day, h)
             wid = t.strftime("%Y-%m-%dT%HET")
-            teh = _teh(t, day)
             if wid in done:
                 icon = "🟢"
             elif t < first:
@@ -63,12 +55,11 @@ def render(data_dir: Path, now: datetime | None = None, max_days: int = 14) -> s
                 icon = "⏳"
             else:
                 icon = "⚪"
-            cells.append(f"{icon} {teh}")
+            cells.append(icon)
         rows.append(f"| {day:%a %b} {day.day} | " + " | ".join(cells) + " |")
 
     def both(t):
-        return (f"**{t:%a %b} {t.day}, {t:%H:%M} New York** ({t:%Z}) = "
-                f"**{t.astimezone(TEH):%a %b} {t.astimezone(TEH).day}, {t.astimezone(TEH):%H:%M} Tehran**")
+        return f"**{t:%a %b} {t.day}, {t:%H:%M} New York** ({t:%Z})"
 
     n_done = len(done)
     lines = []
@@ -76,9 +67,8 @@ def render(data_dir: Path, now: datetime | None = None, max_days: int = 14) -> s
         lines.append(f"**Running or due now:** {both(cur)}  ")
     lines.append(f"**Next scheduled wave:** {both(nxt)}  ")
     lines.append(f"**Completed waves:** {n_done} · calendar updated {now:%b} {now.day}, {now:%H:%M} New York "
-                 f"/ {now.astimezone(TEH):%H:%M} Tehran (it refreshes after every wave)")
-    lines += ["", "Times in the cells are **Tehran time** for each New York slot. "
-              "🟢 completed · 🔴 missed · 🟡 due now · ⏳ next · ⚪ scheduled", ""] + rows
+                 f"(it refreshes after every wave)")
+    lines += ["", "🟢 completed · 🔴 missed · 🟡 due now · ⏳ next · ⚪ scheduled", ""] + rows
     if len(days) == max_days:
         lines.append(f"\nOlder days: see [`data/waves_index.csv`](data/waves_index.csv).")
     return "\n".join(lines)
