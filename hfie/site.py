@@ -63,7 +63,7 @@ def wave_detail(df: pd.DataFrame, manifest: dict, news: dict) -> dict:
         s = df[df.model == m]
         cons.append({"model": m, "q4": r(s.q4.mean()), "q2_mean": r(s.q2_mean.mean()), "gap_1y": r((s.q4 - s.q2_mean).mean()),
                      "q5": r(s.q5.mean()), "q3_mean": r(s.q3_mean.mean()), "gap_5y": r((s.q5 - s.q3_mean).mean()),
-                     "p_deflation": r(s.q2_p_deflation.mean(), 2)})
+                     "p_deflation": r(s.q2_p_deflation.mean(), 2), "p_deflation_5y": r(s.q3_p_deflation.mean(), 2)})
         cell_sd = s.groupby(["persona", "arm"]).q4.std().mean()
         qual.append({"model": m, "share_ok": r((s.status == "ok").mean()), "valid_q2": r(s.q2_mean.notna().mean()),
                      "valid_q3": r(s.q3_mean.notna().mean()), "flagged": int(s[flag].astype(bool).sum()) if flag else 0,
@@ -79,7 +79,9 @@ def wave_detail(df: pd.DataFrame, manifest: dict, news: dict) -> dict:
         s = df if m == "All models" else df[df.model == m]
         cells = s.groupby(["model", "persona", "arm"])
         row = {"model": m, **{q: r(cells[q].std().mean()) for q in sd_qs}}
-        row["identical_q4"] = r((cells.q4.std() == 0).mean())
+        for q in sd_qs:
+            sd = cells[q].std().dropna()
+            row[f"identical_{q}"] = r((sd == 0).mean()) if len(sd) else None
         trial_sd.append(row)
     pooled = df.groupby("arm").q4.mean()
     summary = {"n_trials": len(df), "share_ok": r((df.status == "ok").mean()), "flag": flag,
