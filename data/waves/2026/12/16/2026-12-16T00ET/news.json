@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-16T05:04:27+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 16, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-16T05:04:27+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Globe at a glance: From G20’s Miami declaration to Bangladesh nuclear plant deaths",
+    "url": "https://www.firstpost.com/world/globe-at-a-glance-from-g20s-miami-declaration-to-bangladesh-nuclear-plant-deaths-14066969.html",
+    "source": "firstpost.com",
+    "published": "",
+    "excerpt": "India-US trade deal by 2030: India and the United States have finalised an interim trade agreement, targeting $500 billion in annual bilateral trade by 2030. Indian exports will face a 17 per cent US tariff, while New Delhi will lower duties on American"
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 16",
+    "url": "https://english.kyodonews.net/articles/-/94673",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "MIAMI, ... fit ... In the declaration issued by the White House at the conclusion of the two-day summit in Miami, the leaders also noted the importance of deploying artificial intelligence in a safe and trustworthy manner while addressing its risks."
+   },
+   {
+    "title": "Daily World Briefing, Dec. 16-Xinhua",
+    "url": "https://english.news.cn/20261216/31fb567b7a904e1c881a1d836d4ed101/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Xi calls for upholding people-centered approach in AI development at G20 summit Chinese President Xi Jinping said on Tuesday that developing artificial intelligence should uphold a people-centered approach and the principle for the positive and for good."
+   },
+   {
+    "title": "The Hindu Morning Digest: December 16, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-16-2026/article71820030.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Four bodies found in Asansol mine, death toll rises to five The National Disaster Response Force (NDRF) has found four bodies in an underground mine in West Bengal’s Asansol, more than 48 hours after an explosion left over 50 workers trapped inside Chinakuri Colliery No. 3, Chief Minister Suvendu Adhikari said on Tuesday evening. Mr. Adhikari added that the Army has been called to join the rescue operations, which have been delayed by poisonous gases and debris blocking the way inside the mine."
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 16, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-16-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "’ global AI oversight US President Donald Trump on Dec 15 rebuffed any attempts to create a “globalist regime” to regulate AI, as G20 leaders wrestled with the potential dangers of the fast-accelerating technology. “The ... ability to control it."
+   },
+   {
+    "title": "Reuters World News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4021721-reuters-world-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "### Key Takeaways Following is a summary of current world news briefs. Bodies of four miners found from at least 50 trapped in Indian coal mine Rescuers have found four bodies in a coal mine in eastern India, where an explosion two days ago trapped at least 50 miners, an official said, taking the death toll to five in what could become one of the ​deadliest such incidents in recent years. Rescue efforts have been hampered by hazardous conditions underground, damaged ventilation infrastructure and difficulties clearing debris from the mine's roadways, the officials overseeing the operation said earlier on condition of anonymity. Russian missile attack kills ​seven in Kyiv, Zelenskiy says Moscow hurting peace efforts Russian forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10, ‌and President Volodymyr ​Zelenskiy said Moscow's actions showed it was doing everything to hurt moves towards peace. A strike on the southeastern city of Dnipro killed another person. Drones hit the northeastern city of Kharkiv. Separatist militants kill 10 civilians, soldier in Pakistan days after Barrick mine attack, army says Separatist militants killed at least 10 civilians and a soldier on Tuesday in a southwestern coastal city in Pakistan's Balochistan province, days after they struck Barrick Mining's Reko Diq copper-gold project, an army statement said. The military said militants attacked local residents and traffic on a coastal highway and that security forces repulsed the attack. Trump, Xi and Europeans differ over global AI rules US President Donald Trump rejected international oversight of artificial intelligence at the G20 summit on Tuesday but left open the possibility of agreeing on safeguards with ‌China, as Beijing and European leaders pressed for broader cooperation to control the rapidly advancing technology. Trump said he would discuss potential AI safeguards with Chinese President Xi Jinping at a private dinner on Tuesday evening, suggesting Washington would be reluctant to impose restrictions unless Beijing did the same. ... Ukraine ‌and Russia swap 500 POWs each in first day of major exchange Russia and Ukraine swapped 1,000 prisoners of war on Tuesday, both sides said, the first part of a US-brokered exchange that is expected to be the largest in the nearly five-year conflict. Both the United Arab Emirates and the United States played a mediating role in the swap, which involved 500 POWs from each side, Russia's Defence Ministry said."
+   },
+   {
+    "title": "World news digest for December 16, 2026 | World Watch",
+    "url": "https://worldwatch.media/en/digest/2026-12-16",
+    "source": "worldwatch.media",
+    "published": "",
+    "excerpt": "Iran has declared that ... Iran's acting oil minister denied that Iranian oil sales had stopped, contradicting US Treasury Secretary Scott Bessent's claim that Iran had \"no oil on the water\", and said oil sales continue despite the US naval blockade.⁠ 4"
+   },
+   {
+    "title": "Morning Briefing: 5 Things to Know Today, December 16, 2026",
+    "url": "https://amk.news/article/morning-briefing-2026-12-16",
+    "source": "amk.news",
+    "published": "",
+    "excerpt": "- European Union member states officially approved the rollout ... EU Regulators Approve Tesla Assisted Driving Tech European Union member states have officially approved the rollout of Tesla’s driver-assistance technology across all 27 bloc nations."
+   },
+   {
+    "title": "Argus Overwatch · 16 Dec 2026",
+    "url": "https://argusoverwatch.com/editions/2026-12-16/",
+    "source": "argusoverwatch.com",
+    "published": "",
+    "excerpt": "### Canada and Brazil Launch Bilateral Free Trade Negotiations #2 · Dawn · The Hindu · newstodaynet.com · The Globe and Mail · Rappler · +141 more ... ### Meta restores ... ### G20 leaders debate growth, technology and AI safeguards at Miami summit"
+   },
+   {
+    "title": "Breaking: Today's Top News | SiddhiSadan",
+    "url": "https://siddhisadan.com/en/aaj-ki-khabar",
+    "source": "siddhisadan.com",
+    "published": "",
+    "excerpt": "Breaking Updated: 16/12, ... # Today's Top News Latest headlines from India and the world, refreshed every 30 minutes, with source and time (IST). 1. N India-US trade deal: What do both sides gain from the $500bn pact? BBC News · 16/12, 6:12 AM IST"
+   }
+  ],
+  "text": "[1] Globe at a glance: From G20’s Miami declaration to Bangladesh nuclear plant deaths (firstpost.com)\nIndia-US trade deal by 2030: India and the United States have finalised an interim trade agreement, targeting $500 billion in annual bilateral trade by 2030. Indian exports will face a 17 per cent US tariff, while New Delhi will lower duties on American\n\n[2] Kyodo News Digest: Dec. 16 (english.kyodonews.net)\nMIAMI, ... fit ... In the declaration issued by the White House at the conclusion of the two-day summit in Miami, the leaders also noted the importance of deploying artificial intelligence in a safe and trustworthy manner while addressing its risks.\n\n[3] Daily World Briefing, Dec. 16-Xinhua (english.news.cn)\nXi calls for upholding people-centered approach in AI development at G20 summit Chinese President Xi Jinping said on Tuesday that developing artificial intelligence should uphold a people-centered approach and the principle for the positive and for good.\n\n[4] The Hindu Morning Digest: December 16, 2026 - The Hindu (thehindu.com)\n#### Four bodies found in Asansol mine, death toll rises to five The National Disaster Response Force (NDRF) has found four bodies in an underground mine in West Bengal’s Asansol, more than 48 hours after an explosion left over 50 workers trapped inside Chinakuri Colliery No. 3, Chief Minister Suvendu Adhikari said on Tuesday evening. Mr. Adhikari added that the Army has been called to join the rescue operations, which have been delayed by poisonous gases and debris blocking the way inside the mine.\n\n[5] While You Were Sleeping: 5 stories you might have missed, Dec 16, 2026 | The Straits Times (straitstimes.com)\n’ global AI oversight US President Donald Trump on Dec 15 rebuffed any attempts to create a “globalist regime” to regulate AI, as G20 leaders wrestled with the potential dangers of the fast-accelerating technology. “The ... ability to control it.\n\n[6] Reuters World News Summary | International (devdiscourse.com)\n### Key Takeaways Following is a summary of current world news briefs. Bodies of four miners found from at least 50 trapped in Indian coal mine Rescuers have found four bodies in a coal mine in eastern India, where an explosion two days ago trapped at least 50 miners, an official said, taking the death toll to five in what could become one of the ​deadliest such incidents in recent years. Rescue efforts have been hampered by hazardous conditions underground, damaged ventilation infrastructure and difficulties clearing debris from the mine's roadways, the officials overseeing the operation …\n\n[7] World news digest for December 16, 2026 | World Watch (worldwatch.media)\nIran has declared that ... Iran's acting oil minister denied that Iranian oil sales had stopped, contradicting US Treasury Secretary Scott Bessent's claim that Iran had \"no oil on the water\", and said oil sales continue despite the US naval blockade.⁠ 4\n\n[8] Morning Briefing: 5 Things to Know Today, December 16, 2026 (amk.news)\n- European Union member states officially approved the rollout ... EU Regulators Approve Tesla Assisted Driving Tech European Union member states have officially approved the rollout of Tesla’s driver-assistance technology across all 27 bloc nations.\n\n[9] Argus Overwatch · 16 Dec 2026 (argusoverwatch.com)\n### Canada and Brazil Launch Bilateral Free Trade Negotiations #2 · Dawn · The Hindu · newstodaynet.com · The Globe and Mail · Rappler · +141 more ... ### Meta restores ... ### G20 leaders debate growth, technology and AI safeguards at Miami summit\n\n[10] Breaking: Today's Top News | SiddhiSadan (siddhisadan.com)\nBreaking Updated: 16/12, ... # Today's Top News Latest headlines from India and the world, refreshed every 30 minutes, with source and time (IST). 1. N India-US trade deal: What do both sides gain from the $500bn pact? BBC News · 16/12, 6:12 AM IST",
+  "hash": "cfcfacb29d2ba996e48d545318504782797c4282f6051b03c75efe8e1ef2597c",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 16, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-16T05:04:40+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high",
+    "url": "https://apnews.com/article/producer-prices-inflation-economy-10e4144b7cafa0c7118e7bed8a536383",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Navy escorts oil tankers through the Strait of Hormuz, which Iran had shut down for months after the fighting started. ... Booming investment in artificial intelligence is also pushing up the prices as tech companies rush to put up data centers. Wholesal"
+   },
+   {
+    "title": "Falling energy prices mask a stubborn inflation problem",
+    "url": "https://www.axios.com/2026/12/15/inflation-energy-producer-price-november-2026",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "- Services prices gained 0.5% in November, pointing to continued inflationary pressure even as the worst of the energy price surge and the tariff effects may be in the rearview mirror. - On the brighter side, revisions to the October data pointed to"
+   },
+   {
+    "title": "PPI November 2026: Wholesale prices fell 0.1%, but core excluding food and energy rose 0.4%",
+    "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Another core measure that also excludes trade services also rose 0.4%. More than 80% of the easing in producer prices came from a 15.6% tumble in the gasoline index, according to the BLS. Some of that was offset, though, by an item that could be influenced by the artificial intelligence buildout: Prices for printed circuit assemblies, boards, modules, and modems soared 31.2%. Goods prices overall fell 1.4%, while services increased 0.5%, pushed higher by a 0.8% rise in margins for final demand trade services. Also, more than 40% of the services increase was traced to margins for fuels and lubricants, which jumped 27.4%. Over the past year,"
+   },
+   {
+    "title": "US monthly producer prices ease; underlying trend firmer By Reuters",
+    "url": "https://www.investing.com/news/economy-news/us-producer-prices-ease-in-november-amid-lower-energy-prices-5087531",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 15 (Reuters) - Monthly US producer prices eased in November, but a rebound in the cost of services suggested inflation could remain high and reinforced financial market expectations of another interest rate increase from the Federal Reserve next month. The decline in the Producer Price Index, the first in five months, reflected a drop in goods prices, mostly gasoline and food, the Labor Department’s Bureau of Labor Statistics reported on Tuesday. Excluding the volatile food and energy components, producer goods prices maintained their upward trend. AI-related spending is boosting the so-called core producer goods prices. ... The PPI for final demand fell 0.1% last month after a downwardly revised 0.1% gain in October. Economists polled by Reuters had forecast the PPI would decline 0.2% after a previously reported 0.3% increase in October. In the 12 months through November, the PPI advanced 5.7% after rising 6.3% in October. The government last week reported a decline in the monthly Consumer Price Index, though inflation remained high. Producer goods prices dropped 1.4% in November, with a 15.6% plunge in gasoline accounting for more than 80% of the decrease. Food prices fell 0.8% amid a 26.6% tumble in the cost of fresh and dry vegetables. There were notable declines in the prices of grains, oilseeds, beef and pork. Egg prices, however, surged 46.1%. Fresh fruits and melons were 7.2% more expensive. Nonetheless, the overall decline in wholesale food prices offered hope that consumer food prices would soon moderate after rising at a brisk clip for the second straight month in November. ... Core producer goods prices increased 0.4% after rising 0.5% in October. Electronic computers and computer equipment prices shot up 6.3% and were up 29.4% on a year-over-year basis. Communication and related equipment cost 1.4% more while prices for electronic components and accessories jumped 12.3%. In November, core producer goods prices advanced 5.5% on a year-over-year basis. Wholesale service prices rebounded 0.5% after slipping 0.2% in October. More than 40% of the increase was attributed to a 27.4% surge in margins for fuel and lubricant retailing. Margins for trade services increased 0.8%, suggesting businesses were passing on higher fuel costs."
+   },
+   {
+    "title": "US November PPI Climbs, Signals Ongoing Inflation Pressure - Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace?srnd=phx-economics-v2",
+    "source": "bloomberg.com",
+    "published": "",
+    "excerpt": "A key gauge of underlying US producer prices advanced at a firm pace in November, suggesting the energy shock continues to work its way through the economy despite a recent decline in fuel costs. The producer price index excluding food and energy"
+   },
+   {
+    "title": "Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks | CFO Dive",
+    "url": "https://www.cfodive.com/news/core-producer-prices-rise-49-spurred-tariffs-ai-supply-shocks-fed-federal-reserve/885972/",
+    "source": "cfodive.com",
+    "published": "",
+    "excerpt": "“ I expect ... “However, pricing pressures resulting from the AI boom have now clearly become a persistent driver of inflation,” Williams said. “It will likely take quite some time for demand and supply to come back into balance in the AI supply chain.”"
+   },
+   {
+    "title": "US monthly producer prices ease; underlying trend firmer",
+    "url": "https://finance.yahoo.com/economy/articles/us-producer-prices-ease-november-134604969.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "In November, core producer goods prices advanced 5.5% on a year-over-year basis. Wholesale service prices rebounded 0.5% after slipping 0.2% in ... More than 40% of the increase was attributed to a 27.4% surge in margins for fuel and lubricant retailing."
+   },
+   {
+    "title": "ING THINK | PDF | US PPI falls, but sticky core will do little to placate the hawks",
+    "url": "https://think.ing.com/downloads/pdf/snap/ppi-falls-but-sticky-core-will-do-little-to-placate-the-hawks",
+    "source": "think.ing.com",
+    "published": "",
+    "excerpt": "mitigation, there are significant downward revisions to the October core PPI, which is now 0% rather than the 0.3% figure initially reported. C ... lower than where we would have been had the consensus prediction been correct and there were no revisions."
+   },
+   {
+    "title": "Wholesale inflation dips in November — but price pressures are broadening",
+    "url": "https://nypost.com/2026/12/15/business/wholesale-inflation-dips-in-november-but-price-pressures-are-broadening/",
+    "source": "nypost.com",
+    "published": "",
+    "excerpt": "The Consumer Price Index, which was released a day after the Fed’s decision, showed ... It rose 3.7% in November over the past 12 months, while core CPI – which excludes food and energy prices – rose 2.9%, according to the Bureau of Labor Statistics."
+   },
+   {
+    "title": "U.S. Outlook: Fed Tightening to Slow Both GDP and Inflation,",
+    "url": "https://continuumeconomics.com/a/044a9feb/us-outlook-fed-tightening-to-slow-both-gdp-and-inflation-canada-moving-past-the-tariff-shock",
+    "source": "continuumeconomics.com",
+    "published": "",
+    "excerpt": "• The US ... Business investment, fueled by AI, has been particularly strong but more surprising to us has been the resilience of consumer spending, which continues to outperform real disposable income, in part because of AI-assisted strength in equities."
+   }
+  ],
+  "text": "[1] Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high (apnews.com)\nNavy escorts oil tankers through the Strait of Hormuz, which Iran had shut down for months after the fighting started. ... Booming investment in artificial intelligence is also pushing up the prices as tech companies rush to put up data centers. Wholesal\n\n[2] Falling energy prices mask a stubborn inflation problem (axios.com)\n- Services prices gained 0.5% in November, pointing to continued inflationary pressure even as the worst of the energy price surge and the tariff effects may be in the rearview mirror. - On the brighter side, revisions to the October data pointed to\n\n[3] PPI November 2026: Wholesale prices fell 0.1%, but core excluding food and energy rose 0.4% (cnbc.com)\nAnother core measure that also excludes trade services also rose 0.4%. More than 80% of the easing in producer prices came from a 15.6% tumble in the gasoline index, according to the BLS. Some of that was offset, though, by an item that could be influenced by the artificial intelligence buildout: Prices for printed circuit assemblies, boards, modules, and modems soared 31.2%. Goods prices overall fell 1.4%, while services increased 0.5%, pushed higher by a 0.8% rise in margins for final demand trade services. Also, more than 40% of the services increase was traced to margins for fuels and …\n\n[4] US monthly producer prices ease; underlying trend firmer By Reuters (investing.com)\nWASHINGTON, Dec 15 (Reuters) - Monthly US producer prices eased in November, but a rebound in the cost of services suggested inflation could remain high and reinforced financial market expectations of another interest rate increase from the Federal Reserve next month. The decline in the Producer Price Index, the first in five months, reflected a drop in goods prices, mostly gasoline and food, the Labor Department’s Bureau of Labor Statistics reported on Tuesday. Excluding the volatile food and energy components, producer goods prices maintained their upward trend. AI-related spending is …\n\n[5] US November PPI Climbs, Signals Ongoing Inflation Pressure - Bloomberg (bloomberg.com)\nA key gauge of underlying US producer prices advanced at a firm pace in November, suggesting the energy shock continues to work its way through the economy despite a recent decline in fuel costs. The producer price index excluding food and energy\n\n[6] Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks | CFO Dive (cfodive.com)\n“ I expect ... “However, pricing pressures resulting from the AI boom have now clearly become a persistent driver of inflation,” Williams said. “It will likely take quite some time for demand and supply to come back into balance in the AI supply chain.”\n\n[7] US monthly producer prices ease; underlying trend firmer (finance.yahoo.com)\nIn November, core producer goods prices advanced 5.5% on a year-over-year basis. Wholesale service prices rebounded 0.5% after slipping 0.2% in ... More than 40% of the increase was attributed to a 27.4% surge in margins for fuel and lubricant retailing.\n\n[8] ING THINK | PDF | US PPI falls, but sticky core will do little to placate the hawks (think.ing.com)\nmitigation, there are significant downward revisions to the October core PPI, which is now 0% rather than the 0.3% figure initially reported. C ... lower than where we would have been had the consensus prediction been correct and there were no revisions.\n\n[9] Wholesale inflation dips in November — but price pressures are broadening (nypost.com)\nThe Consumer Price Index, which was released a day after the Fed’s decision, showed ... It rose 3.7% in November over the past 12 months, while core CPI – which excludes food and energy prices – rose 2.9%, according to the Bureau of Labor Statistics.\n\n[10] U.S. Outlook: Fed Tightening to Slow Both GDP and Inflation, (continuumeconomics.com)\n• The US ... Business investment, fueled by AI, has been particularly strong but more surprising to us has been the resilience of consumer spending, which continues to outperform real disposable income, in part because of AI-assisted strength in equities.",
+  "hash": "53d11a22a5fc92628828160208d5e786767b0dbd5dd83f59073a054a8b8ac78e",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 16, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-16T05:04:57+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/16",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "3 hours ago - Politics & Policy ## House passes sweeping college sports overhaul Illustration of an outline of a football on a kickoff stand. The House on Tuesday passed a sweeping overhaul of college athletics after months of legislative setbacks. Why it matters: The bipartisan Protect College Sports Act would set national rules on everything from name, image and likeness compensation and the transfer portal to conference realignment and pooled media rights. ... ## Inside Dems' fight over who writes the rules on AI Illustration of two crossed fountain pens with sparkle shapes for holes in the nibs. Democrats are engulfed in a power struggle over what one lawmaker described as \"the gazillion dollar question\" on AI: - Who gets to write the rules for a technology that could pose an existential threat to humanity? Why it matters: Nearly every House committee wants a piece of the action, leading to an unusually public fight as Speaker-designate Hakeem Jeffries (D-N.Y.) deliberates how to divvy up jurisdiction. Go deeper (3 min. ... The Hennepin County Attorney's Office filed murder charges Tuesday against a Border Patrol agent who prosecutors say shot and killed Alex Pretti in January. Why it matters: The state-level charges against agent Jesus Ochoa set the stage for a public reckoning over Pretti's killing as federal officials continue to withhold key evidence in the case from state and local investigators."
+   },
+   {
+    "title": "Live updates: Donald Trump wraps G20 Summit with news conference; Xi Jinping dinner follows",
+    "url": "https://thehill.com/homenews/administration/6280536-live-updates-trump-g20-house-senate/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "The lower chamber’s leadership pulled a procedural votes on an extension of foreign surveillance powers. The chamber’s procedural vote tanked the annual defense funding bill but advanced the Protect College Sports Act. ... Sherrod Brown (D-Ohio) was"
+   },
+   {
+    "title": "House again fails to advance crucial defense spending bill - ABC News",
+    "url": "https://abcnews.com/Politics/house-fails-advance-crucial-defense-spending-bill/story?id=138957136",
+    "source": "abcnews.com",
+    "published": "",
+    "excerpt": "For the second time in a week, the House failed to advance the National Defense Authorization Act (NDAA), which establishes defense policy as four Republicans voted with Democrats to defeat a procedural vote to begin debate. The NDAA has passed with bipartisan support for each of the last 65 years. ... Thomas Massie, Warren Davidson, Tim Burchett and Victoria Spartz opposed the procedural vote along with all Democrats present, defeating the effort by a tally of 212-216. ... The latest defeat is another sign that Speaker Mike Johnson is struggling to keep his conference in line as the 119th Congress comes to a close, even as he pledges to run through the finish line. Democrats have issues with the NDAA over disagreements on the Trump administration’s military actions in Iran. The failed effort on the NDAA increases the probability that Congress will leave town for the holidays with no defense bill enacted. Though the Pentagon will remain funded thanks to the short-term funding bill that lawmakers approved last week, failure to advance the NDAA could mean a slowdown in the implementation of policy changes such as special pay to troops and the legislation's proposed raises for most service members. Many Democrats are withholding support for the NDAA unless it includes specific language that limits the administration's ability to use military funding for offensive operations in Iran."
+   },
+   {
+    "title": "Who are the 4 House Republicans that tanked the defense policy bill",
+    "url": "https://thehill.com/homenews/house/6283591-house-gop-blocks-ndaa/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "GOP Reps. Tim Burchett ... and Warren Davidson (Ohio) joined Democrats in voting against a procedural rule to bring the National Defense Authorization Act (NDAA) to the House floor. The rule failed in a 212-216 vote, putting its path forward in jeopardy."
+   },
+   {
+    "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+    "url": "https://www.bbc.com/news/articles/cqkgr5yeze9po",
+    "source": "bbc.com",
+    "published": "",
+    "excerpt": "In an interview with Reuters on Tuesday, Zelensky said he had told Trump he was willing to meet Putin in a neutral country or hold talks via video link. ... \"The problem is me or elections? So if the question is me, we can manage it another way,\""
+   },
+   {
+    "title": "Trump caps off G20 leaders’ summit with Xi dinner",
+    "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-xi-china-ai-russia-ukraine-congress-live-updates-rcna614621",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "The Supreme Court on Tuesday declined to weigh for now an unresolved question about whether states can allow transgender girls to participate in girls’ sports in a case involving a high school wrestler in Washington state. The justices turned away an"
+   },
+   {
+    "title": "Defense bill hits roadblock with little time left on the House’s calendar - The Washington Post",
+    "url": "https://www.washingtonpost.com/national-security/2026/12/15/defense-bill-hits-roadblock-with-little-time-left-houses-calendar/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "But money flowing into this program can also be used to support public school students — making the decision to opt in or out a tricky one, particularly for those who are expected to run for president, like Shapiro. ... M ... Wes Moore and California Gov"
+   },
+   {
+    "title": "Trump deepens Zelensky rift as Ukraine war hijacks G20 summit | AFP.com",
+    "url": "https://www.afp.com/en/trump-deepens-zelensky-rift-ukraine-war-hijacks-g20-summit",
+    "source": "afp.com",
+    "published": "",
+    "excerpt": "US President Donald Trump on Tuesday accused Ukraine's Volodymyr Zelensky of scorning a peace deal and defended his relationship with Russia's Vladimir Putin, deepening fears of a split with Europe at the G20 summit in Miami. Trump's extraordinary"
+   },
+   {
+    "title": "House Republicans cancel FISA renewal vote - Live Updates - POLITICO",
+    "url": "https://www.politico.com/live-updates/2026/12/15/congress/house-republicans-cancel-fisa-vote-01212122",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "House Republicans cancel FISA renewal vote - Live Updates - POLITICO © 2026 POLITICO LLC"
+   },
+   {
+    "title": "December 16, 2026 - Washington Examiner",
+    "url": "https://www.washingtonexaminer.com/issue/december-16-2026/",
+    "source": "washingtonexaminer.com",
+    "published": "",
+    "excerpt": "December 16, 2026 Print ... Cover Story Electoral College dropouts: The national popular vote compact is a recipe for chaos The NPVIC is back in the news since this year’s blue wave delivered electoral trifectas to Democrats in many swing states."
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\n3 hours ago - Politics & Policy ## House passes sweeping college sports overhaul Illustration of an outline of a football on a kickoff stand. The House on Tuesday passed a sweeping overhaul of college athletics after months of legislative setbacks. Why it matters: The bipartisan Protect College Sports Act would set national rules on everything from name, image and likeness compensation and the transfer portal to conference realignment and pooled media rights. ... ## Inside Dems' fight over who writes the rules on AI Illustration of two crossed fountain pens with sparkle shapes for holes in …\n\n[2] Live updates: Donald Trump wraps G20 Summit with news conference; Xi Jinping dinner follows (thehill.com)\nThe lower chamber’s leadership pulled a procedural votes on an extension of foreign surveillance powers. The chamber’s procedural vote tanked the annual defense funding bill but advanced the Protect College Sports Act. ... Sherrod Brown (D-Ohio) was\n\n[3] House again fails to advance crucial defense spending bill - ABC News (abcnews.com)\nFor the second time in a week, the House failed to advance the National Defense Authorization Act (NDAA), which establishes defense policy as four Republicans voted with Democrats to defeat a procedural vote to begin debate. The NDAA has passed with bipartisan support for each of the last 65 years. ... Thomas Massie, Warren Davidson, Tim Burchett and Victoria Spartz opposed the procedural vote along with all Democrats present, defeating the effort by a tally of 212-216. ... The latest defeat is another sign that Speaker Mike Johnson is struggling to keep his conference in line as the 119th …\n\n[4] Who are the 4 House Republicans that tanked the defense policy bill (thehill.com)\nGOP Reps. Tim Burchett ... and Warren Davidson (Ohio) joined Democrats in voting against a procedural rule to bring the National Defense Authorization Act (NDAA) to the House floor. The rule failed in a 212-216 vote, putting its path forward in jeopardy.\n\n[5] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not (bbc.com)\nIn an interview with Reuters on Tuesday, Zelensky said he had told Trump he was willing to meet Putin in a neutral country or hold talks via video link. ... \"The problem is me or elections? So if the question is me, we can manage it another way,\"\n\n[6] Trump caps off G20 leaders’ summit with Xi dinner (nbcnews.com)\nThe Supreme Court on Tuesday declined to weigh for now an unresolved question about whether states can allow transgender girls to participate in girls’ sports in a case involving a high school wrestler in Washington state. The justices turned away an\n\n[7] Defense bill hits roadblock with little time left on the House’s calendar - The Washington Post (washingtonpost.com)\nBut money flowing into this program can also be used to support public school students — making the decision to opt in or out a tricky one, particularly for those who are expected to run for president, like Shapiro. ... M ... Wes Moore and California Gov\n\n[8] Trump deepens Zelensky rift as Ukraine war hijacks G20 summit | AFP.com (afp.com)\nUS President Donald Trump on Tuesday accused Ukraine's Volodymyr Zelensky of scorning a peace deal and defended his relationship with Russia's Vladimir Putin, deepening fears of a split with Europe at the G20 summit in Miami. Trump's extraordinary\n\n[9] House Republicans cancel FISA renewal vote - Live Updates - POLITICO (politico.com)\nHouse Republicans cancel FISA renewal vote - Live Updates - POLITICO © 2026 POLITICO LLC\n\n[10] December 16, 2026 - Washington Examiner (washingtonexaminer.com)\nDecember 16, 2026 Print ... Cover Story Electoral College dropouts: The national popular vote compact is a recipe for chaos The NPVIC is back in the news since this year’s blue wave delivered electoral trifectas to Democrats in many swing states.",
+  "hash": "6163763359c90f7d9f3c6464fa4e5cc6b9fca64a5d8a12931cc7a95a57b35937",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 16, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-16T05:05:13+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Entertainment news, celebrity news, celebrity pics, entertainment stories - UPI.com",
+    "url": "https://www.upi.com/Entertainment_News/",
+    "source": "upi.com",
+    "published": "",
+    "excerpt": "Mo ... Movie review: 'Avengers: Doomsday' frustrates with rush and repetition LOS ANGELES, Dec. 15 (UPI) -- \"Avengers: Doomsday,\" in theaters Friday, tries to repeat the success of 2012's first \"Avengers\" team-up but rushes too fast and repeats formula."
+   },
+   {
+    "title": "‘Avengers: Doomsday’ reviews praise Robert Downey Jr., slam storytelling",
+    "url": "https://ew.com/avengers-doomsday-review-roundup-12383517",
+    "source": "ew.com",
+    "published": "",
+    "excerpt": "Officially hitting theaters Friday, Doomsday brings Marvel mainstay Robert ... Reviews have largely praised Downey’s villain turn while finding fault with the overall storytelling, calling it messy, overstuffed, and perhaps too focused on fan service."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4021657-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Reuters | Updated: 16-12-2026 02:26 IST | Created: 16-12-2026 02:26 IST ### Key Takeaways Following is a summary of current entertainment news briefs. Diana 'revenge dress' ​sale caps record year for luxury auctions The $7.2 ​million sale of Princess Diana's ‌famous ​black \"revenge dress\" to a Chilean collector this month caps a record year for auction sales of luxury collectibles, fuelled by the growing ‌wealth of the super-rich and increasing desire for unique pieces in the age of AI, according to auction houses and advisers. Luxury clothing, accessories, jewelry, wine and spirits have fetched a record-breaking $2.13 billion ‌at auction so far this year, up 16% on 2025, according to research firm ArtTactic, ‌which tracks sales by the traditional big three houses Christie's, Sotheby's and Phillips. Disney, TikTok to bring short-form creator videos to Disney+ streaming service Walt Disney and TikTok said on Monday they would team up to bring short-form videos created ⁠by ​TikTok users to the ⁠Disney+ streaming service later this week. The global partnership comes as streaming services seek new ways to attract and ⁠retain subscribers amid growing competition from social media platforms. 'Avengers: Doomsday' brings reunions and reinvention to Marvel Florence Pugh, who plays ​former assassin Yelena Belova, marveled at joining a star-studded ensemble at the \"Avengers: Doomsday\" premiere in Inglewood ⁠on Monday night. \"To be able to make these swings on such a large scale is a really, really wonderful ⁠feeling,\" ​the British actress told Reuters on the green carpet. Boxing-Nearly 21 million people watched Fury v Joshua fight on Netflix Nearly 21 million viewers globally watched last week's underwhelming Tyson Fury v Anthony ⁠Joshua heavyweight boxing clash on Netflix that also recorded the biggest UK audience this century for ⁠a fight in the ⁠country. Joshua won the \"Battle of Britain\" fight in Cardiff, which started at around 2 a.m. on Saturday to cater for US audiences, on a ‌majority points decision ‌to take the vacant WBA \"super\" heavyweight belt ​and become a three-times champion."
+   },
+   {
+    "title": "Consequence News: Music, TV, and Film",
+    "url": "https://consequence.net/category/entertainment-news/",
+    "source": "consequence.net",
+    "published": "",
+    "excerpt": "### Nathan Fielder's You Can See Everything Makes Oscars Documentary Shortlist The genre-blurring film is also being campaigned for Best Picture, Best Director, and Best Supporting Actress. Alex Krinsky December 15, 2026 ### David Bowie, Dolly"
+   },
+   {
+    "title": "Entertainment News Live Updates: ऑस्कर शॉर्टलिस्ट से बाहर हुईं 'रामायण' और 'गोंधल', अक्षय खन्ना की महाकाली की रिलीज टली",
+    "url": "https://www.newsnationtv.com/entertainment/entertainment-news-live-updates-marvel-avengers-doomsday-release-date-ekta-kapoor-16-dec-2026-latest-news-in-hindi-12913125",
+    "source": "newsnationtv.com",
+    "published": "",
+    "excerpt": "## Entertainment News Live Updates: ऑस्कर शॉर्टलिस्ट से बाहर हुईं 'रामायण' और 'गोंधल' ऑस्कर अवॉर्ड 2027 की रेस से 'रामायण' और 'गोंधळ' जैसी चर्चित भारतीय फिल्में बाहर हो चुकी हैं. हालांकि 11 मिनट की शॉर्ट फिल्म 'वी वर हियर' 'लाइव एक्शन शॉर्ट फिल्म' कैटिगरी में शॉर्टलिस्ट हो गई है. Dec 16, 2026 08:42 IST ## Entertainment News Live Updates: अक्षय खन्ना की महाकाली की रिलीज टली अक्षय खन्ना की अपकमिंग फिल्म महाकाली पहले 8 जनवरी 2027 को सिनेमाघरों में आने वाली थी, लेकिन इस बीच फिल्म की रिलीज को लेकर बड़ी खबर सामने आई है. अब ये गर्मियों में 2027 में रिलीज होगी. हालांकि डेट कंफर्म नहीं की गई है."
+   },
+   {
+    "title": "Entertainment News Today (Dec 16): ‘Harry Potter’ Flies Again: Inside HBO’s Biggest Gamble Yet on a",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Wednesday, December 16, 2026 ... ## Top stories - ‘Harry Potter’ Flies Again: Inside HBO’s Biggest Gamble Yet on a 10-Year Series Starring J.K. Rowling’s Boy Wizard as Controversy Swirls Variety - Is Sébastien Vaniček’s Secret Project At 20th Century A"
+   },
+   {
+    "title": "US star Dionne Warwick, 86, announces retirement from performing",
+    "url": "https://www.bbc.com/news/articles/c5vg2j7zp4mvo",
+    "source": "bbc.com",
+    "published": "",
+    "excerpt": "The Walk on By and Do You Know the Way to San Jose singer, 86, posted on social media that her feet were \"getting a little tired\" from taking to the stage. Last year she had emergency leg surgery and recently cancelled a concert in New York City. Warwick"
+   },
+   {
+    "title": "Entertainment | FOX 11 Los Angeles",
+    "url": "https://www.foxla.com/tag/entertainment",
+    "source": "foxla.com",
+    "published": "",
+    "excerpt": "# ... gets star on Hollywood Walk of Fame December 15, 2026 12:59pm PST Robert Downey Jr. received the 2,866th star on the Hollywood Walk of Fame on Tuesday, Dec. ... ### CHAERYEONG talks solo debut ‘Lovesick,’ finding her own voice and artistic growth"
+   },
+   {
+    "title": "Dionne Warwick Announces Retirement After 66-Year Musical Career",
+    "url": "https://deadline.com/2026/12/dionne-warwick-retirement-1237250591/",
+    "source": "deadline.com",
+    "published": "",
+    "excerpt": "Dionne Warwick has announced her retirement after a musical career spanning 66 years and numerous hits like “Walk On By,” “I Say A Little Prayer” and “Do You Know the Way to San Jose” that are among the most familiar and beloved songs of the 20th Century."
+   },
+   {
+    "title": "Dionne Warwick, 86, announces retirement from performing: ‘My feet are getting a little tired’ | Dionne Warwick | The Guardian",
+    "url": "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Tue 15 Dec 2026 03.40 EST Last modified on Tue 15 Dec 2026 14.20 EST Dionne Warwick has announced the end of an illustrious performing career that stretches back more than six decades. The singer, known for Walk on By, Do You Know the Way to San Jose"
+   }
+  ],
+  "text": "[1] Entertainment news, celebrity news, celebrity pics, entertainment stories - UPI.com (upi.com)\nMo ... Movie review: 'Avengers: Doomsday' frustrates with rush and repetition LOS ANGELES, Dec. 15 (UPI) -- \"Avengers: Doomsday,\" in theaters Friday, tries to repeat the success of 2012's first \"Avengers\" team-up but rushes too fast and repeats formula.\n\n[2] ‘Avengers: Doomsday’ reviews praise Robert Downey Jr., slam storytelling (ew.com)\nOfficially hitting theaters Friday, Doomsday brings Marvel mainstay Robert ... Reviews have largely praised Downey’s villain turn while finding fault with the overall storytelling, calling it messy, overstuffed, and perhaps too focused on fan service.\n\n[3] Reuters Entertainment News Summary | International (devdiscourse.com)\nReuters | Updated: 16-12-2026 02:26 IST | Created: 16-12-2026 02:26 IST ### Key Takeaways Following is a summary of current entertainment news briefs. Diana 'revenge dress' ​sale caps record year for luxury auctions The $7.2 ​million sale of Princess Diana's ‌famous ​black \"revenge dress\" to a Chilean collector this month caps a record year for auction sales of luxury collectibles, fuelled by the growing ‌wealth of the super-rich and increasing desire for unique pieces in the age of AI, according to auction houses and advisers. Luxury clothing, accessories, jewelry, wine and spirits have …\n\n[4] Consequence News: Music, TV, and Film (consequence.net)\n### Nathan Fielder's You Can See Everything Makes Oscars Documentary Shortlist The genre-blurring film is also being campaigned for Best Picture, Best Director, and Best Supporting Actress. Alex Krinsky December 15, 2026 ### David Bowie, Dolly\n\n[5] Entertainment News Live Updates: ऑस्कर शॉर्टलिस्ट से बाहर हुईं 'रामायण' और 'गोंधल', अक्षय खन्ना की महाकाली की रिलीज टली (newsnationtv.com)\n## Entertainment News Live Updates: ऑस्कर शॉर्टलिस्ट से बाहर हुईं 'रामायण' और 'गोंधल' ऑस्कर अवॉर्ड 2027 की रेस से 'रामायण' और 'गोंधळ' जैसी चर्चित भारतीय फिल्में बाहर हो चुकी हैं. हालांकि 11 मिनट की शॉर्ट फिल्म 'वी वर हियर' 'लाइव एक्शन शॉर्ट फिल्म' कैटिगरी में शॉर्टलिस्ट हो गई है. Dec 16, 2026 08:42 IST ## Entertainment News Live Updates: अक्षय खन्ना की महाकाली की रिलीज टली अक्षय खन्ना की अपकमिंग फिल्म महाकाली पहले 8 जनवरी 2027 को सिनेमाघरों में आने वाली थी, लेकिन इस बीच फिल्म की रिलीज को लेकर बड़ी खबर सामने आई है. अब ये गर्मियों में 2027 में रिलीज होगी. हालांकि डेट कंफर्म नहीं की गई है.\n\n[6] Entertainment News Today (Dec 16): ‘Harry Potter’ Flies Again: Inside HBO’s Biggest Gamble Yet on a (todayin.email)\nWednesday, December 16, 2026 ... ## Top stories - ‘Harry Potter’ Flies Again: Inside HBO’s Biggest Gamble Yet on a 10-Year Series Starring J.K. Rowling’s Boy Wizard as Controversy Swirls Variety - Is Sébastien Vaniček’s Secret Project At 20th Century A\n\n[7] US star Dionne Warwick, 86, announces retirement from performing (bbc.com)\nThe Walk on By and Do You Know the Way to San Jose singer, 86, posted on social media that her feet were \"getting a little tired\" from taking to the stage. Last year she had emergency leg surgery and recently cancelled a concert in New York City. Warwick\n\n[8] Entertainment | FOX 11 Los Angeles (foxla.com)\n# ... gets star on Hollywood Walk of Fame December 15, 2026 12:59pm PST Robert Downey Jr. received the 2,866th star on the Hollywood Walk of Fame on Tuesday, Dec. ... ### CHAERYEONG talks solo debut ‘Lovesick,’ finding her own voice and artistic growth\n\n[9] Dionne Warwick Announces Retirement After 66-Year Musical Career (deadline.com)\nDionne Warwick has announced her retirement after a musical career spanning 66 years and numerous hits like “Walk On By,” “I Say A Little Prayer” and “Do You Know the Way to San Jose” that are among the most familiar and beloved songs of the 20th Century.\n\n[10] Dionne Warwick, 86, announces retirement from performing: ‘My feet are getting a little tired’ | Dionne Warwick | The Guardian (theguardian.com)\nTue 15 Dec 2026 03.40 EST Last modified on Tue 15 Dec 2026 14.20 EST Dionne Warwick has announced the end of an illustrious performing career that stretches back more than six decades. The singer, known for Walk on By, Do You Know the Way to San Jose",
+  "hash": "210fc5e8addc0f7593331322c17cf0138e7db93aac64b25a55f35c6932d6540f",
+  "notes": []
+ }
+}

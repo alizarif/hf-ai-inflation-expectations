@@ -3,14 +3,15 @@
 ## Run calendar
 
 <!-- CALENDAR:START -->
-**Next scheduled wave:** **Wed Dec 16, 00:00 New York** (EST)  
-**Completed waves:** 342 · calendar updated Dec 15, 20:11 New York (it refreshes after every wave)
+**Next scheduled wave:** **Wed Dec 16, 04:00 New York** (EST)  
+**Completed waves:** 343 · calendar updated Dec 16, 00:09 New York (it refreshes after every wave)
 
 🟢 completed · 🔴 missed · 🟡 due now · ⏳ next · ⚪ scheduled
 
 | New York date | 00:00 ET | 04:00 ET | 08:00 ET | 12:00 ET | 16:00 ET | 20:00 ET |
 |---|---|---|---|---|---|---|
-| Wed Dec 16 | ⏳ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| Thu Dec 17 | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| Wed Dec 16 | 🟢 | ⏳ | ⚪ | ⚪ | ⚪ | ⚪ |
 | Tue Dec 15 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 |
 | Mon Dec 14 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 |
 | Sun Dec 13 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 |
@@ -23,7 +24,6 @@
 | Sun Dec 6 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 |
 | Sat Dec 5 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 |
 | Fri Dec 4 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 |
-| Thu Dec 3 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 |
 
 Older days: see [`data/waves_index.csv`](data/waves_index.csv).
 <!-- CALENDAR:END -->
