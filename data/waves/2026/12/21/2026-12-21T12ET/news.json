@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-21T17:04:38+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 21, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-21T17:04:38+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "AP Top Stories December 21 | AP News",
+    "url": "https://apnews.com/video/ap-top-stories-december-21-cfc74e18e6a94f28bd24cd8a07a6a2a4",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "s the latest for Monday, December 21st: ... President Donald Trump in Florida; WHO chief Tedros Adhanom Ghebreyesus visited eastern Congo and warned that rebel violence could prolong Congo’s Ebola outbreak; Legendary singer Frankie Valli has died at 92."
+   },
+   {
+    "title": "World news | World | The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/21/all",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "- ### Israel increases security minister’s protection ... - ### Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea"
+   },
+   {
+    "title": "The 7 things to know for Monday, December 21 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/21/7-things-know-monday-december-21/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: Vance detractors; data centers; Hallmark movies Today’s seven most important and interesting stories. 1 ... By Jamie Ross Izin Akhabau ## 1 The Trump administration has invested billions of taxpayer dollars in private companies."
+   },
+   {
+    "title": "Trump Lame-Duck President, Senate Wraps Up The Year, Violent Protests In Israel : Up First from NPR : NPR",
+    "url": "https://www.npr.org/2026/12/21/nx-s1-6087669/trump-lame-duck-president-senate-wraps-up-the-year-violent-protests-in-israel",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "The Senate wraps up ... Israel’s former Prime Minister Benjamin Netanyahu vows to continue protests until the new government of Prime Minister Gadi Eisenkot falls, as demonstrations turn violent with attacks on police and Palestinian citizens of Israel."
+   },
+   {
+    "title": "Headlines for December 21, 2026 | Democracy Now!",
+    "url": "https://www.democracynow.org/2026/12/21/headlines",
+    "source": "democracynow.org",
+    "published": "",
+    "excerpt": "## Senate Democrats Block $1.15 Trillion National Defense Authorization Act Dec 21, 2026 Senate Democrats have blocked the National Defense Authorization Act, refusing to bring the $1.15 trillion military policy bill to a vote unless it includes an amendment limiting President Trump’s ability to wage war against Iran. On Sunday, senators voted 56-42 to advance the NDAA — four short of the 60 needed to overcome a filibuster. With no more votes scheduled before the new year, it’s apparently the first time since 1961 that Congress has failed to approve the annual military policy legislation. Republican lawmakers had prioritized the NDAA as a “must-pass bill” before they lose their House and Senate majorities in the new Congress, but failed in a vote early Sunday morning. This is Vermont independent Senator Bernie Sanders, speaking on CBS’s “Face the Nation” hours after the vote. > Sen. Bernie Sanders: “This bill, which came up at 3:00 in the morning, called for a $260 billion increase in defense spending, in a 3,000-page bill that nobody had seen, going to a president who is engaged in an illegal and unconstitutional war in Iran and a secretary of defense who I have very serious doubts about. … So, no, at 3:00 in the morning, I will not vote for a 3,000-page bill that increases military spending by 30%.” Meanwhile, the Senate voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act for six months. A companion bill was approved by the ​House last week. Civil rights groups and privacy watchdogs have condemned the program for allowing the government to carry out mass surveillance on millions of U.S. residents without a warrant. ... ## Pentagon Claims Boat Strikes in Caribbean and Eastern Pacific, Killing Four People Dec 21, 2026 The Pentagon confirmed at least four people were killed in a strike on a small boat in the Caribbean Sea on Saturday. Meanwhile, a separate attack on a vessel in the eastern Pacific Ocean left three survivors. The Trump administration again claimed without evidence that the boats were part of alleged drug smuggling operations. Since September, the Trump administration’s boat strikes have killed at least 257 people. ... human rights expert concluded U.S. ... ## Thousands Rally Against Eisenkot’s New Government in Israel Dec 21, 2026 In Israel, thousands of people rallied in Tel Aviv on Saturday against Prime Minister Gadi Eisenkot’s new government. Police said protesters threw stones, set off fireworks and lit a fire on the road. Forty-three police officers were reportedly hurt in the clashes. Public Security Minister Yair Golan said on social media, “Netanyahu is fueling hatred, violence, and chaos. We will not let him drag Israel into a civil war just because he cannot come to terms with defeat and losing power.” Haaretz is reporting that dozens of Israelis gathered outside Golan’s house in central Israel today, where they assaulted a Palestinian bus driver who was driving through, and set a trash bin and a nearby palm tree on fire. This is former Israeli Prime Minister Benjamin Netanyahu encouraging his supporters to demonstrate against Israel’s new government on Saturday. > Benjamin Netanyahu: “We will continue to go out and protest ’til we bring down the government of fraud, the government of lies, deceit and breach of trust.” ## Israeli Strikes Killed 15 Palestinians in Gaza Over the Weekend ... In Gaza, Israeli strikes killed at least 11 Palestinians on Saturday. One of the strikes hit a family’s apartment in central Gaza before dawn and killed 43-year-old Suha Abu Shawarib and her 14-year-old daughter, Alma Ismail. ... On Sunday, four Palestinians were killed in Israeli attacks as Israeli tanks advanced into Deir al-Balah. At least 39 Palestinians have been killed since Israeli Prime Minister Gadi Eisenkot took office on ... ## WHO Chief Urges Pause in Fighting to Curb Deadly Ebola Outbreak in DRC Dec 21, 2026 The head of the World Health Organization is once again urging a pause in fighting in the Democratic Republic of Congo so health workers can bring a deadly Ebola outbreak under control. Tedros Adhanom Ghebreyesus said from the DRC on Saturday that health facilities have been attacked more than 130 times since May. > Tedros Adhanom Ghebreyesus: “I reiterate my urgent call for humanitarian truces and safe, unhindered access to health workers, so health workers can contain Ebola and restore essential health services. The best medicine is peace.” Health officials say the DRC is experiencing the deadliest Ebola outbreak in its history, with more than 6,600 deaths and over 13,300 infections."
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/12/21/nx-s1-6081687/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "# Morning ... December 21, 2026 4:45 AM ET Heard on Morning Edition ... President Trump's party broke from him on major issues as congressional term wrapped up, Senate wraps up work for the year, far-right protests challenge Israel's new government."
+   },
+   {
+    "title": "Morning Edition for December 21, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6063730/morning-edition-for-december-21-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### At least 50 killed in coal mine explosion in eastern India by Omkar Khandekar 2 min #### At least 50 killed in coal mine explosion in eastern India ... ### Violent far-right protests challenge Israel's new government ... ### 3 people survive"
+   },
+   {
+    "title": "Morning Briefing: Dec. 21, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-21-2026/4165529",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "- Tanker struck by unidentified projectile in Strait of Hormuz: UK ... An unidentified projectile struck a tanker in the Strait of Hormuz, triggering a fire that was subsequently extinguished, the UK Maritime Trade Operations (UKMTO) center said."
+   },
+   {
+    "title": "Early Edition: December 21, 2026",
+    "url": "https://www.justsecurity.org/180050/early-edition-december-21-2026/",
+    "source": "justsecurity.org",
+    "published": "",
+    "excerpt": "The General Staff said it carried out a “multi-stage” operation on the Crimean Bridge’s arch and railway portion. ... OpenAI yesterday published a preliminary report in which it details having to shut down an experimental AI model after a team of agents"
+   },
+   {
+    "title": "Top 7 stories of December 21, 2026 – Video | Cupure",
+    "url": "https://cupure.com/en/daily-video/2026-12-21",
+    "source": "cupure.com",
+    "published": "",
+    "excerpt": "### Australia takes online services offline after cyber incident ... ### More than 200 drones and missiles target Crimea Bridge More than 200 drones and missiles targeted Crimea Bridge ... ### Two killed at Hezbollah supporters’ rally in Beirut"
+   }
+  ],
+  "text": "[1] AP Top Stories December 21 | AP News (apnews.com)\ns the latest for Monday, December 21st: ... President Donald Trump in Florida; WHO chief Tedros Adhanom Ghebreyesus visited eastern Congo and warned that rebel violence could prolong Congo’s Ebola outbreak; Legendary singer Frankie Valli has died at 92.\n\n[2] World news | World | The Guardian (theguardian.com)\n- ### Israel increases security minister’s protection ... - ### Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea\n\n[3] The 7 things to know for Monday, December 21 - The Washington Post (washingtonpost.com)\n# Catch up quickly: Vance detractors; data centers; Hallmark movies Today’s seven most important and interesting stories. 1 ... By Jamie Ross Izin Akhabau ## 1 The Trump administration has invested billions of taxpayer dollars in private companies.\n\n[4] Trump Lame-Duck President, Senate Wraps Up The Year, Violent Protests In Israel : Up First from NPR : NPR (npr.org)\nThe Senate wraps up ... Israel’s former Prime Minister Benjamin Netanyahu vows to continue protests until the new government of Prime Minister Gadi Eisenkot falls, as demonstrations turn violent with attacks on police and Palestinian citizens of Israel.\n\n[5] Headlines for December 21, 2026 | Democracy Now! (democracynow.org)\n## Senate Democrats Block $1.15 Trillion National Defense Authorization Act Dec 21, 2026 Senate Democrats have blocked the National Defense Authorization Act, refusing to bring the $1.15 trillion military policy bill to a vote unless it includes an amendment limiting President Trump’s ability to wage war against Iran. On Sunday, senators voted 56-42 to advance the NDAA — four short of the 60 needed to overcome a filibuster. With no more votes scheduled before the new year, it’s apparently the first time since 1961 that Congress has failed to approve the annual military policy legislation. …\n\n[6] Morning news brief : NPR (npr.org)\n# Morning ... December 21, 2026 4:45 AM ET Heard on Morning Edition ... President Trump's party broke from him on major issues as congressional term wrapped up, Senate wraps up work for the year, far-right protests challenge Israel's new government.\n\n[7] Morning Edition for December 21, 2026 : NPR (npr.org)\n### At least 50 killed in coal mine explosion in eastern India by Omkar Khandekar 2 min #### At least 50 killed in coal mine explosion in eastern India ... ### Violent far-right protests challenge Israel's new government ... ### 3 people survive\n\n[8] Morning Briefing: Dec. 21, 2026 (aa.com.tr)\n- Tanker struck by unidentified projectile in Strait of Hormuz: UK ... An unidentified projectile struck a tanker in the Strait of Hormuz, triggering a fire that was subsequently extinguished, the UK Maritime Trade Operations (UKMTO) center said.\n\n[9] Early Edition: December 21, 2026 (justsecurity.org)\nThe General Staff said it carried out a “multi-stage” operation on the Crimean Bridge’s arch and railway portion. ... OpenAI yesterday published a preliminary report in which it details having to shut down an experimental AI model after a team of agents\n\n[10] Top 7 stories of December 21, 2026 – Video | Cupure (cupure.com)\n### Australia takes online services offline after cyber incident ... ### More than 200 drones and missiles target Crimea Bridge More than 200 drones and missiles targeted Crimea Bridge ... ### Two killed at Hezbollah supporters’ rally in Beirut",
+  "hash": "da723c7f43e237159b34f335e02d08c2c5c0d20f6fdafbde175bb3d0904d92fe",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 21, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-21T17:04:50+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Import Prices Flashing Alert Signal on Inflation, Bolstering Hike Pressure - Barron's",
+    "url": "https://www.barrons.com/articles/import-prices-inflation-federal-reserve-interest-rates-dcf70638?mod=RTA",
+    "source": "barrons.com",
+    "published": "",
+    "excerpt": "Many import price jumps have yet to be ... Anyone looking for a reason for the Federal Reserve’s recent hawkishness needs to just take a look at the latest import price data. The takeaway: underlying inflationary pressures are far from under control."
+   },
+   {
+    "title": "Weekly Inflation Roundup, December 21, 2026",
+    "url": "https://inflationmoney.com/news/weekly-inflation-roundup-december-21-2026/",
+    "source": "inflationmoney.com",
+    "published": "",
+    "excerpt": "As of December 21, November consumer prices were up 3.7% from a year earlier. Falling gasoline prices helped pull monthly CPI down 0.1%, while import prices rose. The next PCE report is scheduled for December 23. ## Consumer prices and household bills The BLS December 10 release showed November CPI down 0.1% from October on a seasonally adjusted basis and up 3.7% over 12 months before adjustment. Core CPI rose 0.2% monthly and 2.9% annually. Gasoline fell 8.6% for the month, while groceries rose 0.6%. Your own budget may feel different if groceries take a larger share of your spending. Read the November CPI breakdown. ## Producer and import prices sent mixed signals The December 15 BLS release showed November final-demand producer prices down 0.1% monthly and up 5.7% over the year. Goods fell 1.4% monthly while services rose 0.5%. The December 17 import report showed import prices up 0.8% monthly, with nonfuel imports up 0.9%. These indexes cover different transactions. Changes can affect business costs over time, but the timing and degree of pass-through to shoppers vary. See the producer and import price analysis. ## Where the Fed stands At its December 9 meeting, the Fed raised the federal funds target range by a quarter percentage point to 4.00%–4.25%. The committee cited elevated inflation. The decision predates this week’s roundup. The Fed’s projections describe participants’ expectations under their policy assumptions and carry uncertainty. ... ## What to watch this week BEA lists November personal income and outlays for December 23 at 8:30 a.m. Eastern. Its October report, published November 25, showed PCE prices up 0.3% monthly and 3.8% annually, with core PCE up 0.3% monthly and 3.3% annually. November PCE results were still pending at publication. Compare the new figures with the revised prior month when available. The CPI versus PCE guide explains why the measures differ."
+   },
+   {
+    "title": "Market Minute: Why is the public so dour on the economy? Look at real wages.",
+    "url": "https://realeconomy.rsmus.com/market-minute-real-wages-inflation-and-the-direction-of-policy/",
+    "source": "realeconomy.rsmus.com",
+    "published": "",
+    "excerpt": "U.S. inflation will most likely end the year at 3.7% in both the personal consumption expenditures index and the consumer price index before marginally easing to 2.9% in 2027. ... In the PCE index, we forecast a 0.4% rise in the November top-line figure"
+   },
+   {
+    "title": "Happy holidays! It's the priciest season of all time",
+    "url": "https://www.washingtonpost.com/business/2026/12/21/see-how-much-holiday-gift-prices-have-risen/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Rising food prices have been a thorn in people’s sides for years now, as grocery inflation stays stubbornly high. Grocery prices are up about 3 percent this year, and a whopping 19.7 percent since the beginning of 2022. ... A full Christmas dinner index,"
+   },
+   {
+    "title": "U.S. Treasury yields: holiday-shortened week begins",
+    "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "U.S. Treasury yields were higher again on Monday, with the 10-year Add To Watchlist Treasury note yield moving back above 5%, as investors looked ahead to a key inflation reading on Wednesday amid a holiday-shortened trading week that ends at 2 p.m. ET on Thursday for Christmas Eve. The yield on the 10-year Treasury was up more than 3 basis points at 5.011%, and the 30-year bond yield Add To Watchlist gained more than 2 basis points to 5.402%. The 2-year Treasury Add To Watchlist ... Currently, traders are pricing in nearly an 83% chance of a quarter-percentage-point rate hike next month, according to the CME FedWatch tool. ... The key economic event this week is the release of the November personal consumption expenditures index, the Fed's preferred inflation gauge, on Wednesday. Economists polled by Dow Jones are forecasting headline inflation to be unchanged from October, but 3.7% higher than the same time last year and far above the Fed's 2% inflation target."
+   },
+   {
+    "title": "Treasury yields tick up as investors await November PCE data",
+    "url": "https://thehill.com/business/6295007-bond-yields-rise-inflation-data/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "Bond yields ticked up on Monday morning, as investors anticipate the release of new inflation data later ... The 10-year U.S. Treasury bond yield was roughly 5.01 percent as of the late morning, about 3 basis points higher than Friday’s closing bell."
+   },
+   {
+    "title": "Inflation cools, but Fed’s rate hikes on track - The Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/inflation-cools-but-feds-rate-hikes-on-track/articleshow/136907810.cms",
+    "source": "economictimes.indiatimes.com",
+    "published": "",
+    "excerpt": "The latest consumer price index report ... Several Fed policymakers, including New York Fed President John Williams, have said they remain troubled by persistently high inflation, and particularly by the emergence of more demand-side price pressures."
+   },
+   {
+    "title": "Economic Week Ahead: PCE Inflation, GDP and Durable Goods in Focus | Investing.com",
+    "url": "https://www.investing.com/analysis/1-economic-week-ahead-pce-inflation-gdp-and-durable-goods-in-focus-200693965",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "## 1. PCED November’s core PCED (Wed) follows October’s 0.3% m/m gain. The Cleveland Fed’s Inflation Nowcasting tracking model projects 0.25% m/m for core PCE and 0.06% for headline PCED. That would lift the core PCE y/y rate to 3.4% from October’s 3.3% and ease the headline rate to 3.7% from 3.8% (chart). Tech prices continue to run hot. The CPI for computer software & accessories rose 25.4% y/y in November, well above October’s 15.9% for the PCED equivalent. The CPI for computers & peripheral equipment rose 10.5% versus 11.8% for the PCED measure (chart). The PPI for electronic components & accessories and the import price index for computer & electronic product manufacturing are running even hotter (chart). Fed officials have become increasingly concerned about this development. ## 2. GDP The third estimate of Q3 real GDP (Wed) follows the second estimate of 4.3% saar, up from 3.4% in the advance estimate. Real gross domestic income rose 4.4%, in line with GDP. The Atlanta Fed’s GDPNow model estimates Q4 growth at 1.5% as of December 17, down from 3.1% on December 1. Slower consumer spending and investment, along with a bigger drag from net exports, pulled the estimate lower. Business equipment spending still tracks a 19.9% gain, while residential investment is on pace for a 12.7% decline (chart)."
+   },
+   {
+    "title": "Consumer prices up 3.7 percent over the year ended November 2026 : The Economics Daily : U.S. Bureau of Labor Statistics",
+    "url": "https://www.bls.gov/opub/ted/2026/consumer-prices-up-3-7-percent-over-the-year-ended-november-2026.htm",
+    "source": "bls.gov",
+    "published": "",
+    "excerpt": "December 17, 2026 Over the year ending November 2026, consumer prices increased 3.7 percent, and the price index for all items less food and energy increased 2.9 percent. ... 12-month percent change, Consumer Price Index, selected categories, November 2026, not seasonally adjusted | Category | Percent change | | --- | --- | | All items | 3.7 | | Food | 3.4 | | Food at home | 3.1 | | Food away from home | 3.9 | | Energy | 13.9 | | Gasoline (all types) | 22.2 | | Fuel oil | 51.9 | | Electricity | 3.7 | | Utility (piped) gas service | 3.5 | | All items less food and energy | 2.9 | | New vehicles | 0.8 | | Used cars and trucks | -4.9 | | Apparel | 3.8 | | Medical care commodities | -2.6 | | Shelter | 3.7 | | Transportation services | 4.3 | | Medical care services | 2.5 | The energy index increased 13.9 percent over the year ending November 2026. Prices for fuel oil increased 51.9 percent and prices for gasoline (all types) increased 22.2 percent. Also included in the energy index, prices for electricity increased 3.7 percent, and prices for utility (piped) gas service increased 3.5 percent. In the same period, the food index increased 3.4 percent. Food at home increased 3.1 percent, and food away from home increased 3.9 percent. These data are from the Consumer Price Index program and are not seasonally adjusted."
+   },
+   {
+    "title": "US consumer prices edged down as gasoline outweighed food increases - Market Business News",
+    "url": "https://marketbusinessnews.com/us-cpi-fuel-grocery-shelter-november/458518/",
+    "source": "marketbusinessnews.com",
+    "published": "",
+    "excerpt": "The Labor Department’s December 10 release showed monthly food prices up 0.5%, including a 0.6% increase for food at home. Shelter rose 0.4%. Excluding food and energy, the index rose 0.2% in November after increases of 0.3% in each of the three preceding"
+   }
+  ],
+  "text": "[1] Import Prices Flashing Alert Signal on Inflation, Bolstering Hike Pressure - Barron's (barrons.com)\nMany import price jumps have yet to be ... Anyone looking for a reason for the Federal Reserve’s recent hawkishness needs to just take a look at the latest import price data. The takeaway: underlying inflationary pressures are far from under control.\n\n[2] Weekly Inflation Roundup, December 21, 2026 (inflationmoney.com)\nAs of December 21, November consumer prices were up 3.7% from a year earlier. Falling gasoline prices helped pull monthly CPI down 0.1%, while import prices rose. The next PCE report is scheduled for December 23. ## Consumer prices and household bills The BLS December 10 release showed November CPI down 0.1% from October on a seasonally adjusted basis and up 3.7% over 12 months before adjustment. Core CPI rose 0.2% monthly and 2.9% annually. Gasoline fell 8.6% for the month, while groceries rose 0.6%. Your own budget may feel different if groceries take a larger share of your spending. Read …\n\n[3] Market Minute: Why is the public so dour on the economy? Look at real wages. (realeconomy.rsmus.com)\nU.S. inflation will most likely end the year at 3.7% in both the personal consumption expenditures index and the consumer price index before marginally easing to 2.9% in 2027. ... In the PCE index, we forecast a 0.4% rise in the November top-line figure\n\n[4] Happy holidays! It's the priciest season of all time (washingtonpost.com)\nRising food prices have been a thorn in people’s sides for years now, as grocery inflation stays stubbornly high. Grocery prices are up about 3 percent this year, and a whopping 19.7 percent since the beginning of 2022. ... A full Christmas dinner index,\n\n[5] U.S. Treasury yields: holiday-shortened week begins (cnbc.com)\nU.S. Treasury yields were higher again on Monday, with the 10-year Add To Watchlist Treasury note yield moving back above 5%, as investors looked ahead to a key inflation reading on Wednesday amid a holiday-shortened trading week that ends at 2 p.m. ET on Thursday for Christmas Eve. The yield on the 10-year Treasury was up more than 3 basis points at 5.011%, and the 30-year bond yield Add To Watchlist gained more than 2 basis points to 5.402%. The 2-year Treasury Add To Watchlist ... Currently, traders are pricing in nearly an 83% chance of a quarter-percentage-point rate hike next month, …\n\n[6] Treasury yields tick up as investors await November PCE data (thehill.com)\nBond yields ticked up on Monday morning, as investors anticipate the release of new inflation data later ... The 10-year U.S. Treasury bond yield was roughly 5.01 percent as of the late morning, about 3 basis points higher than Friday’s closing bell.\n\n[7] Inflation cools, but Fed’s rate hikes on track - The Economic Times (economictimes.indiatimes.com)\nThe latest consumer price index report ... Several Fed policymakers, including New York Fed President John Williams, have said they remain troubled by persistently high inflation, and particularly by the emergence of more demand-side price pressures.\n\n[8] Economic Week Ahead: PCE Inflation, GDP and Durable Goods in Focus | Investing.com (investing.com)\n## 1. PCED November’s core PCED (Wed) follows October’s 0.3% m/m gain. The Cleveland Fed’s Inflation Nowcasting tracking model projects 0.25% m/m for core PCE and 0.06% for headline PCED. That would lift the core PCE y/y rate to 3.4% from October’s 3.3% and ease the headline rate to 3.7% from 3.8% (chart). Tech prices continue to run hot. The CPI for computer software & accessories rose 25.4% y/y in November, well above October’s 15.9% for the PCED equivalent. The CPI for computers & peripheral equipment rose 10.5% versus 11.8% for the PCED measure (chart). The PPI for electronic components & …\n\n[9] Consumer prices up 3.7 percent over the year ended November 2026 : The Economics Daily : U.S. Bureau of Labor Statistics (bls.gov)\nDecember 17, 2026 Over the year ending November 2026, consumer prices increased 3.7 percent, and the price index for all items less food and energy increased 2.9 percent. ... 12-month percent change, Consumer Price Index, selected categories, November 2026, not seasonally adjusted | Category | Percent change | | --- | --- | | All items | 3.7 | | Food | 3.4 | | Food at home | 3.1 | | Food away from home | 3.9 | | Energy | 13.9 | | Gasoline (all types) | 22.2 | | Fuel oil | 51.9 | | Electricity | 3.7 | | Utility (piped) gas service | 3.5 | | All items less food and energy | 2.9 | | New vehicles …\n\n[10] US consumer prices edged down as gasoline outweighed food increases - Market Business News (marketbusinessnews.com)\nThe Labor Department’s December 10 release showed monthly food prices up 0.5%, including a 0.6% increase for food at home. Shelter rose 0.4%. Excluding food and energy, the index rose 0.2% in November after increases of 0.3% in each of the three preceding",
+  "hash": "f810d7ea75d2bc6c74e18e258d20a746b6ba836c928eaf9f1cd59bcf0722bb6e",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 21, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-21T17:05:08+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/21",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "- The progressive Democrat, who hasn't yet been sworn into office, has 22% support among college students who identify as Democrats, independents or \"other party.\" He's ahead of former Vice President Harris (18%) and California Gov. Gavin Newsom (7%)."
+   },
+   {
+    "title": "Inside Congress Live - Live Updates - POLITICO",
+    "url": "https://www.politico.com/live-updates/2026/12/21/congress",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "## Hochul endorses Ocasio-Cortez for Senate The moderate New York governor’s backing could help the democratic socialist win over some centrist Democrats. Madison Fernandez 12/21/2026, 10:43am ET New York Gov. Kathy Hochul is endorsing Rep. Alexandria Ocasio-Cortez in the 2028 Senate race. “Congresswoman Ocasio-Cortez and I believe Democrats must be a party where working people see themselves, where their struggles are understood, and their aspirations are reflected in the work we do, whether they live in the Bronx, Buffalo, or anywhere in between,” Hochul said in a statement. The moderate governor’s backing of Ocasio-Cortez, a democratic socialist who has been working to make inroads with voters across the ideological spectrum, could help win over some centrist Democrats. Ocasio-Cortez also boosted the governor earlier this year ahead of her massive reelection win. In her statement, Hochul touted working with the four-term lawmaker “to slow the rapid construction of massive"
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/12/21/nx-s1-6081687/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "# Morning ... December 21, 2026 4:45 AM ET Heard on Morning Edition ... President Trump's party broke from him on major issues as congressional term wrapped up, Senate wraps up work for the year, far-right protests challenge Israel's new government."
+   },
+   {
+    "title": "Klobuchar appoints Kelly Morrison to her Senate seat - Live Updates - POLITICO",
+    "url": "https://www.politico.com/live-updates/2026/12/21/congress/klobuchar-taps-morrison-as-replacement-01222677",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "Morrison, an obstetrician-gynecologist, will be the first doctor to represent Minnesota in the U.S. Senate. The lawmaker won reelection in November by nearly 30 points. Morrison’s appointment to the Senate sets up a special election in the Minneapolis-St."
+   },
+   {
+    "title": "Up First newsletter: 119th Congress; blue wave analysis; Israel protests : NPR",
+    "url": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "Senators worked late over the weekend to tackle the final priorities of the 119th Congress, before Democrats take control in the new year. Lawmakers confirmed more than 100 of President Trump's nominees, passed a bill to overhaul college sports and"
+   },
+   {
+    "title": "Trump Lame-Duck President, Senate Wraps Up The Year, Violent Protests In Israel : Up First from NPR : NPR",
+    "url": "https://www.npr.org/2026/12/21/nx-s1-6087669/trump-lame-duck-president-senate-wraps-up-the-year-violent-protests-in-israel",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "President Trump faces growing resistance from his own party as he prepares to govern without Republican control of Congress. ... Israel’s former Prime Minister Benjamin Netanyahu vows to continue protests until the new government of Prime Minister Gadi"
+   },
+   {
+    "title": "Defense bill stalls in Senate, leaving it for Democratic-controlled Congress",
+    "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/",
+    "source": "militarytimes.com",
+    "published": "",
+    "excerpt": "The Senate refused on Sunday to advance legislation setting defense policy for the coming year, despite Republican leaders’ attempts to pass the measure before Democrats take control of Congress on Jan. 3. The Senate’s 56-42 vote fell four short of the 60 needed to advance the National Defense Authorization Act for consideration. Congress now appears poised to break its 65-year streak of passing an annual defense policy bill that sets military pay raises and allocates funds for weapons development. Democratic lawmakers, who have pushed for language in the bill restricting the military’s operations against Iran, are preparing to take up the measure again in January when they will have majorities in both chambers of Congress. The Senate adjourned for the year on Sunday. The House also has struggled to pass the $1.15-trillion measure ​after opposition by Democrats and conservative Republicans stalled it there this month. ... The NDAA authorizes procurement of an array of military hardware, from aircraft to ships, sets active-duty personnel strength levels and sets policy related to Defense Department interactions with foreign nations, among other provisions. With this legislation, President Donald Trump has sought a large increase in Pentagon spending, which was authorized at nearly $900 billion last year. According to a June 2026 estimate by the Congressional Budget Office, the bill would authorize $252 billion more in discretionary defense funding than was set aside in the previous measure, a 28% increase. This comes at a time when the U.S. has been engaged, along with Israel, in a war with Iran since late February. Opponents of the defense bill are particularly angry over the cost and duration of the Iran war, which Trump ordered without congressional authorization."
+   },
+   {
+    "title": "House GOP turns to chip curbs on way out - POLITICO",
+    "url": "https://www.politico.com/newsletters/inside-congress/2026/12/21/house-gop-turns-to-chip-curbs-on-way-out-01222608",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "The end of the 119th Congress’ agenda looks a lot like where the 120th will pick up: AI chips and defense policy. House Republicans plan to use their last scheduled day in the majority clearing measures to crack down on chip smuggling abroad — the first legislative piece of lawmakers’ bipartisan probe into Nvidia that Democrats are vowing to continue. Passage of the much-anticipated export control legislation — which had been folded into the all-but-dead annual defense policy bill — may also mean lawmakers have less drive to quickly pass a beefy National Defense Authorization Act when Democrats take over. But party caucus and committee leaders in both chambers are promising to move forward on a version of the bill — as well as language to end the Iran war. The Senate-passed legislation on the House floor today combines bills meant to strengthen oversight of chip exports, deter theft of AI models and raise civil penalties for export control violations, among other provisions. Its"
+   },
+   {
+    "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority | Politics News | Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority",
+    "source": "aljazeera.com",
+    "published": "",
+    "excerpt": "The United States Senate has confirmed 103 of President Donald Trump’s executive branch nominees, as Republicans race to fill positions before Democrats take control of Congress in January. The group appointed on Sunday includes a new head of the Consumer Financial Protection Bureau, two members of the Securities and Exchange Commission, five US attorneys, about two dozen ambassadors, and a new director of the National Counterterrorism Center. The Republican-majority Senate voted 50-47 to appoint the nominees in one large package, allowed under a new rule established in September 2025 after Senate Democrats blocked nearly all of Trump’s nominations. The rule allows the Senate to confirm multiple nominees at once with a simple majority, a move that would have previously been blocked by just one objection. However, the rule does not apply to judicial or high-level Cabinet posts."
+   },
+   {
+    "title": "United States news briefing, 21 December 2026 | Mundi Fact",
+    "url": "https://mundifact.com/briefing/united-states/2026-12-21",
+    "source": "mundifact.com",
+    "published": "",
+    "excerpt": "- The US Senate passed legislation to tighten export controls on advanced AI chips to China, with the bill set to be considered by the House; China threatened to take 'resolute measures' in response. ... - Two local governments in upstate New York sued"
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\n- The progressive Democrat, who hasn't yet been sworn into office, has 22% support among college students who identify as Democrats, independents or \"other party.\" He's ahead of former Vice President Harris (18%) and California Gov. Gavin Newsom (7%).\n\n[2] Inside Congress Live - Live Updates - POLITICO (politico.com)\n## Hochul endorses Ocasio-Cortez for Senate The moderate New York governor’s backing could help the democratic socialist win over some centrist Democrats. Madison Fernandez 12/21/2026, 10:43am ET New York Gov. Kathy Hochul is endorsing Rep. Alexandria Ocasio-Cortez in the 2028 Senate race. “Congresswoman Ocasio-Cortez and I believe Democrats must be a party where working people see themselves, where their struggles are understood, and their aspirations are reflected in the work we do, whether they live in the Bronx, Buffalo, or anywhere in between,” Hochul said in a statement. The moderate …\n\n[3] Morning news brief : NPR (npr.org)\n# Morning ... December 21, 2026 4:45 AM ET Heard on Morning Edition ... President Trump's party broke from him on major issues as congressional term wrapped up, Senate wraps up work for the year, far-right protests challenge Israel's new government.\n\n[4] Klobuchar appoints Kelly Morrison to her Senate seat - Live Updates - POLITICO (politico.com)\nMorrison, an obstetrician-gynecologist, will be the first doctor to represent Minnesota in the U.S. Senate. The lawmaker won reelection in November by nearly 30 points. Morrison’s appointment to the Senate sets up a special election in the Minneapolis-St.\n\n[5] Up First newsletter: 119th Congress; blue wave analysis; Israel protests : NPR (npr.org)\nSenators worked late over the weekend to tackle the final priorities of the 119th Congress, before Democrats take control in the new year. Lawmakers confirmed more than 100 of President Trump's nominees, passed a bill to overhaul college sports and\n\n[6] Trump Lame-Duck President, Senate Wraps Up The Year, Violent Protests In Israel : Up First from NPR : NPR (npr.org)\nPresident Trump faces growing resistance from his own party as he prepares to govern without Republican control of Congress. ... Israel’s former Prime Minister Benjamin Netanyahu vows to continue protests until the new government of Prime Minister Gadi\n\n[7] Defense bill stalls in Senate, leaving it for Democratic-controlled Congress (militarytimes.com)\nThe Senate refused on Sunday to advance legislation setting defense policy for the coming year, despite Republican leaders’ attempts to pass the measure before Democrats take control of Congress on Jan. 3. The Senate’s 56-42 vote fell four short of the 60 needed to advance the National Defense Authorization Act for consideration. Congress now appears poised to break its 65-year streak of passing an annual defense policy bill that sets military pay raises and allocates funds for weapons development. Democratic lawmakers, who have pushed for language in the bill restricting the military’s …\n\n[8] House GOP turns to chip curbs on way out - POLITICO (politico.com)\nThe end of the 119th Congress’ agenda looks a lot like where the 120th will pick up: AI chips and defense policy. House Republicans plan to use their last scheduled day in the majority clearing measures to crack down on chip smuggling abroad — the first legislative piece of lawmakers’ bipartisan probe into Nvidia that Democrats are vowing to continue. Passage of the much-anticipated export control legislation — which had been folded into the all-but-dead annual defense policy bill — may also mean lawmakers have less drive to quickly pass a beefy National Defense Authorization Act when …\n\n[9] US Senate confirms more than 100 Trump nominees before GOP loses majority | Politics News | Al Jazeera (aljazeera.com)\nThe United States Senate has confirmed 103 of President Donald Trump’s executive branch nominees, as Republicans race to fill positions before Democrats take control of Congress in January. The group appointed on Sunday includes a new head of the Consumer Financial Protection Bureau, two members of the Securities and Exchange Commission, five US attorneys, about two dozen ambassadors, and a new director of the National Counterterrorism Center. The Republican-majority Senate voted 50-47 to appoint the nominees in one large package, allowed under a new rule established in September 2025 after …\n\n[10] United States news briefing, 21 December 2026 | Mundi Fact (mundifact.com)\n- The US Senate passed legislation to tighten export controls on advanced AI chips to China, with the bill set to be considered by the House; China threatened to take 'resolute measures' in response. ... - Two local governments in upstate New York sued",
+  "hash": "6d2b9c681886f33390f0934ffc429b74fcffe63201f72edc9338bf2a4781af4e",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 21, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-21T17:05:24+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Entertainment news, celebrity news, celebrity pics, entertainment stories - UPI.com",
+    "url": "https://www.upi.com/Entertainment_News/",
+    "source": "upi.com",
+    "published": "",
+    "excerpt": "Family Film & TV Awards to feature Jordin Sparks, honor 'Amazing Race' Dec. 21 (UPI) -- Julie Chen Moonves will host the Family Film & TV Awards on CBS and Paramount+. Jordin Sparks will perform, with \"The Amazing Race\" to be honored. ... Music // 1 hour ago Blackpink's Jisoo shares Npop performance video of 'Click'"
+   },
+   {
+    "title": "Latest Entertainment News | WBAL Baltimore News",
+    "url": "https://www.wbal.com/latest-entertainment-news",
+    "source": "wbal.com",
+    "published": "",
+    "excerpt": "### In brief: ‘Matlock’ season 3 trailer and more - December 21, 2026 8:30 am| A new trailer for Matlock season 3 shows off the new journeys main characters Matty… ### Former Prince Andrew appears by video at trial of a man accused of threatening him -"
+   },
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "## Shane Nigam’s next Tamil film titled ‘Playback’; Title teaser unveiled on actor's birthday ... Chennai, Dec 21 (IANS) Director Sham Surya's upcoming Tamil film, featuring Malayalam actor Shane Nigam in the lead, has now been titled 'Playback', its"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 8:02 a.m. EST | Ap | timesargus.com",
+    "url": "https://www.timesargus.com/ap/entertainment/ap-entertainment-summarybrief-at-8-02-a-m-est/article_943af1f4-8cc4-59e9-8b1a-3efb79bf3d9e.html",
+    "source": "timesargus.com",
+    "published": "",
+    "excerpt": "'Doomsday' leads a box-office bonanza despite bad reviews as 'Dune' scores with audiences NEW YORK (AP) — Marvel’s “Avengers: Doomsday” shrugged off poor reviews to notch the highest-grossing ... Renowned Egyptian singer Mohamed Mounir dies at 72"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4023775-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "China cancels ​premiere, early ... The premiere and related screening events, previously scheduled for December 21 and 22, have all been cancelled, according to a Saturday post on the film's official account ‌on Chinese social media platform Weibo."
+   },
+   {
+    "title": "December 21, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/21/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "### 'Furious' star Emmy Rossum felt drawn to darker roles after surviving child stardom By Hope Sloop • Dec. 21, 2026, 9:00 a.m. ET Emmy Rossum says she feels \"grateful to have come out the other side\" of a childhood in the industry and now be able"
+   },
+   {
+    "title": "December 21, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/21/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### Ex-Prince Andrew feared for his safety ... ### Kanye West and Bianca Censori renew vows at extravagant LA ceremony December 21, 2026 | 10:28am The rapper erected a golf ball-esque dome at his Beverly Hills estate in preparation for the ceremony."
+   },
+   {
+    "title": "Lance Henriksen Dies at 86 as Avengers: Doomsday Shatters US Record | Movieversalfilm",
+    "url": "https://www.movieversalfilm.online/morning-news-21-december-2026/",
+    "source": "movieversalfilm.online",
+    "published": "",
+    "excerpt": "### Update: Dune: Part Three Beijing premiere and press tour cancelled as Denis Villeneuve pulls out of China trip - What’s new: Following Friday’s news in our Evening News that China cancelled preview screenings after costume designer Jacqueline West"
+   },
+   {
+    "title": "Entertainment News, Music & TV News, Movies, Celebrity Gossip – RTTNews",
+    "url": "https://www.rttnews.com/content/entertainment.aspx",
+    "source": "rttnews.com",
+    "published": "",
+    "excerpt": "## Snoop Dogg Drops Holiday EP 'Oh Christmas Trees!' December 21, 2026 11:03 ET Hip-hop icon Snoop Dogg recently dropped a new holiday EP, Oh Christmas Trees! via Death Row Records. ... Country music legend Alan Jackson's farewell concert special, \"Alan Jackson: The Last Show\", drew nearly 5.5 million viewers, making it the highest-rated standalone live artist concert special of 2026 on broadcast television."
+   },
+   {
+    "title": "Consequence News: Music, TV, and Film",
+    "url": "https://consequence.net/category/entertainment-news/",
+    "source": "consequence.net",
+    "published": "",
+    "excerpt": "### Faith No More Perform 18-Song Set at First Show in More Than a Decade: Setlist Spencer Kaufman December 21, 2026 ### Gallows Reunite with Frank Carter, Release Two Songs and Announce Comeback Show ... We are taking this matter very seriously and"
+   }
+  ],
+  "text": "[1] Entertainment news, celebrity news, celebrity pics, entertainment stories - UPI.com (upi.com)\nFamily Film & TV Awards to feature Jordin Sparks, honor 'Amazing Race' Dec. 21 (UPI) -- Julie Chen Moonves will host the Family Film & TV Awards on CBS and Paramount+. Jordin Sparks will perform, with \"The Amazing Race\" to be honored. ... Music // 1 hour ago Blackpink's Jisoo shares Npop performance video of 'Click'\n\n[2] Latest Entertainment News | WBAL Baltimore News (wbal.com)\n### In brief: ‘Matlock’ season 3 trailer and more - December 21, 2026 8:30 am| A new trailer for Matlock season 3 shows off the new journeys main characters Matty… ### Former Prince Andrew appears by video at trial of a man accused of threatening him -\n\n[3] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\n## Shane Nigam’s next Tamil film titled ‘Playback’; Title teaser unveiled on actor's birthday ... Chennai, Dec 21 (IANS) Director Sham Surya's upcoming Tamil film, featuring Malayalam actor Shane Nigam in the lead, has now been titled 'Playback', its\n\n[4] AP Entertainment SummaryBrief at 8:02 a.m. EST | Ap | timesargus.com (timesargus.com)\n'Doomsday' leads a box-office bonanza despite bad reviews as 'Dune' scores with audiences NEW YORK (AP) — Marvel’s “Avengers: Doomsday” shrugged off poor reviews to notch the highest-grossing ... Renowned Egyptian singer Mohamed Mounir dies at 72\n\n[5] Reuters Entertainment News Summary | International (devdiscourse.com)\nChina cancels ​premiere, early ... The premiere and related screening events, previously scheduled for December 21 and 22, have all been cancelled, according to a Saturday post on the film's official account ‌on Chinese social media platform Weibo.\n\n[6] December 21, 2026 | News Headlines | Decider (decider.com)\n### 'Furious' star Emmy Rossum felt drawn to darker roles after surviving child stardom By Hope Sloop • Dec. 21, 2026, 9:00 a.m. ET Emmy Rossum says she feels \"grateful to have come out the other side\" of a childhood in the industry and now be able\n\n[7] December 21, 2026 | News Headlines | Page Six (pagesix.com)\n### Ex-Prince Andrew feared for his safety ... ### Kanye West and Bianca Censori renew vows at extravagant LA ceremony December 21, 2026 | 10:28am The rapper erected a golf ball-esque dome at his Beverly Hills estate in preparation for the ceremony.\n\n[8] Lance Henriksen Dies at 86 as Avengers: Doomsday Shatters US Record | Movieversalfilm (movieversalfilm.online)\n### Update: Dune: Part Three Beijing premiere and press tour cancelled as Denis Villeneuve pulls out of China trip - What’s new: Following Friday’s news in our Evening News that China cancelled preview screenings after costume designer Jacqueline West\n\n[9] Entertainment News, Music & TV News, Movies, Celebrity Gossip – RTTNews (rttnews.com)\n## Snoop Dogg Drops Holiday EP 'Oh Christmas Trees!' December 21, 2026 11:03 ET Hip-hop icon Snoop Dogg recently dropped a new holiday EP, Oh Christmas Trees! via Death Row Records. ... Country music legend Alan Jackson's farewell concert special, \"Alan Jackson: The Last Show\", drew nearly 5.5 million viewers, making it the highest-rated standalone live artist concert special of 2026 on broadcast television.\n\n[10] Consequence News: Music, TV, and Film (consequence.net)\n### Faith No More Perform 18-Song Set at First Show in More Than a Decade: Setlist Spencer Kaufman December 21, 2026 ### Gallows Reunite with Frank Carter, Release Two Songs and Announce Comeback Show ... We are taking this matter very seriously and",
+  "hash": "fea2ffd39bbe4bbc385b4de7ad86b833f71cc3276f9d8f8c50852bcdf5747281",
+  "notes": []
+ }
+}
