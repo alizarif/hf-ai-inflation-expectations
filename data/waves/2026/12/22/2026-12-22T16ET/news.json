@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-22T21:05:41+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 22, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-22T21:05:41+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "AP Top Stories December 22 | AP News",
+    "url": "https://apnews.com/video/ap-top-stories-december-22-009c71d8be2d4e6aae40b3acd60d546b",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Here is ... House passes bill to tighten AI chip export controls; SpaceX’s Starship launches with successful booster catch; AP fact-checks Netanyahu’s claims about Israel’s new government; Heavy snowfall disrupts Christmas travel in the Pacific Northwest."
+   },
+   {
+    "title": "Morning Edition for December 22, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-5652197/morning-edition-for-december-22-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### AI agents organize 'wedding,' write ... ### Winter storm could bring heavy rain, thunderstorms to parts of the country ... ### Trump administration wants to pay stay-at-home parents for the childcare they provide by Joe Hernandez, Leila Fadel"
+   },
+   {
+    "title": "Headlines for December 22, 2026 | Democracy Now!",
+    "url": "https://www.democracynow.org/2026/12/22/headlines",
+    "source": "democracynow.org",
+    "published": "",
+    "excerpt": "## Tehran Blames U.S. for Drone Strike in Iraq That Killed Iranian Nationals Dec 22, 2026 Iran’s Foreign Ministry has condemned the United States over what it said was a “terrorist attack” on Iranian nationals, after a drone strike killed four people in southern Iraq on Monday. The Trump administration has not claimed responsibility for the strike on a vehicle traveling from Karbala to Basra, which left three Iranians and an Iraqi dead; U.S. Central Command declined to comment. The Associated Press reports the bombing killed a commander of the Iran-backed Kataib Hezbollah militia and three Iranian advisers. Iraqi Prime Minister Ali al-Zaidi condemned the strike as a “criminal attack that violated Iraqi sovereignty.” Meanwhile, Iran’s Islamic Revolutionary Guard Corps said it had attacked U.S. Patriot missile batteries at Ali Al Salem Air Base in Kuwait, while the U.K. Maritime Trade Operations Centre reports three more ships came under fire near Iran, including a liquefied natural gas tanker that caught fire off the coast of the UAE. ## Israeli Attacks on Gaza Kill 11 Palestinians in a Day as Two More Infants Die from Winter Cold Dec 22, 2026 In Gaza, Israeli forces shot and killed a Palestinian woman in Jabaliya earlier today, following an attack on an apartment building in western Gaza City that also wounded several others. The attacks follow Israeli strikes across Gaza on Monday that killed at least 11 Palestinians, including a 14-year-old girl, and a 5-year-old boy killed when Israel bombed a building belonging to UNRWA, the U.N. Palestinian refugee agency. This is a survivor of that attack. > Ahed Bustan: “Right from the start of this war, we left our homes and sought refuge in that UNRWA center. But then they targeted that very center. Don’t talk to me about UNRWA centers being protected or anything of the sort. America and the entire world are conspiring against us, and we are dying every single day.” Two infants also died from exposure to severe cold since Sunday as Israel continues to block the delivery of hundreds of thousands of tents and other winter aid. According to the Gaza Health Ministry, at least five infants have died from hypothermia since the start of winter. ... ## Parts of South Sudan Face Famine Following Trump Administration’s Dismantling of USAID Dec 22, 2026 Image Credit: World Food Programme Parts of South Sudan are facing a famine before the new year, after months of fighting between government troops and pro-opposition forces drove thousands of people from their homes. This is the South Sudan director for the World Food Programme. > Mutinta Chimuka: “Families are reporting that children and elderly are dying. Some are surviving on wild fruits. The situation is already desperate.” According to United Nations data, U.S. funding for humanitarian operations in South Sudan fell by 60% in 2025 compared with a year earlier, as Elon Musk and his so-called Department of Government Efficiency dismantled USAID. More than 100 health centers lost support, forcing 380 nutrition sites across South Sudan to suspend services. ## Civilians Die as Russian Strikes Target Ukraine’s Zaporizhzhia and Kharkiv Dec 22, 2026 Officials in Ukraine say the death toll from Russian strikes around the southeastern city of Zaporizhzhia has risen to six, with at least 17 others wounded. On Monday, Russian bombs targeted bridges, transportation and energy infrastructure and residential areas of Zaporizhzhia, damaging a university dormitory, vehicles and homes. ... ## Congress Votes Unanimously to Block Sale of AI Tech to China Dec 22, 2026 The House of Representatives voted 331 to 0 Monday to approve a bill aimed at blocking the sale of advanced U.S.-made artificial intelligence technology to China. Its passage came one day after the Senate unanimously approved the legislation. It’s not clear whether President Trump will sign it into law. The Export Controls Modernization Act gives Congress power over the export of advanced AI chips and imposes new requirements for businesses to track those chips to combat smuggling. It also requires U.S. allies to further restrict sales of chipmaking equipment to China. ... In New York, the white supremacist who killed 10 people in a mass shooting at a Buffalo grocery store has been convicted on all 27 federal hate crime charges. ... ## ... Congressional Democrats are accusing President Trump of trying to steal the headquarters of the American Red Cross in Washington, D.C., by secretly arranging for the Trump Presidential Library Foundation to buy the property from the U.S. government at far below its market value. The Washington Post reports the General Services Administration agreed to sell the Red Cross complex for just $25 million. That’s far below the District of Columbia’s assessment of more than $111 million for the property, which covers an entire city block of downtown D.C. near the White House. Some experts estimate the property’s value at up to $200 million. Democratic lawmakers have vowed to block the sale. Incoming House Speaker Hakeem Jeffries called it “the classic definition of corrupt self-dealing.”"
+   },
+   {
+    "title": "Trump overhauls parks, wildlife and other agencies, brutal job market hits Black women hardest | AP News",
+    "url": "https://apnews.com/newsletter/morning-wire/december-22-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "## Trump ... President Donald Trump’s administration launched a sweeping reorganization of the Interior Department on Monday, following deep workforce cuts over the past two years and orders to prioritize projects favored by the White House. Read more."
+   },
+   {
+    "title": "Christmas Storm, Eisenkot Meets With Trump, Subsidies For Stay-At-Home Parents : Up First from NPR : NPR",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6088649/christmas-storm-eisenkot-meets-with-trump-subsidies-for-stay-at-home-parents",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "A powerful storm threatens to disrupt Christmas travel across the country with heavy rain, snow and dramatic temperature drops. ... The Trump administration proposes extending childcare subsidies to married, stay-at-home parents, despite concerns that the"
+   },
+   {
+    "title": "Morning Briefing: Dec. 22, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Israel committed an average of around 22 ceasefire violations per day ... The violations killed 55 Palestinians, including eight children, injured 181 others, including 51 children, and resulted in the arrest of nine Palestinians, according to the tally."
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6081709/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "December 22, 2026 4:46 AM ET Heard on Morning Edition ... Christmas week storms could dampen holiday travel, Israeli Prime Minister Gadi Eisenkot to meet with President Trump, Trump administration proposes paying stay-at-home parents for childcare."
+   },
+   {
+    "title": "What to know to start your day - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/22/what-know-start-your-day/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# What to know to start your day Today’s most important and interesting stories. Today at 6:33 a.m. EST ... Good morning. It’s Tuesday, Dec. 22, and ... We lead with a pair of exclusive stories from The Post in today’s edition of The 7 briefing."
+   },
+   {
+    "title": "Early Edition: December 22, 2026",
+    "url": "https://www.justsecurity.org/180354/early-edition-december-22-2026/",
+    "source": "justsecurity.org",
+    "published": "",
+    "excerpt": "Iran’s Islamic Revolutionary Guard today said it targeted a U.S. Patriot missile defense system at Ali Al Salem airbase in Kuwait. The Iranian force said it targeted the system with surface-to-surface missiles in response to what it described as a U.S. vio"
+   },
+   {
+    "title": "10 Things Global News - 22nd December 2026",
+    "url": "https://www.10things.news/p/10-things-global-news-22nd-december",
+    "source": "10things.news",
+    "published": "",
+    "excerpt": "1. Israel’s Political Crisis Deepens Amid Violent Protests (Middle East) ... Ukraine Strikes Leave Crimea’s Rail Link Suspended (Conflict) 3. ... 6. UN Names Caretaker Leader Amid Succession ... Congo Violence Threatens Ebola Response (Africa)"
+   }
+  ],
+  "text": "[1] AP Top Stories December 22 | AP News (apnews.com)\nHere is ... House passes bill to tighten AI chip export controls; SpaceX’s Starship launches with successful booster catch; AP fact-checks Netanyahu’s claims about Israel’s new government; Heavy snowfall disrupts Christmas travel in the Pacific Northwest.\n\n[2] Morning Edition for December 22, 2026 : NPR (npr.org)\n### AI agents organize 'wedding,' write ... ### Winter storm could bring heavy rain, thunderstorms to parts of the country ... ### Trump administration wants to pay stay-at-home parents for the childcare they provide by Joe Hernandez, Leila Fadel\n\n[3] Headlines for December 22, 2026 | Democracy Now! (democracynow.org)\n## Tehran Blames U.S. for Drone Strike in Iraq That Killed Iranian Nationals Dec 22, 2026 Iran’s Foreign Ministry has condemned the United States over what it said was a “terrorist attack” on Iranian nationals, after a drone strike killed four people in southern Iraq on Monday. The Trump administration has not claimed responsibility for the strike on a vehicle traveling from Karbala to Basra, which left three Iranians and an Iraqi dead; U.S. Central Command declined to comment. The Associated Press reports the bombing killed a commander of the Iran-backed Kataib Hezbollah militia and three …\n\n[4] Trump overhauls parks, wildlife and other agencies, brutal job market hits Black women hardest | AP News (apnews.com)\n## Trump ... President Donald Trump’s administration launched a sweeping reorganization of the Interior Department on Monday, following deep workforce cuts over the past two years and orders to prioritize projects favored by the White House. Read more.\n\n[5] Christmas Storm, Eisenkot Meets With Trump, Subsidies For Stay-At-Home Parents : Up First from NPR : NPR (npr.org)\nA powerful storm threatens to disrupt Christmas travel across the country with heavy rain, snow and dramatic temperature drops. ... The Trump administration proposes extending childcare subsidies to married, stay-at-home parents, despite concerns that the\n\n[6] Morning Briefing: Dec. 22, 2026 (aa.com.tr)\nIsrael committed an average of around 22 ceasefire violations per day ... The violations killed 55 Palestinians, including eight children, injured 181 others, including 51 children, and resulted in the arrest of nine Palestinians, according to the tally.\n\n[7] Morning news brief : NPR (npr.org)\nDecember 22, 2026 4:46 AM ET Heard on Morning Edition ... Christmas week storms could dampen holiday travel, Israeli Prime Minister Gadi Eisenkot to meet with President Trump, Trump administration proposes paying stay-at-home parents for childcare.\n\n[8] What to know to start your day - The Washington Post (washingtonpost.com)\n# What to know to start your day Today’s most important and interesting stories. Today at 6:33 a.m. EST ... Good morning. It’s Tuesday, Dec. 22, and ... We lead with a pair of exclusive stories from The Post in today’s edition of The 7 briefing.\n\n[9] Early Edition: December 22, 2026 (justsecurity.org)\nIran’s Islamic Revolutionary Guard today said it targeted a U.S. Patriot missile defense system at Ali Al Salem airbase in Kuwait. The Iranian force said it targeted the system with surface-to-surface missiles in response to what it described as a U.S. vio\n\n[10] 10 Things Global News - 22nd December 2026 (10things.news)\n1. Israel’s Political Crisis Deepens Amid Violent Protests (Middle East) ... Ukraine Strikes Leave Crimea’s Rail Link Suspended (Conflict) 3. ... 6. UN Names Caretaker Leader Amid Succession ... Congo Violence Threatens Ebola Response (Africa)",
+  "hash": "2da3a9f40b341c33148180d2cc42fb6abb7d296799a2039cccb5c7006af81c1a",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 22, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-22T21:06:00+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent",
+    "url": "https://apnews.com/article/consumer-confidence-inflation-jobs-layoffs-e581fc0c4543d232c2475d5ab2a6a493",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "That was down from about 4% in October. Persistent inflation led officials at the Federal Reserve to hike the benchmark ... The Fed signaled that more increases are likely next year as inflation spreads beyond volatile categories such as energy and food."
+   },
+   {
+    "title": "Visa: Holiday sales up 5% early this holiday season as falling gas prices give Americans wiggle room",
+    "url": "https://apnews.com/article/holiday-sales-inflation-92b5e74a89c5ac9f01c9c49f797cea67",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "The data, which exclude sales from auto dealerships, gas stations and restaurants, are not adjusted for inflation. When adjusted for higher prices, retail sales still rose a solid 1.7% during the seven-week period, according to Brown. That compares with"
+   },
+   {
+    "title": "Consumer prices up 3.7 percent over the year ended November 2026 : The Economics Daily : U.S. Bureau of Labor Statistics",
+    "url": "https://www.bls.gov/opub/ted/2026/consumer-prices-up-3-7-percent-over-the-year-ended-november-2026.htm",
+    "source": "bls.gov",
+    "published": "",
+    "excerpt": "December 17, 2026 Over the year ending November 2026, consumer prices increased 3.7 percent, and the price index for all items less food and energy increased 2.9 percent. ... 12-month percent change, Consumer Price Index, selected categories, November 2026, not seasonally adjusted | Category | Percent change | | --- | --- | | All items | 3.7 | | Food | 3.4 | | Food at home | 3.1 | | Food away from home | 3.9 | | Energy | 13.9 | | Gasoline (all types) | 22.2 | | Fuel oil | 51.9 | | Electricity | 3.7 | | Utility (piped) gas service | 3.5 | | All items less food and energy | 2.9 | | New vehicles | 0.8 | | Used cars and trucks | -4.9 | | Apparel | 3.8 | | Medical care commodities | -2.6 | | Shelter | 3.7 | | Transportation services | 4.3 | | Medical care services | 2.5 | The energy index increased 13.9 percent over the year ending November 2026. Prices for fuel oil increased 51.9 percent and prices for gasoline (all types) increased 22.2 percent. Also included in the energy index, prices for electricity increased 3.7 percent, and prices for utility (piped) gas service increased 3.5 percent. In the same period, the food index increased 3.4 percent. Food at home increased 3.1 percent, and food away from home increased 3.9 percent. These data are from the Consumer Price Index program and are not seasonally adjusted."
+   },
+   {
+    "title": "US consumer confidence falls in December as midterm elections euphoria fizzles By Reuters",
+    "url": "https://www.investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 22 (Reuters) - US consumer confidence deteriorated in December, partially reversing the prior month’s improvement, as worries about the labor market’s health resurfaced and frustration lingered over the higher cost of living. The drop was despite a retreat in gasoline prices, which have offered some relief to consumers squeezed by inflation. It likely also reflected a technology-sector-led stock market selloff that has left economists bracing for a slowdown in consumer spending in 2027. Confidence had surged in the wake of the Democratic Party’s resounding victory over President Donald Trump’s Republican Party in November’s midterm elections. ... The Conference Board on Tuesday said its consumer confidence index tumbled to 92.2 this month from a downwardly revised 102.4 in November. Economists polled by Reuters had forecast the index easing to 102.0 from a previously reported 103.3 in November. The decline was across the political spectrum, and sharpest among households in the $100,000-$124,999 annual income bracket. Consumers in the 35-54 age group were the most pessimistic. The Conference Board survey is heavily focused on the labor market and tends to be more sensitive to stock market movements than the University of Michigan’s Surveys of Consumers, whose index rose this month. ... Nonfarm payrolls dropped in November, which could have colored consumers’ perceptions of the labor market. The share of consumers who viewed jobs as \"plentiful\" dropped to 26.3% from 30.1% in November. The proportion saying jobs are \"hard to get\" increased to 20.4% from 17.9% last month. The survey’s so-called labor market differential, derived from data on respondents’ views on whether jobs are plentiful or hard to get, narrowed to 5.9% from 12.2% in November. This measure correlates to the unemployment rate in the Labor Department’s monthly employment report. ... FRUSTRATION OVER INFLATION The Conference Board said consumers in their write-in responses to the survey continued to \"indicate frustration with high prices and rising costs, and commonly mentioned war and geopolitical conflict.\" Its median inflation expectations for the next 12 months dipped to 4.4% from 4.5% in November. Though gasoline prices have retreated, grocery bills are still rising, leaving consumers to pare back their buying plans. The share planning to buy motor vehicles over the next six months dropped to 10.2%, the lowest level since April 2023, from 12.5%."
+   },
+   {
+    "title": "U.S. Treasury yields: Investors look ahead to key inflation gauge",
+    "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week. The 10-year Treasury Add To Watchlist note yield rose less than 1 basis point to 5.013%. The 30-year Treasury Add To Watchlist bond yield was up more than 1 basis point at 5.411%. The 2-year Treasury Add To Watchlist note yield was down more than 1 basis point to 4.839%. One basis point is equal to 0.01%, and yields and prices move in opposite directions. Wednesday will bring November's personal consumption expenditures index, the Federal Reserve's preferred inflation gauge, which investors will watch closely for clues on the central bank's future monetary policy. Economists polled by Dow Jones are expecting headline PCE to show a flat month-over-month reading but a year-over-year gain of 3.7%. The Fed is widely expected to hike rates with traders pricing in an 85% chance of a quarter-percentage-point hike in January, bringing the Fed funds target range to 4.25% to 4.5%, according to the CME FedWatch Tool."
+   },
+   {
+    "title": "Consumer sentiment dips in December amid inflation, stock market losses",
+    "url": "https://thehill.com/business/6297087-consumer-confidence-index-declines-december/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "Heather Long, the ... Annual inflation was 3.7 percent in November, according to the consumer price index. That marked the ninth straight month of inflation above 3 percent and the 69th consecutive month of inflation above the Fed’s 2 percent target."
+   },
+   {
+    "title": "Preview: Due January 13 - U.S. December CPI - Core rate may",
+    "url": "https://continuumeconomics.com/a/40bb9224/preview-due-january-13-us-december-cpi-core-rate-may-provide-some-relief",
+    "source": "continuumeconomics.com",
+    "published": "",
+    "excerpt": "We expect a 0.1% decline in December CPI with a 0.2% increase ex food and energy, matching the outcomes of November. Before rounding we expect overall CPI to fall by only 0.07%, but ex food and energy CPI to be on the soft side, up by only 0.17%. While this would be encouraging to the Fed, there remains risk that early 2027 data will be lifted by cost increases during 2026 being passed on with New Year pricing decisions. Even with the pace of decline slowing into late December, with gasoline prices having declined steadily though November, December’s average will be well below November’s, leading to 6.2% decline in gasoline prices. We expect a second straight modest decline in energy services leaving energy down by 3.5% on the month, but we expect a third straight firm month from food, at 0.4%. Our forecast for the ex food and energy rate implies the softest month since June. November saw a 0.2% rise after three straight gains of 0.3% but the detail provided little comfort, with the rise being 0.245% before rounding. The Cleveland Fed’s"
+   },
+   {
+    "title": "Treasury Yields Extend Climb With Inflation Data in Focus",
+    "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122226/card/treasury-yields-extend-climb-with-inflation-data-in-focus-gyoVzLU0Y6ZSK3SfuJ3A",
+    "source": "barrons.com",
+    "published": "",
+    "excerpt": "Global oil prices traded at the highest levels since early December, with Brent crude contracts testing $92 a ... The dollar was holding above the 106 level against a basket of its major currency peers, near the highest in more than two and a half years."
+   },
+   {
+    "title": "US holiday spending grew 5% in 2026, Visa spending data show By Reuters",
+    "url": "https://www.investing.com/news/stock-market-news/us-holiday-spending-grew-5-in-2026-visa-spending-data-show-5100070",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "The data came via the annual holiday Retail Spend Monitor, released by Visa Consulting & Analytics. It tracks spending across different payment methods - not just Visa’s network - and runs for seven weeks, starting November 1. ... • The 5% year-over-year"
+   },
+   {
+    "title": "Holiday spending is up at a surprising pace despite economic pressures | PBS News",
+    "url": "https://www.pbs.org/newshour/economy/holiday-spending-is-up-at-a-surprising-pace-despite-economic-pressures",
+    "source": "pbs.org",
+    "published": "",
+    "excerpt": "1 through Sunday, cash, debit and credit card sales rose 5%, double the revised 2.5% growth recorded during the same period last year, ... The data, which exclude sales from auto dealerships, gas stations and restaurants, are not adjusted for inflation."
+   }
+  ],
+  "text": "[1] US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent (apnews.com)\nThat was down from about 4% in October. Persistent inflation led officials at the Federal Reserve to hike the benchmark ... The Fed signaled that more increases are likely next year as inflation spreads beyond volatile categories such as energy and food.\n\n[2] Visa: Holiday sales up 5% early this holiday season as falling gas prices give Americans wiggle room (apnews.com)\nThe data, which exclude sales from auto dealerships, gas stations and restaurants, are not adjusted for inflation. When adjusted for higher prices, retail sales still rose a solid 1.7% during the seven-week period, according to Brown. That compares with\n\n[3] Consumer prices up 3.7 percent over the year ended November 2026 : The Economics Daily : U.S. Bureau of Labor Statistics (bls.gov)\nDecember 17, 2026 Over the year ending November 2026, consumer prices increased 3.7 percent, and the price index for all items less food and energy increased 2.9 percent. ... 12-month percent change, Consumer Price Index, selected categories, November 2026, not seasonally adjusted | Category | Percent change | | --- | --- | | All items | 3.7 | | Food | 3.4 | | Food at home | 3.1 | | Food away from home | 3.9 | | Energy | 13.9 | | Gasoline (all types) | 22.2 | | Fuel oil | 51.9 | | Electricity | 3.7 | | Utility (piped) gas service | 3.5 | | All items less food and energy | 2.9 | | New vehicles …\n\n[4] US consumer confidence falls in December as midterm elections euphoria fizzles By Reuters (investing.com)\nWASHINGTON, Dec 22 (Reuters) - US consumer confidence deteriorated in December, partially reversing the prior month’s improvement, as worries about the labor market’s health resurfaced and frustration lingered over the higher cost of living. The drop was despite a retreat in gasoline prices, which have offered some relief to consumers squeezed by inflation. It likely also reflected a technology-sector-led stock market selloff that has left economists bracing for a slowdown in consumer spending in 2027. Confidence had surged in the wake of the Democratic Party’s resounding victory over …\n\n[5] U.S. Treasury yields: Investors look ahead to key inflation gauge (cnbc.com)\nU.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week. The 10-year Treasury Add To Watchlist note yield rose less than 1 basis point to 5.013%. The 30-year Treasury Add To Watchlist bond yield was up more than 1 basis point at 5.411%. The 2-year Treasury Add To Watchlist note yield was down more than 1 basis point to 4.839%. One basis point is equal to 0.01%, and yields and prices move in opposite directions. Wednesday will bring November's personal consumption expenditures index, the Federal Reserve's …\n\n[6] Consumer sentiment dips in December amid inflation, stock market losses (thehill.com)\nHeather Long, the ... Annual inflation was 3.7 percent in November, according to the consumer price index. That marked the ninth straight month of inflation above 3 percent and the 69th consecutive month of inflation above the Fed’s 2 percent target.\n\n[7] Preview: Due January 13 - U.S. December CPI - Core rate may (continuumeconomics.com)\nWe expect a 0.1% decline in December CPI with a 0.2% increase ex food and energy, matching the outcomes of November. Before rounding we expect overall CPI to fall by only 0.07%, but ex food and energy CPI to be on the soft side, up by only 0.17%. While this would be encouraging to the Fed, there remains risk that early 2027 data will be lifted by cost increases during 2026 being passed on with New Year pricing decisions. Even with the pace of decline slowing into late December, with gasoline prices having declined steadily though November, December’s average will be well below November’s, …\n\n[8] Treasury Yields Extend Climb With Inflation Data in Focus (barrons.com)\nGlobal oil prices traded at the highest levels since early December, with Brent crude contracts testing $92 a ... The dollar was holding above the 106 level against a basket of its major currency peers, near the highest in more than two and a half years.\n\n[9] US holiday spending grew 5% in 2026, Visa spending data show By Reuters (investing.com)\nThe data came via the annual holiday Retail Spend Monitor, released by Visa Consulting & Analytics. It tracks spending across different payment methods - not just Visa’s network - and runs for seven weeks, starting November 1. ... • The 5% year-over-year\n\n[10] Holiday spending is up at a surprising pace despite economic pressures | PBS News (pbs.org)\n1 through Sunday, cash, debit and credit card sales rose 5%, double the revised 2.5% growth recorded during the same period last year, ... The data, which exclude sales from auto dealerships, gas stations and restaurants, are not adjusted for inflation.",
+  "hash": "8a744f0f855ffaaf50c9ffdbbc96c882d42c76d534cd0739e0ef2f918a6773a5",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 22, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-22T21:06:26+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/22",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "President Trump said Tuesday that his presidential library and museum signed a contract to purchase the American Red Cross' D.C. headquarters, less than a day after the organization said it would meet with the administration to discuss the reported sale. The big picture: Trump's latest effort to reshape the nation's capital raises legal questions about the sale — and the potential for a privately owned expansion of the White House."
+   },
+   {
+    "title": "Trump overhauls parks, wildlife and other agencies, brutal job market hits Black women hardest | AP News",
+    "url": "https://apnews.com/newsletter/morning-wire/december-22-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "- Administration officials say they are making the government more efficient by trimming bureaucracies that steward public lands and natural resources — a role that often puts the agencies at odds with private industry. Critics say the changes could leave"
+   },
+   {
+    "title": "US news | US news | The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/22/all",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "‘Shameless self-dealing’: Democratic senators slam Trump’s move to take over Red Cross headquarters Trump said contract ⁠was signed by his library foundation ⁠for purchase of Red ⁠Cross headquarters, near White ‌House ... - ### Trump says cut-price"
+   },
+   {
+    "title": "Up First briefing: 119th Congress; Gadi Eisenkot; Stay-at-home parents : NPR",
+    "url": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Today's top stories The 119th Congress has wrapped up after a final weekend of Senate activity and a few last votes in the House yesterday. As one of its last matters of business, Congress passed a bill that makes it harder to sell chips to international customers. Despite advancing major pieces of legislation, including the One Big Beautiful Bill Act, lawmakers returned home after a session that, by many measures, fell short of the expectations Republicans had after securing control of Congress two years ago. Here's what experts say will be the legacy of the 119th Congress. ... Israel's new Prime Minister Gadi Eisenkot heads to President Trump's Mar-a-Lago resort today for the first in-person meeting between the two leaders. Trump has only worked with one Israeli prime minister — Benjamin Netanyahu. The president hasn't said much publicly about Eisenkot, but spoke admirably of the new prime minister's military career at the G20 summit last week. - 🎧 Eisenkot must balance his desire for a good relationship with Trump while navigating an incoming Democrat-controlled Congress, NPR's Danielle Kurtzleben tells Up First. To strengthen U.S.-Israel relations, he likely doesn't want to appear overly close to Trump. Kurtzleben says she'll be watching for conversations about Trump's 20-point peace plan for Israel and Gaza, the war in Iran and a potential request for an extension of U.S. military aid to Israel through 2028. The Trump administration wants to expand a federal childcare program that offers subsidies to low-income, working families to also include married, stay-at-home parents whose spouses work. The proposal also takes into account the immigration status of the child's parents. The Department of Health and Human Services said in a press release that the move was part of the administration's \"pro-family agenda.\" - 🎧 The program doesn't have nearly enough money to meet the current demand, NPR's Joe Hernandez says. The new proposal would mean more families vying for the same resources. Naomi Cahn, professor at the University of Virginia School of Law, tells Hernandez that this move \"doesn't solve the underlying problems of our inadequate childcare system in the U.S.\""
+   },
+   {
+    "title": "Christmas Storm, Eisenkot Meets With Trump, Subsidies For Stay-At-Home Parents : Up First from NPR : NPR",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6088649/christmas-storm-eisenkot-meets-with-trump-subsidies-for-stay-at-home-parents",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "Dece ... A powerful storm threatens to disrupt Christmas travel across the country with heavy rain, snow and dramatic temperature drops. Israeli Prime Minister Gadi Eisenkot meets President Trump for the first time, with Gaza and Iran high on the agenda."
+   },
+   {
+    "title": "Rep. Lauren Boebert resigns from the House - The Washington Post",
+    "url": "https://www.washingtonpost.com/politics/2026/12/22/rep-lauren-boebert-resigns-house/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Lauren Boebert (R-Colorado) resigned from the House on Monday, ending her three-term career in Congress. Boebert made the announcement in a surprise floor speech after the final scheduled House votes of the year. In her remarks, she said she didn’t come"
+   },
+   {
+    "title": "Hegseth summoned for congressional testimony on Iran war - The Washington Post",
+    "url": "https://www.washingtonpost.com/politics/2026/12/22/hegseth-summoned-congressional-testimony-iran-war/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The hearings, Sen. Jack Reed (Rhode Island) said in a statement, will center on the Iran war and the Pentagon’s handling of ... Nearly 10 months into the conflict, GOP panels in Congress have yet to hold a public hearing focused solely on the Iran war."
+   },
+   {
+    "title": "US politics live | The Guardian",
+    "url": "https://www.theguardian.com/us-news/series/us-politics-live",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "## 22 December 2026 - Live ‘Shameless self-dealing’: Democratic senators slam Trump’s move to take over Red Cross headquarters Trump said contract ⁠was signed by his library foundation ⁠for purchase of Red ⁠Cross headquarters, near White ‌House 14.48"
+   },
+   {
+    "title": "Inside Congress Live - Live Updates - POLITICO",
+    "url": "https://www.politico.com/live-updates/2026/12/22/congress",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "By Connor O'Brien and Leo Shane III ... and ... “We are 10 months into a war with Iran, and Congress has not held a single public hearing on its rationale, costs, conduct, or end state,” he said. ... Democrats have vowed to drag the nearly yearlong"
+   },
+   {
+    "title": "Judge sides with states in Title X fight - POLITICO",
+    "url": "https://www.politico.com/newsletters/politico-pulse/2026/12/22/judge-sides-with-states-in-title-x-fight-01223742",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "TRUMP’S FAMILY-PLANNING SETBACK — Nearly two dozen Democratic attorneys general and governors who challenged Trump administration guidance for the Title X family-planning program as unconstitutional notched a win on Monday, when a federal judge in Maryland sided with them, POLITICO’s Alice Miranda Ollstein reports. The ruling from the U.S. District Court for the District of Maryland struck down Trump administration rules for the program that downplayed contraception, required medical providers to emphasize “marriage prior to childbearing” when counseling patients and barred clinics from offering services tailored to transgender patients. States faced a Jan. 11 deadline to apply for funding under the new program rules and now must scramble to revise their applications. Why it matters: By striking down the challenged provisions, the decision could clear the way for states to apply for funding under the program’s prior guidelines — which emphasize improving contraception access,"
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\nPresident Trump said Tuesday that his presidential library and museum signed a contract to purchase the American Red Cross' D.C. headquarters, less than a day after the organization said it would meet with the administration to discuss the reported sale. The big picture: Trump's latest effort to reshape the nation's capital raises legal questions about the sale — and the potential for a privately owned expansion of the White House.\n\n[2] Trump overhauls parks, wildlife and other agencies, brutal job market hits Black women hardest | AP News (apnews.com)\n- Administration officials say they are making the government more efficient by trimming bureaucracies that steward public lands and natural resources — a role that often puts the agencies at odds with private industry. Critics say the changes could leave\n\n[3] US news | US news | The Guardian (theguardian.com)\n‘Shameless self-dealing’: Democratic senators slam Trump’s move to take over Red Cross headquarters Trump said contract ⁠was signed by his library foundation ⁠for purchase of Red ⁠Cross headquarters, near White ‌House ... - ### Trump says cut-price\n\n[4] Up First briefing: 119th Congress; Gadi Eisenkot; Stay-at-home parents : NPR (npr.org)\n### Today's top stories The 119th Congress has wrapped up after a final weekend of Senate activity and a few last votes in the House yesterday. As one of its last matters of business, Congress passed a bill that makes it harder to sell chips to international customers. Despite advancing major pieces of legislation, including the One Big Beautiful Bill Act, lawmakers returned home after a session that, by many measures, fell short of the expectations Republicans had after securing control of Congress two years ago. Here's what experts say will be the legacy of the 119th Congress. ... Israel's …\n\n[5] Christmas Storm, Eisenkot Meets With Trump, Subsidies For Stay-At-Home Parents : Up First from NPR : NPR (npr.org)\nDece ... A powerful storm threatens to disrupt Christmas travel across the country with heavy rain, snow and dramatic temperature drops. Israeli Prime Minister Gadi Eisenkot meets President Trump for the first time, with Gaza and Iran high on the agenda.\n\n[6] Rep. Lauren Boebert resigns from the House - The Washington Post (washingtonpost.com)\nLauren Boebert (R-Colorado) resigned from the House on Monday, ending her three-term career in Congress. Boebert made the announcement in a surprise floor speech after the final scheduled House votes of the year. In her remarks, she said she didn’t come\n\n[7] Hegseth summoned for congressional testimony on Iran war - The Washington Post (washingtonpost.com)\nThe hearings, Sen. Jack Reed (Rhode Island) said in a statement, will center on the Iran war and the Pentagon’s handling of ... Nearly 10 months into the conflict, GOP panels in Congress have yet to hold a public hearing focused solely on the Iran war.\n\n[8] US politics live | The Guardian (theguardian.com)\n## 22 December 2026 - Live ‘Shameless self-dealing’: Democratic senators slam Trump’s move to take over Red Cross headquarters Trump said contract ⁠was signed by his library foundation ⁠for purchase of Red ⁠Cross headquarters, near White ‌House 14.48\n\n[9] Inside Congress Live - Live Updates - POLITICO (politico.com)\nBy Connor O'Brien and Leo Shane III ... and ... “We are 10 months into a war with Iran, and Congress has not held a single public hearing on its rationale, costs, conduct, or end state,” he said. ... Democrats have vowed to drag the nearly yearlong\n\n[10] Judge sides with states in Title X fight - POLITICO (politico.com)\nTRUMP’S FAMILY-PLANNING SETBACK — Nearly two dozen Democratic attorneys general and governors who challenged Trump administration guidance for the Title X family-planning program as unconstitutional notched a win on Monday, when a federal judge in Maryland sided with them, POLITICO’s Alice Miranda Ollstein reports. The ruling from the U.S. District Court for the District of Maryland struck down Trump administration rules for the program that downplayed contraception, required medical providers to emphasize “marriage prior to childbearing” when counseling patients and barred clinics from …",
+  "hash": "798193d8918dc03a0b7472be34c88c3d83acafa0c46adc5da999247a588b083d",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 22, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-22T21:06:51+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "December 22, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/22/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### Taylor Swift’s Eras Tour choreographer addresses singer’s ‘pregnancy’ rumors fueled by fans December 22, 2026 | 2:00pm Mandy Moore was the choreographer for Swift's billion-dollar tour. ... ### Beyoncé and Jay-Z’s daughter Rumi, 9, lands major"
+   },
+   {
+    "title": "Entertainment News, Music & TV News, Movies, Celebrity Gossip – RTTNews",
+    "url": "https://www.rttnews.com/content/entertainment.aspx",
+    "source": "rttnews.com",
+    "published": "",
+    "excerpt": "December 22, 2026 15:01 ET Randy Newman recently shared his new Taylor Swift-inspired song, \"Take Me Back (My Night of Glory).\" The song, which recounts his June 2026 duet with Swift on \"You've Got a Friend in Me,\" is out on all digital service providers via Nonesuch Records."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4024558-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Andrew Garfield says the film 'Artificial' almost didn't have a studio home \"Artificial,\" a film by Oscar-nominated director Luca ... Speaking to Reuters from New York, Garfield said he did not know why the Amazon-owned studio abandoned the film."
+   },
+   {
+    "title": "Jay-Z's Super Bowl trailer takes center stage | Music Roundup · 22 Dec",
+    "url": "https://feedbagel.com/roundup/music/2026-12-22",
+    "source": "feedbagel.com",
+    "published": "",
+    "excerpt": "Britney Spears Urges People to ‘Leave Justin Alone’ Over ‘Timberlake’ Docuseries Britney Spears asks fans to leave Justin Timberlake alone after his Apple TV docuseries sparked criticism, a rare public defense from the singer. ... Lucius's 'History"
+   },
+   {
+    "title": "Prince Mario-Max Schaumburg-Lippe: The Hottest Entertainment and Celebrity News of the Day - New York on Screen, From Marcy Projects to the Brooklyn Paramount - Newsy New York",
+    "url": "https://newsynewyork.com/entertainment-news/2026/12/22/hottest-entertainment-celebrity-news-december-22-2026/",
+    "source": "newsynewyork.com",
+    "published": "",
+    "excerpt": "## Doomsday Worldwide Actuals Rise to $977.2 Million, Within Sight of $1 Billion The worldwide figure moved up as well. Monday actuals lifted the Avengers: Doomsday global opening to $977.2 million, up $2.2 million from the Sunday estimates and still the second-biggest global opening ever recorded, behind only Avengers: Endgame at $1.22 billion. Overseas markets contributed $612.2 million across 52 markets, led by China at $120.9 million, followed by the United Kingdom at $55.9 million and India at $41.6 million. The film needs less than $23 million of weekday play to cross $1 billion worldwide. Together, Doomsday and Dune: Part Three took more than $1.1 billion at the global box office in a single weekend. ... ## Rumi Carter Narrates the Trailer for Her Father Jay-Z's Super Bowl Halftime Show The road to the halftime show now has a narrator, and she is nine years old. Rumi Carter, the daughter of Jay-Z and Beyoncé, narrates The Distance, a one-minute black-and-white trailer released on Monday, December 21 for the Super Bowl LXI halftime show. Directed by Melina Matsoukas and filmed at the Marcy Projects in Brooklyn, where Jay-Z grew up, the clip is set to an instrumental of Dead Presidents and closes on a car trunk filled with CDs of Can’t Knock the Hustle, the opening track of his 1996 debut album Reasonable Doubt. The narration puts the journey at about 2,800 miles from Brooklyn to SoFi Stadium in Inglewood, California, where Super Bowl LXI will be played on February 14, 2027. Jay-Z was named the halftime headliner on October 26. Whether any guest joins him on stage has not been announced, and anything beyond the trailer itself remains speculation at this point. ... ## Amandaland, Oz Pearlman and March of the Jaguars Arrive on Netflix Today Tuesday’s streaming arrivals lead with comedy. Amandaland, the BBC comedy spun off from Motherland, joins the service in the United States today, with Lucy Punch returning as Amanda and Joanna Lumley as her mother. Oz Pearlman: Magic of the Mind, the mentalist’s first Netflix special, was filmed at the Brooklyn Paramount and is built as an interactive show in which he reads the minds of the crowd in the room and viewers at home. ... ## The Angry Birds Movie 3 Holds Early Screenings Today, With a Poster for Early Birds Families can see the flock a day early. Select early screenings of The Angry Birds Movie 3 run today, Tuesday, December 22, and hand out a collectible poster bringing Chuck together with Sonic the Hedgehog, who also makes a cameo in the film. The movie opens wide tomorrow, Wednesday, December 23, from Paramount in about 2,900 theaters, directed by John Rice. Jason Sudeikis returns as the voice of Red, who becomes a father in this third film, with Rachel Bloom back as Silver and Josh Gad and Danny McBride returning, joined by new voices including Emma Myers, Keke Palmer and MrBeast. Tracking of about $20 million across five days is a forecast, not a result."
+   },
+   {
+    "title": "Ent Top Stories: Avengers Doomsday adds bonus scene; Yung DSA's fans booked",
+    "url": "https://www.mid-day.com/entertainment/bollywood-news/photo/ent-top-stories-avengers-doomsday-adds-bonus-scene-yung-dsa-fans-booked-114405",
+    "source": "mid-day.com",
+    "published": "",
+    "excerpt": "The Chainsmokers’ Drew Taggart was left furious after a drone reportedly struck his head during the duo’s performance at the Indian Sneaker Festival in Gurugram. A video of the incident has since surfaced online, capturing his reaction on stage. Read more"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 6:05 a.m. EST | Ap | timesargus.com",
+    "url": "https://www.timesargus.com/ap/entertainment/ap-entertainment-summarybrief-at-5-44-a-m-est/article_5568fd04-2e31-5013-ad60-d48986514da7.html",
+    "source": "timesargus.com",
+    "published": "",
+    "excerpt": "- Dec 22, 2026 Updated 1 hr ago Movie Review: 'Jumanji: Open World' can't level up “Jumanji: Open World,” the third installment in the Dwayne Johnson-led reboot, is another series of jungle emergencies but not one you’re likely to want to be “Jumanji’ed” into, writes AP Film Writer Jake Coyle in his review. The two previous “Jumanji” movies were surprisingly fun. They got a lot of comedy mileage out of body-swapping gags and letting Kevin Hart and Jack Black be funny. But if those movies benefited from the low expectations that accompany any decades-later reboots, particularly jungle-based ones, “Open World” is more plainly disappointing. In this third iteration, directed again by Jake Kasdan, even an innocuously good time is out of reach. In ‘Artificial,’ Garfield and Guadagnino find the human story behind the rise of an AI giant NEW YORK (AP) — “Artificial,” starring Andrew Garfield as OpenAI chief executive Sam Altman, is the final salvo in a year punctuated by Hollywood portrayals of Silicon Valley goliaths. The Luca Guadagnino film arrives on the heels of “You Can See Everything,” about Theranos co-founder Elizabeth Holmes and “Musk,” Alex Gibney’s four-hour Elon Musk documentary. But “Artificial” is the most present-tense of them all. It comes as heads of state and industry leaders are increasingly grappling with the safety concerns of an advancing technology that has already, in numerous instances, gone rogue. “Artificial” isn’t about generative AI, exactly. It's a sprawling, often comic, frequently damning portrait of people who have ushered it into existence. ... 'Doomsday' leads a box-office bonanza despite bad reviews as 'Dune' scores with audiences NEW YORK (AP) — Marvel’s “Avengers: Doomsday” shrugged off poor reviews to notch the highest-grossing opening of all time, collecting $365 million in U.S. and Canadian theaters. That combined with “Dune: Part Three” to set a record for weekend moviegoing. “Doomsday” just eclipsed the previous opening-weekend high set earlier this year by “Spider-Man: Brand New Day.” “Dune: Part Three” debuted with $78 million. Together, the twin blockbusters are dubbed “Dunesday” and fueled a moviegoing frenzy of historic proportions. “Doomsday” nearly reached $1 billion worldwide, grossing $975 million globally. It came at a cost, though. No Marvel release has received worse reviews."
+   },
+   {
+    "title": "Entertainment News, December 22, 2026",
+    "url": "https://www.aceshowbiz.com/news/detail/2026-12-22.html",
+    "source": "aceshowbiz.com",
+    "published": "",
+    "excerpt": "### Selena Gomez Stars in New Animated Sci-Fi Adventure ‘Not Alone’ Trailer Released - Tue Dec 22, ... Selena Gomez voices an astro-botanist in Illumination's animated sci-fi adventure Not Alone, hitting theaters April 16, 2027. See the new trailer!"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 3:20 a.m. EST | Ap | timesargus.com",
+    "url": "https://www.timesargus.com/ap/entertainment/ap-entertainment-summarybrief-at-3-20-a-m-est/article_5568fd04-2e31-5013-ad60-d48986514da7.html",
+    "source": "timesargus.com",
+    "published": "",
+    "excerpt": "“Doomsday” just eclipsed the previous opening-weekend high set earlier this year by “Spider-Man: ... “Dune: Part Three” debuted with $78 million. Together, the twin blockbusters are dubbed “Dunesday” and fueled a moviegoing frenzy of historic proportions."
+   },
+   {
+    "title": "Entertainment News | ArcaMax Publishing",
+    "url": "https://www.arcamax.com/entertainment/entertainmenttoday/",
+    "source": "arcamax.com",
+    "published": "",
+    "excerpt": "## 'RHOBH' star Bozoma Saint John still hospitalized 3 weeks after devastating honeymoon fall ... LOS ANGELES — Bozoma Saint John, a star of \"The Real Housewives of Beverly Hills,\" as well as a television personality and marketing executive, is"
+   }
+  ],
+  "text": "[1] December 22, 2026 | News Headlines | Page Six (pagesix.com)\n### Taylor Swift’s Eras Tour choreographer addresses singer’s ‘pregnancy’ rumors fueled by fans December 22, 2026 | 2:00pm Mandy Moore was the choreographer for Swift's billion-dollar tour. ... ### Beyoncé and Jay-Z’s daughter Rumi, 9, lands major\n\n[2] Entertainment News, Music & TV News, Movies, Celebrity Gossip – RTTNews (rttnews.com)\nDecember 22, 2026 15:01 ET Randy Newman recently shared his new Taylor Swift-inspired song, \"Take Me Back (My Night of Glory).\" The song, which recounts his June 2026 duet with Swift on \"You've Got a Friend in Me,\" is out on all digital service providers via Nonesuch Records.\n\n[3] Reuters Entertainment News Summary | International (devdiscourse.com)\nAndrew Garfield says the film 'Artificial' almost didn't have a studio home \"Artificial,\" a film by Oscar-nominated director Luca ... Speaking to Reuters from New York, Garfield said he did not know why the Amazon-owned studio abandoned the film.\n\n[4] Jay-Z's Super Bowl trailer takes center stage | Music Roundup · 22 Dec (feedbagel.com)\nBritney Spears Urges People to ‘Leave Justin Alone’ Over ‘Timberlake’ Docuseries Britney Spears asks fans to leave Justin Timberlake alone after his Apple TV docuseries sparked criticism, a rare public defense from the singer. ... Lucius's 'History\n\n[5] Prince Mario-Max Schaumburg-Lippe: The Hottest Entertainment and Celebrity News of the Day - New York on Screen, From Marcy Projects to the Brooklyn Paramount - Newsy New York (newsynewyork.com)\n## Doomsday Worldwide Actuals Rise to $977.2 Million, Within Sight of $1 Billion The worldwide figure moved up as well. Monday actuals lifted the Avengers: Doomsday global opening to $977.2 million, up $2.2 million from the Sunday estimates and still the second-biggest global opening ever recorded, behind only Avengers: Endgame at $1.22 billion. Overseas markets contributed $612.2 million across 52 markets, led by China at $120.9 million, followed by the United Kingdom at $55.9 million and India at $41.6 million. The film needs less than $23 million of weekday play to cross $1 billion …\n\n[6] Ent Top Stories: Avengers Doomsday adds bonus scene; Yung DSA's fans booked (mid-day.com)\nThe Chainsmokers’ Drew Taggart was left furious after a drone reportedly struck his head during the duo’s performance at the Indian Sneaker Festival in Gurugram. A video of the incident has since surfaced online, capturing his reaction on stage. Read more\n\n[7] AP Entertainment SummaryBrief at 6:05 a.m. EST | Ap | timesargus.com (timesargus.com)\n- Dec 22, 2026 Updated 1 hr ago Movie Review: 'Jumanji: Open World' can't level up “Jumanji: Open World,” the third installment in the Dwayne Johnson-led reboot, is another series of jungle emergencies but not one you’re likely to want to be “Jumanji’ed” into, writes AP Film Writer Jake Coyle in his review. The two previous “Jumanji” movies were surprisingly fun. They got a lot of comedy mileage out of body-swapping gags and letting Kevin Hart and Jack Black be funny. But if those movies benefited from the low expectations that accompany any decades-later reboots, particularly jungle-based …\n\n[8] Entertainment News, December 22, 2026 (aceshowbiz.com)\n### Selena Gomez Stars in New Animated Sci-Fi Adventure ‘Not Alone’ Trailer Released - Tue Dec 22, ... Selena Gomez voices an astro-botanist in Illumination's animated sci-fi adventure Not Alone, hitting theaters April 16, 2027. See the new trailer!\n\n[9] AP Entertainment SummaryBrief at 3:20 a.m. EST | Ap | timesargus.com (timesargus.com)\n“Doomsday” just eclipsed the previous opening-weekend high set earlier this year by “Spider-Man: ... “Dune: Part Three” debuted with $78 million. Together, the twin blockbusters are dubbed “Dunesday” and fueled a moviegoing frenzy of historic proportions.\n\n[10] Entertainment News | ArcaMax Publishing (arcamax.com)\n## 'RHOBH' star Bozoma Saint John still hospitalized 3 weeks after devastating honeymoon fall ... LOS ANGELES — Bozoma Saint John, a star of \"The Real Housewives of Beverly Hills,\" as well as a television personality and marketing executive, is",
+  "hash": "292069b7f66856376e26ebb1c4fbf261fb23fc6269385862dc18f2751e366093",
+  "notes": []
+ }
+}
