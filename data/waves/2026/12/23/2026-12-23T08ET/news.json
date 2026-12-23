@@ -1,0 +1,332 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-23T13:04:59+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 23, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-23T13:04:59+00:00",
+  "n_items": 9,
+  "items": [
+   {
+    "title": "AP Top Stories December 23 | AP News",
+    "url": "https://apnews.com/video/ap-top-stories-december-23-b54ff0b821634b3d81d6acf3d9c793ed",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Here is the latest for Wednesday, December 23: Oscar-winning actor and filmmaker Clint Eastwood dies at 96; Trump holds his first face-to-face talks with Israeli Prime Minister Gadi Eisenkot; Trump’s presidential library foundation plans to buy historic"
+   },
+   {
+    "title": "The 7 things to know for Wednesday, December 23 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/23/7-things-know-wednesday-december-23/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: Red Cross plan; Clint Eastwood; Flock cameras Today’s seven most important and interesting stories. Just now By Jamie Ross Izin Akhabau ## 1 President Donald Trump raised the possibility that he could back off his Red Cross plan."
+   },
+   {
+    "title": "Up First briefing: Gadi Eisenkot; American Red Cross; Holiday travel : NPR",
+    "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "December 23, 2026 7:14 AM ET ... #### Trump-Eisenkot Meeting, Trump's Red Cross HQ Sale, Holiday Travel Disruptions ### Today's top stories President Trump says that the U.S. and Israel don't plan to attack Iran again soon. He made his announcement at his Mar-a-Lago resort after meeting with Israeli Prime Minister Gadi Eisenkot. During their conversation, the two leaders discussed Israel pulling its forces out of Syria and the next steps in Trump's plan for Gaza. ... - 🎧 Trump praised Eisenkot as a respected former military chief. NPR's Daniel Estrin tells Up First that the president's stamp of approval comes at an important time for Eisenkot, as former Prime Minister Benjamin Netanyahu continues to call for protests. Since the U.S.-Israel war began, Iranians have attempted to develop chemical weapons, but Eisenkot doesn't see this as an immediate threat. Estrin says this is a very different approach from Netanyahu, who wanted to attack Iran in recent weeks. The American Red Cross is opposing the Trump administration's plan to sell its historic Washington, D.C., headquarters to the Trump Library Foundation. Democrats and watchdog groups have called the administration's move unlawful and pledged to fight it. The federal government owns the campus, but in 1913 it granted the Red Cross permanent use of the campus as its headquarters. - 🎧 The General Services Administration says the deal will take effect after a 90-day \"due diligence period.\" That would be enough time for the incoming Democratic-controlled Congress to decide on their next move and possibly on legislation, NPR's Scott Neuman says. The decision could also be reversed by a future president, but if Trump starts construction there, it could draw legal challenges and be put in limbo like his other projects. Millions of Americans are traveling today as the Federal Aviation Administration anticipates the busiest Christmas travel week in decades. Many of those travelers will contend with a major winter storm hitting much of the country, bringing heavy snow, severe thunderstorms and strong winds. - 🎧 NPR's Joel Rose is monitoring major airline hubs like Chicago, Atlanta, Dallas and Charlotte. When weather affects operations at these locations, it can ripple into nationwide issues. Rose adds that he is also watching how quickly airlines recover, as those that don't bounce back quickly can cause prolonged chaos."
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "# Morning news brief December 23, 2026 4:42 AM ET Heard on Morning Edition ... Steve Inskeep ... Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel."
+   },
+   {
+    "title": "Morning Briefing: Dec. 23, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "## TOP STORIES - Trump says there is ‘no immediate plan’ for Iran US President Donald Trump said Tuesday that there was \"no immediate plan\" regarding Iran, while warning that Washington could make a decision if Tehran did not \"virtually surrender.\" \"There's no immediate plan. Not looking for anything immediate. Iran is doing very poorly,\" he told reporters after the first in-person meeting with Israeli Prime Minister Gadi Eisenkot at his Mar-a-Lago estate in Florida. Trump claimed that Iran was running out of financial resources and oil supplies. \"They have no money, they have no oil. They have another week of oil left, and after that, they have no oil,\" he said. - Ukraine says 8 killed, over 20 injured due to overnight strikes on Kyiv, Zaporizhzhia Ukraine said on Wednesday that at least eight people were killed and 27 others were injured due to overnight Russian strikes. Ukraine’s State Emergency Service said in a statement on Telegram that consequences from overnight Russian strikes were recorded across four districts of Kyiv, namely Darnytskyi, Obolonskyi, Solomianskyi, and Svyatoshynskyi. Initially reporting one killed and at least 11 injured, the service later updated the death toll to two and the number of those injured to 18. “In the Darnytskyi district, a fatality was discovered at the site of a Russian strike in a residential area, where houses had caught fire,” it said, adding one person was found dead in the Solomianskyi district, where it claimed a missile strike near a five-story residential building. - Trump welcomes new Israeli prime minister for first face-to-face meeting ... Trump said he would discuss the future of American military aid to Israel with Eisenkot."
+   },
+   {
+    "title": "Trump-Eisenkot Meeting, Trump's Red Cross HQ Sale, Holiday Travel Disruptions : Up First from NPR : NPR",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6089894/trump-eisenkot-meeting-trumps-red-cross-hq-sale-holiday-travel-disruptions",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "Airlines are bracing for disruptions as a major winter storm sweeps across the ... Airlines are bracing for disruptions as a major winter storm sweeps across the country, with more than 49,000 flights expected today despite sharply higher airfares."
+   },
+   {
+    "title": "Morning Edition for December 23, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6062544/morning-edition-for-december-23-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Groups raise concerns ... ### Why the ACA marketplace saw fewer sign-ups during open enrollment ... ### Actor and filmmaker Clint Eastwood dies at 96 ... ### CDC unveils plan to regain measles eliminations status in the U.S. by Maria Godoy"
+   },
+   {
+    "title": "The Day's Top 10 Stories · December 23rd · Storyflo",
+    "url": "https://www.storyflo.com/story/daily-brief-2026-12-23",
+    "source": "storyflo.com",
+    "published": "",
+    "excerpt": "- The deal: Washington has signed a contract to let President Trump's library ... The sale has not closed. ... - The fight: The Red Cross charter law says the government keeps ownership; the administration says a 2004 provision lets it sell anyway."
+   },
+   {
+    "title": "Beirut Christmas tree burned, new Philippine VP, Trump on chip bill, I-35 closed by storm, Flagg scores 29 — While You Were Out (6 AM Wednesday, December 23, 2026)",
+    "url": "https://whileyouwereoutnews.com/briefings/2026-12-23-am/",
+    "source": "whileyouwereoutnews.com",
+    "published": "",
+    "excerpt": "The Philippine Senate and House of Representatives on Wednesday confirmed President Ferdinand Marcos Jr.'s nominee, Senator Vicente \"Tito\" Sotto III, as vice president, replacing Sara Duterte. Fifteen ... 17 and permanently banned from government office."
+   }
+  ],
+  "text": "[1] AP Top Stories December 23 | AP News (apnews.com)\nHere is the latest for Wednesday, December 23: Oscar-winning actor and filmmaker Clint Eastwood dies at 96; Trump holds his first face-to-face talks with Israeli Prime Minister Gadi Eisenkot; Trump’s presidential library foundation plans to buy historic\n\n[2] The 7 things to know for Wednesday, December 23 - The Washington Post (washingtonpost.com)\n# Catch up quickly: Red Cross plan; Clint Eastwood; Flock cameras Today’s seven most important and interesting stories. Just now By Jamie Ross Izin Akhabau ## 1 President Donald Trump raised the possibility that he could back off his Red Cross plan.\n\n[3] Up First briefing: Gadi Eisenkot; American Red Cross; Holiday travel : NPR (npr.org)\nDecember 23, 2026 7:14 AM ET ... #### Trump-Eisenkot Meeting, Trump's Red Cross HQ Sale, Holiday Travel Disruptions ### Today's top stories President Trump says that the U.S. and Israel don't plan to attack Iran again soon. He made his announcement at his Mar-a-Lago resort after meeting with Israeli Prime Minister Gadi Eisenkot. During their conversation, the two leaders discussed Israel pulling its forces out of Syria and the next steps in Trump's plan for Gaza. ... - 🎧 Trump praised Eisenkot as a respected former military chief. NPR's Daniel Estrin tells Up First that the president's stamp …\n\n[4] Morning news brief : NPR (npr.org)\n# Morning news brief December 23, 2026 4:42 AM ET Heard on Morning Edition ... Steve Inskeep ... Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel.\n\n[5] Morning Briefing: Dec. 23, 2026 (aa.com.tr)\n## TOP STORIES - Trump says there is ‘no immediate plan’ for Iran US President Donald Trump said Tuesday that there was \"no immediate plan\" regarding Iran, while warning that Washington could make a decision if Tehran did not \"virtually surrender.\" \"There's no immediate plan. Not looking for anything immediate. Iran is doing very poorly,\" he told reporters after the first in-person meeting with Israeli Prime Minister Gadi Eisenkot at his Mar-a-Lago estate in Florida. Trump claimed that Iran was running out of financial resources and oil supplies. \"They have no money, they have no oil. They …\n\n[6] Trump-Eisenkot Meeting, Trump's Red Cross HQ Sale, Holiday Travel Disruptions : Up First from NPR : NPR (npr.org)\nAirlines are bracing for disruptions as a major winter storm sweeps across the ... Airlines are bracing for disruptions as a major winter storm sweeps across the country, with more than 49,000 flights expected today despite sharply higher airfares.\n\n[7] Morning Edition for December 23, 2026 : NPR (npr.org)\n### Groups raise concerns ... ### Why the ACA marketplace saw fewer sign-ups during open enrollment ... ### Actor and filmmaker Clint Eastwood dies at 96 ... ### CDC unveils plan to regain measles eliminations status in the U.S. by Maria Godoy\n\n[8] The Day's Top 10 Stories · December 23rd · Storyflo (storyflo.com)\n- The deal: Washington has signed a contract to let President Trump's library ... The sale has not closed. ... - The fight: The Red Cross charter law says the government keeps ownership; the administration says a 2004 provision lets it sell anyway.\n\n[9] Beirut Christmas tree burned, new Philippine VP, Trump on chip bill, I-35 closed by storm, Flagg scores 29 — While You Were Out (6 AM Wednesday, December 23, 2026) (whileyouwereoutnews.com)\nThe Philippine Senate and House of Representatives on Wednesday confirmed President Ferdinand Marcos Jr.'s nominee, Senator Vicente \"Tito\" Sotto III, as vice president, replacing Sara Duterte. Fifteen ... 17 and permanently banned from government office.",
+  "hash": "6a13b0c671dfabe152d301109942a3008b9d34f48052f64780bab89ec714dae4",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 23, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-23T13:05:19+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "This Christmas, Americans are spending like Santa but feeling like Scrooge | US economy | The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "The “K-shaped” economy, with the wealthy continuing to amass wealth on the uptick and the poor sliding down, shaped political discourse in 2026 – fueling a record win for the Democrats in the midterms. But even people in wealth’s top tiers are heading into the 2026 holidays facing significantly higher prices for typical retail goods. Meanwhile, wage growth, at 3% over the past year, is lagging behind inflation, at 3.7%. And even on Madison Avenue, high-end shoppers lamented the price increases they had noticed. ... Poll after poll shows US consumers are gloomy about the economy. A recent survey from the University of Michigan found that while consumer sentiment in December had rebounded from its record low this spring, overall sentiment remained subdued. Only 8% of those surveyed expected good business conditions for next year, down from 16% in February. Spending remains strong across income groups, but the factors driving spending from different parts of the wealth distribution"
+   },
+   {
+    "title": "US PCE inflation is the final data hurdle before markets call it a year",
+    "url": "https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year/",
+    "source": "investinglive.com",
+    "published": "",
+    "excerpt": "The Fed's preferred inflation gauge is due later today at 1330 GMT and here's what what economists are broadly expecting: - Headline PCE inflation: +0.1% m/m (previously +0.3%) - Headline PCE inflation: +3.7% y/y (previously +3.8%) - Core PCE inflation: +0.2% m/m (previously +0.3%) - Core PCE inflation: +3.4% y/y (previously +3.3%) Headline inflation is expected to show some moderation, with much of that owing to cheaper gasoline prices. But underneath that, economists are still anticipating persistent price pressures in services - particularly airfares, hotel accommodation and professional services. Of note, Wells Fargo estimates core annual inflation at 3.34% before rounding and Goldman Sachs sees that at 3.32%. So, the difference between a 3.3% and 3.4% reading might not be quite as meaningful as the headlines could suggest later today. That is something worth keeping in mind. Besides that, there's also the seasonality argument. Core prices has tended to be softer in November before picking up again early in the new year, with businesses potentially delaying price increases until after the holiday shopping season. That might be something to consider when viewing the report later. As for market pricing, Fed funds futures are now implying roughly an 83% probability of another rate hike in January."
+   },
+   {
+    "title": "Treasury yields are little changed ahead of PCE inflation data",
+    "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Investors are looking ahead to November's personal consumption expenditures index, the Federal Reserve's preferred inflation gauge for clues on monetary policy measures. Economists polled by Dow ... 26-27 meeting, according to the CME FedWatch Tool."
+   },
+   {
+    "title": "Trump Touts ‘Greatest Economy’ as Consumer Confidence Sinks This Christmas - Newsweek",
+    "url": "https://www.newsweek.com/trump-touts-greatest-economy-as-consumer-confidence-sinks-this-christmas-12857496",
+    "source": "newsweek.com",
+    "published": "",
+    "excerpt": "Fergus McCormick, senior economist at The Conference Board, told Newsweek in a phone interview Tuesday that the results of the survey conducted December 1-16 indicate a deeper affordability problem rather than temporary economic uncertainty. McCormick"
+   },
+   {
+    "title": "Core PCE Inflation and Durable Goods Lead Pre-Christmas U.S. Economic Slate - TipRanks.com",
+    "url": "https://www.tipranks.com/news/core-pce-inflation-and-durable-goods-lead-pre-christmas-u-s-economic-slate",
+    "source": "tipranks.com",
+    "published": "",
+    "excerpt": "3%, TipRanks data showed. Annual headline PCE inflation is projected to ease to 3.7% ... , ... At 8:30 a.m. ET, November personal spending is also forecast to grow 0.3% to match October, while personal income growth is seen slowing to 0.3% from 0.7%."
+   },
+   {
+    "title": "Naughty or nice? Final US inflation print before the holidays",
+    "url": "https://www.fxstreet.com/analysis/naughty-or-nice-final-us-inflation-print-before-the-holidays-202612230646",
+    "source": "fxstreet.com",
+    "published": "",
+    "excerpt": "Lower retail fuel prices likely eased headline inflation, but we will look for signs that core inflation, as in the CPI data, is still running too fast to be consistent with the 2% target. ... Inflation expectations fell, probably mostly reflecting the"
+   },
+   {
+    "title": "MNI US MARKETS ANALYSIS - Last Meaningful Data Dr...- 12-23-2026 | MNI",
+    "url": "https://www.mnimarkets.com/articles/mni-us-markets-analysis-last-meaningful-data-drop-of-2026-1798027316702",
+    "source": "mnimarkets.com",
+    "published": "",
+    "excerpt": "Dec-23 12:01 By: Edward Hardy ... Highlights: * Last meaningful data drop of the year sees PCE, GDP, jobless claims and durable goods orders * EURUSD on course to seal worst H2 in ten years * US administration clearly considering Iran options; even as"
+   },
+   {
+    "title": "Could the US PCE Report Give Santa a Helping Hand? | Investing.com",
+    "url": "https://www.investing.com/analysis/could-the-us-pce-report-give-santa-a-helping-hand-200694150",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "Confirmation of these forecasts should support current Fed bets for at least two 25bps rate hikes in the first half of 2027 and help the resurgent US dollar. However, a significantly softer set of data, including personal income and spending releases,"
+   },
+   {
+    "title": "Economic Calendar: US PCE Inflation and GDP in Focus | XTB",
+    "url": "https://www.xtb.com/en/market-analysis/economic-calendar-us-pce-inflation-and-gdp-in-focus",
+    "source": "xtb.com",
+    "published": "",
+    "excerpt": "- 14:30 USA - PCE Price Index (MoM) for November. Consensus: 0.1%. Previous: 0.3%. - 14:30 USA - Core PCE Price Index (YoY) for November. Consensus: 3.4%. Previous: 3.3%. - 14:30 USA - PCE Price Index (YoY) for November. Consensus: 3.7%. Previous: 3.8%."
+   },
+   {
+    "title": "Bowman Gave November's Core PCE a Week Ago. BEA Publishes It This Morning",
+    "url": "https://capital-insider.beehiiv.com/p/bowman-gave-november-s-core-pce-a-week-ago-bea-publishes-it-this-morning",
+    "source": "capital-insider.beehiiv.com",
+    "published": "",
+    "excerpt": "November's consumer price index landed on December 10: headline 3.7% over the year, core 2.9%, with the index itself falling a tenth on the month as gasoline dropped 8.6% seasonally adjusted. November's producer price index followed on December 15. Between"
+   }
+  ],
+  "text": "[1] This Christmas, Americans are spending like Santa but feeling like Scrooge | US economy | The Guardian (theguardian.com)\nThe “K-shaped” economy, with the wealthy continuing to amass wealth on the uptick and the poor sliding down, shaped political discourse in 2026 – fueling a record win for the Democrats in the midterms. But even people in wealth’s top tiers are heading into the 2026 holidays facing significantly higher prices for typical retail goods. Meanwhile, wage growth, at 3% over the past year, is lagging behind inflation, at 3.7%. And even on Madison Avenue, high-end shoppers lamented the price increases they had noticed. ... Poll after poll shows US consumers are gloomy about the economy. A recent …\n\n[2] US PCE inflation is the final data hurdle before markets call it a year (investinglive.com)\nThe Fed's preferred inflation gauge is due later today at 1330 GMT and here's what what economists are broadly expecting: - Headline PCE inflation: +0.1% m/m (previously +0.3%) - Headline PCE inflation: +3.7% y/y (previously +3.8%) - Core PCE inflation: +0.2% m/m (previously +0.3%) - Core PCE inflation: +3.4% y/y (previously +3.3%) Headline inflation is expected to show some moderation, with much of that owing to cheaper gasoline prices. But underneath that, economists are still anticipating persistent price pressures in services - particularly airfares, hotel accommodation and professional …\n\n[3] Treasury yields are little changed ahead of PCE inflation data (cnbc.com)\nInvestors are looking ahead to November's personal consumption expenditures index, the Federal Reserve's preferred inflation gauge for clues on monetary policy measures. Economists polled by Dow ... 26-27 meeting, according to the CME FedWatch Tool.\n\n[4] Trump Touts ‘Greatest Economy’ as Consumer Confidence Sinks This Christmas - Newsweek (newsweek.com)\nFergus McCormick, senior economist at The Conference Board, told Newsweek in a phone interview Tuesday that the results of the survey conducted December 1-16 indicate a deeper affordability problem rather than temporary economic uncertainty. McCormick\n\n[5] Core PCE Inflation and Durable Goods Lead Pre-Christmas U.S. Economic Slate - TipRanks.com (tipranks.com)\n3%, TipRanks data showed. Annual headline PCE inflation is projected to ease to 3.7% ... , ... At 8:30 a.m. ET, November personal spending is also forecast to grow 0.3% to match October, while personal income growth is seen slowing to 0.3% from 0.7%.\n\n[6] Naughty or nice? Final US inflation print before the holidays (fxstreet.com)\nLower retail fuel prices likely eased headline inflation, but we will look for signs that core inflation, as in the CPI data, is still running too fast to be consistent with the 2% target. ... Inflation expectations fell, probably mostly reflecting the\n\n[7] MNI US MARKETS ANALYSIS - Last Meaningful Data Dr...- 12-23-2026 | MNI (mnimarkets.com)\nDec-23 12:01 By: Edward Hardy ... Highlights: * Last meaningful data drop of the year sees PCE, GDP, jobless claims and durable goods orders * EURUSD on course to seal worst H2 in ten years * US administration clearly considering Iran options; even as\n\n[8] Could the US PCE Report Give Santa a Helping Hand? | Investing.com (investing.com)\nConfirmation of these forecasts should support current Fed bets for at least two 25bps rate hikes in the first half of 2027 and help the resurgent US dollar. However, a significantly softer set of data, including personal income and spending releases,\n\n[9] Economic Calendar: US PCE Inflation and GDP in Focus | XTB (xtb.com)\n- 14:30 USA - PCE Price Index (MoM) for November. Consensus: 0.1%. Previous: 0.3%. - 14:30 USA - Core PCE Price Index (YoY) for November. Consensus: 3.4%. Previous: 3.3%. - 14:30 USA - PCE Price Index (YoY) for November. Consensus: 3.7%. Previous: 3.8%.\n\n[10] Bowman Gave November's Core PCE a Week Ago. BEA Publishes It This Morning (capital-insider.beehiiv.com)\nNovember's consumer price index landed on December 10: headline 3.7% over the year, core 2.9%, with the index itself falling a tenth on the month as gasoline dropped 8.6% seasonally adjusted. November's producer price index followed on December 15. Between",
+  "hash": "1effcc4bf31d0d88ed63c25a38758c10a67de55bc8826273f2a56724cdddefc9",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 23, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-23T13:05:36+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Red Cross headquarters sale draws scrutiny and Hollywood pays tribute to Clint Eastwood: Morning Rundown",
+    "url": "https://www.nbcnews.com/news/us-news/red-cross-trump-eisenkot-clint-eastwood-morning-rundown-rcna616095",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "## Democrats vow to block sale of Red Cross HQ President Donald Trump said his administration has agreed to sell the Red Cross headquarters in Washington, D.C., to his presidential library foundation, raising questions about the value of the property and the purpose of the purchase. The General Services Administration acknowledged yesterday it would sell the site, which Congress designated the permanent headquarters of the American Red Cross over a century ago, for $25 million. However, the D.C. government recently assessed the property, which includes multiple buildings on an entire city block, at over $111 million, according to The Washington Post, which first reported the sale, and city records. In a social media post yesterday, Trump said the “main purpose of the purchase would be to make it part of” the White House. The West Wing in particular “desperately needs a large additional amount of space,” Trump said. Last year, he demolished the White House East Wing to build a ballroom. But later in the day, Trump seemed to cast some doubt on the feasibility of the deal, saying “it depends a little bit on the Red Cross.” On Monday night, Cliff Holtz, president and CEO of the Red Cross, said in a statement that the organization had not had a conversation “with anyone in the GSA or White House.” It’s unclear why the Trump library would be purchasing the property for the White House. His eventual presidential library is planned for downtown Miami. Democratic lawmakers were quick to criticize the sale, while Donald Sherman, president of the government watchdog group Citizens for Responsibility and Ethics in Washington, said the deal “doesn’t pass the smell test.” ... As Democrats prepare to take control of Congress next month, prominent lawmakers are pledging to make caregiving for older and disabled Americans a key part of their agenda — and pointing to an NBC News investigation as evidence of what’s at stake. Several senators said “Disabled and Denied,” a yearlong series examining threats to those programs, showed the human cost of policies adopted by Trump and congressional Republicans. They called on the new Congress to reverse course. Expanding home care is not a new cause for Democrats. What’s changed, lawmakers and advocates say, is the urgency created by Donald Trump’s “ big, beautiful bill,” which is expected to cut nearly $1 trillion from Medicaid in the coming years, squeezing already tight state budgets."
+   },
+   {
+    "title": "The 7 things to know for Wednesday, December 23 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/23/7-things-know-wednesday-december-23/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: Red Cross plan; Clint Eastwood; Flock cameras Today’s seven most important and interesting stories. Just now By Jamie Ross Izin Akhabau ## 1 President Donald Trump raised the possibility that he could back off his Red Cross plan."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/23",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "President Trump warned that a new package of curbs on chip exports could hurt the stock market and cause a trade war with China, heavy hints that he might veto the bill in the coming days. Why it matters: The House and Senate passed the Export Controls"
+   },
+   {
+    "title": "Trump-Eisenkot Meeting, Trump's Red Cross HQ Sale, Holiday Travel Disruptions : Up First from NPR : NPR",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6089894/trump-eisenkot-meeting-trumps-red-cross-hq-sale-holiday-travel-disruptions",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "December 23, 2026 6:00 AM ET ... President Trump and Israeli Prime Minister Gadi ... Airlines are bracing for disruptions as a major winter storm sweeps across the country, with more than 49,000 flights expected today despite sharply higher airfares."
+   },
+   {
+    "title": "Up First briefing: Gadi Eisenkot; American Red Cross; Holiday travel : NPR",
+    "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "President Trump says that the U.S. and Israel don't plan to attack Iran again soon. ... During their ... Since the U.S.-Israel war began, Iranians have attempted to develop chemical weapons, but Eisenkot doesn't see this as an immediate threat."
+   },
+   {
+    "title": "Trump inspector general picks criticized for partisan oversight : NPR",
+    "url": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "The Senate this weekend confirmed several of President Trump's inspector general nominees as part of a broader package approved by the outgoing Congress. But liberal oversight groups say the new government watchdog officials are partisan and unqualified. The government watchdogs could soon be put to the test as Washington prepares for a new era of oversight under Democratic control of Capitol Hill. Democrats can hold hearings with inspectors general and request or subpoena offices for information. The Dec. 20 confirmations included inspectors general tasked with monitoring the departments of Education and Housing and Urban Development, as well as the National Aeronautics and Space Administration and General Services Administration. ### Senate burns the midnight oil in last gasp of 119th Congress Some agencies, including the State and Interior departments, still lack a Senate-confirmed inspector general despite Trump designating nominees. Trump's nominees are likely to face a harder path through a Democrat-controlled Congress in the new year. Traditionally seen as nonpartisan internal watchdogs within various federal agencies, the offices of inspectors general have served as bulwarks against fraud and a refuge for whistleblowers within the federal government. But liberal legal groups have criticized the professional backgrounds and past statements of several of the president's OIG nominees and confirmed picks. ... At least eleven of the fifteen major federal departments issued fewer agency audits in the first half of 2026 compared to the average number of reviews between 2020 and 2024, according to a report by the Partnership for Public Service, a nonpartisan civil servant group."
+   },
+   {
+    "title": "Trump’s nominees face a Democratic Senate buzzsaw - POLITICO",
+    "url": "https://www.politico.com/news/2026/12/23/trump-nominees-senate-blockade-01224472",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "Donald Trump’s personnel pipeline is about to slow to a trickle. When Democrats take over the Senate Jan. 3, they will gain the power to reject, or simply refuse to take up, any presidential nominee they oppose. And while party leaders aren’t issuing a blanket refusal to confirm Trump’s picks, they believe the onus will now be on the president to tailor his selections to a new political reality. “Either the Trump administration changes the kind of nominees they send up, or there’s not going to be many confirmed,” Sen. Chris Van Hollen (D-Md.) said in an interview. It’s the first time Trump will have to confront a Democratic Senate since he was first elected in 2016, setting up a new test of his willingness to cooperate with a party whose leaders he’s frequently mocked and vilified over the past two years. At the same time, Democrats will be under immense pressure from their own voter base to throw up major hurdles to Trump’s agenda — including by denying him the people to carry it"
+   },
+   {
+    "title": "The Senate rejected Trump’s pick to run GAO. Now what? - POLITICO",
+    "url": "https://www.politico.com/news/2026/12/23/trump-gao-watchdog-confirmation-01224764",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "After the Senate took its final votes of 2026 without confirming longtime White House aide Eric Ueland to be comptroller general and head of the Government Accountability Office, Democrats who will be in charge of both chambers come January are planning"
+   },
+   {
+    "title": "Trump officials debate military action ahead of new Congress | Semafor",
+    "url": "https://www.semafor.com/article/12/23/2026/trump-officials-debate-military-action-ahead-of-new-congress",
+    "source": "semafor.com",
+    "published": "",
+    "excerpt": "Some in President Donald Trump’s administration are pushing for renewed military action in ... “There are a lot of people in the admin that want to get stuff done before the new Congress, and so we’ll see if they do it,” said one administration official."
+   },
+   {
+    "title": "How Trump world is bracing for the oversight fight - POLITICO",
+    "url": "https://www.politico.com/newsletters/playbook/2026/12/23/how-trump-world-is-bracing-for-the-oversight-fight-01225778",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "The White House says it will engage with legitimate oversight requests but won’t be coerced into engaging with “baseless political attempts” or efforts to slow Trump’s agenda. “If Democrats choose to pursue sham investigations and radical left policies,"
+   }
+  ],
+  "text": "[1] Red Cross headquarters sale draws scrutiny and Hollywood pays tribute to Clint Eastwood: Morning Rundown (nbcnews.com)\n## Democrats vow to block sale of Red Cross HQ President Donald Trump said his administration has agreed to sell the Red Cross headquarters in Washington, D.C., to his presidential library foundation, raising questions about the value of the property and the purpose of the purchase. The General Services Administration acknowledged yesterday it would sell the site, which Congress designated the permanent headquarters of the American Red Cross over a century ago, for $25 million. However, the D.C. government recently assessed the property, which includes multiple buildings on an entire city …\n\n[2] The 7 things to know for Wednesday, December 23 - The Washington Post (washingtonpost.com)\n# Catch up quickly: Red Cross plan; Clint Eastwood; Flock cameras Today’s seven most important and interesting stories. Just now By Jamie Ross Izin Akhabau ## 1 President Donald Trump raised the possibility that he could back off his Red Cross plan.\n\n[3] Politics & Policy - Axios (axios.com)\nPresident Trump warned that a new package of curbs on chip exports could hurt the stock market and cause a trade war with China, heavy hints that he might veto the bill in the coming days. Why it matters: The House and Senate passed the Export Controls\n\n[4] Trump-Eisenkot Meeting, Trump's Red Cross HQ Sale, Holiday Travel Disruptions : Up First from NPR : NPR (npr.org)\nDecember 23, 2026 6:00 AM ET ... President Trump and Israeli Prime Minister Gadi ... Airlines are bracing for disruptions as a major winter storm sweeps across the country, with more than 49,000 flights expected today despite sharply higher airfares.\n\n[5] Up First briefing: Gadi Eisenkot; American Red Cross; Holiday travel : NPR (npr.org)\nPresident Trump says that the U.S. and Israel don't plan to attack Iran again soon. ... During their ... Since the U.S.-Israel war began, Iranians have attempted to develop chemical weapons, but Eisenkot doesn't see this as an immediate threat.\n\n[6] Trump inspector general picks criticized for partisan oversight : NPR (npr.org)\nThe Senate this weekend confirmed several of President Trump's inspector general nominees as part of a broader package approved by the outgoing Congress. But liberal oversight groups say the new government watchdog officials are partisan and unqualified. The government watchdogs could soon be put to the test as Washington prepares for a new era of oversight under Democratic control of Capitol Hill. Democrats can hold hearings with inspectors general and request or subpoena offices for information. The Dec. 20 confirmations included inspectors general tasked with monitoring the departments of …\n\n[7] Trump’s nominees face a Democratic Senate buzzsaw - POLITICO (politico.com)\nDonald Trump’s personnel pipeline is about to slow to a trickle. When Democrats take over the Senate Jan. 3, they will gain the power to reject, or simply refuse to take up, any presidential nominee they oppose. And while party leaders aren’t issuing a blanket refusal to confirm Trump’s picks, they believe the onus will now be on the president to tailor his selections to a new political reality. “Either the Trump administration changes the kind of nominees they send up, or there’s not going to be many confirmed,” Sen. Chris Van Hollen (D-Md.) said in an interview. It’s the first time Trump …\n\n[8] The Senate rejected Trump’s pick to run GAO. Now what? - POLITICO (politico.com)\nAfter the Senate took its final votes of 2026 without confirming longtime White House aide Eric Ueland to be comptroller general and head of the Government Accountability Office, Democrats who will be in charge of both chambers come January are planning\n\n[9] Trump officials debate military action ahead of new Congress | Semafor (semafor.com)\nSome in President Donald Trump’s administration are pushing for renewed military action in ... “There are a lot of people in the admin that want to get stuff done before the new Congress, and so we’ll see if they do it,” said one administration official.\n\n[10] How Trump world is bracing for the oversight fight - POLITICO (politico.com)\nThe White House says it will engage with legitimate oversight requests but won’t be coerced into engaging with “baseless political attempts” or efforts to slow Trump’s agenda. “If Democrats choose to pursue sham investigations and radical left policies,",
+  "hash": "27999d2eef8441b9da863a48f3102d2b39a52c95c735549fd596c8350d5eabf9",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 23, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-23T13:05:53+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "December 23, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/23/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### Biggest celebrity breakups of 2026: Pink and Carey Hart, Cardi B and Stefon Diggs and more splits December 23, 2026 | 7:28am Some of Hollywood's favorite couples split in 2026. ### Taylor Swift surprises Arrowhead Stadium staff with generous"
+   },
+   {
+    "title": "December 23, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/23/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "### '12 12 12' ending explained: How does the heist end? Who dies? And what was Jack going to say? By Nicole Gallucci • Dec. 23, 2026, 3:13 a.m. ET Anthony Mackie broke down Jack's final scene for Decider. ... ### 'Ray Gunn' ... A project over"
+   },
+   {
+    "title": "Hollywood Mourns Clint Eastwood, Celebrates His Career And Legacy | HuffPost Entertainment",
+    "url": "https://www.huffpost.com/entry/clint-eastwood-death-celebrity-tributes_n_6b2b32c0e4b001816a7e63fd",
+    "source": "huffpost.com",
+    "published": "",
+    "excerpt": "Tributes from across the world of filmmaking, music and politics poured in on Tuesday after news broke that legendary actor and director Clint Eastwood died at 96. Eastwood died at his home in Carmel, California, family spokesperson Susie Arons said in a statement. The four-time Oscar winner’s career spanned nearly eight decades, beginning in the 1950s as a television actor before transitioning into film and garnering worldwide acclaim in movies such as “Dirty Harry” and “The Good, the Bad and the Ugly.” Eastw"
+   },
+   {
+    "title": "Songwire Daily · Wednesday, December 23, 2026",
+    "url": "https://songwire.net/edition/2026-12-23",
+    "source": "songwire.net",
+    "published": "",
+    "excerpt": "### SAULT Release Latest Surprise ... NME UK · 2026-12-23 07:59 UTC ### ‘The Legend Of Zelda’ movie gets its first trailer Nintendo has shared its first official trailer for The Legend Of Zelda live-action movie adaptation – check it out below."
+   },
+   {
+    "title": "Page 2 - Entertainment News, Latest Bollywood & Hollywood News and Celebrity Gossip Today | Hindustan Times",
+    "url": "https://www.hindustantimes.com/entertainment/page-2",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "## Tom Holland says Spider-Man Brand New Day's first re-edit was ‘horrendous’ hollywood Updated on Dec 23, 2026 05:54 IST ## Samay Raina defends Alia Bhatt after claims she controlled India's Got Latent 2 episode ... ## Avengers Doomsday box office"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4024855-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Andrew Garfield says the film 'Artificial' almost didn't have a studio home \"Artificial,\" a film by Oscar-nominated director Luca Guadagnino starring Andrew Garfield as OpenAI CEO Sam Altman, is set for a wide release in US theaters on January 8, 2027, after being dropped by distributor Amazon MGM Studios in June. Speaking to Reuters from New York, Garfield said he did not know why the Amazon-owned studio abandoned the film. China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link China ⁠has cancelled the ​premiere and early screenings of \"Dune: Part Three\" after the film's costume ⁠designer said in an interview that a costume worn by a key character was inspired by the Dalai Lama. The premiere and related screening events, previously scheduled for December 21 and 22, have all been cancelled, according to a Saturday post on the film's official account on Chinese social media platform Weibo. Frankie Valli, Four Seasons lead ⁠singer with soaring falsetto, dies at 92 Frankie Valli, the lead singer of the Four Seasons whose soaring falsetto powered 1960s hits such as \"Sherry\" and \"Rag Doll\" and inspired the musical \"Jersey Boys,\" died on Sunday at the age of 92, his family and the Four Seasons Organization said in a post on social media. ​Valli, who also had success as a solo act with \"Can't Take My Eyes Off You\" and the theme song from the movie \"Grease,\" had been hospitalized earlier this month for treatment of undisclosed health issues, according to People magazine, which first reported his ⁠death. Egyptian singer Mohamed Mounir, who brought Nubian culture to centre stage, dies at 72"
+   },
+   {
+    "title": "Clint Eastwood's death dominates entertainment news | Entertainment Roundup · 23 Dec",
+    "url": "https://feedbagel.com/roundup/entertainment/2026-12-23",
+    "source": "feedbagel.com",
+    "published": "",
+    "excerpt": "Disney's $355 million promotional campaign for 'Avengers: Doomsday' is a new industry record, leveraging partnerships with KFC, Jeep, and more. ... The domestic box office crossed $10 billion for the first time since 2019, tracking 20 percent ahead of"
+   },
+   {
+    "title": "Entertainment News Today (Dec 23): It’s a Great Movie. It Marked the Return of One of Our Greatest S",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Als ... ## Top stories - It’s a Great Movie. It Marked the Return of One of Our Greatest Stars. And Yet Somehow Nobody Saw It. Slate - Sault Return With Surprise Album Untitled (Courage) Pitchfork - The Legend of Zelda (Movie) Direct 12.22.2026 Nintendo"
+   },
+   {
+    "title": "Music News Today — December 23, 2026 — MusicNewsletter.com",
+    "url": "https://musicnewsletter.com/news/daily-signal-20261223",
+    "source": "musicnewsletter.com",
+    "published": "",
+    "excerpt": "Today's signal: • Bollywood Star Govinda Confirmed for ‘Alliance’ Season 2 as Prime Video Unveils First Look (EXCLUSIVE) (variety.com) • Inside ‘Timberlake’: How Fisher Stevens Convinced Justin Timberlake to Open Up About Britney Spears, Janet Jackson and"
+   },
+   {
+    "title": "ED raids at Punjabi singer and actor Gippy Grewal’s residence in Punjab",
+    "url": "https://www.moneycontrol.com/entertainment/regional/ed-raids-at-punjabi-singer-and-actor-gippy-grewal-s-residence-in-punjab-article-14109961.html",
+    "source": "moneycontrol.com",
+    "published": "",
+    "excerpt": "The Enforcement Directorate (ED) has conducted raids at the Mohali residence of renowned Punjabi singer and actor Gippy Grewal on Wednesday (December 23). Entertainment desk December 23, 2026 / 11:12 IST ... According to reports, ED teams reached Gippy's residence at 8 am and initiated a search operation. Though the exact reason behind the raid has not been officially clarified. The action is understood to be linked to alleged suspicious foreign transactions. However, further details are awaited. Reports further suggest that ED is questioning Gippy Grewal in connection with an old case dating back to 2019. The latest raids are also being linked to an ED raid conducted at the residence of Punjabi music producer Bunty Bains a few days ago. However, no official statement has been issued yet."
+   }
+  ],
+  "text": "[1] December 23, 2026 | News Headlines | Page Six (pagesix.com)\n### Biggest celebrity breakups of 2026: Pink and Carey Hart, Cardi B and Stefon Diggs and more splits December 23, 2026 | 7:28am Some of Hollywood's favorite couples split in 2026. ### Taylor Swift surprises Arrowhead Stadium staff with generous\n\n[2] December 23, 2026 | News Headlines | Decider (decider.com)\n### '12 12 12' ending explained: How does the heist end? Who dies? And what was Jack going to say? By Nicole Gallucci • Dec. 23, 2026, 3:13 a.m. ET Anthony Mackie broke down Jack's final scene for Decider. ... ### 'Ray Gunn' ... A project over\n\n[3] Hollywood Mourns Clint Eastwood, Celebrates His Career And Legacy | HuffPost Entertainment (huffpost.com)\nTributes from across the world of filmmaking, music and politics poured in on Tuesday after news broke that legendary actor and director Clint Eastwood died at 96. Eastwood died at his home in Carmel, California, family spokesperson Susie Arons said in a statement. The four-time Oscar winner’s career spanned nearly eight decades, beginning in the 1950s as a television actor before transitioning into film and garnering worldwide acclaim in movies such as “Dirty Harry” and “The Good, the Bad and the Ugly.” Eastw\n\n[4] Songwire Daily · Wednesday, December 23, 2026 (songwire.net)\n### SAULT Release Latest Surprise ... NME UK · 2026-12-23 07:59 UTC ### ‘The Legend Of Zelda’ movie gets its first trailer Nintendo has shared its first official trailer for The Legend Of Zelda live-action movie adaptation – check it out below.\n\n[5] Page 2 - Entertainment News, Latest Bollywood & Hollywood News and Celebrity Gossip Today | Hindustan Times (hindustantimes.com)\n## Tom Holland says Spider-Man Brand New Day's first re-edit was ‘horrendous’ hollywood Updated on Dec 23, 2026 05:54 IST ## Samay Raina defends Alia Bhatt after claims she controlled India's Got Latent 2 episode ... ## Avengers Doomsday box office\n\n[6] Reuters Entertainment News Summary | International (devdiscourse.com)\nAndrew Garfield says the film 'Artificial' almost didn't have a studio home \"Artificial,\" a film by Oscar-nominated director Luca Guadagnino starring Andrew Garfield as OpenAI CEO Sam Altman, is set for a wide release in US theaters on January 8, 2027, after being dropped by distributor Amazon MGM Studios in June. Speaking to Reuters from New York, Garfield said he did not know why the Amazon-owned studio abandoned the film. China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link China ⁠has cancelled the ​premiere and early screenings of \"Dune: Part Three\" …\n\n[7] Clint Eastwood's death dominates entertainment news | Entertainment Roundup · 23 Dec (feedbagel.com)\nDisney's $355 million promotional campaign for 'Avengers: Doomsday' is a new industry record, leveraging partnerships with KFC, Jeep, and more. ... The domestic box office crossed $10 billion for the first time since 2019, tracking 20 percent ahead of\n\n[8] Entertainment News Today (Dec 23): It’s a Great Movie. It Marked the Return of One of Our Greatest S (todayin.email)\nAls ... ## Top stories - It’s a Great Movie. It Marked the Return of One of Our Greatest Stars. And Yet Somehow Nobody Saw It. Slate - Sault Return With Surprise Album Untitled (Courage) Pitchfork - The Legend of Zelda (Movie) Direct 12.22.2026 Nintendo\n\n[9] Music News Today — December 23, 2026 — MusicNewsletter.com (musicnewsletter.com)\nToday's signal: • Bollywood Star Govinda Confirmed for ‘Alliance’ Season 2 as Prime Video Unveils First Look (EXCLUSIVE) (variety.com) • Inside ‘Timberlake’: How Fisher Stevens Convinced Justin Timberlake to Open Up About Britney Spears, Janet Jackson and\n\n[10] ED raids at Punjabi singer and actor Gippy Grewal’s residence in Punjab (moneycontrol.com)\nThe Enforcement Directorate (ED) has conducted raids at the Mohali residence of renowned Punjabi singer and actor Gippy Grewal on Wednesday (December 23). Entertainment desk December 23, 2026 / 11:12 IST ... According to reports, ED teams reached Gippy's residence at 8 am and initiated a search operation. Though the exact reason behind the raid has not been officially clarified. The action is understood to be linked to alleged suspicious foreign transactions. However, further details are awaited. Reports further suggest that ED is questioning Gippy Grewal in connection with an old case dating …",
+  "hash": "554a4d358ef8f1714f2d0330d94825edb592f1f55ab72a33e1bc1a4c336fe8bc",
+  "notes": []
+ }
+}
