@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-23T21:04:43+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 23, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-23T21:04:43+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "AP Top Stories December 23 | AP News",
+    "url": "https://apnews.com/video/ap-top-stories-december-23-b54ff0b821634b3d81d6acf3d9c793ed",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Here is the latest for Wednesday, December 23: Oscar-winning actor and filmmaker Clint Eastwood dies at 96; Trump holds his first face-to-face talks with Israeli Prime Minister Gadi Eisenkot; Trump’s presidential library foundation plans to buy historic"
+   },
+   {
+    "title": "Remembering Clint Eastwood, Trump says he and Eisenkot have ‘no immediate plan’ for Iran | AP News",
+    "url": "https://apnews.com/newsletter/morning-wire/december-23-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "## Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96 The actor-director died Tuesday of natural causes on his ranch in Carmel, California, family spokesperson Susie Arons said in a statement. ... President Donald Trump"
+   },
+   {
+    "title": "Up First briefing: Gadi Eisenkot; American Red Cross; Holiday travel : NPR",
+    "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "President Trump says that the U.S. and Israel don't plan to attack Iran again soon. He made his announcement at his Mar-a-Lago resort after meeting with Israeli Prime Minister Gadi Eisenkot. During their conversation, the two leaders discussed Israel pulling its forces out of Syria and the next steps in Trump's plan for Gaza. ... The American Red Cross is opposing the Trump administration's plan to sell its historic Washington, D.C., headquarters to the Trump Library Foundation. Democrats and watchdog groups have called the administration's move unlawful and pledged to fight it. The federal government owns the campus, but in 1913 it granted the Red Cross permanent use of the campus as its headquarters. - 🎧 The General Services Administration says the deal will ... Millions of Americans are traveling today as the Federal Aviation Administration anticipates the busiest Christmas travel week in decades. Many of those travelers will contend with a major winter storm hitting much of the country, bringing heavy snow, severe thunderstorms and strong winds."
+   },
+   {
+    "title": "The 7 things to know for Wednesday, December 23 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/23/7-things-know-wednesday-december-23/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: Red Cross plan; Clint Eastwood; Flock cameras Today’s seven most important and interesting stories. 1 minute ago By Jamie Ross Izin ... ## 1 President Donald Trump raised the possibility that he could back off his Red Cross plan."
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "# Morning news brief December 23, 2026 4:42 AM ET Heard on Morning Edition By Steve ... Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel."
+   },
+   {
+    "title": "News 23 December 2026 - Archive Euronews",
+    "url": "https://www.euronews.com/2026/12/23",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "- ... - Europe News Canada summons Russian ambassador after Kyiv strike damages diplomatic building The attacks also hit the Red Cross's main office in the Ukrainian capital, drawing international condemnation ahead of a planned Christmas ceasefire."
+   },
+   {
+    "title": "Morning Briefing: Dec. 23, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "- Trump says there is ‘no immediate plan’ for Iran US ... \"There's no immediate plan. ... Iran is doing very poorly,\" he told reporters after the first in-person meeting with Israeli Prime Minister Gadi Eisenkot at his Mar-a-Lago estate in Florida."
+   },
+   {
+    "title": "Headlines for December 23, 2026 | Democracy Now!",
+    "url": "https://www.democracynow.org/2026/12/23/headlines",
+    "source": "democracynow.org",
+    "published": "",
+    "excerpt": "President Trump confirmed Tuesday that the General Services Administration, GSA, has reached a pending agreement to sell the American Red Cross headquarters to his Presidential Library Foundation for $25 million, well below the market rate of over $111"
+   },
+   {
+    "title": "Beirut Christmas tree burned, new Philippine VP, Trump on chip bill, I-35 closed by storm, Flagg scores 29 — While You Were Out (6 AM Wednesday, December 23, 2026)",
+    "url": "https://whileyouwereoutnews.com/briefings/2026-12-23-am/",
+    "source": "whileyouwereoutnews.com",
+    "published": "",
+    "excerpt": "Who set the tree on fire has not been established; a Hezbollah-affiliated committee denied protesters burned it. ... The Philippine Senate and House of Representatives on Wednesday confirmed President Ferdinand Marcos Jr.'s nominee, Senator Vicente"
+   },
+   {
+    "title": "KVCR Public Media",
+    "url": "https://kvcr.org/news/npr-top-stories",
+    "source": "kvcr.org",
+    "published": "",
+    "excerpt": "## Snow and heavy rains are making a ... The Associated Press | Dec 23, 2026, 5:19 PM UTC Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast"
+   }
+  ],
+  "text": "[1] AP Top Stories December 23 | AP News (apnews.com)\nHere is the latest for Wednesday, December 23: Oscar-winning actor and filmmaker Clint Eastwood dies at 96; Trump holds his first face-to-face talks with Israeli Prime Minister Gadi Eisenkot; Trump’s presidential library foundation plans to buy historic\n\n[2] Remembering Clint Eastwood, Trump says he and Eisenkot have ‘no immediate plan’ for Iran | AP News (apnews.com)\n## Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96 The actor-director died Tuesday of natural causes on his ranch in Carmel, California, family spokesperson Susie Arons said in a statement. ... President Donald Trump\n\n[3] Up First briefing: Gadi Eisenkot; American Red Cross; Holiday travel : NPR (npr.org)\nPresident Trump says that the U.S. and Israel don't plan to attack Iran again soon. He made his announcement at his Mar-a-Lago resort after meeting with Israeli Prime Minister Gadi Eisenkot. During their conversation, the two leaders discussed Israel pulling its forces out of Syria and the next steps in Trump's plan for Gaza. ... The American Red Cross is opposing the Trump administration's plan to sell its historic Washington, D.C., headquarters to the Trump Library Foundation. Democrats and watchdog groups have called the administration's move unlawful and pledged to fight it. The federal …\n\n[4] The 7 things to know for Wednesday, December 23 - The Washington Post (washingtonpost.com)\n# Catch up quickly: Red Cross plan; Clint Eastwood; Flock cameras Today’s seven most important and interesting stories. 1 minute ago By Jamie Ross Izin ... ## 1 President Donald Trump raised the possibility that he could back off his Red Cross plan.\n\n[5] Morning news brief : NPR (npr.org)\n# Morning news brief December 23, 2026 4:42 AM ET Heard on Morning Edition By Steve ... Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel.\n\n[6] News 23 December 2026 - Archive Euronews (euronews.com)\n- ... - Europe News Canada summons Russian ambassador after Kyiv strike damages diplomatic building The attacks also hit the Red Cross's main office in the Ukrainian capital, drawing international condemnation ahead of a planned Christmas ceasefire.\n\n[7] Morning Briefing: Dec. 23, 2026 (aa.com.tr)\n- Trump says there is ‘no immediate plan’ for Iran US ... \"There's no immediate plan. ... Iran is doing very poorly,\" he told reporters after the first in-person meeting with Israeli Prime Minister Gadi Eisenkot at his Mar-a-Lago estate in Florida.\n\n[8] Headlines for December 23, 2026 | Democracy Now! (democracynow.org)\nPresident Trump confirmed Tuesday that the General Services Administration, GSA, has reached a pending agreement to sell the American Red Cross headquarters to his Presidential Library Foundation for $25 million, well below the market rate of over $111\n\n[9] Beirut Christmas tree burned, new Philippine VP, Trump on chip bill, I-35 closed by storm, Flagg scores 29 — While You Were Out (6 AM Wednesday, December 23, 2026) (whileyouwereoutnews.com)\nWho set the tree on fire has not been established; a Hezbollah-affiliated committee denied protesters burned it. ... The Philippine Senate and House of Representatives on Wednesday confirmed President Ferdinand Marcos Jr.'s nominee, Senator Vicente\n\n[10] KVCR Public Media (kvcr.org)\n## Snow and heavy rains are making a ... The Associated Press | Dec 23, 2026, 5:19 PM UTC Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast",
+  "hash": "1d006145be0a16bdd4c6985f960253b4baef67368995d976e4e705822a5cf4f4",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 23, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-23T21:04:58+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "url": "https://apnews.com/article/consumer-spending-inflation-tariff-layoffs-0024a851f47057354a90936febbffbc7",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "economy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending advanced at a vigorous 3.9% pace. Private investment (excluding housing) surged at a 15.4% rate, reflecting a"
+   },
+   {
+    "title": "PCE inflation November",
+    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "October's inflation figure was revised higher to 3.9%. Excluding food and energy, the core PCE rose to ... The Dow Jones consensus estimate for core inflation was also 3.3%. The core reading is viewed as a more dependable indicator of longer-term trends."
+   },
+   {
+    "title": "Core PCE inflation hits 3-year high as Fed weighs more rate hikes - The Washington Post",
+    "url": "https://www.washingtonpost.com/business/2026/12/23/core-pce-inflation-hits-3-year-high-fed-weighs-more-rate-hikes/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The measure, known as core inflation, rose 3.4 percent from a year earlier, up from 3.3 ... Falling gas prices have brought some relief, with drivers paying an average of $3.36 per gallon, according to AAA, down more than a dollar from this year’s peak."
+   },
+   {
+    "title": "PCE inflation remains steady amid fluctuating energy demands",
+    "url": "https://thehill.com/business/6297651-bea-pce-inflation-november/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "Prices as measured by the consumer price index (CPI), another gauge of inflation, were up 3.7 percent on an annual basis in November. The Bureau of Labor Statistics will release CPI data for December on Jan 13. ... The national average price of a gallon"
+   },
+   {
+    "title": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds",
+    "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "He pointed out that in November, prices for information processing equipment declined by 1.14% — the second consecutive monthly drop — while PCs, tablets, and peripherals fell 2.54%, and software edged down 0.49%, collectively shaving more than 4 basis"
+   },
+   {
+    "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
+    "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "The yield on the 10-year Treasury Add To Watchlist note — the benchmark for mortgages, auto loans and credit card debt — rose almost 2 basis points to 5.03%. The yield on the 2-year Treasury Add To Watchlist note, which typically reflects short-term"
+   },
+   {
+    "title": "Core PCE Inflation Hits 3-Year High, Chills S&P 500 Santa Rally (Live Coverage) | Investor's Business Daily",
+    "url": "https://www.investors.com/news/pce-inflation-nov-federal-reserve-rate-hike-sp-500/",
+    "source": "investors.com",
+    "published": "",
+    "excerpt": "Durable goods orders fell 1.6% in November, undercutting forecasts of -0.5%. Weakness in nondefense aircraft orders, which tumbled 20.2%, was expected. But excluding transportation, orders dipped 0.2% vs. estimates of a 0.5% gain. Core capital goods"
+   },
+   {
+    "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
+    "url": "https://www.streetinsider.com/Reuters/Gasoline+tempers+monthly+US+PCE+inflation%2C+but+price+pressures+remain+elevated/27509521.html",
+    "source": "streetinsider.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 23 (Reuters) - Monthly US inflation slowed as expected in November ‌against the backdrop of lower energy costs, ​but underlying price pressures ​persisted, bolstering financial market expectations that the Federal Reserve would raise interest rates again in January. The respite from higher gasoline prices helped households boost spending heading into the holiday season last month, the report from the Commerce Department on Wednesday showed. Resilient consumer spending and businesses aggressively investing in AI are keeping inflation elevated. \"Given the continued upward push for non-energy price areas, there will be pressure on the Fed ‌to hike rates further in early 2027,\" said Ben Ayers, senior economist at Nationwide. \"We expect two additional 25-basis-point increases in the first quarter as the Fed looks to control downstream impacts ⁠from the recent surge in energy costs.\" The Personal Consumption Expenditures Price Index edged up 0.1%, or 0.06% before rounding, last month after increasing 0.3% in October, the Commerce Department's Bureau of Economic Analysis said. PCE inflation was restrained by a 7.9% drop in gasoline prices. Oil prices in November marked ‌their first monthly drop since June as Middle East producers pressed ‌ahead with crude exports despite the ongoing conflict. Food prices increased 0.4% for a second straight month in November. In the 12 months through November, PCE inflation advanced 3.8% after rising 3.9% in October. Excluding the volatile food and energy components, the PCE Price Index climbed 0.2% last month, in line with expectations, after increasing 0.3% in October. Before rounding, the so-called core PCE inflation rose 0.246%. ... Core PCE inflation was tempered by a 0.6% decline in the prices of long-lasting manufactured goods after they rose 0.4% in October. Durable goods prices were depressed by drops in the costs of automobiles and parts as well as recreational goods and vehicles. But prices of other durable goods shot up 1.4%. The ⁠cost of services increased 0.3% for a second consecutive month amid rises in the prices of housing and utilities, as well as transportation services, including airfares, which rebounded 0.8%. The cost of services at restaurants, bars, motels and hotels jumped 0.8%. Prices for recreation services rose 0.5%. The cost of financial services and insurance ​also increased, as did other services. Core PCE inflation increased 3.4% year-on-year in November, the largest gain since November 2023, after advancing 3.3% in October. It was running at a 3.7% annualized pace in the last three months. The US central bank tracks the PCE price measures for its 2% inflation target. Financial markets saw an 85.0% chance of a quarter-point ​rate hike at the Fed's January 26-27 policy meeting from the current 4.00%-4.25% range, CME's FedWatch tool showed. The Fed raised its ‌benchmark overnight interest rate twice this year. Economists attributed some of the stickiness in core inflation to businesses not passing on lower energy costs to consumers. ... Despite inflation raising the cost of living and eroding confidence in the economy, consumers continued to spend, in part thanks to the retreat in gasoline prices. Consumer spending, which accounts for more than two-thirds of economic activity, rose 0.4% last month after gaining 0.2% in October, the BEA said. Spending, which has been supported by a stable labor market and earlier stock market gains, increased 0.3% after adjusting for inflation. So-called real consumer spending dipped 0.1% in October. Economists expect a moderation in the fourth quarter, ⁠reflecting the fading boost from generous tax refunds earlier this year, a tech-led stock market selloff and the need by households to beef up savings. Personal income increased 0.3% after surging 0.8% in October. Income at households' disposal after accounting for inflation and taxes rose 0.3% ​after increasing 0.5% in October. Consumers saved less and tapped their nest eggs. The saving rate eased to 4.2% from 4.3% in October. ... The anticipated slowdown in spending will ... That was reinforced by a separate report from the Commerce Department's Census Bureau showing an unexpected 1.5% decline in November in non-defense capital goods orders excluding aircraft, a closely watched proxy for business spending. These ‌so-called core capital goods orders surged 1.1% in October. Economists had expected core capital goods orders would increase 0.7%. Shipments of these goods, which go into the calculation of the business spending on equipment component in the GDP report, were unchanged after rising 0.5% in October. Business spending on equipment has notched three straight quarters of double-digit growth, powered by investment in ‌AI. But growing questions over funding of AI investments and opposition to data-center construction pose a risk. ... New home sales plunged 11.1% to a seasonally adjusted ​annualized rate of 562,000 units in November, the lowest level since September 2022, the Census Bureau said in a third report. The economy grew at a 4.3% rate in the third quarter, the BEA confirmed in a fourth report."
+   },
+   {
+    "title": "Economic Indicators | National Restaurant Association",
+    "url": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/economic-indicators/pce-deflator/",
+    "source": "restaurant.org",
+    "published": "",
+    "excerpt": "Higher prices continued to drive much of the growth in recent months. Inflation-adjusted personal consumption rose 2.5% year-over-year, while real spending on foodservices and accommodations increased 2.9%. ... Wages, which have been a large contributor"
+   },
+   {
+    "title": "November 2026 Core PCE Release | 0.2% Monthly, Q3 GDP at 4.3%",
+    "url": "https://macro.markets/blog/november-2026-core-pce-release-gdp",
+    "source": "macro.markets",
+    "published": "",
+    "excerpt": "The all-items price index rose 0.1%. Spending in current dollars grew 0.4%, which answers a different question about how much households spent. | Measure | October | November | ... | Core PCE prices, ... | All PCE prices, monthly | +0.3% | +0.1% |"
+   }
+  ],
+  "text": "[1] Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target (apnews.com)\neconomy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending advanced at a vigorous 3.9% pace. Private investment (excluding housing) surged at a 15.4% rate, reflecting a\n\n[2] PCE inflation November (cnbc.com)\nOctober's inflation figure was revised higher to 3.9%. Excluding food and energy, the core PCE rose to ... The Dow Jones consensus estimate for core inflation was also 3.3%. The core reading is viewed as a more dependable indicator of longer-term trends.\n\n[3] Core PCE inflation hits 3-year high as Fed weighs more rate hikes - The Washington Post (washingtonpost.com)\nThe measure, known as core inflation, rose 3.4 percent from a year earlier, up from 3.3 ... Falling gas prices have brought some relief, with drivers paying an average of $3.36 per gallon, according to AAA, down more than a dollar from this year’s peak.\n\n[4] PCE inflation remains steady amid fluctuating energy demands (thehill.com)\nPrices as measured by the consumer price index (CPI), another gauge of inflation, were up 3.7 percent on an annual basis in November. The Bureau of Labor Statistics will release CPI data for December on Jan 13. ... The national average price of a gallon\n\n[5] PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds (finance.yahoo.com)\nHe pointed out that in November, prices for information processing equipment declined by 1.14% — the second consecutive monthly drop — while PCs, tablets, and peripherals fell 2.54%, and software edged down 0.49%, collectively shaving more than 4 basis\n\n[6] 10-year Treasury yield rises above 5.03% as inflation remains elevated (cnbc.com)\nThe yield on the 10-year Treasury Add To Watchlist note — the benchmark for mortgages, auto loans and credit card debt — rose almost 2 basis points to 5.03%. The yield on the 2-year Treasury Add To Watchlist note, which typically reflects short-term\n\n[7] Core PCE Inflation Hits 3-Year High, Chills S&P 500 Santa Rally (Live Coverage) | Investor's Business Daily (investors.com)\nDurable goods orders fell 1.6% in November, undercutting forecasts of -0.5%. Weakness in nondefense aircraft orders, which tumbled 20.2%, was expected. But excluding transportation, orders dipped 0.2% vs. estimates of a 0.5% gain. Core capital goods\n\n[8] Gasoline tempers monthly US PCE inflation, but price pressures remain elevated (streetinsider.com)\nWASHINGTON, Dec 23 (Reuters) - Monthly US inflation slowed as expected in November ‌against the backdrop of lower energy costs, ​but underlying price pressures ​persisted, bolstering financial market expectations that the Federal Reserve would raise interest rates again in January. The respite from higher gasoline prices helped households boost spending heading into the holiday season last month, the report from the Commerce Department on Wednesday showed. Resilient consumer spending and businesses aggressively investing in AI are keeping inflation elevated. \"Given the continued upward push …\n\n[9] Economic Indicators | National Restaurant Association (restaurant.org)\nHigher prices continued to drive much of the growth in recent months. Inflation-adjusted personal consumption rose 2.5% year-over-year, while real spending on foodservices and accommodations increased 2.9%. ... Wages, which have been a large contributor\n\n[10] November 2026 Core PCE Release | 0.2% Monthly, Q3 GDP at 4.3% (macro.markets)\nThe all-items price index rose 0.1%. Spending in current dollars grew 0.4%, which answers a different question about how much households spent. | Measure | October | November | ... | Core PCE prices, ... | All PCE prices, monthly | +0.3% | +0.1% |",
+  "hash": "dd1d695b3ff76e4225c02a1a8eb086cfd73a0d1b6bb1e39a9adbd29fcb2ecbae",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 23, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-23T21:05:16+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Live updates: Donald Trump to sign farm bill; judge temporarily blocks Somali deportation plan",
+    "url": "https://thehill.com/homenews/administration/6298710-live-updates-trump-farm-bill-dc-red-cross/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "President Trump is set to sign the $1.4 trillion farm bill Wednesday afternoon at Mar-a-Lago. The farm bill, a five-year reauthorization of farm programs, passed the Senate last week and will delay the implementation of cuts to the Supplemental Nutrition Assistance Program until 2030. The planned cuts had been a component of Trump’s signature One Big Beautiful Bill Act."
+   },
+   {
+    "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live | Trump administration | The Guardian",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "## US judge temporarily blocks Trump effort to deport Somali refugees A federal ⁠judge has temporarily blocked an order from the Department of Homeland Security for the immediate deportation of more ‌than 4,400 Somali refugees, according to a Reuters report. On Friday, the secretary of state, Marco Rubio, determined that thousands of Somalis admitted to the US who have not acquired permanent residence status are a potential national security threat and may be deported. In response, three advocacy groups filed suit in federal court to block implementation of the directive. They argued the state department order violates Somali refugees’ rights to due process and equal protection under the law."
+   },
+   {
+    "title": "Up First briefing: Gadi Eisenkot; American Red Cross; Holiday travel : NPR",
+    "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "That would be enough time for the incoming Democratic-controlled Congress to ... The decision could also be reversed by a future president, but if Trump starts construction there, it could draw legal challenges and be put in limbo like his other projects."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/23",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "President Trump told Axios in a brief phone interview on Wednesday that while he's still considering resuming major combat operations in Iran, he isn't in a rush to make a decision. - \"I am thinking about it. But nothing urgent. Nothing quick,\" he said."
+   },
+   {
+    "title": "Inside Congress Live - Live Updates - POLITICO",
+    "url": "https://www.politico.com/live-updates/2026/12/23/congress",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "## Capitol agenda: Warren pitches Senate ethics shake-up Sen. Elizabeth Warren is actively shopping a proposal that would bring the Senate under the jurisdiction of the independent, nonpartisan investigative body which currently only applies to the House. By Chris Marquette and Calen Razor 12/23/2026, 8:00am ET Democrats won control of Congress promising to clean out corruption in government. Senators may soon signal how serious they are about including themselves in that effort. Sen. Elizabeth Warren, the incoming No. 3 Senate Democrat, is actively shopping a proposal that would bring the Senate under the jurisdiction of the independent, nonpartisan Office of Congressional Conduct: an investigative body which currently only applies to the House. Under her vision, that expanded office would have the power to recommend disciplinary and corrective action to both House and Senate Ethics committees. It would also have authority to probe lawmakers and staff, issue subpoenas and"
+   },
+   {
+    "title": "Trump inspector general picks criticized for partisan oversight : NPR",
+    "url": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "The Senate this weekend confirmed several of President Trump's inspector general nominees as part of a broader package approved by the outgoing Congress. But liberal oversight groups say the new government watchdog officials are partisan and unqualified. The government watchdogs could soon be put to the test as Washington prepares for a new era of oversight under Democratic control of Capitol Hill. Democrats can hold hearings with inspectors general and request or subpoena offices for information. The Dec. 20 confirmations included inspectors general tasked with monitoring the departments of Education and Housing and Urban Development, as well as the National Aeronautics and Space Administration and General Services Administration. ... Some agencies, including the State and Interior departments, still lack a Senate-confirmed inspector general despite Trump designating nominees. Trump's nominees are likely to face a harder path through a Democrat-controlled Congress in the new year."
+   },
+   {
+    "title": "Capitol agenda: Warren pitches Senate ethics shake-up - Live Updates - POLITICO",
+    "url": "https://www.politico.com/live-updates/2026/12/23/congress/warren-pitches-senate-ethics-shake-up-01225767",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "Capitol agenda: Warren pitches Senate ethics shake-up - Live Updates - POLITICO © 2026 POLITICO LLC"
+   },
+   {
+    "title": "The Senate rejected Trump’s pick to run GAO. Now what? - POLITICO",
+    "url": "https://www.politico.com/news/2026/12/23/trump-gao-watchdog-confirmation-01224764",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "Senate Republicans took a pass on confirming President Donald Trump’s top watchdog pick. Now Democrats are ready to search for someone else, with no guarantee of success over the next two years. After the Senate took its final votes of 2026 without confirming longtime White House aide Eric Ueland to be comptroller general and head of the Government Accountability Office, Democrats who will be in charge of both chambers come January are planning to quickly launch the bipartisan headhunting panel that’s supposed to advise the president on possible nominees for the sensitive and traditionally nonpartisan job. Over the last two months, Republican leaders bucked that precedent and bowed to the White House’s request to move forward with Ueland, a senior Office of Management and Budget official, to run the agency that works for Congress and keeps the administration in check. “The process this year has been totally hijacked by Donald Trump,” incoming House Oversight Chair Robert Garcia, a"
+   },
+   {
+    "title": "US news | US news | The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/23/all",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "- ### ICE fires immigration agent who fatally shot Colombian man in Maine David Brouillette, who shot dead Johan Sebastián Durán Guerrero in July, dismissed for improperly using database ICE fires immigration agent who fatally shot Colombian man in"
+   },
+   {
+    "title": "Trump officials debate military action ahead of new Congress | Semafor",
+    "url": "https://www.semafor.com/article/12/23/2026/trump-officials-debate-military-action-ahead-of-new-congress",
+    "source": "semafor.com",
+    "published": "",
+    "excerpt": "Some in President Donald Trump’s administration are pushing for renewed military action in ... “There are a lot of people in the admin that want to get stuff done before the new Congress, and so we’ll see if they do it,” said one administration official."
+   }
+  ],
+  "text": "[1] Live updates: Donald Trump to sign farm bill; judge temporarily blocks Somali deportation plan (thehill.com)\nPresident Trump is set to sign the $1.4 trillion farm bill Wednesday afternoon at Mar-a-Lago. The farm bill, a five-year reauthorization of farm programs, passed the Senate last week and will delay the implementation of cuts to the Supplemental Nutrition Assistance Program until 2030. The planned cuts had been a component of Trump’s signature One Big Beautiful Bill Act.\n\n[2] Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live | Trump administration | The Guardian (theguardian.com)\n## US judge temporarily blocks Trump effort to deport Somali refugees A federal ⁠judge has temporarily blocked an order from the Department of Homeland Security for the immediate deportation of more ‌than 4,400 Somali refugees, according to a Reuters report. On Friday, the secretary of state, Marco Rubio, determined that thousands of Somalis admitted to the US who have not acquired permanent residence status are a potential national security threat and may be deported. In response, three advocacy groups filed suit in federal court to block implementation of the directive. They argued the …\n\n[3] Up First briefing: Gadi Eisenkot; American Red Cross; Holiday travel : NPR (npr.org)\nThat would be enough time for the incoming Democratic-controlled Congress to ... The decision could also be reversed by a future president, but if Trump starts construction there, it could draw legal challenges and be put in limbo like his other projects.\n\n[4] Politics & Policy - Axios (axios.com)\nPresident Trump told Axios in a brief phone interview on Wednesday that while he's still considering resuming major combat operations in Iran, he isn't in a rush to make a decision. - \"I am thinking about it. But nothing urgent. Nothing quick,\" he said.\n\n[5] Inside Congress Live - Live Updates - POLITICO (politico.com)\n## Capitol agenda: Warren pitches Senate ethics shake-up Sen. Elizabeth Warren is actively shopping a proposal that would bring the Senate under the jurisdiction of the independent, nonpartisan investigative body which currently only applies to the House. By Chris Marquette and Calen Razor 12/23/2026, 8:00am ET Democrats won control of Congress promising to clean out corruption in government. Senators may soon signal how serious they are about including themselves in that effort. Sen. Elizabeth Warren, the incoming No. 3 Senate Democrat, is actively shopping a proposal that would bring the …\n\n[6] Trump inspector general picks criticized for partisan oversight : NPR (npr.org)\nThe Senate this weekend confirmed several of President Trump's inspector general nominees as part of a broader package approved by the outgoing Congress. But liberal oversight groups say the new government watchdog officials are partisan and unqualified. The government watchdogs could soon be put to the test as Washington prepares for a new era of oversight under Democratic control of Capitol Hill. Democrats can hold hearings with inspectors general and request or subpoena offices for information. The Dec. 20 confirmations included inspectors general tasked with monitoring the departments of …\n\n[7] Capitol agenda: Warren pitches Senate ethics shake-up - Live Updates - POLITICO (politico.com)\nCapitol agenda: Warren pitches Senate ethics shake-up - Live Updates - POLITICO © 2026 POLITICO LLC\n\n[8] The Senate rejected Trump’s pick to run GAO. Now what? - POLITICO (politico.com)\nSenate Republicans took a pass on confirming President Donald Trump’s top watchdog pick. Now Democrats are ready to search for someone else, with no guarantee of success over the next two years. After the Senate took its final votes of 2026 without confirming longtime White House aide Eric Ueland to be comptroller general and head of the Government Accountability Office, Democrats who will be in charge of both chambers come January are planning to quickly launch the bipartisan headhunting panel that’s supposed to advise the president on possible nominees for the sensitive and traditionally …\n\n[9] US news | US news | The Guardian (theguardian.com)\n- ### ICE fires immigration agent who fatally shot Colombian man in Maine David Brouillette, who shot dead Johan Sebastián Durán Guerrero in July, dismissed for improperly using database ICE fires immigration agent who fatally shot Colombian man in\n\n[10] Trump officials debate military action ahead of new Congress | Semafor (semafor.com)\nSome in President Donald Trump’s administration are pushing for renewed military action in ... “There are a lot of people in the admin that want to get stuff done before the new Congress, and so we’ll see if they do it,” said one administration official.",
+  "hash": "05c28709be9e1b5dffefc76cf8a7eb49f10950fe9d4cbd9e88c73cec711cc0a1",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 23, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-23T21:05:32+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Music News Dec. 23: Clint Eastwood, movie star, director, and musician, dies at 96",
+    "url": "https://www.thecurrent.org/feature/2026/12/23/music-news-dec-23-clint-eastwood-movie-star-director-and-musician-dies-at-96",
+    "source": "thecurrent.org",
+    "published": "",
+    "excerpt": "### Mariah Carey Celebrates 25 Weeks at No. 1 as ‘All I Want for Christmas’ Goes 2x Diamond: ‘Thank You Lambily!’ (Billboard) We call Mariah Carey “The Queen of Christmas” for good reason. Her annual hit “All I Want for Christmas” has now been at number one on the Billboard Hot 100 for a whopping 25 weeks total and has hit the number one spot 19 times since the song’s release in 1994. Carey announced on Instagram that the song has been certified 2x Diamond, meaning that it has sold 10 million certified units two times over. As icing on the cake, her versions of “Silent Night” and “Joy to the World” both went Gold. Up next for Carey – returning to the Super Bowl after 25 years to sing the National Anthem. ### Sault Return With Surprise Album Untitled (Courage) (Pitchfork) British music collective Sault has surprise dropped a new album. It’s called Untitled (Courage), and it’s the group’s second project of the year and their 14th studio album. It’s available for streaming now. ... Eastwood won numerous accolades throughout his career, including Academy Awards for Best Picture and Best Director twice – for Unforgiven in 1993, and then again in 2005 for Million Dollar Baby. Eastwood also had a music career. He teamed up with Merle Haggard in 1980 for the song “Bar Room Buddies,” which topped the Hot Country Chart. And in 1984, he released the song “Make My Day” with T.G. Sheppard, which used his catchphrase “Make My Day” from the 1971 film Dirty Harry. Eastwood also contributed music to the films he worked on and even created the score for Mystic River."
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 12:10 p.m. EST | Entertainment | santamariatimes.com",
+    "url": "https://santamariatimes.com/ap/entertainment/ap-entertainment-summarybrief-at-12-10-p-m-est/article_c7ef50e7-b35e-55b4-bccb-dc93dd40899b.html",
+    "source": "santamariatimes.com",
+    "published": "",
+    "excerpt": "6 major revelations from Apple TV's Justin Timberlake docuseries NEW YORK (AP) — Apple TV's Justin Timberlake docuseries has wrapped up, covering his journey from NSYNC fame to solo success and controversies. The series reveals Timberlake's struggles with early trauma, including sexual abuse at age 3. It also delves into his issues with alcohol, leading to a 2024 DUI arrest. Notably absent from interviews are Britney Spears and NSYNC's JC Chasez, though both are discussed. Timberlake addresses his past with Spears and the infamous 2004 Super Bowl incident with Janet Jackson. The series also explores race and Timberlake's “Man of the Woods” album amid cultural tensions. Clint Eastwood has died of natural causes at age 96. The lean, laconic Hollywood giant starred in such films as “Dirty Harry” and “A Fistful of Dollars.” He later had an Oscar-winning run as the director of “Unforgiven,” “Million Dollar Baby” and other anguished stories of violence and vengeance and earned some of the best reviews of his career in his 90s for “Juror #2.” Eastwood was the rare artist to leave indelible legacies on both sides of the camera. As a performer, Eastwood was the acknowledged heir to John Wayne as the embodiment of charismatic ruggedness, muttered straight talk and frontier justice. As a filmmaker, he mastered an understated, thoughtful style that appealed to actors, critics and audiences. ... “Jumanji: Open World,” the third installment in the Dwayne Johnson-led reboot, is another series of jungle emergencies but not one you’re likely to want to be “Jumanji’ed” into, writes AP Film Writer Jake Coyle in his review. The two previous “Jumanji” movies were surprisingly fun. They got a lot of comedy mileage out of body-swapping gags and letting Kevin ... But if those movies benefited from the low expectations that accompany any decades-later reboots, particularly jungle-based ones, “Open World” is more plainly disappointing. In this third iteration, directed again by Jake Kasdan, even an innocuously good time is out of reach. NEW YORK (AP) — New York Gov. Kathy Hochul has pardoned rapper and actor Curtis “50 Cent” Jackson for drug convictions from more than three decades ago. Hochul announced the pardon Tuesday. In a statement, Jackson said the convictions occurred when he was 19 years old. He said they have continued to present barriers to travel and his business operations. The governor’s office said Jackson was convicted of criminal possession of a controlled substance and attempted criminal sale of a controlled substance 32 years ago. His pardon is part of a wider effort in Hochul’s office to grant clemency to individuals on a rolling basis. ... NEW YORK (AP) — “Artificial,” starring Andrew Garfield as OpenAI chief executive Sam Altman, is the final salvo in a year punctuated by Hollywood portrayals of Silicon Valley goliaths. ... Charisma and excellent casting carry the day in “Mr. Irrelevant,” a biopic about John Tuggle, the former New York Giants fullback. Tuggle was the last pick in the 1983 NFL draft, earning him the humorous nickname “Mr. Irrelevant.” David Corenswet, who recently played Superman, is perfectly cast as the bleached-blond, warm-spirited Tuggle, writes Associated Press critic Jocelyn Noveck in her review. While the script can feel overly similar to other sports tragedies, Corenswet's charm and chemistry with co-star Isabel May shine through and ground the film. “Mr. Irrelevant” is rated PG-13 and opens in theaters Christmas Day."
+   },
+   {
+    "title": "December 23, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/23/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### ‘The Golden Life’ finale recap: Ramona Singer and Luann de Lesseps face off at cabaret star’s birthday party Decemb ... ### Jessica Biel breaks silence on cheating scandal, Justin Timberlake addresses DWI in doc finale December 23, 2026 | 12:36pm"
+   },
+   {
+    "title": "December 23, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/23/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "### Holly Robinson Peete backs 'Michael' star Colman Domingo after Golden Globes 'snub' ... Peete praised Domingo's \"transformative\" performance as Joe Jackson, and said she \"would love, love, love to be involved\" in his reported Nat King Cole project."
+   },
+   {
+    "title": "Hollywood Mourns Clint Eastwood, Celebrates His Career And Legacy | HuffPost Entertainment",
+    "url": "https://www.huffpost.com/entry/clint-eastwood-death-celebrity-tributes_n_6b2b32c0e4b001816a7e63fd",
+    "source": "huffpost.com",
+    "published": "",
+    "excerpt": "Tributes from across the world of filmmaking, music and politics poured in on Tuesday after news broke that legendary actor and director Clint ... Eastwood died at his home in Carmel, California, family spokesperson Susie Arons said in a statement."
+   },
+   {
+    "title": "Consequence News: Music, TV, and Film",
+    "url": "https://consequence.net/category/entertainment-news/",
+    "source": "consequence.net",
+    "published": "",
+    "excerpt": "### Avengers: Doomsday Director on the MCU: \"These Are Kids’ Movies\" Joe Russo does say he's glad adults watch the ... ### Obsession Director Curry Barker Unveils Trailer for Next Movie Anything But Ghosts: Watch Eddie Fu December 23, 2026"
+   },
+   {
+    "title": "‘Timberlake’: All the Major Reveals From the Documentary",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/timberlake-5-biggest-reveals-documentary-230537378.html",
+    "source": "yahoo.com",
+    "published": "",
+    "excerpt": "Ju ... In his Apple TV documentary, *Timberlake* had a lot of reveals that fans didn't know. Now that all four episodes have dropped, we are breaking down the biggest reveals. ... The last episode shared his journey with drinking and how he is sober now."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4024855-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Frankie Valli, Four Seasons lead ⁠singer with soaring falsetto, dies at 92 Frankie Valli, the lead singer of the Four Seasons whose soaring falsetto powered 1960s hits such as \"Sherry\" and \"Rag Doll\" and inspired the musical \"Jersey Boys,\" died on Sunday at the age of 92, his family and the Four Seasons Organization said in a post on social media. ​Valli, who also had success as a solo act with \"Can't Take My Eyes Off You\" and the theme song from the movie \"Grease,\" had been hospitalized earlier this month for treatment of undisclosed health issues, according to People magazine, which first reported his ⁠death."
+   },
+   {
+    "title": "Latest Black Entertainment News & Trends - TheGrio",
+    "url": "https://thegrio.com/category/black-entertainment/",
+    "source": "thegrio.com",
+    "published": "",
+    "excerpt": "### Erykah Badu and Jermaine Dupri to receive Black Music Icon Awards ... ### Lizzo faces new lawsuit from former stylist alleging harassment and retaliation The former employee claims she was fired following a hand injury and subjected to"
+   },
+   {
+    "title": "Clint Eastwood's death dominates entertainment news | Entertainment Roundup · 23 Dec",
+    "url": "https://feedbagel.com/roundup/entertainment/2026-12-23",
+    "source": "feedbagel.com",
+    "published": "",
+    "excerpt": "‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’ Disney's $355 million promotional campaign for 'Avengers: Doomsday' is a new industry record, leveraging partnerships with KFC, Jeep, and more. ... The"
+   }
+  ],
+  "text": "[1] Music News Dec. 23: Clint Eastwood, movie star, director, and musician, dies at 96 (thecurrent.org)\n### Mariah Carey Celebrates 25 Weeks at No. 1 as ‘All I Want for Christmas’ Goes 2x Diamond: ‘Thank You Lambily!’ (Billboard) We call Mariah Carey “The Queen of Christmas” for good reason. Her annual hit “All I Want for Christmas” has now been at number one on the Billboard Hot 100 for a whopping 25 weeks total and has hit the number one spot 19 times since the song’s release in 1994. Carey announced on Instagram that the song has been certified 2x Diamond, meaning that it has sold 10 million certified units two times over. As icing on the cake, her versions of “Silent Night” and “Joy to the …\n\n[2] AP Entertainment SummaryBrief at 12:10 p.m. EST | Entertainment | santamariatimes.com (santamariatimes.com)\n6 major revelations from Apple TV's Justin Timberlake docuseries NEW YORK (AP) — Apple TV's Justin Timberlake docuseries has wrapped up, covering his journey from NSYNC fame to solo success and controversies. The series reveals Timberlake's struggles with early trauma, including sexual abuse at age 3. It also delves into his issues with alcohol, leading to a 2024 DUI arrest. Notably absent from interviews are Britney Spears and NSYNC's JC Chasez, though both are discussed. Timberlake addresses his past with Spears and the infamous 2004 Super Bowl incident with Janet Jackson. The series also …\n\n[3] December 23, 2026 | News Headlines | Page Six (pagesix.com)\n### ‘The Golden Life’ finale recap: Ramona Singer and Luann de Lesseps face off at cabaret star’s birthday party Decemb ... ### Jessica Biel breaks silence on cheating scandal, Justin Timberlake addresses DWI in doc finale December 23, 2026 | 12:36pm\n\n[4] December 23, 2026 | News Headlines | Decider (decider.com)\n### Holly Robinson Peete backs 'Michael' star Colman Domingo after Golden Globes 'snub' ... Peete praised Domingo's \"transformative\" performance as Joe Jackson, and said she \"would love, love, love to be involved\" in his reported Nat King Cole project.\n\n[5] Hollywood Mourns Clint Eastwood, Celebrates His Career And Legacy | HuffPost Entertainment (huffpost.com)\nTributes from across the world of filmmaking, music and politics poured in on Tuesday after news broke that legendary actor and director Clint ... Eastwood died at his home in Carmel, California, family spokesperson Susie Arons said in a statement.\n\n[6] Consequence News: Music, TV, and Film (consequence.net)\n### Avengers: Doomsday Director on the MCU: \"These Are Kids’ Movies\" Joe Russo does say he's glad adults watch the ... ### Obsession Director Curry Barker Unveils Trailer for Next Movie Anything But Ghosts: Watch Eddie Fu December 23, 2026\n\n[7] ‘Timberlake’: All the Major Reveals From the Documentary (yahoo.com)\nJu ... In his Apple TV documentary, *Timberlake* had a lot of reveals that fans didn't know. Now that all four episodes have dropped, we are breaking down the biggest reveals. ... The last episode shared his journey with drinking and how he is sober now.\n\n[8] Reuters Entertainment News Summary | International (devdiscourse.com)\nFrankie Valli, Four Seasons lead ⁠singer with soaring falsetto, dies at 92 Frankie Valli, the lead singer of the Four Seasons whose soaring falsetto powered 1960s hits such as \"Sherry\" and \"Rag Doll\" and inspired the musical \"Jersey Boys,\" died on Sunday at the age of 92, his family and the Four Seasons Organization said in a post on social media. ​Valli, who also had success as a solo act with \"Can't Take My Eyes Off You\" and the theme song from the movie \"Grease,\" had been hospitalized earlier this month for treatment of undisclosed health issues, according to People magazine, which first …\n\n[9] Latest Black Entertainment News & Trends - TheGrio (thegrio.com)\n### Erykah Badu and Jermaine Dupri to receive Black Music Icon Awards ... ### Lizzo faces new lawsuit from former stylist alleging harassment and retaliation The former employee claims she was fired following a hand injury and subjected to\n\n[10] Clint Eastwood's death dominates entertainment news | Entertainment Roundup · 23 Dec (feedbagel.com)\n‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’ Disney's $355 million promotional campaign for 'Avengers: Doomsday' is a new industry record, leveraging partnerships with KFC, Jeep, and more. ... The",
+  "hash": "eeb1c61a5a9eff9f73cede0cf9d892767c2f0f3064de5022d378527400b16412",
+  "notes": []
+ }
+}
