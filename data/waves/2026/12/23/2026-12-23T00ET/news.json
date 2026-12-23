@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-23T05:04:25+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 23, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-23T05:04:25+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "World news | World | The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/23/all",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Wednesday 23 December 2026 - ### Dozens of miners trapped in Bolivia after flash floods linked to El Niño Thirty-five workers inside mine north of La Paz waiting for waters to recede, as floods across region also kill six Dozens of miners trapped in Bolivia after flash floods linked to El Niño - ### Yemen’s Houthis say Saudi strike kills at least 19 at civilian camp Oil ⁠prices jump after Iran-backed Houthis claim retaliatory attacks on Saudi energy facilities Yemen’s Houthis say Saudi strike kills at least 19 at civilian camp - ### Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt Ukrainian president hails ‘100% effective strike’ using domestically produced missile, IMF says current debt levels ‘unsustainable’. What we know on day 1,764 Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt - ### Trump says ‘no immediate plan’ for Iran action after first"
+   },
+   {
+    "title": "The Hindu Morning Digest: December 23, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-23-2026/article71846850.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Bolivia says 35 miners trapped after deadly El Nino floods Thirty-five miners are trapped at a Bolivian gold mine north of La Paz following deadly flash floods linked to the El Nino weather phenomenon, the government reported on Tuesday (December 22,"
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 23",
+    "url": "https://english.kyodonews.net/articles/-/95344",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "TOKYO - Japan's Senate is set to vote Wednesday on an electoral reform bill featuring a cut of 31 proportional representation seats in the House of Representatives before an 80-day extraordinary session ends. ... BEIJING - North Korea condemned Japan"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 23-Xinhua",
+    "url": "https://english.news.cn/20261223/6ce1b84881e549cbafbce80c2139f9ab/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Source: Xinhua ... 2026 ... Iran condemns U.S. attack on its citizens in Iraq, vows to \"revenge\" Iran's Foreign Ministry on Tuesday strongly condemned a U.S. attack that targeted a vehicle and killed three Iranians and an Iraqi citizen on a highway in Iraq. In a statement, the ministry said the \"U.S. criminals' terrorist attack\" on the road from Basra to Baghdad in Iraq's southern Dhi Qar province on Monday night was an \"assault on human lives and in violation of all human and ethical principles and norms.\" Death toll from Serbian military factory explosion rises to 20 The death toll from an explosion at a military factory in Serbia earlier this month has risen to 20, caretaker Interior Minister Ivica Dacic said Tuesday. Speaking to K1 television, Dacic said the newly confirmed victims included a critically injured person who died in hospital on Sunday. In addition, forensic results released Monday evening also confirmed that three earlier deaths were linked to the explosion. Yemen's Houthis claim attacks on Saudi gas plant, Aramco and Red Sea port Yemen's Houthi group said Tuesday that it had carried out three attacks targeting a gas processing plant, Saudi energy giant Aramco and a commercial port in Saudi Arabia. In a statement carried by the Houthi-run Al-Masirah TV channel, Houthi military spokesperson Yahya Sarea said the attack on the Uthmaniyah Gas Plant in Saudi Arabia's Eastern Province had scored a \"direct hit,\" triggering \"a large fire.\" SpaceX achieves first full recovery of Starship launch system in single flight SpaceX successfully caught the Starship spacecraft with the launch tower's mechanical arms at its Starbase facility in the U.S. state of Texas on Tuesday, marking the first full recovery of both stages of its Starship launch system in a single flight. The spacecraft returned to the launch site for catch at about 1:46 p.m. Central Time (1946 GMT), completing the 16th flight test of Starship, which lasted about 22.5 hours. Death toll from Peru mudslide rises to 23 The death toll from a massive mudslide on the Interoceanic Highway in Peru's southern Puno region has risen to 23, with 42 others injured, authorities said Tuesday. Peru's Minister of Agrarian Development and Irrigation Marco Vinelli confirmed the death toll at a press conference, saying the mudslide affected two interprovincial passenger buses and three cars. Lebanese judge charges 63 individuals, entities with intentional murder over 2020 Beirut port blast Lebanese investigating judge Tarek Bitar has charged 56 individuals and seven companies and entities with felony offenses, including intentional murder, over the 2020 Beirut port explosion, the local news outlet Lebanon Debate reported Tuesday."
+   },
+   {
+    "title": "World - Axios",
+    "url": "https://www.axios.com/world/2026/12/23",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "And we are in a very strong position. We'll see what happens.\" Why it matters: Trump has previously said he'll decide in January on next steps in Iran. Unlike former Israeli Prime Minister Benjamin Netanyahu, Eisenkot does not think there's an imminent"
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 23, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-23-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "The indictment also accused former ministers Ali Hassan Khalil, Ghazi Zaiter and Youssef Fenianos of murder and inflicting bodily harm. ... 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital. Investig"
+   },
+   {
+    "title": "[LIVE UPDATES] Breaking News Today, December 23: Trump rules out immediate military action against Iran after meeting Israeli PM Eisenkot at Mar-a-Lago",
+    "url": "https://news24online.com/india/breaking-news-live-updates-december-23-world-news-serbia-explosion-israel-pm-gadi-eisenkot-trump-meeting-iran-gaza-ukraine-zelensky-trump-spacex-india-news-pm-modi-yogi-adityanath-delhi-air-pollution/965345/",
+    "source": "news24online.com",
+    "published": "",
+    "excerpt": "### Children among 12 killed in Pak airstrikes in Afghanistan At least 12 civilians, most of them women and children, were killed and around 20 others injured after Pakistani military forces allegedly bombed three residential homes in Afghanistan's"
+   },
+   {
+    "title": "Top 7 stories of December 23, 2026 – Video | Cupure",
+    "url": "https://cupure.com/en/daily-video/2026-12-23",
+    "source": "cupure.com",
+    "published": "",
+    "excerpt": "## In this video 1. 1 ### Peru mudslide kills at least 23 after buses swept away A mudslide in Peru swept away two buses and several cars, killing at least 23. 2. 2 ### Xbox sign-in and online services restored after outage Microsoft has restored Xbox sign-in and online services after a major outage. 3. 3 ### ISS cooling system fails; NASA says crew is safe One of the International Space Station's two cooling systems shut down, but NASA says the crew is safe. 4. 4 ### Maradona death: court jails three medics for 8 to 10 years An Argentine court convicted Diego Maradona's medical team and jailed three of its members. 5. 5 ### Trump admin agrees to sell Red Cross HQ to library foundation The Trump administration agreed to sell the American Red Cross headquarters to Trump's library foundation. 6. 6 ### FTC sues Roblox over misleading child safety claims The US Federal Trade Commission sued Roblox and its CEO over child safety claims. 7. 7 ### Patriots stun Chiefs with late DeVito comeback win The New England Patriots rallied late to beat the Kansas City Chiefs, with DeVito leading the comeback."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/23",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "\"Iran is doing very poorly. ... - The U.S. lost its measles elimination status last month in the worst measles resurgence in decades. The big picture: The CDC's initial framework sets no specific budget or deadlines for regaining elimination status."
+   },
+   {
+    "title": "Archive 23 December 2026 – Top News – Global",
+    "url": "https://top-news.org/en/archive/2026-12-23",
+    "source": "top-news.org",
+    "published": "",
+    "excerpt": "variety.com Top ... ### Clint Eastwood, ‘Dirty Harry’ Star and Oscar-Winning Director, Dies at 96 Clint Eastwood, 'Dirty Harry' star and 'Unforgiven' director and one of Hollywood's top actors and directors for more than seven decades, has died."
+   }
+  ],
+  "text": "[1] World news | World | The Guardian (theguardian.com)\nWednesday 23 December 2026 - ### Dozens of miners trapped in Bolivia after flash floods linked to El Niño Thirty-five workers inside mine north of La Paz waiting for waters to recede, as floods across region also kill six Dozens of miners trapped in Bolivia after flash floods linked to El Niño - ### Yemen’s Houthis say Saudi strike kills at least 19 at civilian camp Oil ⁠prices jump after Iran-backed Houthis claim retaliatory attacks on Saudi energy facilities Yemen’s Houthis say Saudi strike kills at least 19 at civilian camp - ### Ukraine war briefing: Kyiv strikes Russia with first locally …\n\n[2] The Hindu Morning Digest: December 23, 2026 - The Hindu (thehindu.com)\n#### Bolivia says 35 miners trapped after deadly El Nino floods Thirty-five miners are trapped at a Bolivian gold mine north of La Paz following deadly flash floods linked to the El Nino weather phenomenon, the government reported on Tuesday (December 22,\n\n[3] Kyodo News Digest: Dec. 23 (english.kyodonews.net)\nTOKYO - Japan's Senate is set to vote Wednesday on an electoral reform bill featuring a cut of 31 proportional representation seats in the House of Representatives before an 80-day extraordinary session ends. ... BEIJING - North Korea condemned Japan\n\n[4] Daily World Briefing, Dec. 23-Xinhua (english.news.cn)\nSource: Xinhua ... 2026 ... Iran condemns U.S. attack on its citizens in Iraq, vows to \"revenge\" Iran's Foreign Ministry on Tuesday strongly condemned a U.S. attack that targeted a vehicle and killed three Iranians and an Iraqi citizen on a highway in Iraq. In a statement, the ministry said the \"U.S. criminals' terrorist attack\" on the road from Basra to Baghdad in Iraq's southern Dhi Qar province on Monday night was an \"assault on human lives and in violation of all human and ethical principles and norms.\" Death toll from Serbian military factory explosion rises to 20 The death toll from an …\n\n[5] World - Axios (axios.com)\nAnd we are in a very strong position. We'll see what happens.\" Why it matters: Trump has previously said he'll decide in January on next steps in Iran. Unlike former Israeli Prime Minister Benjamin Netanyahu, Eisenkot does not think there's an imminent\n\n[6] While You Were Sleeping: 5 stories you might have missed, Dec 23, 2026 | The Straits Times (straitstimes.com)\nThe indictment also accused former ministers Ali Hassan Khalil, Ghazi Zaiter and Youssef Fenianos of murder and inflicting bodily harm. ... 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital. Investig\n\n[7] [LIVE UPDATES] Breaking News Today, December 23: Trump rules out immediate military action against Iran after meeting Israeli PM Eisenkot at Mar-a-Lago (news24online.com)\n### Children among 12 killed in Pak airstrikes in Afghanistan At least 12 civilians, most of them women and children, were killed and around 20 others injured after Pakistani military forces allegedly bombed three residential homes in Afghanistan's\n\n[8] Top 7 stories of December 23, 2026 – Video | Cupure (cupure.com)\n## In this video 1. 1 ### Peru mudslide kills at least 23 after buses swept away A mudslide in Peru swept away two buses and several cars, killing at least 23. 2. 2 ### Xbox sign-in and online services restored after outage Microsoft has restored Xbox sign-in and online services after a major outage. 3. 3 ### ISS cooling system fails; NASA says crew is safe One of the International Space Station's two cooling systems shut down, but NASA says the crew is safe. 4. 4 ### Maradona death: court jails three medics for 8 to 10 years An Argentine court convicted Diego Maradona's medical team and …\n\n[9] Politics & Policy - Axios (axios.com)\n\"Iran is doing very poorly. ... - The U.S. lost its measles elimination status last month in the worst measles resurgence in decades. The big picture: The CDC's initial framework sets no specific budget or deadlines for regaining elimination status.\n\n[10] Archive 23 December 2026 – Top News – Global (top-news.org)\nvariety.com Top ... ### Clint Eastwood, ‘Dirty Harry’ Star and Oscar-Winning Director, Dies at 96 Clint Eastwood, 'Dirty Harry' star and 'Unforgiven' director and one of Hollywood's top actors and directors for more than seven decades, has died.",
+  "hash": "0a26786baccb92681aff1d430951f490b9406b9496438484a4a9c3ad3f5dee12",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 23, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-23T05:04:40+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "US PCE inflation is the final data hurdle before markets call it a year",
+    "url": "https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year/",
+    "source": "investinglive.com",
+    "published": "",
+    "excerpt": "Headline inflation is expected to show some moderation, with much of that owing to ... But underneath that, economists are still anticipating persistent price pressures in services - particularly airfares, hotel accommodation and professional services."
+   },
+   {
+    "title": "Trump Touts ‘Greatest Economy’ as Consumer Confidence Sinks This Christmas - Newsweek",
+    "url": "https://www.newsweek.com/trump-touts-greatest-economy-as-consumer-confidence-sinks-this-christmas-12857496",
+    "source": "newsweek.com",
+    "published": "",
+    "excerpt": "McCormick said that while the Trump administration is correct to say that energy prices and what Americans are paying at ... economy, really since the pandemic, core inflation, which excludes energy and food inflation, is still pretty high,” he said."
+   },
+   {
+    "title": "What to Watch Wednesday: November PCE Inflation and Q3 GDP, the Fed's Last Big Data Before January - The Boston Report",
+    "url": "https://thebostonreport.com/2026/12/22/november-pce-q3-gdp-preview/",
+    "source": "thebostonreport.com",
+    "published": "",
+    "excerpt": "Headline PCE inflation was 3.8% over the 12 months through October, and core PCE, which excludes food and energy, was 3.3%, up from 3.1% in September, the two outlets reported. [1] [2] Core rose 0.3% in October alone. [1]"
+   },
+   {
+    "title": "December 23 | Federal Reserve: U.S. Consumers Turn More Pessimistic on Jobs as Income Expectations Hold Steady · Goodman Macro",
+    "url": "https://www.goodman-macro.com/en/articles/20261223-fed/",
+    "source": "goodman-macro.com",
+    "published": "",
+    "excerpt": "On December 22, 2026, The Conference Board reported that its Consumer Confidence Index fell to 92.2 in December from a revised 102.4 in November. Americans were less confident about finding work, while their expectations for household income were unchanged from the previous month. Spending plans also diverged: consumers became more hesitant about buying cars and homes but still intended to increase spending on services."
+   },
+   {
+    "title": "GMT EIGHT - Latest - Federal Reserve's Hammack: A succession of supply shocks could trigger inflation psychology.",
+    "url": "https://gmteight.com/flash/detail/1558861",
+    "source": "gmteight.com",
+    "published": "",
+    "excerpt": "23/12/2026 Cleveland Fed President Beth Hammack said she worries that a succession of supply shocks could cause businesses to develop an inflationary mindset, making it harder for policymakers to contain price pressures. \"Businesses are feeling a lot of input cost pressure. They're seeing prices continue to rise more quickly than they've been used to,\" Hammack said at an event hosted by Goldman Sachs in New York. \"One of the things I worry about is that because we've had these successive supply shocks, at some point businesses will start to develop an expectation that there will be more of these shocks coming and that prices will just keep going up,\" Hammack said. \"If expectations develop that these price pressures are going to become more persistent, it will be much harder for monetary policy to do the work we need to do. We may need to take more significant action than would be the case without an inflationary mindset forming,\" Hammack said."
+   },
+   {
+    "title": "PRIMER: US PCE due Wednesday December 23rd at 13:30GMT/08:30EST | Newsquawk",
+    "url": "https://www.newsquawk.com/headlines/primer-us-pce-due-wednesday-december-23rd-at-1330gmt0830est",
+    "source": "newsquawk.com",
+    "published": "",
+    "excerpt": "EXPECTATIONS: The November PCE Price Index is expected to rise 0.1% M/M, cooling from the prior 0.3% gain, with the annual rate expected to ease to 3.7% from 3.8%. The Core PCE Price Index is expected to rise 0.2% M/M (prev. 0.3%), although the annual rate is expected to tick up to 3.4% from 3.3%. INFLATION: November's CPI and PPI reports provided mixed signals. CPI was in line with expectations, with the headline falling 0.1% M/M and core rising 0.2%, cooling from the prior readings of +0.4% and +0.3%, respectively. Meanwhile, headline PPI fell 0.1% following a prior 0.3% gain, in line with forecasts, although core PPI rose 0.4%, above the 0.2% forecast. Following the reports, Oxford Economics expects headline PCE to rise 0.1% M/M and core PCE to rise 0.2%, keeping the annual core PCE rate at 3.3%, beneath the consensus forecast of 3.4%. Meanwhile, Pantheon Macroeconomics forecasts a slightly firmer core PCE print of 0.26% M/M. FED: The PCE report will help gauge the Fed's reaction function heading into 2027, particularly after Governor Waller recently alluded to the prospect of back-to-back 25bps hikes, following December's hike with another in January. Meanwhile, NY Fed President Williams has highlighted that demand-driven inflationary pressures are becoming increasingly apparent, warranting a more restrictive policy stance. The Fed remains highly focused on inflation, particularly given the recent resilience in jobless claims, a measure Chair Warsh has highlighted as a key indicator of underlying labour market strength. Markets are currently pricing in 20.7bps of tightening for the January meeting, implying a c. 83% probability of a 25bps hike, with 59.5bps of cumulative tightening priced through September 2027. An upside surprise could see markets move closer to fully pricing in a January hike, while also bolstering expectations for a third 25bps hike in 2027. Conversely, a softer print could temper expectations for back-to-back hikes."
+   },
+   {
+    "title": "GDP, jobless claims, and PCE among key data due Wednesday By Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/gdp-jobless-claims-and-pce-among-key-data-due-wednesday-93CH-5100847",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "AM ET – GDP (Preliminary): The broadest measure of economic activity, reflecting the annualized change in the inflation-adjusted value of all goods and services produced by the economy. Forecast: 4.3%, Previous: 4.3% ... in the price of goods and"
+   },
+   {
+    "title": "GMT EIGHT - Latest - Federal Reserve Beige Book: U.S. economy expands modestly but inflationary pressures intensify; AI boosts productivity while dampening hiring demand at some firms",
+    "url": "https://gmteight.com/flash/detail/1557012",
+    "source": "gmteight.com",
+    "published": "",
+    "excerpt": "23/12/2026 Zhito Finance APP has learned that the latest Beige Book on economic conditions released by the Federal Reserve on Wednesday shows that U.S. economic activity generally continued to grow, but performance varied across regions, consumer spending was broadly weak, and the labor market changed little. At the same time, rising energy prices, tariffs, and climbing insurance costs continued to push up business operating costs, further intensifying inflationary pressure in some regions. Notably, as companies increase investment in artificial intelligence (AI), some firms have begun to reduce hiring needs by improving productivity, and AI's impact on the U.S. labor market is gradually emerging."
+   },
+   {
+    "title": "GMT EIGHT - Latest - Fed Vice Chair Jefferson States: Inflation Has Become the Most Important Reference Indicator for Interest Rates",
+    "url": "https://gmteight.com/flash/detail/1608542",
+    "source": "gmteight.com",
+    "published": "",
+    "excerpt": "Jefferson said recent economic activity and labor market conditions ... \"Accordingly, I see the trajectory of inflation as the core signal for judging the appropriate stance of monetary policy,\" Jefferson said in remarks prepared for delivery in San Diego."
+   },
+   {
+    "title": "This Week's Most Important Economic Report Comes Out Tomorrow. Here's What's at Stake for 2027. | The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/22/this-week-s-most-important-economic-report-comes-out-tomorrow-here-s-what-s-at-stake-for-2027/",
+    "source": "fool.com",
+    "published": "",
+    "excerpt": "Core PCE, which leaves out food and energy, was 3.3%. The Fed pays more attention to the core version because gas and grocery prices can swing sharply from month to month. ... The Cleveland Fed estimates that overall PCE prices rose by less than 0.1% in"
+   }
+  ],
+  "text": "[1] US PCE inflation is the final data hurdle before markets call it a year (investinglive.com)\nHeadline inflation is expected to show some moderation, with much of that owing to ... But underneath that, economists are still anticipating persistent price pressures in services - particularly airfares, hotel accommodation and professional services.\n\n[2] Trump Touts ‘Greatest Economy’ as Consumer Confidence Sinks This Christmas - Newsweek (newsweek.com)\nMcCormick said that while the Trump administration is correct to say that energy prices and what Americans are paying at ... economy, really since the pandemic, core inflation, which excludes energy and food inflation, is still pretty high,” he said.\n\n[3] What to Watch Wednesday: November PCE Inflation and Q3 GDP, the Fed's Last Big Data Before January - The Boston Report (thebostonreport.com)\nHeadline PCE inflation was 3.8% over the 12 months through October, and core PCE, which excludes food and energy, was 3.3%, up from 3.1% in September, the two outlets reported. [1] [2] Core rose 0.3% in October alone. [1]\n\n[4] December 23 | Federal Reserve: U.S. Consumers Turn More Pessimistic on Jobs as Income Expectations Hold Steady · Goodman Macro (goodman-macro.com)\nOn December 22, 2026, The Conference Board reported that its Consumer Confidence Index fell to 92.2 in December from a revised 102.4 in November. Americans were less confident about finding work, while their expectations for household income were unchanged from the previous month. Spending plans also diverged: consumers became more hesitant about buying cars and homes but still intended to increase spending on services.\n\n[5] GMT EIGHT - Latest - Federal Reserve's Hammack: A succession of supply shocks could trigger inflation psychology. (gmteight.com)\n23/12/2026 Cleveland Fed President Beth Hammack said she worries that a succession of supply shocks could cause businesses to develop an inflationary mindset, making it harder for policymakers to contain price pressures. \"Businesses are feeling a lot of input cost pressure. They're seeing prices continue to rise more quickly than they've been used to,\" Hammack said at an event hosted by Goldman Sachs in New York. \"One of the things I worry about is that because we've had these successive supply shocks, at some point businesses will start to develop an expectation that there will be more of …\n\n[6] PRIMER: US PCE due Wednesday December 23rd at 13:30GMT/08:30EST | Newsquawk (newsquawk.com)\nEXPECTATIONS: The November PCE Price Index is expected to rise 0.1% M/M, cooling from the prior 0.3% gain, with the annual rate expected to ease to 3.7% from 3.8%. The Core PCE Price Index is expected to rise 0.2% M/M (prev. 0.3%), although the annual rate is expected to tick up to 3.4% from 3.3%. INFLATION: November's CPI and PPI reports provided mixed signals. CPI was in line with expectations, with the headline falling 0.1% M/M and core rising 0.2%, cooling from the prior readings of +0.4% and +0.3%, respectively. Meanwhile, headline PPI fell 0.1% following a prior 0.3% gain, in line with …\n\n[7] GDP, jobless claims, and PCE among key data due Wednesday By Investing.com (investing.com)\nAM ET – GDP (Preliminary): The broadest measure of economic activity, reflecting the annualized change in the inflation-adjusted value of all goods and services produced by the economy. Forecast: 4.3%, Previous: 4.3% ... in the price of goods and\n\n[8] GMT EIGHT - Latest - Federal Reserve Beige Book: U.S. economy expands modestly but inflationary pressures intensify; AI boosts productivity while dampening hiring demand at some firms (gmteight.com)\n23/12/2026 Zhito Finance APP has learned that the latest Beige Book on economic conditions released by the Federal Reserve on Wednesday shows that U.S. economic activity generally continued to grow, but performance varied across regions, consumer spending was broadly weak, and the labor market changed little. At the same time, rising energy prices, tariffs, and climbing insurance costs continued to push up business operating costs, further intensifying inflationary pressure in some regions. Notably, as companies increase investment in artificial intelligence (AI), some firms have begun to …\n\n[9] GMT EIGHT - Latest - Fed Vice Chair Jefferson States: Inflation Has Become the Most Important Reference Indicator for Interest Rates (gmteight.com)\nJefferson said recent economic activity and labor market conditions ... \"Accordingly, I see the trajectory of inflation as the core signal for judging the appropriate stance of monetary policy,\" Jefferson said in remarks prepared for delivery in San Diego.\n\n[10] This Week's Most Important Economic Report Comes Out Tomorrow. Here's What's at Stake for 2027. | The Motley Fool (fool.com)\nCore PCE, which leaves out food and energy, was 3.3%. The Fed pays more attention to the core version because gas and grocery prices can swing sharply from month to month. ... The Cleveland Fed estimates that overall PCE prices rose by less than 0.1% in",
+  "hash": "6b637f3a922abd56ada73d22cdadd7b3740097107f8b078f352c311f3de36e2e",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 23, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-23T05:04:59+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/23",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "4 hours ago - Politics & Policy ## Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot President Trump greets Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago in Palm Beach, Florida, on Tuesday. President Trump said after a two-hour meeting with new Israeli Prime Minister Gadi Eisenkot Tuesday that he doesn't have any \"immediate plan\" for renewed strikes against Iran. - \"We are not looking for anything immediate,\" Trump told reporters at Mar-a-Lago after his first face-to-face meeting with Eisenkot. \"Iran is doing very poorly. They have another week of oil left. And we are in a very strong position. We'll see what happens.\" Why it matters: Trump has previously said he'll decide in January on next steps in Iran. Unlike former Israeli Prime Minister Benjamin Netanyahu, Eisenkot does not think there's an imminent threat that justifies a new round of strikes. ... ## Red Cross blindsided by Trump's plan to buy its headquarters ... President Trump said Tuesday that his presidential library and museum signed a contract to purchase the American Red Cross' D.C. headquarters, less than a day after the organization said it would meet with the administration to discuss the reported sale. The big picture: Trump's latest effort to reshape the nation's capital raises legal questions about the sale — and the potential for a privately owned expansion of the White House. ... Why it matters: AI has made it easier to steal Americans' money, exploit their children and attack critical infrastructure. It also raises a harder legal question: How do you hold people and corporations accountable when autonomous machines cause harm on their own? - The administration's new memo catalogs dozens of existing enforcement powers but imposes no new safety requirements on the companies developing the technology."
+   },
+   {
+    "title": "US news | US news | The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/23/all",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "- ### Former Oakland mayor Sheng Thao found guilty of bribery Ex-mayor was on trial for alleged pay-to-play scheme involving prominent East Bay family and political mailers ... - ### US homeland security orders Somali refugees to leave country or be"
+   },
+   {
+    "title": "Trump raises backing off Red Cross plan as Democrats call for probes",
+    "url": "https://www.washingtonpost.com/politics/2026/12/22/democrats-vow-block-trump-foundations-25m-deal-red-cross-headquarters/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Trump said he is exploring using the buildings as additional space for the White House and could donate the property back to the government when he leaves office. He raised the possibility of using only part of the site or calling off the deal entirely, depending on the Red Cross’s needs. ... Several incoming chairs of congressional committees pledged Tuesday to investigate the transaction The Post reported that the administration had agreed to a $25 million sale of the three-building complex, which has housed the humanitarian organization for more than a century. That sale price is less than a quarter of"
+   },
+   {
+    "title": "Reuters US Domestic News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4024775-reuters-us-domestic-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "US judge blocks Trump efforts to restrict family planning funding A federal judge in Maryland blocked US President Donald Trump’s administration on Monday from cutting family planning funds to states and providers that oppose the Republican president’s agenda. US District Judge Deborah Boardman, agreeing with 23 states that sued earlier this year, said in a written decision that new conditions on what is known as Title X funding conflict with federal law. She said the conditions ​narrow the medically approved methods covered by the program rather than encourage providers to offer a broad range of options. ... US House approves broad chips export-control legislation, sends bill to Trump The US House of Representatives voted 331 to 0 to approve broad export-control legislation after pressure increased on lawmakers to crack down on Chinese access to sensitive American technology amid mounting questions about Nvidia ‌and its CEO. The vote sends the bill to President Donald Trump. The White House did not immediately answer whether Trump plans to sign it. ... US Homeland Security gives Somali refugees two months to leave The Trump administration ‌on Tuesday said it was giving thousands of Somali immigrants admitted to the US as refugees until mid-February to leave the country voluntarily or face deportation, and a new lawsuit sought to block the move as unconstitutional. The White House said last week the crackdown applied to more than 4,400 Somalis who have entered the United States as refugees from their war-torn East African homeland since 2021 but have yet to acquire lawful permanent residency, also known as green-card status."
+   },
+   {
+    "title": "Inside Congress Live - Live Updates - POLITICO",
+    "url": "https://www.politico.com/live-updates/2026/12/22/congress",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "12/22/2026, 10:11am ET ... is demanding Defense Secretary Pete Hegseth testify on the Iran war in January as Democrats prepare to interrogate the administration over the conflict. The move portends the harsh scrutiny of the Pentagon under a"
+   },
+   {
+    "title": "Politics news on Wednesday, December 23, 2026 · hapsfeed",
+    "url": "https://hapsfeed.com/politics/2026-12-23",
+    "source": "hapsfeed.com",
+    "published": "",
+    "excerpt": "h The US Congress passed the Death Bets Act, a bill banning prediction markets from offering bets on war. The bill also bans prediction market bets on terrorism and on deaths. The House passed it by voice vote on Monday, and it now goes to President Trump"
+   },
+   {
+    "title": "US News Live: Trump reveals a classified report on election fraud as CAIR demands hate crime charges over bacon mailed to a Philadelphia mosque",
+    "url": "https://www.onenewsaustralia.com/donald-trump-news-today-live-updates-iran-war-us-politics-midterms-2026-ai/",
+    "source": "onenewsaustralia.com",
+    "published": "",
+    "excerpt": "By Janine Paul Last updated 5:47am 23 December 2026 AEST ... Democrat ... Anyone who filed a claim between July 2018 and December 9 this year may be exposed. The records can include names, birth dates, Social Security numbers and bank details."
+   },
+   {
+    "title": "Here's what happened across America in the last 12 hours — President Trump Tuesday confirms his library foundation signed a $25 million contract for the Red Cross headquarters, calling it a White House extension, President Trump Tuesday names energy council chief Jarrod Agen White House communications director, replacing Steven Cheung in the new year, a proposed HHS rule published Tuesday would let states pay married stay-at-home parents from federal child care funds, opening sixty days of public comment, a federal appeals court Monday dismisses the challenge to Democrat Mary Peltola's Alaska Senate win, refusing to erase the lower court ruling, the Supreme Court Monday clears border barrier work to resume in Texas's Big Bend, pausing a judge's block while the case continues, Nvidia chief Jensen Huang Tuesday says he is one hundred percent back, unveiling a compliance overhaul and an interim operating team, consumer confidence falls 10.2 points in December to 92.2, the Conference Board reports Tuesday, reversing November's rise, citizenship applicants must list five years of social media handles under a revised USCIS form, becoming the only accepted version January 19, and nearly 150,000 Washington customers remain without power Tuesday, as severe storms threaten Christmas travel across the eastern United States. Follow Daily Pulse America for the next 12-hour roundup. - IJR News",
+    "url": "https://ijr.com/discover/video/here-s-what-happened-across-america-in-the-last-12-hours-pre-e54dd5b7-bbf4-50ed-a0c2-d90354970f4c",
+    "source": "ijr.com",
+    "published": "",
+    "excerpt": "# Here's what happened across America in the last 12 hours — President Trump Tuesday confirms his library foundation signed a $25 million contract for the Red Cross headquarters, calling it a White House extension, President Trump Tuesday names energy"
+   },
+   {
+    "title": "The Lead with Jake Tapper - CNN, streda 23. december | Telkáč.sk",
+    "url": "https://telkac.zoznam.sk/25867457/the-lead-with-jake-tapper",
+    "source": "telkac.zoznam.sk",
+    "published": "",
+    "excerpt": "The Lead with Jake Tapper ... # The Lead with Jake Tapper Dĺžka: : 30 minút Obsah: : Wednesday, December 23, 2026 5PM Jake Tapper covers all the day's top stories around the country and the globe, from politics to money, and sports to popular culture."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/22",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "The Centers for Disease Control and Prevention unveiled a measles elimination strategy Tuesday that aims to improve public trust and vaccine ... - The U.S. lost its measles elimination status last month in the worst measles resurgence in decades."
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\n4 hours ago - Politics & Policy ## Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot President Trump greets Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago in Palm Beach, Florida, on Tuesday. President Trump said after a two-hour meeting with new Israeli Prime Minister Gadi Eisenkot Tuesday that he doesn't have any \"immediate plan\" for renewed strikes against Iran. - \"We are not looking for anything immediate,\" Trump told reporters at Mar-a-Lago after his first face-to-face meeting with Eisenkot. \"Iran is doing very poorly. They have another week of oil left. And we …\n\n[2] US news | US news | The Guardian (theguardian.com)\n- ### Former Oakland mayor Sheng Thao found guilty of bribery Ex-mayor was on trial for alleged pay-to-play scheme involving prominent East Bay family and political mailers ... - ### US homeland security orders Somali refugees to leave country or be\n\n[3] Trump raises backing off Red Cross plan as Democrats call for probes (washingtonpost.com)\nTrump said he is exploring using the buildings as additional space for the White House and could donate the property back to the government when he leaves office. He raised the possibility of using only part of the site or calling off the deal entirely, depending on the Red Cross’s needs. ... Several incoming chairs of congressional committees pledged Tuesday to investigate the transaction The Post reported that the administration had agreed to a $25 million sale of the three-building complex, which has housed the humanitarian organization for more than a century. That sale price is less than …\n\n[4] Reuters US Domestic News Summary | International (devdiscourse.com)\nUS judge blocks Trump efforts to restrict family planning funding A federal judge in Maryland blocked US President Donald Trump’s administration on Monday from cutting family planning funds to states and providers that oppose the Republican president’s agenda. US District Judge Deborah Boardman, agreeing with 23 states that sued earlier this year, said in a written decision that new conditions on what is known as Title X funding conflict with federal law. She said the conditions ​narrow the medically approved methods covered by the program rather than encourage providers to offer a broad …\n\n[5] Inside Congress Live - Live Updates - POLITICO (politico.com)\n12/22/2026, 10:11am ET ... is demanding Defense Secretary Pete Hegseth testify on the Iran war in January as Democrats prepare to interrogate the administration over the conflict. The move portends the harsh scrutiny of the Pentagon under a\n\n[6] Politics news on Wednesday, December 23, 2026 · hapsfeed (hapsfeed.com)\nh The US Congress passed the Death Bets Act, a bill banning prediction markets from offering bets on war. The bill also bans prediction market bets on terrorism and on deaths. The House passed it by voice vote on Monday, and it now goes to President Trump\n\n[7] US News Live: Trump reveals a classified report on election fraud as CAIR demands hate crime charges over bacon mailed to a Philadelphia mosque (onenewsaustralia.com)\nBy Janine Paul Last updated 5:47am 23 December 2026 AEST ... Democrat ... Anyone who filed a claim between July 2018 and December 9 this year may be exposed. The records can include names, birth dates, Social Security numbers and bank details.\n\n[8] Here's what happened across America in the last 12 hours — President Trump Tuesday confirms his library foundation signed a $25 million contract for the Red Cross headquarters, calling it a White House extension, President Trump Tuesday names energy council chief Jarrod Agen White House communications director, replacing Steven Cheung in the new year, a proposed HHS rule published Tuesday would let states pay married stay-at-home parents from federal child care funds, opening sixty days of public comment, a federal appeals court Monday dismisses the challenge to Democrat Mary Peltola's Alaska Senate win, refusing to erase the lower court ruling, the Supreme Court Monday clears border barrier work to resume in Texas's Big Bend, pausing a judge's block while the case continues, Nvidia chief Jensen Huang Tuesday says he is one hundred percent back, unveiling a compliance overhaul and an interim operating team, consumer confidence falls 10.2 points in December to 92.2, the Conference Board reports Tuesday, reversing November's rise, citizenship applicants must list five years of social media handles under a revised USCIS form, becoming the only accepted version January 19, and nearly 150,000 Washington customers remain without power Tuesday, as severe storms threaten Christmas travel across the eastern United States. Follow Daily Pulse America for the next 12-hour roundup. - IJR News (ijr.com)\n# Here's what happened across America in the last 12 hours — President Trump Tuesday confirms his library foundation signed a $25 million contract for the Red Cross headquarters, calling it a White House extension, President Trump Tuesday names energy\n\n[9] The Lead with Jake Tapper - CNN, streda 23. december | Telkáč.sk (telkac.zoznam.sk)\nThe Lead with Jake Tapper ... # The Lead with Jake Tapper Dĺžka: : 30 minút Obsah: : Wednesday, December 23, 2026 5PM Jake Tapper covers all the day's top stories around the country and the globe, from politics to money, and sports to popular culture.\n\n[10] Politics & Policy - Axios (axios.com)\nThe Centers for Disease Control and Prevention unveiled a measles elimination strategy Tuesday that aims to improve public trust and vaccine ... - The U.S. lost its measles elimination status last month in the worst measles resurgence in decades.",
+  "hash": "3fe95ee1d73aeba8fd8878cc16088b8c2b8d72cf00eb7eaebba3f98d74a4405a",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 23, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-23T05:05:15+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "## Kamal Haasan recalls discussing his 32 fractures with Jackie Chan; Chiranjeevi calls him 'body full of steel' IANS | December 23, 2026 10:11 AM Mumbai, Dec 23 (IANS) Veteran superstars Kamal Haasan and Chiranjeevi recently came together for a special conversation on Netflix's talk show 'Chiranjeevi's Megaverse'. ... ## ‘Dirty Harry’, ‘Escape from Alcatraz’ star Clint Eastwood dies at 96 IANS | December 23, 2026 9:02 AM Mumbai, Dec 23 (IANS) Legendary actor-filmmaker Clint Eastwood, celebrated for his memorable performances in iconic films of the 1960s and 1970s, including “Dirty Harry”, as well as his acclaimed directorial ventures such as the Oscar-winning “Unforgiven” and “Million Dollar Baby”, has passed away at the age of 96 in California."
+   },
+   {
+    "title": "Entertainment News Today (Dec 23): It’s a Great Movie. It Marked the Return of One of Our Greatest S",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Today ... : Sault Return With Surprise Album Untitled (Courage); The Legend of Zelda (Movie) Direct 12.22.2026. ## Top stories ... - Sault Return With Surprise Album Untitled (Courage) Pitchfork - The Legend of Zelda (Movie) Direct 12.22.2026 Nintendo"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4024733-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Reuters | Updated: 23-12-2026 02:27 IST | Created: 23-12-2026 02:27 IST ### Key Takeaways Following is a summary of current entertainment news briefs. Factbox-Foreign films blocked or censored in China China cancelled the premiere and early screenings of \"Dune: Part Three\" after the film's costume ​designer linked an outfit worn by actor Timothee Chalamet, who plays protagonist Paul Atreides, to the Dalai Lama, the exiled ​Tibetan Buddhist leader whom Beijing regards as a separatist. The third and final instalment in ‌director ​Denis Villeneuve's Dune trilogy is not the only foreign film to face problems in China. Below is a list of foreign films that have been pulled from cinemas, censored or not approved for release. 'Emily in Paris' star Lily Collins credits show for her move to Europe Life imitated art for \"Emily in Paris\" star Lily Collins, as she said spending time in Europe filming six seasons of ‌the show was key to her family moving to the UK from the US. \"If it weren't for Emily, I don't know if we would be living outside of the States right now,\" Collins said, adding she had increasingly adopted an attitude of \"working to live\" – referring to the more relaxed approach to work commonly believed to predominate outside the US. ... Andrew Garfield says the film 'Artificial' almost didn't have a studio home \"Artificial,\" a film by Oscar-nominated director Luca Guadagnino starring Andrew Garfield as OpenAI CEO Sam Altman, is set for a wide release in US theaters on January 8, 2027, after being dropped by distributor Amazon MGM Studios in June. Speaking to Reuters from New York, Garfield said he did not know why the Amazon-owned studio abandoned the film. China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link China has cancelled the premiere and early screenings of \"Dune: Part Three\" after the film's costume designer said in an interview that a ⁠costume worn ​by a key character was inspired by the Dalai Lama. The premiere ⁠and related screening events, previously scheduled for December 21 and 22, have all been cancelled, according to a Saturday post on the film's official account on Chinese social media platform Weibo. Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92 Frankie Valli, the lead singer of the Four Seasons whose soaring falsetto powered 1960s ⁠hits such as \"Sherry\" and \"Rag Doll\" and inspired the musical \"Jersey Boys,\" died on Sunday at the age of 92, his family and the Four Seasons Organization said in a post on social media. Valli, who also had success as a solo act with \"Can't Take My Eyes Off You\" and the theme ​song from the movie \"Grease,\" had been hospitalized earlier this month for treatment of undisclosed health issues, according to People magazine, which first reported his death. Egyptian singer Mohamed Mounir, who brought Nubian culture to centre stage, dies at 72 Mohamed Mounir once ⁠recalled how his parents never thought he would be a singer because it was considered shameful in their conservative Nubian tradition. He defied norms, however, enjoying success in Egypt and beyond and becoming the first artist to bring his Nubian heritage and language to the centre of cultural life in the country, the Arab world's music and ⁠film capital. 'Dunesday' ​movie battle sets Hollywood record A box office battle between \"Dune: Part Three\" and \"Avengers: Doomsday\" added up to record ticket sales in the United States and Canada over the weekend. \"Doomsday\" took in $365 million through Sunday, according to estimates from Walt Disney, setting the all-time domestic opening-weekend record, beating \"Spider-Man: Brand New Day,\" which had its debut this past summer. \"Dune\" hauled in $78 million, said its distributor, Skydance unit Warner Bros. ... FCC appeals ruling blocking early review of Disney-owned ABC stations The Federal Communications Commission appealed a ruling blocking the agency's early review of Walt Disney-owned ABC stations, a court filing released Tuesday showed. The appeal to the US Court of Appeals for the District of Columbia follows a November ruling by Judge Loren AliKhan barring ‌the telecom regulator from putting the licenses of ‌Disney's eight ABC TV stations up for an early review. She said the FCC appeared to be carrying out a retaliatory campaign driven ​by US President Donald Trump that threatened the broadcaster's free speech"
+   },
+   {
+    "title": "Entertainment News of Wednesday, 23 December 2026",
+    "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/browse.archive.php",
+    "source": "ghanaweb.com",
+    "published": "",
+    "excerpt": "- ‘Police will arrest everybody’ - Odumodublvck alleges ₦60m stolen at concert - Tiwa Savage, Davido share hug at Lagos club, hint at reconciliation - US rapper 50 Cent gets pardon for teen drug convictions ... Wendy Shay unveils new 11-track album 'Girl From Ghana'"
+   },
+   {
+    "title": "Entertainment | FOX 26 Houston",
+    "url": "https://www.fox26houston.com/tag/entertainment",
+    "source": "fox26houston.com",
+    "published": "",
+    "excerpt": "News from the entertainment world, including TV, movies, music ... ### Film icon Clint Eastwood dead at 96 December 22, 2026 8:07pm CST Oscar-winning actor, director and producer Clint Eastwood died on Tuesday at 96 years old, according to reports."
+   },
+   {
+    "title": "Entertainment",
+    "url": "https://us.imago.com.ar/en/entretenimiento",
+    "source": "us.imago.com.ar",
+    "published": "",
+    "excerpt": "## Britney Spears defends Justin Timberlake ... Britney Spears has called on her followers to stop the hatred toward Justin Timberlake, admitting her memoir 'The Woman in Me' contributed to the friction for commercial reasons and personal vulnerability."
+   },
+   {
+    "title": "December 23, 2026 Issues | Picksight",
+    "url": "https://picksight.kr/en/daily/2026-12-23",
+    "source": "picksight.kr",
+    "published": "",
+    "excerpt": "Kim Ho-young: Musical Actor's Life & Career Spotlight K-Pop Concerts: Year-End Star-Studded Lineup ... Im ... Viviz Resumes Activities with New Agency; Brown Eyed Girls to Connect via YouTube Seol In Ah Debuts as Singer, K-Drama Star Expands Career"
+   },
+   {
+    "title": "Entertainment News, December 23, 2026",
+    "url": "https://www.aceshowbiz.com/news/detail/2026-12-23.html",
+    "source": "aceshowbiz.com",
+    "published": "",
+    "excerpt": "### Touch Chesi Chudu Now Streaming on Netflix with Intense Crime Thriller Plot ... ### Raja the Great (2017) Now Streaming on Netflix USA with Unique Thriller Plot ... Raja the Great, the 2017 action thriller about a blind man protecting his family,"
+   },
+   {
+    "title": "NewsStore - Entertainment",
+    "url": "https://newsstore.swbdigital.com/entertainment.php",
+    "source": "newsstore.swbdigital.com",
+    "published": "",
+    "excerpt": "## 'Doomsday' nears Rs 500 crore in India ahead of 'King' clash Avengers: Doomsday has earned Rs 476.60 crore gross in India within six days of release. It collected Rs 20.35 crore net on Day 6, following weekday holds after weekend declines. It needs Rs 23.40 crore more gross for Rs 500 crore, while net collections remain below Rs 400 crore. Shah Rukh Khan's King arrives December 24, potentially competing with the Marvel release for screens and holiday audiences."
+   },
+   {
+    "title": "Justin Timberlake Documentary Trailer Britney Spears, Janet Jackson",
+    "url": "https://variety.com/2026/music/news/justin-timberlake-documentary-trailer-britney-spears-janet-jackson-1236955955/",
+    "source": "variety.com",
+    "published": "",
+    "excerpt": "Apple TV has confirmed that it will launch “Timberlake,” ... The series premieres globally on Apple TV on Friday, December 11 with the first two episodes, followed by the third episode on Friday, December 18 and the finale on Wednesday, December 23, 2026."
+   }
+  ],
+  "text": "[1] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\n## Kamal Haasan recalls discussing his 32 fractures with Jackie Chan; Chiranjeevi calls him 'body full of steel' IANS | December 23, 2026 10:11 AM Mumbai, Dec 23 (IANS) Veteran superstars Kamal Haasan and Chiranjeevi recently came together for a special conversation on Netflix's talk show 'Chiranjeevi's Megaverse'. ... ## ‘Dirty Harry’, ‘Escape from Alcatraz’ star Clint Eastwood dies at 96 IANS | December 23, 2026 9:02 AM Mumbai, Dec 23 (IANS) Legendary actor-filmmaker Clint Eastwood, celebrated for his memorable performances in iconic films of the 1960s and 1970s, including “Dirty Harry”, as …\n\n[2] Entertainment News Today (Dec 23): It’s a Great Movie. It Marked the Return of One of Our Greatest S (todayin.email)\nToday ... : Sault Return With Surprise Album Untitled (Courage); The Legend of Zelda (Movie) Direct 12.22.2026. ## Top stories ... - Sault Return With Surprise Album Untitled (Courage) Pitchfork - The Legend of Zelda (Movie) Direct 12.22.2026 Nintendo\n\n[3] Reuters Entertainment News Summary | International (devdiscourse.com)\nReuters | Updated: 23-12-2026 02:27 IST | Created: 23-12-2026 02:27 IST ### Key Takeaways Following is a summary of current entertainment news briefs. Factbox-Foreign films blocked or censored in China China cancelled the premiere and early screenings of \"Dune: Part Three\" after the film's costume ​designer linked an outfit worn by actor Timothee Chalamet, who plays protagonist Paul Atreides, to the Dalai Lama, the exiled ​Tibetan Buddhist leader whom Beijing regards as a separatist. The third and final instalment in ‌director ​Denis Villeneuve's Dune trilogy is not the only foreign film to …\n\n[4] Entertainment News of Wednesday, 23 December 2026 (ghanaweb.com)\n- ‘Police will arrest everybody’ - Odumodublvck alleges ₦60m stolen at concert - Tiwa Savage, Davido share hug at Lagos club, hint at reconciliation - US rapper 50 Cent gets pardon for teen drug convictions ... Wendy Shay unveils new 11-track album 'Girl From Ghana'\n\n[5] Entertainment | FOX 26 Houston (fox26houston.com)\nNews from the entertainment world, including TV, movies, music ... ### Film icon Clint Eastwood dead at 96 December 22, 2026 8:07pm CST Oscar-winning actor, director and producer Clint Eastwood died on Tuesday at 96 years old, according to reports.\n\n[6] Entertainment (us.imago.com.ar)\n## Britney Spears defends Justin Timberlake ... Britney Spears has called on her followers to stop the hatred toward Justin Timberlake, admitting her memoir 'The Woman in Me' contributed to the friction for commercial reasons and personal vulnerability.\n\n[7] December 23, 2026 Issues | Picksight (picksight.kr)\nKim Ho-young: Musical Actor's Life & Career Spotlight K-Pop Concerts: Year-End Star-Studded Lineup ... Im ... Viviz Resumes Activities with New Agency; Brown Eyed Girls to Connect via YouTube Seol In Ah Debuts as Singer, K-Drama Star Expands Career\n\n[8] Entertainment News, December 23, 2026 (aceshowbiz.com)\n### Touch Chesi Chudu Now Streaming on Netflix with Intense Crime Thriller Plot ... ### Raja the Great (2017) Now Streaming on Netflix USA with Unique Thriller Plot ... Raja the Great, the 2017 action thriller about a blind man protecting his family,\n\n[9] NewsStore - Entertainment (newsstore.swbdigital.com)\n## 'Doomsday' nears Rs 500 crore in India ahead of 'King' clash Avengers: Doomsday has earned Rs 476.60 crore gross in India within six days of release. It collected Rs 20.35 crore net on Day 6, following weekday holds after weekend declines. It needs Rs 23.40 crore more gross for Rs 500 crore, while net collections remain below Rs 400 crore. Shah Rukh Khan's King arrives December 24, potentially competing with the Marvel release for screens and holiday audiences.\n\n[10] Justin Timberlake Documentary Trailer Britney Spears, Janet Jackson (variety.com)\nApple TV has confirmed that it will launch “Timberlake,” ... The series premieres globally on Apple TV on Friday, December 11 with the first two episodes, followed by the third episode on Friday, December 18 and the finale on Wednesday, December 23, 2026.",
+  "hash": "10c349911375a009f4e48c1e203d118e799c0965975a5ab372a34692a61e9fdf",
+  "notes": []
+ }
+}
