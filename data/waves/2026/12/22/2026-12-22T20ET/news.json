@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-23T01:04:46+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 22, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-23T01:04:46+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "AP Top Stories December 22 | AP News",
+    "url": "https://apnews.com/video/ap-top-stories-december-22-009c71d8be2d4e6aae40b3acd60d546b",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Here is ... House passes bill to tighten AI chip export controls; SpaceX’s Starship launches with successful booster catch; AP fact-checks Netanyahu’s claims about Israel’s new government; Heavy snowfall disrupts Christmas travel in the Pacific Northwest."
+   },
+   {
+    "title": "AP Top Stories December 22 | AP News",
+    "url": "https://apnews.com/video/ap-top-stories-december-22-7016d07ee8b446f9b545fca540ebe67d",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "An Israeli strike hit a car in Gaza City on Tuesday, killing at least three people, including a woman, according to health officials at Shifa Hospital. Six health care professionals were sentenced between three to 10 years in prison for their roles in the"
+   },
+   {
+    "title": "Christmas Storm, Eisenkot Meets With Trump, Subsidies For Stay-At-Home Parents : Up First from NPR : NPR",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6088649/christmas-storm-eisenkot-meets-with-trump-subsidies-for-stay-at-home-parents",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "A powerful storm threatens to disrupt Christmas travel across the country with heavy rain, snow and dramatic temperature drops. ... The Trump administration proposes extending childcare subsidies to married, stay-at-home parents, despite concerns that the"
+   },
+   {
+    "title": "Morning Edition for December 22, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-5652197/morning-edition-for-december-22-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Jury convicts shooter in Buffalo market killing of hate crimes, murder ... ### Winter storm could bring heavy rain, thunderstorms to parts of the country ... ### Trump administration wants to pay stay-at-home parents for the childcare they provide"
+   },
+   {
+    "title": "Headlines for December 22, 2026 | Democracy Now!",
+    "url": "https://www.democracynow.org/2026/12/22/headlines",
+    "source": "democracynow.org",
+    "published": "",
+    "excerpt": "## Tehran Blames U.S. for Drone Strike in Iraq That Killed Iranian Nationals Dec 22, 2026 Iran’s Foreign Ministry has condemned the United States over what it said was a “terrorist attack” on Iranian nationals, after a drone strike killed four people in southern Iraq on Monday. The Trump administration has not claimed responsibility for the strike on a vehicle traveling from Karbala to Basra, which left three Iranians and an Iraqi dead; U.S. Central Command declined to comment. The Associated Press reports the bombing killed a commander of the Iran-backed Kataib Hezbollah militia and three Iranian advisers. Iraqi Prime Minister Ali al-Zaidi condemned the strike as a “criminal attack that violated Iraqi sovereignty.” Meanwhile, Iran’s Islamic Revolutionary Guard Corps said it had attacked U.S. Patriot missile batteries at Ali Al Salem Air Base in Kuwait, while the U.K. Maritime Trade Operations Centre reports three more ships came under fire near Iran, including a liquefied natural gas tanker that caught fire off the coast of the UAE. ## Israeli Attacks on Gaza Kill 11 Palestinians in a Day as Two More Infants Die from Winter Cold Dec 22, 2026 In Gaza, Israeli forces shot and killed a Palestinian woman in Jabaliya earlier today, following an attack on an apartment building in western Gaza City that also wounded several others. The attacks follow Israeli strikes across Gaza on Monday that killed at least 11 Palestinians, including a 14-year-old girl, and a 5-year-old boy killed when Israel bombed a building belonging to UNRWA, the U.N. Palestinian refugee agency. This is a survivor of that attack. > Ahed Bustan: “Right from the start of this war, we left our homes and sought refuge in that UNRWA center. But then they targeted that very center. Don’t talk to me about UNRWA centers being protected or anything of the sort. America and the entire world are conspiring against us, and we are dying every single day.” Two infants also died from exposure to severe cold since Sunday as Israel continues to block the delivery of hundreds of thousands of tents and other winter aid. According to the Gaza Health Ministry, at least five infants have died from hypothermia since the start of winter. ... ## Parts of South Sudan Face Famine Following Trump Administration’s Dismantling of USAID Dec 22, 2026 ... Parts of South Sudan are facing a famine before the new year, after months of fighting between government troops and pro-opposition forces drove thousands of people from their homes. This is the South Sudan director for the World Food Programme. > Mutinta Chimuka: “Families are reporting that children and elderly are dying. Some are surviving on wild fruits. The situation is already desperate.” According to United Nations data, U.S. funding for humanitarian operations in South Sudan fell by 60% in 2025 compared with a year earlier, as Elon Musk and his so-called Department of Government Efficiency dismantled USAID. More than 100 health centers lost support, forcing 380 nutrition sites across South Sudan to suspend services. ... ## Congress Votes Unanimously to Block Sale of AI Tech to China Dec 22, 2026 The House of Representatives voted 331 to 0 Monday to approve a bill aimed at blocking the sale of advanced U.S.-made artificial intelligence technology to China. Its passage came one day after the Senate unanimously approved the legislation. It’s not clear whether President Trump will sign it into law. The Export Controls Modernization Act gives Congress power over the export of advanced AI chips and imposes new requirements for businesses to track those chips to combat smuggling. It also requires U.S. allies to further restrict sales of chipmaking equipment to China. ... ## Congressional Dems Accuse Trump of Trying to Steal Red Cross Headquarters Dec 22, 2026 Image Credit: Red Cross Congressional Democrats are accusing President Trump of trying to steal the headquarters of the American Red Cross in Washington, D.C., by secretly arranging for the Trump Presidential Library Foundation to buy the property from the U.S. government at far below its market value. The Washington Post reports the General Services Administration agreed to sell the Red Cross complex for just $25 million. That’s far below the District of Columbia’s assessment of more than $111 million for the property, which covers an entire city block of downtown D.C. near the White House. Some experts estimate the property’s value at up to $200 million. Democratic lawmakers have vowed to block the sale. Incoming House Speaker Hakeem Jeffries called it “the classic definition of corrupt self-dealing.”"
+   },
+   {
+    "title": "Trump overhauls parks, wildlife and other agencies, brutal job market hits Black women hardest | AP News",
+    "url": "https://apnews.com/newsletter/morning-wire/december-22-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "## Trump shakes up agencies overseeing parks, wildlife and energy after deep staff cuts President Donald Trump’s administration launched a sweeping reorganization of the Interior Department on Monday, following deep workforce cuts over the past two years"
+   },
+   {
+    "title": "Morning Briefing: Dec. 22, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Israel killed 55 Palestinians and injured 181 others in 216 ceasefire ... The violations killed 55 Palestinians, including eight children, injured 181 others, including 51 children, and resulted in the arrest of nine Palestinians, according to the tally."
+   },
+   {
+    "title": "What to know to start your day - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/22/what-know-start-your-day/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# What to know to start your day Today’s most important and interesting stories. Today at 6:33 a.m. EST ... Good morning. It’s Tuesday, Dec. 22, and ... We lead with a pair of exclusive stories from The Post in today’s edition of The 7 briefing."
+   },
+   {
+    "title": "Early Edition: December 22, 2026",
+    "url": "https://www.justsecurity.org/180354/early-edition-december-22-2026/",
+    "source": "justsecurity.org",
+    "published": "",
+    "excerpt": "Iran’s Islamic Revolutionary Guard today said it targeted a U.S. Patriot missile defense system at Ali Al Salem airbase in Kuwait. The Iranian force said it targeted the system with surface-to-surface missiles in response to what it described as a U.S. vio"
+   },
+   {
+    "title": "Top news of the day December 22, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/top-news-of-the-day-december-22-2026/article71844902.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### NIA says attempts made to revive LTTE, other banned outfits in Tamil Nadu; conducts searches ... #### Chinakuri mine blast: ECL begins process of handing over bodies of six workers to next of kin ECL authorities on Tuesday began handing over the"
+   }
+  ],
+  "text": "[1] AP Top Stories December 22 | AP News (apnews.com)\nHere is ... House passes bill to tighten AI chip export controls; SpaceX’s Starship launches with successful booster catch; AP fact-checks Netanyahu’s claims about Israel’s new government; Heavy snowfall disrupts Christmas travel in the Pacific Northwest.\n\n[2] AP Top Stories December 22 | AP News (apnews.com)\nAn Israeli strike hit a car in Gaza City on Tuesday, killing at least three people, including a woman, according to health officials at Shifa Hospital. Six health care professionals were sentenced between three to 10 years in prison for their roles in the\n\n[3] Christmas Storm, Eisenkot Meets With Trump, Subsidies For Stay-At-Home Parents : Up First from NPR : NPR (npr.org)\nA powerful storm threatens to disrupt Christmas travel across the country with heavy rain, snow and dramatic temperature drops. ... The Trump administration proposes extending childcare subsidies to married, stay-at-home parents, despite concerns that the\n\n[4] Morning Edition for December 22, 2026 : NPR (npr.org)\n### Jury convicts shooter in Buffalo market killing of hate crimes, murder ... ### Winter storm could bring heavy rain, thunderstorms to parts of the country ... ### Trump administration wants to pay stay-at-home parents for the childcare they provide\n\n[5] Headlines for December 22, 2026 | Democracy Now! (democracynow.org)\n## Tehran Blames U.S. for Drone Strike in Iraq That Killed Iranian Nationals Dec 22, 2026 Iran’s Foreign Ministry has condemned the United States over what it said was a “terrorist attack” on Iranian nationals, after a drone strike killed four people in southern Iraq on Monday. The Trump administration has not claimed responsibility for the strike on a vehicle traveling from Karbala to Basra, which left three Iranians and an Iraqi dead; U.S. Central Command declined to comment. The Associated Press reports the bombing killed a commander of the Iran-backed Kataib Hezbollah militia and three …\n\n[6] Trump overhauls parks, wildlife and other agencies, brutal job market hits Black women hardest | AP News (apnews.com)\n## Trump shakes up agencies overseeing parks, wildlife and energy after deep staff cuts President Donald Trump’s administration launched a sweeping reorganization of the Interior Department on Monday, following deep workforce cuts over the past two years\n\n[7] Morning Briefing: Dec. 22, 2026 (aa.com.tr)\nIsrael killed 55 Palestinians and injured 181 others in 216 ceasefire ... The violations killed 55 Palestinians, including eight children, injured 181 others, including 51 children, and resulted in the arrest of nine Palestinians, according to the tally.\n\n[8] What to know to start your day - The Washington Post (washingtonpost.com)\n# What to know to start your day Today’s most important and interesting stories. Today at 6:33 a.m. EST ... Good morning. It’s Tuesday, Dec. 22, and ... We lead with a pair of exclusive stories from The Post in today’s edition of The 7 briefing.\n\n[9] Early Edition: December 22, 2026 (justsecurity.org)\nIran’s Islamic Revolutionary Guard today said it targeted a U.S. Patriot missile defense system at Ali Al Salem airbase in Kuwait. The Iranian force said it targeted the system with surface-to-surface missiles in response to what it described as a U.S. vio\n\n[10] Top news of the day December 22, 2026 - The Hindu (thehindu.com)\n#### NIA says attempts made to revive LTTE, other banned outfits in Tamil Nadu; conducts searches ... #### Chinakuri mine blast: ECL begins process of handing over bodies of six workers to next of kin ECL authorities on Tuesday began handing over the",
+  "hash": "3b7ee4dc9dfca8c924d1a2064c21b04bc676d645066a9b40e8217cce2b6a93dd",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 22, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-23T01:05:03+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent",
+    "url": "https://apnews.com/article/consumer-confidence-inflation-jobs-layoffs-e581fc0c4543d232c2475d5ab2a6a493",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "inflation remained elevated last month as the cost of food and rent rose, keeping pressure on household ... The consumer price index increased 3.7% in November from a year ago, the Labor Department said Thursday. That was down from about 4% in October."
+   },
+   {
+    "title": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
+    "url": "https://finance.yahoo.com/economy/policy/articles/factbox-wall-st-brokerages-expect-122155060.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "Dec 22 (Reuters) - Many global brokerages expect the US Federal Reserve to deliver at least two more 25-basis-point ‌rate hikes in 2027 as inflation stays above the ‌central bank's target, with most forecasting increases as early as January. The central"
+   },
+   {
+    "title": "Visa: Holiday sales up 5% early this holiday season as falling gas prices give Americans wiggle room",
+    "url": "https://apnews.com/article/holiday-sales-inflation-92b5e74a89c5ac9f01c9c49f797cea67",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "The data, which exclude sales from auto dealerships, gas stations and restaurants, are not adjusted for inflation. When adjusted for higher prices, retail sales still rose a solid 1.7% during the seven-week period, according to Brown. That compares with"
+   },
+   {
+    "title": "US consumer confidence falls in December as midterm elections euphoria fizzles By Reuters",
+    "url": "https://www.investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 22 (Reuters) - US consumer confidence deteriorated in December, partially reversing the prior month’s improvement, as worries about the labor market’s health resurfaced and frustration lingered over the higher cost of living. The drop was despite a retreat in gasoline prices, which have offered some relief to consumers squeezed by inflation. It likely also reflected a technology-sector-led stock market selloff that has left economists bracing for a slowdown in consumer spending in 2027. Confidence had surged in the wake of the Democratic Party’s resounding victory over President Donald Trump’s Republican Party in November’s midterm elections. ... The Conference Board on Tuesday said its consumer confidence index tumbled to 92.2 this month from a downwardly revised 102.4 in November. Economists polled by Reuters had forecast the index easing to 102.0 from a previously reported 103.3 in November. The decline was across the political spectrum, and sharpest among households in the $100,000-$124,999 annual income bracket. Consumers in the 35-54 age group were the most pessimistic. The Conference Board survey is heavily focused on the labor market and tends to be more sensitive to stock market movements than the University of Michigan’s Surveys of Consumers, whose index rose this month. ... Nonfarm payrolls dropped in November, which could have colored consumers’ perceptions of the labor ... The share of consumers who viewed jobs as \"plentiful\" dropped to 26.3% from 30.1% in November. The proportion saying jobs are \"hard to get\" increased to 20.4% from 17.9% last month. ... FRUSTRATION OVER INFLATION The Conference Board said consumers in their write-in responses to the survey continued to \"indicate frustration with high prices and rising costs, and commonly mentioned war and geopolitical conflict.\" Its median inflation expectations for the next 12 months dipped to 4.4% from 4.5% in November. Though gasoline prices have retreated, grocery bills are still rising, leaving consumers to pare back their buying plans. The share planning to buy motor vehicles over the next six months dropped to 10.2%, the lowest level since April 2023, from 12.5%."
+   },
+   {
+    "title": "Preview: Due January 13 - U.S. December CPI - Core rate may",
+    "url": "https://continuumeconomics.com/a/40bb9224/preview-due-january-13-us-december-cpi-core-rate-may-provide-some-relief",
+    "source": "continuumeconomics.com",
+    "published": "",
+    "excerpt": "We expect a 0.1% decline in December CPI with a 0.2% increase ex food and energy, matching the outcomes of November. Before rounding we expect overall CPI to fall by only 0.07%, but ex food and energy CPI to be on the soft side, up by only 0.17%. While this would be encouraging to the Fed, there remains risk that early 2027 data will be lifted by cost increases during 2026 being passed on with New Year pricing decisions. Even with the pace of decline slowing into late December, with gasoline prices having declined steadily though November, December’s average will be well below November’s, leading to 6.2% decline in gasoline prices. We expect a second straight modest decline in energy services leaving energy down by 3.5% on the month, but we expect a third straight firm month from food, at 0.4%. Our forecast for the ex food and energy rate implies the softest month since June. November saw a 0.2% rise after three straight gains of 0.3% but the detail provided little comfort, with the rise being 0.245% before rounding. The Cleveland Fed’s Median CPI, which removes large moves in volatile components, was also quite firm, at 0.29% before rounding, or 3.5% annualized. The highlights in November’s report were a 4.3% rise in lodging away from home, which inflated services, and a 1.6% decline in used autos, which restrained core goods. Both of these are frequent sources of core CPI volatility. In December we expect a correction lower in lodging away from home, but a flat outcome for used autos, causing a net negative on December’s core CPI. We expect another volatile component, air fares, which were unchanged in November but firm in most recent months, to see slippage assisted by recent energy price declines. We expect goods ex food and energy with a 0.20% increase to unusually outperform services less energy at 0.15%, and look for the latter to be rounded down to 0.1%. We expect CPI excluding food, energy and shelter to rise by 0.18% after a weak 0.11% November increase. ... We expect yr/yr growth to slow to 3.3% overall (close to 3.35% before rounding) from 3.7% which would be the slowest since August. A peak of 4.1% in our table for October was in comparison with September 2025 due to a government shutdown meaning that no survey was conducted in October 2025. Ex food and energy the pace would be stable at 2.9% having accelerated from 2.5% in August, though we expect it to be close to 2.85% before rounding."
+   },
+   {
+    "title": "U.S. Treasury yields: Investors look ahead to key inflation gauge",
+    "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week. The 10-year Treasury Add To Watchlist note yield rose less than 1 basis point to 5.011%. The 30-year Treasury Add To Watchlist bond yield was up less than 1 basis point at 5.409%. The 2-year Treasury Add To Watchlist note yield was down less than 1 basis point to 4.848%. One basis point is equal to 0.01%, and yields and prices move in opposite directions. Wednesday will bring November's personal consumption expenditures index, the Federal Reserve's preferred inflation gauge, which investors will watch closely for clues on the central bank's future monetary policy. Economists polled by Dow Jones are expecting headline PCE to show a flat month-over-month reading but a year-over-year gain of 3.7%. The Fed is widely expected to hike rates with traders pricing in an 85% chance of a quarter-percentage-point hike in January, bringing the Fed funds target range to 4.25% to 4.5%, according to the CME FedWatch Tool."
+   },
+   {
+    "title": "Consumer sentiment dips in December amid inflation, stock market losses",
+    "url": "https://thehill.com/business/6297087-consumer-confidence-index-declines-december/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "Annual inflation was 3.7 percent in November, according to the consumer price index. That marked the ninth straight month of inflation above 3 percent and the 69th consecutive month of inflation above the Fed’s 2 percent target. ... Eight officials"
+   },
+   {
+    "title": "Treasury Yields Extend Climb With Inflation Data in Focus",
+    "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122226/card/treasury-yields-extend-climb-with-inflation-data-in-focus-gyoVzLU0Y6ZSK3SfuJ3A",
+    "source": "barrons.com",
+    "published": "",
+    "excerpt": "Global oil prices traded at the highest levels since early December, with Brent crude contracts testing $92 a barrel. The dollar was holding above the 106 level against a basket of its major currency peers, near the highest in more than two and a half"
+   },
+   {
+    "title": "US holiday spending grew 5% in 2026, Visa spending data show By Reuters",
+    "url": "https://www.investing.com/news/stock-market-news/us-holiday-spending-grew-5-in-2026-visa-spending-data-show-5100070",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "It tracks spending across different payment methods - not just Visa’s network - and runs for seven weeks, starting ... Consumer experts have pointed out, though, that any spending bump is at least partly attributable to inflation, currently at 3.7%."
+   },
+   {
+    "title": "Euro struggles for direction ahead of US inflation data",
+    "url": "https://www.economies.com/forex/eur-usd-news/euro-struggles-for-direction-ahead-of-us-inflation-data-51296",
+    "source": "economies.com",
+    "published": "",
+    "excerpt": "The dollar continues to draw support from ... Economists expect Wednesday's US personal consumption expenditures price index to show annual core inflation accelerating to 3.4% in November, moving further away from the Federal Reserve's 2% target."
+   }
+  ],
+  "text": "[1] US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent (apnews.com)\ninflation remained elevated last month as the cost of food and rent rose, keeping pressure on household ... The consumer price index increased 3.7% in November from a year ago, the Labor Department said Thursday. That was down from about 4% in October.\n\n[2] Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists (finance.yahoo.com)\nDec 22 (Reuters) - Many global brokerages expect the US Federal Reserve to deliver at least two more 25-basis-point ‌rate hikes in 2027 as inflation stays above the ‌central bank's target, with most forecasting increases as early as January. The central\n\n[3] Visa: Holiday sales up 5% early this holiday season as falling gas prices give Americans wiggle room (apnews.com)\nThe data, which exclude sales from auto dealerships, gas stations and restaurants, are not adjusted for inflation. When adjusted for higher prices, retail sales still rose a solid 1.7% during the seven-week period, according to Brown. That compares with\n\n[4] US consumer confidence falls in December as midterm elections euphoria fizzles By Reuters (investing.com)\nWASHINGTON, Dec 22 (Reuters) - US consumer confidence deteriorated in December, partially reversing the prior month’s improvement, as worries about the labor market’s health resurfaced and frustration lingered over the higher cost of living. The drop was despite a retreat in gasoline prices, which have offered some relief to consumers squeezed by inflation. It likely also reflected a technology-sector-led stock market selloff that has left economists bracing for a slowdown in consumer spending in 2027. Confidence had surged in the wake of the Democratic Party’s resounding victory over …\n\n[5] Preview: Due January 13 - U.S. December CPI - Core rate may (continuumeconomics.com)\nWe expect a 0.1% decline in December CPI with a 0.2% increase ex food and energy, matching the outcomes of November. Before rounding we expect overall CPI to fall by only 0.07%, but ex food and energy CPI to be on the soft side, up by only 0.17%. While this would be encouraging to the Fed, there remains risk that early 2027 data will be lifted by cost increases during 2026 being passed on with New Year pricing decisions. Even with the pace of decline slowing into late December, with gasoline prices having declined steadily though November, December’s average will be well below November’s, …\n\n[6] U.S. Treasury yields: Investors look ahead to key inflation gauge (cnbc.com)\nU.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week. The 10-year Treasury Add To Watchlist note yield rose less than 1 basis point to 5.011%. The 30-year Treasury Add To Watchlist bond yield was up less than 1 basis point at 5.409%. The 2-year Treasury Add To Watchlist note yield was down less than 1 basis point to 4.848%. One basis point is equal to 0.01%, and yields and prices move in opposite directions. Wednesday will bring November's personal consumption expenditures index, the Federal Reserve's …\n\n[7] Consumer sentiment dips in December amid inflation, stock market losses (thehill.com)\nAnnual inflation was 3.7 percent in November, according to the consumer price index. That marked the ninth straight month of inflation above 3 percent and the 69th consecutive month of inflation above the Fed’s 2 percent target. ... Eight officials\n\n[8] Treasury Yields Extend Climb With Inflation Data in Focus (barrons.com)\nGlobal oil prices traded at the highest levels since early December, with Brent crude contracts testing $92 a barrel. The dollar was holding above the 106 level against a basket of its major currency peers, near the highest in more than two and a half\n\n[9] US holiday spending grew 5% in 2026, Visa spending data show By Reuters (investing.com)\nIt tracks spending across different payment methods - not just Visa’s network - and runs for seven weeks, starting ... Consumer experts have pointed out, though, that any spending bump is at least partly attributable to inflation, currently at 3.7%.\n\n[10] Euro struggles for direction ahead of US inflation data (economies.com)\nThe dollar continues to draw support from ... Economists expect Wednesday's US personal consumption expenditures price index to show annual core inflation accelerating to 3.4% in November, moving further away from the Federal Reserve's 2% target.",
+  "hash": "942dbe830508077387005dc40094eaf355e0325dacded999303c585aff99bb6b",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 22, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-23T01:05:21+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Trump overhauls parks, wildlife and other agencies, brutal job market hits Black women hardest | AP News",
+    "url": "https://apnews.com/newsletter/morning-wire/december-22-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Critics say the changes could leave parks understaffed and hamper the government’s ability to regulate logging, mining, grazing and oil ... Monday’s reorganization follows a similar overhaul of the Agriculture Department that’s been challenged in court."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/22",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "headquarters, less than a day after the organization said it would ... The big picture: Trump's latest effort to reshape the nation's capital raises legal questions about the sale — and the potential for a privately owned expansion of the White House."
+   },
+   {
+    "title": "US news | US news | The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/22/all",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "- ### Judge sides with Amazon, Uber and Instacart over New York City law about deactivating drivers Ruling says law requiring companies to have just cause for firings would interfere with constitutionality of contracts ... - ### Widespread alarm over"
+   },
+   {
+    "title": "Up First briefing: 119th Congress; Gadi Eisenkot; Stay-at-home parents : NPR",
+    "url": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "The 119th Congress has wrapped up after a final weekend of Senate activity and a few last votes in the House yesterday. As one of its last matters of business, Congress passed a bill that makes it harder to sell chips to international customers. Despite advancing major pieces of legislation, including the One Big Beautiful Bill Act, lawmakers returned home after a session that, by many measures, fell short of the expectations Republicans had after securing control of Congress two years ago. Here's what experts say will be the legacy of the 119th Congress. ... Israel's new Prime Minister Gadi Eisenkot heads to President Trump's Mar-a-Lago resort today for the first in-person meeting between the two leaders. Trump has only worked with one Israeli prime minister — Benjamin Netanyahu. The president hasn't said much publicly about Eisenkot, but spoke admirably of the new prime minister's military career at the G20 summit last week. - 🎧 Eisenkot must balance his desire for a good relationship with Trump while navigating an incoming Democrat-controlled Congress, NPR's Danielle Kurtzleben tells Up First. To strengthen U.S.-Israel relations, he likely doesn't want to appear overly close to Trump. Kurtzleben says she'll be watching for conversations about Trump's 20-point peace plan for Israel and Gaza, the war in Iran and a potential request for an extension of U.S. military aid to Israel through 2028. The Trump administration wants to expand a federal childcare program that offers subsidies to low-income, working families to also include married, stay-at-home parents whose spouses work. The proposal also takes into account the immigration status of the child's parents. The Department of Health and Human Services said in a press release that the move was part of the administration's \"pro-family agenda.\" - 🎧 The program doesn't have nearly enough money to meet the current demand, NPR's Joe Hernandez says. The new proposal would mean more families vying for the same resources. Naomi Cahn, professor at the University of Virginia School of Law, tells Hernandez that this move \"doesn't solve the underlying problems of our inadequate childcare system in the U.S.\""
+   },
+   {
+    "title": "Christmas Storm, Eisenkot Meets With Trump, Subsidies For Stay-At-Home Parents : Up First from NPR : NPR",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6088649/christmas-storm-eisenkot-meets-with-trump-subsidies-for-stay-at-home-parents",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "December 22, 2026 5:59 AM ET ... A powerful storm threatens to disrupt Christmas travel across the country with heavy rain, snow ... Israeli Prime Minister Gadi Eisenkot meets President Trump for the first time, with Gaza and Iran high on the agenda."
+   },
+   {
+    "title": "Hegseth summoned for congressional testimony on Iran war - The Washington Post",
+    "url": "https://www.washingtonpost.com/politics/2026/12/22/hegseth-summoned-congressional-testimony-iran-war/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The training is intended to strengthen U.S. forces’ ability to “operate across a range of maritime and amphibious operations, against all hemispheric threats to include narco-terrorists,” U.S. Southern Command said in a statement. The exercises include"
+   },
+   {
+    "title": "Judge sides with states in Title X fight - POLITICO",
+    "url": "https://www.politico.com/newsletters/politico-pulse/2026/12/22/judge-sides-with-states-in-title-x-fight-01223742",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "TRUMP’S FAMILY-PLANNING SETBACK — Nearly two dozen Democratic attorneys general and governors who challenged Trump administration guidance for the Title X family-planning program as unconstitutional notched a win on Monday, when a federal judge in Maryland sided with them, POLITICO’s Alice Miranda Ollstein reports. The ruling from the U.S. District Court for the District of Maryland struck down Trump administration rules for the program that downplayed contraception, required medical providers to emphasize “marriage prior to childbearing” when counseling patients and barred clinics from offering services tailored to transgender patients. States faced a Jan. 11 deadline to apply for funding under the new program rules and now must scramble to revise their applications. Why it matters: By striking down the challenged provisions, the decision could clear the way for states to apply for funding under the program’s prior guidelines — which emphasize improving contraception access,"
+   },
+   {
+    "title": "Senate Armed Services to interrogate Hegseth on Iran war in January - Live Updates - POLITICO",
+    "url": "https://www.politico.com/live-updates/2026/12/22/congress/sasc-oversight-hegseth-senate-hearing-01223913",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "is demanding Defense Secretary Pete Hegseth testify on the Iran war in January as Democrats prepare to interrogate the administration over the conflict. The move portends the harsh scrutiny of the Pentagon under a Democratic-led Senate and House. The Rhode Island Democrat, in a statement outlining his plans, said he aims to hold two hearings on the conflict. Reed called public investigations into the conflict and other oversight efforts “long overdue” and said top officials received letters asking for their testimony. “We are 10 months into a war with Iran, and Congress has not held a single public hearing on its rationale, costs, conduct, or end state,” he said. Hegseth will kick off the public sessions. ... Brad Cooper, who has overseen the war as the head of U.S. Central Command, which manages U.S."
+   },
+   {
+    "title": "US politics live | The Guardian",
+    "url": "https://www.theguardian.com/us-news/series/us-politics-live",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "## ... - Live Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – US politics live The president took questions from reporters at Mar-a-Lago seated next to Israel’s newly elected leader 19.48 EST"
+   },
+   {
+    "title": "Inside Congress Live - Live Updates - POLITICO",
+    "url": "https://www.politico.com/live-updates/2026/12/22/congress",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "Reed called public investigations into the conflict and other oversight efforts “long overdue” and ... “We are 10 months into a war with Iran, and Congress has not held a single public hearing on its rationale, costs, conduct, or end state,” he said."
+   }
+  ],
+  "text": "[1] Trump overhauls parks, wildlife and other agencies, brutal job market hits Black women hardest | AP News (apnews.com)\nCritics say the changes could leave parks understaffed and hamper the government’s ability to regulate logging, mining, grazing and oil ... Monday’s reorganization follows a similar overhaul of the Agriculture Department that’s been challenged in court.\n\n[2] Politics & Policy - Axios (axios.com)\nheadquarters, less than a day after the organization said it would ... The big picture: Trump's latest effort to reshape the nation's capital raises legal questions about the sale — and the potential for a privately owned expansion of the White House.\n\n[3] US news | US news | The Guardian (theguardian.com)\n- ### Judge sides with Amazon, Uber and Instacart over New York City law about deactivating drivers Ruling says law requiring companies to have just cause for firings would interfere with constitutionality of contracts ... - ### Widespread alarm over\n\n[4] Up First briefing: 119th Congress; Gadi Eisenkot; Stay-at-home parents : NPR (npr.org)\nThe 119th Congress has wrapped up after a final weekend of Senate activity and a few last votes in the House yesterday. As one of its last matters of business, Congress passed a bill that makes it harder to sell chips to international customers. Despite advancing major pieces of legislation, including the One Big Beautiful Bill Act, lawmakers returned home after a session that, by many measures, fell short of the expectations Republicans had after securing control of Congress two years ago. Here's what experts say will be the legacy of the 119th Congress. ... Israel's new Prime Minister Gadi …\n\n[5] Christmas Storm, Eisenkot Meets With Trump, Subsidies For Stay-At-Home Parents : Up First from NPR : NPR (npr.org)\nDecember 22, 2026 5:59 AM ET ... A powerful storm threatens to disrupt Christmas travel across the country with heavy rain, snow ... Israeli Prime Minister Gadi Eisenkot meets President Trump for the first time, with Gaza and Iran high on the agenda.\n\n[6] Hegseth summoned for congressional testimony on Iran war - The Washington Post (washingtonpost.com)\nThe training is intended to strengthen U.S. forces’ ability to “operate across a range of maritime and amphibious operations, against all hemispheric threats to include narco-terrorists,” U.S. Southern Command said in a statement. The exercises include\n\n[7] Judge sides with states in Title X fight - POLITICO (politico.com)\nTRUMP’S FAMILY-PLANNING SETBACK — Nearly two dozen Democratic attorneys general and governors who challenged Trump administration guidance for the Title X family-planning program as unconstitutional notched a win on Monday, when a federal judge in Maryland sided with them, POLITICO’s Alice Miranda Ollstein reports. The ruling from the U.S. District Court for the District of Maryland struck down Trump administration rules for the program that downplayed contraception, required medical providers to emphasize “marriage prior to childbearing” when counseling patients and barred clinics from …\n\n[8] Senate Armed Services to interrogate Hegseth on Iran war in January - Live Updates - POLITICO (politico.com)\nis demanding Defense Secretary Pete Hegseth testify on the Iran war in January as Democrats prepare to interrogate the administration over the conflict. The move portends the harsh scrutiny of the Pentagon under a Democratic-led Senate and House. The Rhode Island Democrat, in a statement outlining his plans, said he aims to hold two hearings on the conflict. Reed called public investigations into the conflict and other oversight efforts “long overdue” and said top officials received letters asking for their testimony. “We are 10 months into a war with Iran, and Congress has not held a single …\n\n[9] US politics live | The Guardian (theguardian.com)\n## ... - Live Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – US politics live The president took questions from reporters at Mar-a-Lago seated next to Israel’s newly elected leader 19.48 EST\n\n[10] Inside Congress Live - Live Updates - POLITICO (politico.com)\nReed called public investigations into the conflict and other oversight efforts “long overdue” and ... “We are 10 months into a war with Iran, and Congress has not held a single public hearing on its rationale, costs, conduct, or end state,” he said.",
+  "hash": "2c7d269957baf40909f34e5125bc9125126d7c4bd870c46d9a3bdb3bb387a4be",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 22, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-23T01:05:37+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4024558-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Andrew Garfield says the film 'Artificial' almost didn't have a studio home \"Artificial,\" a film by Oscar-nominated director Luca Guadagnino starring Andrew Garfield as ‌OpenAI CEO Sam Altman, is set for a wide release in US theaters on January 8, 2027, after being dropped by distributor Amazon MGM Studios in June. Speaking to Reuters from New York, Garfield said he did not know why the Amazon-owned studio abandoned the film. China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link China has cancelled the premiere and early screenings of \"Dune: Part Three\" after the film's costume designer said in an interview that a costume worn by a key ⁠character was inspired ​by the Dalai Lama. The premiere and related screening ⁠events, previously scheduled for December 21 and 22, have all been cancelled, according to a Saturday post on the film's official account on Chinese social media platform Weibo. Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92 Frankie Valli, the lead singer ⁠of the Four Seasons whose soaring falsetto powered 1960s hits such as \"Sherry\" and \"Rag Doll\" and inspired the musical \"Jersey Boys,\" died on Sunday at the age of 92, his family and the Four Seasons Organization said in a post on social ​media. Valli, who also had success as a solo act with \"Can't Take My Eyes Off You\" and the theme song from the movie \"Grease,\" had been hospitalized earlier this month for treatment of ⁠undisclosed health issues, according to People magazine, which first reported his death. Egyptian singer Mohamed Mounir, who brought Nubian culture to centre stage, dies at 72 Mohamed Mounir once recalled how his parents never thought he would be a singer because it was considered shameful ⁠in ​their conservative Nubian tradition. He defied norms, however, enjoying success in Egypt and beyond and becoming the first artist to bring his Nubian heritage and language to the centre of cultural life in the country, the Arab world's music and film capital. ... \"Doomsday\" took in $365 million through Sunday, according to estimates from Walt Disney, setting the"
+   },
+   {
+    "title": "Jay-Z's Super Bowl trailer takes center stage | Music Roundup · 22 Dec",
+    "url": "https://feedbagel.com/roundup/music/2026-12-22",
+    "source": "feedbagel.com",
+    "published": "",
+    "excerpt": "Britney Spears Urges People to ‘Leave Justin Alone’ Over ‘Timberlake’ Docuseries Britney Spears asks fans to leave Justin Timberlake alone after his Apple TV docuseries sparked criticism, a rare public defense from the singer. ... Lucius's 'History"
+   },
+   {
+    "title": "Consequence News: Music, TV, and Film",
+    "url": "https://consequence.net/category/entertainment-news/",
+    "source": "consequence.net",
+    "published": "",
+    "excerpt": "### Sky Ferreira Calls Out Charli XCX for Allegedly Using Her Demos for Wuthering Heights (Again)[Updated] Ferriera also posted audio snippets, lyric drafts, and what seem to be private texts between her and Charli XCX to back up her claims. Jonah"
+   },
+   {
+    "title": "Trending today: Avengers: Doomsday, Mariah Carey and Luka Dončić — While You Were Out (7:30 PM Tuesday, December 22, 2026)",
+    "url": "https://whileyouwereoutnews.com/briefings/2026-12-22-trend/",
+    "source": "whileyouwereoutnews.com",
+    "published": "",
+    "excerpt": "Mariah Carey's \"All I Want for Christmas Is You\" is No. 1 on the Billboard Hot 100 for a 25th week, on the chart dated December 26, and leads the Holiday 100 for a 75th week. Bobby Helms' 1957 recording \"Jingle Bell Rock\" topped Billboard's Streaming Songs"
+   },
+   {
+    "title": "Shah Rukh Khan's King unveils 9-song album featuring Ed Sheeran, Boney M., Arijit Singh, Diljit Dosanjh and more",
+    "url": "https://www.moneycontrol.com/entertainment/shah-rukh-khan-s-king-unveils-9-song-album-featuring-ed-sheeran-boney-m-arijit-singh-diljit-dosanjh-and-more-article-14109293.html",
+    "source": "moneycontrol.com",
+    "published": "",
+    "excerpt": "Entertainment desk December 22, 2026 / 14:12 IST Shah Rukh Khan in King Superstar Shah Rukh Khan's upcoming action film King brings some of the biggest names from the Indian and international music scenes. The makers have released a complete nine-track album, featuring vocals from a wide-ranging mix of artists. The music features artists including Arijit Singh, Shreya Ghoshal, Sonu Nigam, Diljit Dosanjh, Ed Sheeran, Boney M. and Emiway Banta ahead of the film's December 24 release. The album's song Tu Mil Jaaye unites British singer-songwriter Ed Sheeran with Arijit Singh and Madhubanti Bagchi. Sachin-Jigar and Sheeran have composed the music, with lyrics written by Kumaar and Sheeran. The international crossover also reaches 'Daddy Cool – KING Version', a reworking of Boney M.’s iconic disco track featuring vocals by Arijit Singh and Shilpa Rao, along with the original group’s credited contribution. Sachin-Jigar share composition credits with Frank Farian and George Reyam. Meanwhile, Tere Bina Piya stands out as a particularly notable addition. Sonu Nigam and Shreya Ghoshal come together again on this Sachin-Jigar composition, written by Priya Saraiya. Both playback singers are still closely tied to the romantic musical identity of SRK's films, having lent their talents to soundtracks including Main Hoon Na, Paheli and Om Shanti Om. The album also brings in Punjabi, independent and hip-hop artists. Jyoti Nooran, Divya Kumar and Raja Kumari contribute vocals to 'Phambad', while Shahzad Ali and Rashmeet Kaur appear on 'Ro Len De'. Rapper and musician Emiway Bantai performs and writes 'King of Hearts', a track composed by Sachin-Jigar. Diljit Dosanjh and Anirudh Ravichander teamed up for two tracks, Karo Swagat and They Call Him King. The latter also gets a separate thematic version, featuring vocals from Anirudh and Shah Rukh Khan himself. The complete album is now out on the Zee Music and T-Series channels. ... King is scheduled to hit the worldwide theatres on December 24."
+   },
+   {
+    "title": "The Hottest Entertainment and Celebrity News of the Day - Doomsday Finals Confirm the Record, a Post-Credit Scene for Every Screen and a Baby Named Poppy - ZEITBLATT",
+    "url": "https://zeitblatt.com/hottest-entertainment-celebrity-news-december-22-2026/",
+    "source": "zeitblatt.com",
+    "published": "",
+    "excerpt": "The ... Avengers: Doomsday finished its opening weekend at $365,317,242 in the United States and Canada, from 4,020 theaters, confirming the all-time domestic opening record and clearing Spider-Man: Brand New Day at $360.1 million by about $5.2 million."
+   },
+   {
+    "title": "December 22, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/22/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### Bam Margera busted for DUI after cops allegedly found him passed out behind the wheel December 22, 2026 | 7:29pm The former “Jackass” star landed behind bars in Florida after police allegedly found him passed out behind the wheel of his Hummer."
+   },
+   {
+    "title": "Golmaal 5 title song out: Ajay Devgn, Arshad Warsi and Sharman Joshi bring back the iconic hook step after two decades",
+    "url": "https://www.moneycontrol.com/entertainment/golmaal-5-title-song-out-ajay-devgn-arshad-warsi-and-sharman-joshi-bring-back-the-iconic-hook-step-after-two-decades-article-14109402.html",
+    "source": "moneycontrol.com",
+    "published": "",
+    "excerpt": "Entertainment desk December 22, 2026 / 15:20 IST Golmaal 5 title song out Filmmaker Rohit Shetty is all set to bring back one of Bollywood’s most popular comedy franchises with Golmaal 5. Ahead of its theatrical release, the makers have unveiled the film’s title track, featuring Ajay Devgn, Arshad Warsi, Sharman Joshi, Tusshar Kapoor, Shreyas Talpade and Kunal Kemmu. The energetic music video revisits several signature elements of the franchise, taking audiences on a nostalgic ride. The highlight of the title track is Sharman Joshi’s return to the franchise after two decades. The actor was part of the original film, Golmaal: Fun Unlimited, which was released in 2006 and emerged as a popular comedy entertainer. The latest song brings all six leading actors together, recreating the franchise’s iconic hook step and incorporating stylish entrances, colourful visuals and Rohit Shetty’s signature fascination with cars. The lively choreography and playful chemistry between the actors recreate the familiar atmosphere associated with the comedy series. Composed by Lijo George and DJ Chetas, the title track has been penned by Mohsin Shaikh and sung by Lijo George, Dev Negi and Brijesh Shandilya. ... Directed by Rohit Shetty, Golmaal 5 is scheduled to release in theatres worldwide on January 8, 2027."
+   },
+   {
+    "title": "Music News | 15 Minute News - Know the Music News",
+    "url": "https://www.15minutenews.com/entertainment/music/",
+    "source": "15minutenews.com",
+    "published": "",
+    "excerpt": "## Olivia Rodrigo breaks silence on Robbie Williams' defence of her Christmas song Music News - 22 Dec 2026 11:30 Olivia Rodrigo has backed Robbie Williams' comments about similarities between songs after he dismissed suggestions that her Christmas single copied his hit Candy. ... ## Mariah Carey's \"All I Want for Christmas Is You\" Certified 2x Diamond Complex - 22 Dec 2026 03:39 The RIAA certification makes Carey the first female artist to have a double Diamond single."
+   },
+   {
+    "title": "Prince Mario-Max Schaumburg-Lippe: The Hottest Entertainment and Celebrity News of the Day - New York on Screen, From Marcy Projects to the Brooklyn Paramount - Newsy New York",
+    "url": "https://newsynewyork.com/entertainment-news/2026/12/22/hottest-entertainment-celebrity-news-december-22-2026/",
+    "source": "newsynewyork.com",
+    "published": "",
+    "excerpt": "The narration puts the journey at about 2,800 miles from ... Jay-Z was named the halftime headliner on October 26. Whether any guest joins him on stage has not been announced, and anything beyond the trailer itself remains speculation at this point."
+   }
+  ],
+  "text": "[1] Reuters Entertainment News Summary | International (devdiscourse.com)\nAndrew Garfield says the film 'Artificial' almost didn't have a studio home \"Artificial,\" a film by Oscar-nominated director Luca Guadagnino starring Andrew Garfield as ‌OpenAI CEO Sam Altman, is set for a wide release in US theaters on January 8, 2027, after being dropped by distributor Amazon MGM Studios in June. Speaking to Reuters from New York, Garfield said he did not know why the Amazon-owned studio abandoned the film. China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link China has cancelled the premiere and early screenings of \"Dune: Part Three\" …\n\n[2] Jay-Z's Super Bowl trailer takes center stage | Music Roundup · 22 Dec (feedbagel.com)\nBritney Spears Urges People to ‘Leave Justin Alone’ Over ‘Timberlake’ Docuseries Britney Spears asks fans to leave Justin Timberlake alone after his Apple TV docuseries sparked criticism, a rare public defense from the singer. ... Lucius's 'History\n\n[3] Consequence News: Music, TV, and Film (consequence.net)\n### Sky Ferreira Calls Out Charli XCX for Allegedly Using Her Demos for Wuthering Heights (Again)[Updated] Ferriera also posted audio snippets, lyric drafts, and what seem to be private texts between her and Charli XCX to back up her claims. Jonah\n\n[4] Trending today: Avengers: Doomsday, Mariah Carey and Luka Dončić — While You Were Out (7:30 PM Tuesday, December 22, 2026) (whileyouwereoutnews.com)\nMariah Carey's \"All I Want for Christmas Is You\" is No. 1 on the Billboard Hot 100 for a 25th week, on the chart dated December 26, and leads the Holiday 100 for a 75th week. Bobby Helms' 1957 recording \"Jingle Bell Rock\" topped Billboard's Streaming Songs\n\n[5] Shah Rukh Khan's King unveils 9-song album featuring Ed Sheeran, Boney M., Arijit Singh, Diljit Dosanjh and more (moneycontrol.com)\nEntertainment desk December 22, 2026 / 14:12 IST Shah Rukh Khan in King Superstar Shah Rukh Khan's upcoming action film King brings some of the biggest names from the Indian and international music scenes. The makers have released a complete nine-track album, featuring vocals from a wide-ranging mix of artists. The music features artists including Arijit Singh, Shreya Ghoshal, Sonu Nigam, Diljit Dosanjh, Ed Sheeran, Boney M. and Emiway Banta ahead of the film's December 24 release. The album's song Tu Mil Jaaye unites British singer-songwriter Ed Sheeran with Arijit Singh and Madhubanti …\n\n[6] The Hottest Entertainment and Celebrity News of the Day - Doomsday Finals Confirm the Record, a Post-Credit Scene for Every Screen and a Baby Named Poppy - ZEITBLATT (zeitblatt.com)\nThe ... Avengers: Doomsday finished its opening weekend at $365,317,242 in the United States and Canada, from 4,020 theaters, confirming the all-time domestic opening record and clearing Spider-Man: Brand New Day at $360.1 million by about $5.2 million.\n\n[7] December 22, 2026 | News Headlines | Page Six (pagesix.com)\n### Bam Margera busted for DUI after cops allegedly found him passed out behind the wheel December 22, 2026 | 7:29pm The former “Jackass” star landed behind bars in Florida after police allegedly found him passed out behind the wheel of his Hummer.\n\n[8] Golmaal 5 title song out: Ajay Devgn, Arshad Warsi and Sharman Joshi bring back the iconic hook step after two decades (moneycontrol.com)\nEntertainment desk December 22, 2026 / 15:20 IST Golmaal 5 title song out Filmmaker Rohit Shetty is all set to bring back one of Bollywood’s most popular comedy franchises with Golmaal 5. Ahead of its theatrical release, the makers have unveiled the film’s title track, featuring Ajay Devgn, Arshad Warsi, Sharman Joshi, Tusshar Kapoor, Shreyas Talpade and Kunal Kemmu. The energetic music video revisits several signature elements of the franchise, taking audiences on a nostalgic ride. The highlight of the title track is Sharman Joshi’s return to the franchise after two decades. The actor was …\n\n[9] Music News | 15 Minute News - Know the Music News (15minutenews.com)\n## Olivia Rodrigo breaks silence on Robbie Williams' defence of her Christmas song Music News - 22 Dec 2026 11:30 Olivia Rodrigo has backed Robbie Williams' comments about similarities between songs after he dismissed suggestions that her Christmas single copied his hit Candy. ... ## Mariah Carey's \"All I Want for Christmas Is You\" Certified 2x Diamond Complex - 22 Dec 2026 03:39 The RIAA certification makes Carey the first female artist to have a double Diamond single.\n\n[10] Prince Mario-Max Schaumburg-Lippe: The Hottest Entertainment and Celebrity News of the Day - New York on Screen, From Marcy Projects to the Brooklyn Paramount - Newsy New York (newsynewyork.com)\nThe narration puts the journey at about 2,800 miles from ... Jay-Z was named the halftime headliner on October 26. Whether any guest joins him on stage has not been announced, and anything beyond the trailer itself remains speculation at this point.",
+  "hash": "5fad786aae729eb29027eca0a6ae32738dfaa5b2ce1d52c579037c501b754203",
+  "notes": []
+ }
+}
