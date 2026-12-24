@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-24T13:04:45+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T13:04:45+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Inside a Maine factory hurt by Trump’s immigration crackdown, SpaceX explains Ukraine’s Starlink restrictions | AP News",
+    "url": "https://apnews.com/newsletter/morning-wire/december-24-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Elon Musk’s company offered a detailed explanation Wednesday for why its satellite systems restricted the speeds of Ukrainian drones battling Russia, saying that Kyiv never had permission to use the ... The speed restrictions emerged in mid-October."
+   },
+   {
+    "title": "World - Axios",
+    "url": "https://www.axios.com/world/2026/12/24",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "President Trump told Axios in a brief phone interview on Wednesday that while he's still considering resuming major combat operations in Iran, he isn't in a rush to make a decision. - \"I am thinking about it. But nothing urgent. Nothing quick,\" he said."
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "December 24, 2026 4:48 AM ET Heard on Morning Edition ... ### ... Severe weather disrupts holiday travel across parts of the country, how Americans' 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia."
+   },
+   {
+    "title": "World News for December 24, 2026 — The Early Bulletin",
+    "url": "https://earlybulletin.com/edition/2026-12-24-world-news",
+    "source": "earlybulletin.com",
+    "published": "",
+    "excerpt": "In Pakistan, a suicide bomber attacked a funeral, and in Peru the death toll from a mudslide has risen ... The United Nations has named a temporary leader because the Security Council could not agree on a successor to Secretary-General António Guterres."
+   },
+   {
+    "title": "Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown",
+    "url": "https://www.nbcnews.com/news/us-news/winter-storm-us-russia-ukraine-christmas-ceasefire-morning-rundown-rcna616262",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "## Massive winter storm threatens Christmas plans 03:00 A major winter storm is blanketing the U.S., stretching more than 1,000 miles and disrupting holiday travel plans for tens of thousands of people. On the East Coast, between 2 and 4 inches of rain are forecast from New Jersey to central Maine today, with as much as 6 inches possible in parts of the New York metropolitan area. Officials were still in the Christmas spirit — Gov. Kathy Hochul said she spoke to Santa, who’s ready to deliver toys to all New Yorkers on the nice list. In Iowa, there were at least 67 crashes and 206 calls for motorist assists as blizzard conditions hit the state. Winds could gust up to 45 mph and visibility may drop to 1/4 of a mile, the National Weather Service said, adding that travel should be restricted to emergencies only. The system has also triggered tornadoes in the South, killing at least one person in Texas. Some airlines were waiving change fees for those concerned their flights might be affected by the weather. ## Three dead in Texas warehouse collapse Three people died and three were injured when a South Texas warehouse collapsed yesterday, officials said. The tragedy occurred “in a matter of seconds,” Tim Tubbs of the Webb County Sheriff’s Office said, adding that there were many people working inside. It isn’t clear what caused the collapse. An investigation is in its preliminary stages, according to Sheriff Martin Cuellar. “Grateful to the local officials who responded promptly and are actively investigating the cause of this tragedy,” Gov.-elect Gina Hinojosa wrote on social media. ... ## Ukrainians skeptical as Christmas ceasefire with Russia takes effect The first of three holiday ceasefires brokered by the U.S. is now in effect, but Ukrainians are skeptical it will last — or lead to lasting peace with Russia. “We have been at war for years, so we know exactly what promises from the enemy are worth,” a Ukrainian soldier said. Russia has unilaterally announced ceasefires over Christmas and Easter in previous years, but most did not hold. Both sides have targeted each other in the days leading up to this first truce. Ukrainian forces have repeatedly attacked President Vladimir"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 24-Xinhua",
+    "url": "http://english.news.cn/20261224/be89ff48e77f467ca043ad6b104b1e8f/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "UN General Assembly appoints Pollard as caretaker secretary-general The UN General Assembly on Wednesday appointed ... The General Assembly adopted a resolution by acclamation on Pollard's appointment. Pollard immediately took her oath of office."
+   },
+   {
+    "title": "Morning Briefing: Dec. 24, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-24-2026/4169327",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "A Christmas ceasefire between Russia and ... The 48-hour truce officially began at 2101GMT (11.01 pm Wednesday in Kyiv and 12.01 am Thursday in Moscow) and is scheduled to last until 2101GMT on Friday, covering both Christmas Eve and Christmas Day."
+   },
+   {
+    "title": "Christmas ceasefire in Ukraine, U.S.-China trade truce extended, Minnesota storm, first woman to lead the U.N. — While You Were Out (6 AM Thursday, December 24, 2026)",
+    "url": "https://whileyouwereoutnews.com/briefings/2026-12-24-am/",
+    "source": "whileyouwereoutnews.com",
+    "published": "",
+    "excerpt": "The U.S. and China agreed to extend their trade truce by six months, through July 10, 2027, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced Wednesday. The truce had been set to expire January 10. China's Ministry of"
+   },
+   {
+    "title": "2026-12-24 Briefing — Minutes",
+    "url": "https://mins.news/en/briefing/2026-12-24",
+    "source": "mins.news",
+    "published": "",
+    "excerpt": "Expand or ... At least 54 people have died and 60 are missing after El Niño-linked heavy rain triggered a landslide in Peru’s southern Puno region. It destroyed 19 homes and a 2km stretch of highway, while rescuers continue searching for survivors."
+   },
+   {
+    "title": "Morning Brief: A U.S.-brokered Christmas ceasefire begins between Russia and Ukraine as Moscow accuses Kyiv of violations, a suicide bomber kills at least 27 at a funeral in Pakistan, and the Wall Street Journal reports Trump is weighing military strikes in Cuba (6 AM CT, Thu, Dec 24) | World Brief Now",
+    "url": "https://worldbriefnow.com/editions/2026-12-24/0600/",
+    "source": "worldbriefnow.com",
+    "published": "",
+    "excerpt": "The Associated Press reported that the barrage hours before the truce killed 17 people and wounded dozens, and that Russia's Defense Ministry accused Ukraine of violating the truce, a claim that could not be independently verified; Al Jazeera reported the"
+   }
+  ],
+  "text": "[1] Inside a Maine factory hurt by Trump’s immigration crackdown, SpaceX explains Ukraine’s Starlink restrictions | AP News (apnews.com)\nElon Musk’s company offered a detailed explanation Wednesday for why its satellite systems restricted the speeds of Ukrainian drones battling Russia, saying that Kyiv never had permission to use the ... The speed restrictions emerged in mid-October.\n\n[2] World - Axios (axios.com)\nPresident Trump told Axios in a brief phone interview on Wednesday that while he's still considering resuming major combat operations in Iran, he isn't in a rush to make a decision. - \"I am thinking about it. But nothing urgent. Nothing quick,\" he said.\n\n[3] Morning news brief : NPR (npr.org)\nDecember 24, 2026 4:48 AM ET Heard on Morning Edition ... ### ... Severe weather disrupts holiday travel across parts of the country, how Americans' 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia.\n\n[4] World News for December 24, 2026 — The Early Bulletin (earlybulletin.com)\nIn Pakistan, a suicide bomber attacked a funeral, and in Peru the death toll from a mudslide has risen ... The United Nations has named a temporary leader because the Security Council could not agree on a successor to Secretary-General António Guterres.\n\n[5] Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown (nbcnews.com)\n## Massive winter storm threatens Christmas plans 03:00 A major winter storm is blanketing the U.S., stretching more than 1,000 miles and disrupting holiday travel plans for tens of thousands of people. On the East Coast, between 2 and 4 inches of rain are forecast from New Jersey to central Maine today, with as much as 6 inches possible in parts of the New York metropolitan area. Officials were still in the Christmas spirit — Gov. Kathy Hochul said she spoke to Santa, who’s ready to deliver toys to all New Yorkers on the nice list. In Iowa, there were at least 67 crashes and 206 calls for …\n\n[6] Daily World Briefing, Dec. 24-Xinhua (english.news.cn)\nUN General Assembly appoints Pollard as caretaker secretary-general The UN General Assembly on Wednesday appointed ... The General Assembly adopted a resolution by acclamation on Pollard's appointment. Pollard immediately took her oath of office.\n\n[7] Morning Briefing: Dec. 24, 2026 (aa.com.tr)\nA Christmas ceasefire between Russia and ... The 48-hour truce officially began at 2101GMT (11.01 pm Wednesday in Kyiv and 12.01 am Thursday in Moscow) and is scheduled to last until 2101GMT on Friday, covering both Christmas Eve and Christmas Day.\n\n[8] Christmas ceasefire in Ukraine, U.S.-China trade truce extended, Minnesota storm, first woman to lead the U.N. — While You Were Out (6 AM Thursday, December 24, 2026) (whileyouwereoutnews.com)\nThe U.S. and China agreed to extend their trade truce by six months, through July 10, 2027, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced Wednesday. The truce had been set to expire January 10. China's Ministry of\n\n[9] 2026-12-24 Briefing — Minutes (mins.news)\nExpand or ... At least 54 people have died and 60 are missing after El Niño-linked heavy rain triggered a landslide in Peru’s southern Puno region. It destroyed 19 homes and a 2km stretch of highway, while rescuers continue searching for survivors.\n\n[10] Morning Brief: A U.S.-brokered Christmas ceasefire begins between Russia and Ukraine as Moscow accuses Kyiv of violations, a suicide bomber kills at least 27 at a funeral in Pakistan, and the Wall Street Journal reports Trump is weighing military strikes in Cuba (6 AM CT, Thu, Dec 24) | World Brief Now (worldbriefnow.com)\nThe Associated Press reported that the barrage hours before the truce killed 17 people and wounded dozens, and that Russia's Defense Ministry accused Ukraine of violating the truce, a claim that could not be independently verified; Al Jazeera reported the",
+  "hash": "7a0307dfd89759740cc589c8a3111b2a51ad4c764a77cac779a8d6b568f6f4c6",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T13:05:18+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Sticky inflation keeps Fed on track for 2027 rate hikes | West Hawaii Today",
+    "url": "https://www.westhawaiitoday.com/2026/12/24/nation-world-news/sticky-inflation-keeps-fed-on-track-for-2027-rate-hikes/",
+    "source": "westhawaiitoday.com",
+    "published": "",
+    "excerpt": "Other data also released on Wednesday showed unemployment insurance claims remain at historically low levels, giving Fed policymakers little reason to fret about the state of the job market as they focus on trying to cool inflation. ... Traders of"
+   },
+   {
+    "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "url": "https://apnews.com/article/consumer-spending-inflation-tariff-layoffs-0024a851f47057354a90936febbffbc7",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "economy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending advanced at a vigorous 3.9% pace. Private investment (excluding housing) surged at a 15.4% rate, reflecting a"
+   },
+   {
+    "title": "U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets By Investing.com",
+    "url": "https://www.investing.com/news/economy-news/us-inflation-sticky-washingtonbeijing-truce-extended--whats-moving-markets-5103707",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "Oil prices fell for a second ... Brent crude futures fell 76 cents, or 0.8%, to $89.89 a barrel by 07:26 GMT, while U.S. West Texas Intermediate futures slipped 43 cents, or 0.5%, to $80.86. Both benchmarks had dropped more than 3% on Wednesday."
+   },
+   {
+    "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip : NPR",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "Revised figures show consumer spending was not quite as strong during that quarter as we thought, but ... Ayers expects to see somewhat slower growth of consumer spending in the final months of the year. But overall, he says 2026 has been pretty solid."
+   },
+   {
+    "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated By Reuters",
+    "url": "https://www.investing.com/news/economy-news/monthly-us-inflation-slows-as-expected-in-november-5102424",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 23 (Reuters) - Monthly US inflation slowed as expected in November against the backdrop of lower energy costs, but underlying price pressures persisted, bolstering financial market expectations that the Federal Reserve would raise interest rates again in January. The respite from higher gasoline prices helped households boost spending heading into the holiday season last month, the report from the Commerce Department on Wednesday showed. Resilient consumer spending and businesses aggressively investing in AI are keeping inflation elevated. \"Given the continued upward push for non-energy price areas, there will be pressure on the Fed to hike rates further in early 2027,\" said Ben Ayers, senior economist at Nationwide. \"We expect two additional 25-basis-point increases in the first quarter as the Fed looks to control downstream impacts from the recent surge in energy costs.\" The Personal Consumption Expenditures Price Index edged up 0.1%, or 0.06% before rounding, last month after increasing 0.3% in October, the Commerce Department’s Bureau of Economic Analysis said. PCE inflation was restrained by a 7.9% drop in gasoline prices. Oil prices in November marked their first monthly drop since June as Middle East producers pressed ahead with crude exports despite the ongoing conflict. Food prices increased 0.4% for a second straight month in November. In the 12 months through November, PCE inflation advanced 3.8% after rising 3.9% in October. Excluding the volatile food and energy components, the PCE Price Index climbed 0.2% last month, in line with expectations, after increasing 0.3% in October. Before rounding, the so-called core PCE inflation rose 0.246%. \"From a distance, the inflation data do not look bad,\" said Stephen Stanley, chief US economist at Santander US Capital Markets. \"On closer examination, however, the data are not good. One might say that we escaped by the skin of our teeth.\" Core PCE inflation was tempered by a 0.6% decline in the prices of long-lasting manufactured goods after they rose 0.4% in October. Durable goods prices were depressed by drops in the costs of automobiles and parts as well as recreational goods and vehicles. But prices of other durable goods shot up 1.4%. The cost of services increased 0.3% for a second consecutive month amid rises in the prices of housing and utilities, as well as transportation services, including airfares, which rebounded 0.8%. The cost of services at restaurants, bars, motels and hotels jumped 0.8%. Prices for recreation services rose 0.5%. The cost of financial services and insurance also increased, as did other services. Core PCE inflation increased 3.4% year-on-year in November, the largest gain since November 2023, after advancing 3.3% in October. It was running at a 3.7% annualized pace in the last three months. The US central bank tracks the PCE price measures for its 2% inflation target. Financial markets saw an 85.0% chance of a quarter-point rate hike at the Fed’s January 26-27 policy meeting from the current 4.00%-4.25% range, CME’s FedWatch tool showed. The Fed raised its benchmark overnight interest rate twice this year. Economists attributed some of the stickiness in core inflation to businesses not passing on lower energy costs to consumers. \"The data in hand do not offer evidence that inflation is returning to target at sufficient speed,\" said Pooja Sriram, an economist at Barclays. ... Despite inflation raising the cost of living and eroding confidence in the economy, consumers continued to spend, in part thanks to the retreat in gasoline prices. Consumer spending, which accounts for more than two-thirds of economic activity, rose 0.4% last month after gaining 0.2% in October, the BEA said. Spending, which has been supported by a stable labor market and earlier stock market gains, increased 0.3% after adjusting for inflation. So-called real consumer spending dipped 0.1% in October. Economists expect a moderation in the fourth quarter, reflecting the fading boost from generous tax refunds earlier this year, a tech-led stock market selloff and the need by households to beef up savings. Personal income increased 0.3% after surging 0.8% in October. Income at households’ disposal after accounting for inflation and taxes rose 0.3% after increasing 0.5% in October. Consumers saved less and tapped their nest eggs. The saving rate eased to 4.2% from 4.3% in October. \"Consumers are still spending, but they have less financial breathing room to sustain the recent strong momentum,\" said Lydia Boussour, senior economist ... The anticipated slowdown in spending will curb economic growth in the fourth quarter. That was reinforced by a separate report from the Commerce Department’s Census Bureau showing an unexpected 1.5% decline in November in non-defense capital goods orders excluding aircraft, a closely watched proxy for business spending. ... New home sales plunged 11.1% to a seasonally adjusted annualized rate of 562,000 units in November, the lowest level since September 2022, the Census Bureau said in a third report. The economy grew at a 4.3% rate in the third quarter, the BEA confirmed in a fourth report."
+   },
+   {
+    "title": "U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets",
+    "url": "https://finance.yahoo.com/economy/policy/articles/u-inflation-sticky-washington-beijing-093251016.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "President Donald Trump said Washington had no immediate plans for further military action against Iran. Brent crude futures fell 76 cents, or 0.8%, to $89.89 a barrel by 07:26 ... West Texas Intermediate futures slipped 43 cents, or 0.5%, to $80.86."
+   },
+   {
+    "title": "U.S. core PCE inflation in November rises to highest in last 3 years-Xinhua",
+    "url": "https://english.news.cn/20261224/fff2cd1c10e949fa9ffaf558e8a2bae4/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "personal income rose 0.3 percent in November, and consumer spending increased 0.4 percent, supported by a stable labor market. Adjusted for inflation, real consumer spending rose 0.3 percent after slipping in October, while the personal saving rate stood"
+   },
+   {
+    "title": "December 24 | Federal Reserve: Core PCE Inflation Reaches 3.4%, January Rate-Hike Expectations Edge Higher · Goodman Macro",
+    "url": "https://www.goodman-macro.com/en/articles/20261224-fed/",
+    "source": "goodman-macro.com",
+    "published": "",
+    "excerpt": "The rise in annual core PCE inflation partly reflects a low comparison base a year earlier. ... Eastern Time on December 23, the market-implied probability of another 25-basis-point increase next January had risen to 85% from 82.7% the previous day. The"
+   },
+   {
+    "title": "Neuberger Berman 'Optimistic' About US Inflation in 2027",
+    "url": "https://www.analystmarkets.com/news/320550/neuberger-berman-optimistic-about-us-inflation-in-2027/",
+    "source": "analystmarkets.com",
+    "published": "",
+    "excerpt": "Robert Dishner, senior portfolio manager and London ... \"We're still optimistic on inflation returning to target towards the end of the next year,\" Dishner tells Bloomberg Television. \"That requires, you know, a little bit of slowdown in growth,\" he adds."
+   },
+   {
+    "title": "U.S. Core PCE Inflation Rises 3.4%... Hits 3-Year High, Strengthening Case for Further Tightening - The Asia Business Daily",
+    "url": "https://view.asiae.co.kr/en/article/2026122401203937462",
+    "source": "view.asiae.co.kr",
+    "published": "",
+    "excerpt": "real gross domestic product (GDP) growth for the third quarter, released separately that day, was an annualized 4.3% from the previous quarter, unchanged from ... This was well above the 2.2% growth recorded in the second quarter. ... economic growth."
+   }
+  ],
+  "text": "[1] Sticky inflation keeps Fed on track for 2027 rate hikes | West Hawaii Today (westhawaiitoday.com)\nOther data also released on Wednesday showed unemployment insurance claims remain at historically low levels, giving Fed policymakers little reason to fret about the state of the job market as they focus on trying to cool inflation. ... Traders of\n\n[2] Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target (apnews.com)\neconomy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending advanced at a vigorous 3.9% pace. Private investment (excluding housing) surged at a 15.4% rate, reflecting a\n\n[3] U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets By Investing.com (investing.com)\nOil prices fell for a second ... Brent crude futures fell 76 cents, or 0.8%, to $89.89 a barrel by 07:26 GMT, while U.S. West Texas Intermediate futures slipped 43 cents, or 0.5%, to $80.86. Both benchmarks had dropped more than 3% on Wednesday.\n\n[4] Despite higher inflation than expected, experts say economy is growing at healthy clip : NPR (npr.org)\nRevised figures show consumer spending was not quite as strong during that quarter as we thought, but ... Ayers expects to see somewhat slower growth of consumer spending in the final months of the year. But overall, he says 2026 has been pretty solid.\n\n[5] Gasoline tempers monthly US PCE inflation, but price pressures remain elevated By Reuters (investing.com)\nWASHINGTON, Dec 23 (Reuters) - Monthly US inflation slowed as expected in November against the backdrop of lower energy costs, but underlying price pressures persisted, bolstering financial market expectations that the Federal Reserve would raise interest rates again in January. The respite from higher gasoline prices helped households boost spending heading into the holiday season last month, the report from the Commerce Department on Wednesday showed. Resilient consumer spending and businesses aggressively investing in AI are keeping inflation elevated. \"Given the continued upward push for …\n\n[6] U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets (finance.yahoo.com)\nPresident Donald Trump said Washington had no immediate plans for further military action against Iran. Brent crude futures fell 76 cents, or 0.8%, to $89.89 a barrel by 07:26 ... West Texas Intermediate futures slipped 43 cents, or 0.5%, to $80.86.\n\n[7] U.S. core PCE inflation in November rises to highest in last 3 years-Xinhua (english.news.cn)\npersonal income rose 0.3 percent in November, and consumer spending increased 0.4 percent, supported by a stable labor market. Adjusted for inflation, real consumer spending rose 0.3 percent after slipping in October, while the personal saving rate stood\n\n[8] December 24 | Federal Reserve: Core PCE Inflation Reaches 3.4%, January Rate-Hike Expectations Edge Higher · Goodman Macro (goodman-macro.com)\nThe rise in annual core PCE inflation partly reflects a low comparison base a year earlier. ... Eastern Time on December 23, the market-implied probability of another 25-basis-point increase next January had risen to 85% from 82.7% the previous day. The\n\n[9] Neuberger Berman 'Optimistic' About US Inflation in 2027 (analystmarkets.com)\nRobert Dishner, senior portfolio manager and London ... \"We're still optimistic on inflation returning to target towards the end of the next year,\" Dishner tells Bloomberg Television. \"That requires, you know, a little bit of slowdown in growth,\" he adds.\n\n[10] U.S. Core PCE Inflation Rises 3.4%... Hits 3-Year High, Strengthening Case for Further Tightening - The Asia Business Daily (view.asiae.co.kr)\nreal gross domestic product (GDP) growth for the third quarter, released separately that day, was an annualized 4.3% from the previous quarter, unchanged from ... This was well above the 2.2% growth recorded in the second quarter. ... economic growth.",
+  "hash": "90895ed82893517f10a3763b2328b49342c3193ae2e148e56643c3e0b2a83fad",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T13:05:37+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Democrats prepare to put Trump under the microscope",
+    "url": "https://thehill.com/newsletters/morning-report/6300955-trump-braces-democratic-probes/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "Democrats are ramping up their investigations into President Trump and his inner circle as they prepare to take control of Congress in 10 days. Rep. Jamie Raskin (D-Md.), the incoming chair of the House Judiciary Committee, sent letters to several Trump allies seeking to preserve records as part of a broader investigation into a “cottage industry of corruption” under the Trump administration, The Hill’s Rebecca Beitsch reported this week. The letters were sent to six individuals who, according to Raskin, “improperly directed and influenced official governmental action” to benefit their clients. The recipients include two daughters of former White House chief of staff Susie Wiles, Trump’s longtime lawyer Boris Epshteyn and Brad Bondi, the brother of former Attorney General Pam Bondi. Incoming Speaker Hakeem Jeffries (D-N.Y.), meanwhile, announced Wednesday that he will appoint David O’Neil, a former senior Justice Department official, as the House’s general counsel as Democrats prepare to ramp up their oversight of the Trump administration, The Hill’s Sudiksha Kochi reported. “Dave’s substantial legal expertise will be invaluable in supporting our efforts to restore the People’s House as the Article I authority and a check on an out-of-control executive branch,” Jeffries wrote in a statement, thanking O’Neil for “taking on this important position at this critical time in the history of our nation.” The Wall Street Journal, citing people familiar with O’Neil’s plans, reported that he is expected to more than double the size of the chamber’s legal office to more than a dozen people in anticipation of legal battles with the White House. The White House is developing a strategy to stymie Democrats’ investigations by challenging congressional subpoenas in court and tightly controlling which administration officials testify and what information federal agencies release, Reuters reported last week. White House chief of staff Stephen Miller, who could himself face scrutiny over his role in the immigration crackdown, is helping craft the strategy, according to Reuters, with the goal of prolonging legal disputes, potentially until Trump leaves office in January 2029. Politico reported yesterday that Trump allies outside the administration are preparing for the investigations and taking lessons from the Jan. 6, 2021, congressional probe. Former administration officials and conservative groups, according to Politico, are organizing efforts to provide legal representation to Trump officials and push back against Democrats’ allegations. Trump, however, expressed optimism yesterday about his ability to work with the incoming Democratic majorities, saying at a bill signing that he had spoken earlier in the day with Senate Minority Leader Chuck Schumer (D-N.Y.) and Jeffries. “I feel like I’m a ship standing alone in the ocean. I have the power of veto so I can veto everything they do, but I don’t want to veto. I want to negotiate great things for the country, and I believe they do too,” Trump said. NewsNation’s Hannah Brandt reported that Trump and Jeffries had a quick and “forward-looking discussion,” talking about immigration and healthcare, according to a source familiar with the call. They did not get into specifics about the issues, but did talk about meeting in the new year after the new Congress is sworn in on Jan. 3. Democrats have sought to coordinate their investigative efforts across committees, with Jeffries tapping Rep. Joe Neguse (D-Colo.) earlier this month to lead a task force focused on corruption, accountability and litigation. Incoming House Oversight and Government Reform Committee Chair Robert Garcia (D-Calif.) sent his own letters to Trump allies and administration officials last month, previewing investigations into potential conflicts of interest involving the Trump family’s business dealings, the administration’s handling of the Jeffrey Epstein files and its immigration crackdown."
+   },
+   {
+    "title": "White House opens back channel with Democrats as Trump faces new reality",
+    "url": "https://www.washingtonpost.com/politics/2026/12/24/white-house-staff-open-back-channel-democrats-possible-deals/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "White House Chief of Staff Stephen Miller has empowered a handful of West Wing staffers to back-channel with Democrats as the Trump White House explores potential deals with a wary Congress, according to three people familiar with the internal planning. How Democrats will respond to the overture remains uncertain. After two years of President Donald Trump’s ramming GOP priorities through Washington via executive orders, slashing the federal workforce and supercharging a mass-deportation agenda, many Democrats are wary of following his lead — on anything. Democrats intend, first, to introduce a raft of targeted bills in the new Congress as a test."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/24",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "President Trump told Axios in a brief phone interview on Wednesday that while he's still considering resuming major combat operations in Iran, he isn't in a rush to make a decision. - \"I am thinking about it. But nothing urgent. Nothing quick,\" he said."
+   },
+   {
+    "title": "Administration Bigs Ring in Holiday With Wild Mar-a-Lago Fight, DC Gets a New Transpo Chief, and “Makeshift Shooting Range” in Virginia Alarms Neighbors - Washingtonian",
+    "url": "https://washingtonian.com/2026/12/24/ratcliffe-pulte-fight-kim-lucas-makeshift-shooting-range/",
+    "source": "washingtonian.com",
+    "published": "",
+    "excerpt": "CIA Director John Ratcliffe and federal housing official Bill Pulte got into a loud argument at Mar-a-Lago Tuesday night over Pulte’s security clearance, which got yanked after his brief spell serving as the acting director of national intelligence. Ratcli"
+   },
+   {
+    "title": "Trump signs major 5-year farm bill that pushes back SNAP changes by 2 years",
+    "url": "https://www.yahoo.com/news/us/article/the-farm-bill-will-delay-major-changes-to-snap-until-2029-experts-warn-the-hurdles-for-recipients-arent-going-away-155417324.html",
+    "source": "yahoo.com",
+    "published": "",
+    "excerpt": "As well as funding key agricultural programs, the legislation also pushes back by two years the introduction of new rules, ... in July last year, that some experts say could result in cuts to the federal Supplemental Nutrition Assistance Program (SNAP)."
+   },
+   {
+    "title": "Republican trifecta closes with some hits, a few misses and several lost opportunities | Roll Call",
+    "url": "http://rollcall.com/2026/12/24/republican-trifecta-closes-with-some-hits-a-few-misses-and-several-lost-opportunities",
+    "source": "rollcall.com",
+    "published": "",
+    "excerpt": "Last month, voters slammed the lid on Republican control of Washington. As Democrats are set to reclaim the Capitol, Republicans are celebrating the victories they achieved while lamenting how they squandered an opportunity to do more. The final weeks of GOP control offered a snapshot of the previous two years. A final flurry of legislating advanced White House priorities such as sweeping legislation to regulate the use of college athletics’ name, image and likeness era and a major permitting bill. Congress passed the first farm bill in eight years and a ban on the sale of Chinese-made automobiles in its final week, while the Senate confirmed dozens"
+   },
+   {
+    "title": "Inside a Maine factory hurt by Trump’s immigration crackdown, SpaceX explains Ukraine’s Starlink restrictions | AP News",
+    "url": "https://apnews.com/newsletter/morning-wire/december-24-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Read more. ... Ma ... But with a population that is also the oldest in the U.S., it has come to rely on newcomers as a boon to desperate hirers. As the flow of refugees, asylees and other new arrivals slows, managers wonder who will fill future openings."
+   },
+   {
+    "title": "US morning wrap: Judge pauses removals, Trump signs farm bill",
+    "url": "https://crispng.com/us-morning-wrap-december-24-2026/",
+    "source": "crispng.com",
+    "published": "",
+    "excerpt": "District Judge Myong Joun said the pause would allow both sides to submit arguments while ... The case challenges Secretary of State Marco Rubio’s decision last week to make the group eligible for deportation. The pause runs through 8 January."
+   },
+   {
+    "title": "Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown",
+    "url": "https://www.nbcnews.com/news/us-news/winter-storm-us-russia-ukraine-christmas-ceasefire-morning-rundown-rcna616262",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "In the eight years since New Jersey legalized sports betting, a growing number of people have declared bankruptcy, sought mental health treatment and died in gambling-related suicides, the investigation ... State lawmakers have introduced ... Miller"
+   },
+   {
+    "title": "Acting Homeland Security Secretary Chad Wolf is resigning | Just The News",
+    "url": "https://justthenews.com/video/acting-homeland-security-secretary-chad-wolf-resigning",
+    "source": "justthenews.com",
+    "published": "",
+    "excerpt": "# Acting Homeland Security Secretary Chad Wolf is resigning Updated: December 24, 2026 - 12:21am \"I am saddened to take this step, as it was my intention to serve the Department until the end of this Administration,\" Wolf noted in a message to staff."
+   }
+  ],
+  "text": "[1] Democrats prepare to put Trump under the microscope (thehill.com)\nDemocrats are ramping up their investigations into President Trump and his inner circle as they prepare to take control of Congress in 10 days. Rep. Jamie Raskin (D-Md.), the incoming chair of the House Judiciary Committee, sent letters to several Trump allies seeking to preserve records as part of a broader investigation into a “cottage industry of corruption” under the Trump administration, The Hill’s Rebecca Beitsch reported this week. The letters were sent to six individuals who, according to Raskin, “improperly directed and influenced official governmental action” to benefit their …\n\n[2] White House opens back channel with Democrats as Trump faces new reality (washingtonpost.com)\nWhite House Chief of Staff Stephen Miller has empowered a handful of West Wing staffers to back-channel with Democrats as the Trump White House explores potential deals with a wary Congress, according to three people familiar with the internal planning. How Democrats will respond to the overture remains uncertain. After two years of President Donald Trump’s ramming GOP priorities through Washington via executive orders, slashing the federal workforce and supercharging a mass-deportation agenda, many Democrats are wary of following his lead — on anything. Democrats intend, first, to introduce …\n\n[3] Politics & Policy - Axios (axios.com)\nPresident Trump told Axios in a brief phone interview on Wednesday that while he's still considering resuming major combat operations in Iran, he isn't in a rush to make a decision. - \"I am thinking about it. But nothing urgent. Nothing quick,\" he said.\n\n[4] Administration Bigs Ring in Holiday With Wild Mar-a-Lago Fight, DC Gets a New Transpo Chief, and “Makeshift Shooting Range” in Virginia Alarms Neighbors - Washingtonian (washingtonian.com)\nCIA Director John Ratcliffe and federal housing official Bill Pulte got into a loud argument at Mar-a-Lago Tuesday night over Pulte’s security clearance, which got yanked after his brief spell serving as the acting director of national intelligence. Ratcli\n\n[5] Trump signs major 5-year farm bill that pushes back SNAP changes by 2 years (yahoo.com)\nAs well as funding key agricultural programs, the legislation also pushes back by two years the introduction of new rules, ... in July last year, that some experts say could result in cuts to the federal Supplemental Nutrition Assistance Program (SNAP).\n\n[6] Republican trifecta closes with some hits, a few misses and several lost opportunities | Roll Call (rollcall.com)\nLast month, voters slammed the lid on Republican control of Washington. As Democrats are set to reclaim the Capitol, Republicans are celebrating the victories they achieved while lamenting how they squandered an opportunity to do more. The final weeks of GOP control offered a snapshot of the previous two years. A final flurry of legislating advanced White House priorities such as sweeping legislation to regulate the use of college athletics’ name, image and likeness era and a major permitting bill. Congress passed the first farm bill in eight years and a ban on the sale of Chinese-made …\n\n[7] Inside a Maine factory hurt by Trump’s immigration crackdown, SpaceX explains Ukraine’s Starlink restrictions | AP News (apnews.com)\nRead more. ... Ma ... But with a population that is also the oldest in the U.S., it has come to rely on newcomers as a boon to desperate hirers. As the flow of refugees, asylees and other new arrivals slows, managers wonder who will fill future openings.\n\n[8] US morning wrap: Judge pauses removals, Trump signs farm bill (crispng.com)\nDistrict Judge Myong Joun said the pause would allow both sides to submit arguments while ... The case challenges Secretary of State Marco Rubio’s decision last week to make the group eligible for deportation. The pause runs through 8 January.\n\n[9] Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown (nbcnews.com)\nIn the eight years since New Jersey legalized sports betting, a growing number of people have declared bankruptcy, sought mental health treatment and died in gambling-related suicides, the investigation ... State lawmakers have introduced ... Miller\n\n[10] Acting Homeland Security Secretary Chad Wolf is resigning | Just The News (justthenews.com)\n# Acting Homeland Security Secretary Chad Wolf is resigning Updated: December 24, 2026 - 12:21am \"I am saddened to take this step, as it was my intention to serve the Department until the end of this Administration,\" Wolf noted in a message to staff.",
+  "hash": "6b22deb63713db8ef2b3e8e670018d20ce89f4a682bdfec2579a961add1538ed",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T13:05:51+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4025437-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Andrew Garfield says the film 'Artificial' almost didn't have a studio home \"Artificial,\" a film by Oscar-nominated director Luca Guadagnino starring Andrew Garfield as OpenAI CEO Sam Altman, is set for a wide release in US theaters on January 8, 2027, after being dropped by distributor Amazon MGM Studios in June. Speaking to Reuters from New York, Garfield said he did not know why the Amazon-owned studio abandoned the film. ... Chinese movie-goers still hoping to see 'Dune' after Dalai Lama costume clash Fans in China of the \"Dune\" movie trilogy are hoping they will still get to see the last instalment of the popular sci-fi series after ⁠initial screenings were axed over the film's reported links to the Dalai Lama. The premiere and early showings of \"Dune: Part Three\" were scrapped after the film's costume designer said an outfit worn by the protagonist was inspired by the Dalai Lama, the exiled Tibetan spiritual leader and Nobel Peace Prize winner ​whom Beijing sees as a separatist."
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 5:04 a.m. EST | Features | rutlandherald.com",
+    "url": "https://www.rutlandherald.com/features/ap-entertainment/ap-entertainment-summarybrief-at-5-04-a-m-est/article_86efa698-0545-5a11-bc3f-94b237d0f5a0.html",
+    "source": "rutlandherald.com",
+    "published": "",
+    "excerpt": "- Dec 24, 2026 - 2 hrs ago Movie Review: ‘Artificial’ is a tragicomic portrait of progress, betrayal and the birth of OpenAI Yura Borisov portrays OpenAI co-founder Ilya Sutskever in “Artificial,” which opens in limited release on Christmas Day. The film, directed by Luca Guadagnino and written by Simon Rich, is about the founding of the once idealistic nonprofit and how Sam Altman, played by Andrew Garfield, became its face. In her review for The Associated Press, film writer Lindsey Bahr writes that “where ‘The Social Reckoning’ felt heavy-handed and like yesterday’s news, ‘Artificial’ feels urgent, a rare film that captures the paradigm shift we’re living through in vibrant, undeniable color.” “Artificial” is rated PG-13 and will be in theaters nationwide in January. 6 major revelations from Apple TV's Justin Timberlake docuseries NEW YORK (AP) — Apple TV's Justin Timberlake docuseries has wrapped up, covering his journey from NSYNC fame to solo success and controversies. The series reveals Timberlake's struggles with early trauma, including sexual abuse at age 3. It also delves into his issues with alcohol, leading to a 2024 DUI arrest. Notably absent from interviews are Britney Spears and NSYNC's JC Chasez, though both are discussed. Timberlake addresses his past with Spears and the infamous 2004 Super Bowl incident with Janet Jackson. The series also explores race and Timberlake's “Man of the Woods” album amid cultural tensions. ... Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96 Clint Eastwood has died of natural causes at age 96. The lean, laconic Hollywood giant starred in such films as “Dirty Harry” and “A Fistful of Dollars.” He later had an Oscar-winning run as the director of “Unforgiven,” “Million Dollar Baby” and other anguished stories of violence and vengeance and earned some of the best reviews of his career in his 90s"
+   },
+   {
+    "title": "Today's entertainment wrap | Nine.com.au",
+    "url": "https://www.nine.com.au/entertainment/videos/todays-entertainment-wrap/cmy0k5ylv001m0hmhkz6uw8sc",
+    "source": "nine.com.au",
+    "published": "",
+    "excerpt": "Zoe Sugg, aka Zoella, returns to social media after a year away ... Bloodaxe - Official trailer for new Vikings spin-off ... Nick Cannon reveals how much it costs to support his ... Britney Spears breaks silence on Justin Timberlake documentary"
+   },
+   {
+    "title": "Entertainment News Today (Dec 24): Listen to Dijon’s New Compilation Album Unfinished Bizness (2023i",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "## Top stories - Listen to Dijon’s New Compilation Album Unfinished Bizness (2023ish-2025) Pitchfork - THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH Is Now Streaming Netflix - Stillz Reveals 'Homeless' Album Collaborations With Bad Bunny, Karol G and More"
+   },
+   {
+    "title": "December 24, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/24/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### Lizzo undergoes hair transplant after blaming ‘irresponsible’ stylist for hair loss December 24, 2026 | 5:20am The “Truth Hurts” singer, 38, revealed she underwent the procedure to treat traction alopecia. ... ### Bruce Willis can no longer say"
+   },
+   {
+    "title": "Songwire Daily · Thursday, December 24, 2026",
+    "url": "https://songwire.net/edition/2026-12-24",
+    "source": "songwire.net",
+    "published": "",
+    "excerpt": "### Wham! are in the running for the 2026 UK Christmas Number One with \"Last Christmas\" Wham!'s 1984 hit Christmas single \"Last Christmas\" has been named as the leading holiday track for UK,'s 75th Official Christmas Number One, as reported in the latest update from Official Charts."
+   },
+   {
+    "title": "Revealed: One of 2026's biggest blockbusters used AI to save money on reshoots | Euronews",
+    "url": "https://www.euronews.com/2026/12/24/revealed-one-of-2026s-biggest-blockbusters-used-ai-to-save-money-on-reshoots",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "By David Mouriquand Published on 24 December 2026 - 9:39 GMT+1 ## One of 2026's biggest blockbusters has kept a secret from moviegoers: 'Michael', the critically panned but box office-dominating Michael Jackson biopic, used AI extensively. ... As revealed by Deadline, studio Lionsgate enlisted the recently closed AI dubbing company Flawless to redub scenes and change dialogue rather than having to reshoot. This was reportedly done in the film's first two acts after the ending was changed. Indeed, Lionsgate spent up to $15 million on reshoots to remove any references to child abuse allegations against Michael Jackson. These had to be cut from the film after attorneys for the Jackson estate located a clause in a settlement with Jordan Chandler, one of Jackson's accusers in 1993, that said he could not be depicted or mentioned in any film. The allegations by Chandler, who was 13 at the time he met Jackson, led to the Los Angeles Police Department's criminal investigation into Jackson. A financial settlement was reached in early 1994, which Jackson and his lawyers clarified was not an admission of guilt. The film was supposed to address the multiple allegations of child sexual abuse that followed Jackson for the rest of his life. This forced director Antoine Fuqua to create a new narrative arc - without wanting to reshoot the relevant scenes. With the full consent of his cast, Lionsgate and Fuqua turned to Flawless. Deadline say they learned of Flawless’s involvement in the film while investigating the company’s recent closure. The publication cites two ex-Flawless employees, who confirmed that the AI startup worked on Michael. Flawless, which has since shut down, was purposely not credited. The film’s producers have not yet commented on the claims."
+   },
+   {
+    "title": "Entertainment News, December 24, 2026",
+    "url": "https://www.aceshowbiz.com/news/detail/2026-12-24.html",
+    "source": "aceshowbiz.com",
+    "published": "",
+    "excerpt": "### Davido Headlines Flytime Fest With ... - Thu Dec 24, 2026, 8:22 AM GMT Davido headlined Flytime Fest in Lagos on December 22 with a surprise Burna Boy appearance, while Latto jumped out of a birthday cake and Sexyy Red performed in all-red looks."
+   },
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "## Sara Ali Khan calls portrayal of Rinku in ‘Atrangi Re’, psychologically fulfilling experience on film’s 5th anniversary ... Mumbai, Dec 24 (IANS) As her streaming film ‘Atrangi Re’ clocks 5 years of its release, actress Sara Ali Khan has reflected on"
+   },
+   {
+    "title": "Entertainment News | ArcaMax Publishing",
+    "url": "https://www.arcamax.com/entertainment/entertainmenttoday/",
+    "source": "arcamax.com",
+    "published": "",
+    "excerpt": "## George Michael's former publicist 'conflicted' over idea of hologram show Entertainment / ... George Michael's former publicist is \"conflicted\" about the idea of bringing the Wham! legend back to audiences digitally through a hologram show."
+   }
+  ],
+  "text": "[1] Reuters Entertainment News Summary | International (devdiscourse.com)\nAndrew Garfield says the film 'Artificial' almost didn't have a studio home \"Artificial,\" a film by Oscar-nominated director Luca Guadagnino starring Andrew Garfield as OpenAI CEO Sam Altman, is set for a wide release in US theaters on January 8, 2027, after being dropped by distributor Amazon MGM Studios in June. Speaking to Reuters from New York, Garfield said he did not know why the Amazon-owned studio abandoned the film. ... Chinese movie-goers still hoping to see 'Dune' after Dalai Lama costume clash Fans in China of the \"Dune\" movie trilogy are hoping they will still get to see the last …\n\n[2] AP Entertainment SummaryBrief at 5:04 a.m. EST | Features | rutlandherald.com (rutlandherald.com)\n- Dec 24, 2026 - 2 hrs ago Movie Review: ‘Artificial’ is a tragicomic portrait of progress, betrayal and the birth of OpenAI Yura Borisov portrays OpenAI co-founder Ilya Sutskever in “Artificial,” which opens in limited release on Christmas Day. The film, directed by Luca Guadagnino and written by Simon Rich, is about the founding of the once idealistic nonprofit and how Sam Altman, played by Andrew Garfield, became its face. In her review for The Associated Press, film writer Lindsey Bahr writes that “where ‘The Social Reckoning’ felt heavy-handed and like yesterday’s news, ‘Artificial’ …\n\n[3] Today's entertainment wrap | Nine.com.au (nine.com.au)\nZoe Sugg, aka Zoella, returns to social media after a year away ... Bloodaxe - Official trailer for new Vikings spin-off ... Nick Cannon reveals how much it costs to support his ... Britney Spears breaks silence on Justin Timberlake documentary\n\n[4] Entertainment News Today (Dec 24): Listen to Dijon’s New Compilation Album Unfinished Bizness (2023i (todayin.email)\n## Top stories - Listen to Dijon’s New Compilation Album Unfinished Bizness (2023ish-2025) Pitchfork - THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH Is Now Streaming Netflix - Stillz Reveals 'Homeless' Album Collaborations With Bad Bunny, Karol G and More\n\n[5] December 24, 2026 | News Headlines | Page Six (pagesix.com)\n### Lizzo undergoes hair transplant after blaming ‘irresponsible’ stylist for hair loss December 24, 2026 | 5:20am The “Truth Hurts” singer, 38, revealed she underwent the procedure to treat traction alopecia. ... ### Bruce Willis can no longer say\n\n[6] Songwire Daily · Thursday, December 24, 2026 (songwire.net)\n### Wham! are in the running for the 2026 UK Christmas Number One with \"Last Christmas\" Wham!'s 1984 hit Christmas single \"Last Christmas\" has been named as the leading holiday track for UK,'s 75th Official Christmas Number One, as reported in the latest update from Official Charts.\n\n[7] Revealed: One of 2026's biggest blockbusters used AI to save money on reshoots | Euronews (euronews.com)\nBy David Mouriquand Published on 24 December 2026 - 9:39 GMT+1 ## One of 2026's biggest blockbusters has kept a secret from moviegoers: 'Michael', the critically panned but box office-dominating Michael Jackson biopic, used AI extensively. ... As revealed by Deadline, studio Lionsgate enlisted the recently closed AI dubbing company Flawless to redub scenes and change dialogue rather than having to reshoot. This was reportedly done in the film's first two acts after the ending was changed. Indeed, Lionsgate spent up to $15 million on reshoots to remove any references to child abuse allegations …\n\n[8] Entertainment News, December 24, 2026 (aceshowbiz.com)\n### Davido Headlines Flytime Fest With ... - Thu Dec 24, 2026, 8:22 AM GMT Davido headlined Flytime Fest in Lagos on December 22 with a surprise Burna Boy appearance, while Latto jumped out of a birthday cake and Sexyy Red performed in all-red looks.\n\n[9] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\n## Sara Ali Khan calls portrayal of Rinku in ‘Atrangi Re’, psychologically fulfilling experience on film’s 5th anniversary ... Mumbai, Dec 24 (IANS) As her streaming film ‘Atrangi Re’ clocks 5 years of its release, actress Sara Ali Khan has reflected on\n\n[10] Entertainment News | ArcaMax Publishing (arcamax.com)\n## George Michael's former publicist 'conflicted' over idea of hologram show Entertainment / ... George Michael's former publicist is \"conflicted\" about the idea of bringing the Wham! legend back to audiences digitally through a hologram show.",
+  "hash": "2efe4802345e9df295b874180601b7d7901013de24778a9e5b2bcc984f3b42b5",
+  "notes": []
+ }
+}
