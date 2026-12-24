@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-24T05:04:29+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T05:04:29+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Kyodo News Digest: Dec. 24",
+    "url": "https://english.kyodonews.net/articles/-/95451",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "TOKYO - Japan's parliament on Wednesday enacted a law to cut 31 proportional representation seats in the House of Representatives, the largest such reduction since World War II, amid resistance from many opposition parties as an 80-day extraordinary Diet"
+   },
+   {
+    "title": "World - Axios",
+    "url": "https://www.axios.com/world/2026/12/24",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## SpaceX admits to throttling Ukraine's Starlink, hampering its defenses ... Elon Musk's SpaceX has admitted to throttling the Ukrainian military's Starlink connection, two months after the restrictions were first put in place. Why it matters: SpaceX's statement on Wednesday provided long-sought insight into a decision by a company that disrupted Ukraine's defenses against Russian attacks. ... and China had agreed to extend their trade truce through July 10."
+   },
+   {
+    "title": "Daily World Briefing, Dec. 24-Xinhua",
+    "url": "https://english.news.cn/20261224/be89ff48e77f467ca043ad6b104b1e8f/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "\"A ceasefire has been introduced in the zone of the special military operation in Ukraine from 00:01 Moscow time on December 24 to 00:01 Moscow time on December 26, 2026,\" the ministry said in a statement. The ministry added that it had instructed troops"
+   },
+   {
+    "title": "Reuters World News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4025379-reuters-world-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Ukraine told the Trump administration it was willing to extend its ceasefire with Russia beyond January 8, Ukrainian President Volodymyr Zelenskiy said in an interview with Axios on Wednesday. \"If it's possible to continue, we are all ready,\" Zelenskiy"
+   },
+   {
+    "title": "Globe at a glance: From PM Modi meets flydubai pilot to UN gets first woman caretaker chief",
+    "url": "https://www.firstpost.com/world/globe-at-a-glance-from-pm-modi-meets-flydubai-pilot-to-un-gets-first-woman-caretaker-chief-14068678.html",
+    "source": "firstpost.com",
+    "published": "",
+    "excerpt": "PM Modi meets flydubai pilot: Prime Minister Narendra Modi met flydubai Captain Smit Machchhar, who allegedly foiled a co-pilot's attempt to crash a Dubai-Tel Aviv flight, saving 174 passengers. PM Modi praised his courage in a social media post, calling"
+   },
+   {
+    "title": "AP Top Stories December 24 | AP News",
+    "url": "https://apnews.com/video/ap-top-stories-december-24-e914d2df76a9407b8061f3b9d53d05f7",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Here’s the latest for Wednesday, Dec. 24: Large earthquake strikes Taiwan; Putin addresses Russia’s upper house at plenary meeting; Crews in Pennsylvania survey damage after nursing home explosion; Hundreds attend Pope’s Christmas Eve Mass ... Here’s"
+   },
+   {
+    "title": "The Hindu Morning Digest: December 24, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-24-2026/article71850530.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Coal mine tragedy: NHRC issues notices to Coal Ministry, West Bengal government, ECL CMD, DG Mines Safety The NHRC has issued notices to the coal ministry, the West Bengal government, Eastern Coalfields Limited authorities and the Directorate General of Mines Safety in connection with the mine tragedy near Asansol in Bengal, saying it took cognisance of a complaint alleging “negligence” by mining authorities that resulted in the death of 42 workers."
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 24, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-24-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "## Missile attacks kill 20 in Ukraine before Christmas ceasefire Russia launched missiles and drones at Ukraine’s capital, Kyiv, and other major cities on Dec 23 just hours before a Christmas ceasefire began, after a heavy night of attacks that killed at"
+   },
+   {
+    "title": "Morning Briefing: 5 Things to Know Today — Thursday, December 24, 2026",
+    "url": "https://amk.news/article/morning-briefing-2026-12-24",
+    "source": "amk.news",
+    "published": "",
+    "excerpt": "- A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday after a massive missile barrage killed at least 20 ... - Legendary actor and director Clint Eastwood passed away at his California home on Tuesday at the age of 96."
+   },
+   {
+    "title": "Archive 24 December 2026 – Top News – Global",
+    "url": "https://top-news.org/en/archive/2026-12-24",
+    "source": "top-news.org",
+    "published": "",
+    "excerpt": "### New farm bill to bring vital support to Georgia farmers and families, delays SNAP cost increase A ... ### Three dead, three injured in Texas warehouse collapse An official with Webb County Sheriff said the warehouse fell “in a matter of seconds.”"
+   }
+  ],
+  "text": "[1] Kyodo News Digest: Dec. 24 (english.kyodonews.net)\nTOKYO - Japan's parliament on Wednesday enacted a law to cut 31 proportional representation seats in the House of Representatives, the largest such reduction since World War II, amid resistance from many opposition parties as an 80-day extraordinary Diet\n\n[2] World - Axios (axios.com)\n## SpaceX admits to throttling Ukraine's Starlink, hampering its defenses ... Elon Musk's SpaceX has admitted to throttling the Ukrainian military's Starlink connection, two months after the restrictions were first put in place. Why it matters: SpaceX's statement on Wednesday provided long-sought insight into a decision by a company that disrupted Ukraine's defenses against Russian attacks. ... and China had agreed to extend their trade truce through July 10.\n\n[3] Daily World Briefing, Dec. 24-Xinhua (english.news.cn)\n\"A ceasefire has been introduced in the zone of the special military operation in Ukraine from 00:01 Moscow time on December 24 to 00:01 Moscow time on December 26, 2026,\" the ministry said in a statement. The ministry added that it had instructed troops\n\n[4] Reuters World News Summary | International (devdiscourse.com)\nUkraine told the Trump administration it was willing to extend its ceasefire with Russia beyond January 8, Ukrainian President Volodymyr Zelenskiy said in an interview with Axios on Wednesday. \"If it's possible to continue, we are all ready,\" Zelenskiy\n\n[5] Globe at a glance: From PM Modi meets flydubai pilot to UN gets first woman caretaker chief (firstpost.com)\nPM Modi meets flydubai pilot: Prime Minister Narendra Modi met flydubai Captain Smit Machchhar, who allegedly foiled a co-pilot's attempt to crash a Dubai-Tel Aviv flight, saving 174 passengers. PM Modi praised his courage in a social media post, calling\n\n[6] AP Top Stories December 24 | AP News (apnews.com)\nHere’s the latest for Wednesday, Dec. 24: Large earthquake strikes Taiwan; Putin addresses Russia’s upper house at plenary meeting; Crews in Pennsylvania survey damage after nursing home explosion; Hundreds attend Pope’s Christmas Eve Mass ... Here’s\n\n[7] The Hindu Morning Digest: December 24, 2026 - The Hindu (thehindu.com)\n#### Coal mine tragedy: NHRC issues notices to Coal Ministry, West Bengal government, ECL CMD, DG Mines Safety The NHRC has issued notices to the coal ministry, the West Bengal government, Eastern Coalfields Limited authorities and the Directorate General of Mines Safety in connection with the mine tragedy near Asansol in Bengal, saying it took cognisance of a complaint alleging “negligence” by mining authorities that resulted in the death of 42 workers.\n\n[8] While You Were Sleeping: 5 stories you might have missed, Dec 24, 2026 | The Straits Times (straitstimes.com)\n## Missile attacks kill 20 in Ukraine before Christmas ceasefire Russia launched missiles and drones at Ukraine’s capital, Kyiv, and other major cities on Dec 23 just hours before a Christmas ceasefire began, after a heavy night of attacks that killed at\n\n[9] Morning Briefing: 5 Things to Know Today — Thursday, December 24, 2026 (amk.news)\n- A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday after a massive missile barrage killed at least 20 ... - Legendary actor and director Clint Eastwood passed away at his California home on Tuesday at the age of 96.\n\n[10] Archive 24 December 2026 – Top News – Global (top-news.org)\n### New farm bill to bring vital support to Georgia farmers and families, delays SNAP cost increase A ... ### Three dead, three injured in Texas warehouse collapse An official with Webb County Sheriff said the warehouse fell “in a matter of seconds.”",
+  "hash": "882c9e1dea19b74e72087d9185b451632bc62466dc2edec7d6650786fdca5f45",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T05:04:42+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "url": "https://apnews.com/article/consumer-spending-inflation-tariff-layoffs-0024a851f47057354a90936febbffbc7",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "economy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending ... Private investment (excluding housing) surged at a 15.4% rate, reflecting a boom in artificial intelligence."
+   },
+   {
+    "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip : NPR",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "Revised figures show consumer spending was not quite as strong during that quarter as we thought, but higher business investment and exports made up for ... Ayers expects to see somewhat slower growth of consumer spending in the final months of the year."
+   },
+   {
+    "title": "Core PCE inflation hits 3-year high as Fed weighs more rate hikes - The Washington Post",
+    "url": "https://www.washingtonpost.com/business/2026/12/23/core-pce-inflation-hits-3-year-high-fed-weighs-more-rate-hikes/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The measure, known as core inflation, rose 3.4 percent from a year earlier, up from 3.3 ... Falling gas prices have brought some relief, with drivers paying an average of $3.36 per gallon, according to AAA, down more than a dollar from this year’s peak."
+   },
+   {
+    "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated By Reuters",
+    "url": "https://www.investing.com/news/economy-news/monthly-us-inflation-slows-as-expected-in-november-5102424",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 23 (Reuters) - Monthly US inflation slowed as expected in November against the backdrop of lower energy costs, but underlying price pressures persisted, bolstering financial market expectations that the Federal Reserve would raise interest rates again in January. The respite from higher gasoline prices helped households boost spending heading into the holiday season last month, the report from the Commerce Department on Wednesday showed. Resilient consumer spending and businesses aggressively investing in AI are keeping inflation elevated. \"Given the continued upward push for non-energy price areas, there will be pressure on the Fed to hike rates further in early 2027,\" said Ben Ayers, senior economist at Nationwide. \"We expect two additional 25-basis-point increases in the first quarter as the Fed looks to control downstream impacts from the recent surge in energy costs.\" The Personal Consumption Expenditures Price Index edged up 0.1%, or 0.06% before rounding, last month after increasing 0.3% in October, the Commerce Department’s Bureau of Economic Analysis said. PCE inflation was restrained by a 7.9% drop in gasoline prices. Oil prices in November marked their first monthly drop since June as Middle East producers pressed ahead with crude exports despite the ongoing conflict. Food prices increased 0.4% for a second straight month in November. In the 12 months through November, PCE inflation advanced 3.8% after rising 3.9% in October. Excluding the volatile food and energy components, the PCE Price Index climbed 0.2% last month, in line with expectations, after increasing 0.3% in October. Before rounding, the so-called core PCE inflation rose 0.246%. \"From a distance, the inflation data do not look bad,\" said Stephen Stanley, chief US economist at Santander US Capital Markets. \"On closer examination, however, the data are not good. One might say that we escaped by the skin of our teeth.\" Core PCE inflation was tempered by a 0.6% decline in the prices of long-lasting manufactured goods after they rose 0.4% in October. Durable goods prices were depressed by drops in the costs of automobiles and parts as well as recreational goods and vehicles. But prices of other durable goods shot up 1.4%. The cost of services increased 0.3% for a second consecutive month amid rises in the prices of housing and utilities, as well as transportation services, including airfares, which rebounded 0.8%. The cost of services at restaurants, bars, motels and hotels jumped 0.8%. Prices for recreation services rose 0.5%. The cost of financial services and insurance also increased, as did other services. Core PCE inflation increased 3.4% year-on-year in November, the largest gain since November 2023, after advancing 3.3% in October. It was running at a 3.7% annualized pace in the last three months. The US central bank tracks the PCE price measures for its 2% inflation target. Financial markets saw an 85.0% chance of a quarter-point rate hike at the Fed’s January 26-27 policy meeting from the current 4.00%-4.25% range, CME’s FedWatch tool showed. The Fed raised its benchmark overnight interest rate twice this year. Economists attributed some of the stickiness in core inflation to businesses not passing on lower energy costs to consumers. \"The data in hand do not offer evidence that inflation is returning to target at sufficient speed,\" said Pooja Sriram, an economist at Barclays. ... Despite inflation raising the cost of living and eroding confidence in the economy, consumers continued to spend, in part thanks to the retreat in gasoline prices. Consumer spending, which accounts for more than two-thirds of economic activity, rose 0.4% last month after gaining 0.2% in October, the BEA said. Spending, which has been supported by a stable labor market and earlier stock market gains, increased 0.3% after adjusting for inflation. So-called real consumer spending dipped 0.1% in October. Economists expect a moderation in the fourth quarter, reflecting the fading boost from generous tax refunds earlier this year, a tech-led stock market selloff and the need by households to beef up savings. Personal income increased 0.3% after surging 0.8% in October. Income at households’ disposal after accounting for inflation and taxes rose 0.3% after increasing 0.5% in October. Consumers saved less and tapped their nest eggs. The saving rate eased to 4.2% from 4.3% in October. \"Consumers are still spending, but they have less financial breathing room to sustain the recent strong momentum,\" said Lydia Boussour, senior economist at EY-Parthenon. The anticipated slowdown in spending will curb economic growth in the fourth quarter. That was reinforced by a separate report from the Commerce Department’s Census Bureau showing an unexpected 1.5% decline in November in non-defense capital goods orders excluding aircraft, a closely watched proxy for business spending. These so-called core capital goods orders surged 1.1% in October. Economists had expected core capital goods orders would increase 0.7%. ... Business spending on equipment has notched three straight quarters of double-digit growth, powered by investment in AI."
+   },
+   {
+    "title": "U.S. core PCE inflation in November rises to highest in last 3 years-Xinhua",
+    "url": "https://english.news.cn/northamerica/20261224/b3b8125eeb8742049ef2962b36b5fbab/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Adjusted for inflation, real consumer spending rose 0.3 percent after slipping in October, while the personal saving rate ... Economists attributed some of the stickiness in core inflation to businesses not passing lower energy costs on to consumers."
+   },
+   {
+    "title": "December 24 | Federal Reserve: Core PCE Inflation Reaches 3.4%, January Rate-Hike Expectations Edge Higher · Goodman Macro",
+    "url": "https://www.goodman-macro.com/en/articles/20261224-fed/",
+    "source": "goodman-macro.com",
+    "published": "",
+    "excerpt": "Eastern Time on December 23, the market-implied probability of another 25-basis-point increase next January had risen to 85% from 82.7% the previous day. The move was modest and mainly reinforced the market’s existing expectation of a further increase."
+   },
+   {
+    "title": "U.S. Core Inflation Hits Three-Year High, Fueling Fed Rate Hike Expectations",
+    "url": "https://www.chosun.com/english/market-money-en/2026/12/24/SXPPRRREXFGIZH6R5UZNUFDWTY/",
+    "source": "chosun.com",
+    "published": "",
+    "excerpt": "Real personal consumption expenditures, which ... Also released separately that day, the finalized figure for U.S. third-quarter gross domestic product (GDP) growth came in at an annualized 4.3% from the previous quarter, matching the preliminary estimate."
+   },
+   {
+    "title": "Sticky Inflation, Tough Choices: US Inflation at 3.8% Keeps Federal Reserve Under Pressure | WowNews24x7",
+    "url": "https://www.wownews24x7.com/market-news/sticky-inflation-tough-choices-us-inflation-at-38-keeps-federal-reserve-under-pressure",
+    "source": "wownews24x7.com",
+    "published": "",
+    "excerpt": "Household outlays on gasoline and other energy ... Annual CPI still stood at 3.7% in November, with energy up 13.9% over 12 months and core CPI at 2.9%. October's annual CPI figure was never published after a prior federal shutdown blocked collection."
+   },
+   {
+    "title": "WRAPUP 2-Gasoline tempers monthly US PCE inflation, but price pressures remain elevated | International",
+    "url": "https://www.devdiscourse.com/article/international/4025326-wrapup-2-gasoline-tempers-monthly-us-pce-inflation-but-price-pressures-remain-elevated",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "The US central bank tracks the PCE price measures for its 2% inflation target. Financial markets saw an 85.0% chance of a quarter-point rate hike at the Fed's January 26-27 policy meeting from the current 4.00%-4.25% range, CME's FedWatch tool showed."
+   },
+   {
+    "title": "GMT EIGHT - Latest - Federal Reserve's Hammack calls for continued interest rate hikes, inflation risks persist.",
+    "url": "https://gmteight.com/flash/detail/1552503",
+    "source": "gmteight.com",
+    "published": "",
+    "excerpt": "In an interview with Barron's, Hammack warned that despite higher bond yields, current monetary policy is still not restrictive enough. She favors smaller, more frequent rate hikes but is open on the timing of ... . \"The economy needs further tightening.\""
+   }
+  ],
+  "text": "[1] Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target (apnews.com)\neconomy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending ... Private investment (excluding housing) surged at a 15.4% rate, reflecting a boom in artificial intelligence.\n\n[2] Despite higher inflation than expected, experts say economy is growing at healthy clip : NPR (npr.org)\nRevised figures show consumer spending was not quite as strong during that quarter as we thought, but higher business investment and exports made up for ... Ayers expects to see somewhat slower growth of consumer spending in the final months of the year.\n\n[3] Core PCE inflation hits 3-year high as Fed weighs more rate hikes - The Washington Post (washingtonpost.com)\nThe measure, known as core inflation, rose 3.4 percent from a year earlier, up from 3.3 ... Falling gas prices have brought some relief, with drivers paying an average of $3.36 per gallon, according to AAA, down more than a dollar from this year’s peak.\n\n[4] Gasoline tempers monthly US PCE inflation, but price pressures remain elevated By Reuters (investing.com)\nWASHINGTON, Dec 23 (Reuters) - Monthly US inflation slowed as expected in November against the backdrop of lower energy costs, but underlying price pressures persisted, bolstering financial market expectations that the Federal Reserve would raise interest rates again in January. The respite from higher gasoline prices helped households boost spending heading into the holiday season last month, the report from the Commerce Department on Wednesday showed. Resilient consumer spending and businesses aggressively investing in AI are keeping inflation elevated. \"Given the continued upward push for …\n\n[5] U.S. core PCE inflation in November rises to highest in last 3 years-Xinhua (english.news.cn)\nAdjusted for inflation, real consumer spending rose 0.3 percent after slipping in October, while the personal saving rate ... Economists attributed some of the stickiness in core inflation to businesses not passing lower energy costs on to consumers.\n\n[6] December 24 | Federal Reserve: Core PCE Inflation Reaches 3.4%, January Rate-Hike Expectations Edge Higher · Goodman Macro (goodman-macro.com)\nEastern Time on December 23, the market-implied probability of another 25-basis-point increase next January had risen to 85% from 82.7% the previous day. The move was modest and mainly reinforced the market’s existing expectation of a further increase.\n\n[7] U.S. Core Inflation Hits Three-Year High, Fueling Fed Rate Hike Expectations (chosun.com)\nReal personal consumption expenditures, which ... Also released separately that day, the finalized figure for U.S. third-quarter gross domestic product (GDP) growth came in at an annualized 4.3% from the previous quarter, matching the preliminary estimate.\n\n[8] Sticky Inflation, Tough Choices: US Inflation at 3.8% Keeps Federal Reserve Under Pressure | WowNews24x7 (wownews24x7.com)\nHousehold outlays on gasoline and other energy ... Annual CPI still stood at 3.7% in November, with energy up 13.9% over 12 months and core CPI at 2.9%. October's annual CPI figure was never published after a prior federal shutdown blocked collection.\n\n[9] WRAPUP 2-Gasoline tempers monthly US PCE inflation, but price pressures remain elevated | International (devdiscourse.com)\nThe US central bank tracks the PCE price measures for its 2% inflation target. Financial markets saw an 85.0% chance of a quarter-point rate hike at the Fed's January 26-27 policy meeting from the current 4.00%-4.25% range, CME's FedWatch tool showed.\n\n[10] GMT EIGHT - Latest - Federal Reserve's Hammack calls for continued interest rate hikes, inflation risks persist. (gmteight.com)\nIn an interview with Barron's, Hammack warned that despite higher bond yields, current monetary policy is still not restrictive enough. She favors smaller, more frequent rate hikes but is open on the timing of ... . \"The economy needs further tightening.\"",
+  "hash": "c594280f7119c0af2ed810d6c88c8909b701aeca1d84854ae3b5f4b96917a17a",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T05:04:53+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/24",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "President Trump told Axios in a brief phone interview on Wednesday that while he's still considering resuming major combat operations in Iran, he isn't in a rush to make a decision. - \"I am thinking about it. But nothing urgent. Nothing quick,\" he said."
+   },
+   {
+    "title": "Reuters US Domestic News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4025380-reuters-us-domestic-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Democrats demand answers on Trump overhaul of US ... Two senior Democratic lawmakers on Wednesday called on the Trump administration to halt a sweeping reorganization of four federal agencies that oversee public lands, wildlife and national parks, demanding more information about changes they said would affect nearly 8,800 employees. In a letter to Interior Secretary Doug Burgum, Senator Jeff Merkley of Oregon and Representative Chellie Pingree of Maine, the top Democrats on congressional subcommittees overseeing Interior Department funding, said the changes would require congressional review, public engagement and tribal consultation. They requested detailed implementation plans and urged Burgum not to proceed until Congress had reviewed the proposals."
+   },
+   {
+    "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – as it happened | Trump administration | The Guardian",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "The Justice Department is seeking an unredacted copy of Texas’s voter roll, as it probes whether residents were ... During the midterms, Democrats won every statewide post in Texas, dealing a historic blow to the GOP’s decades-long stronghold."
+   },
+   {
+    "title": "US judge halts Trump administration’s bid to expel Somali refugees | Migration News | Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees",
+    "source": "aljazeera.com",
+    "published": "",
+    "excerpt": "By Al Jazeera Staff and AP Published On 24 Dec 2026 24 Dec 2026 A federal judge in the United States has temporarily halted a push by President Donald Trump’s administration to deport more than 4,400 Somali refugees, a day after a top immigration official told them to leave by February 15 or face immediate deportation. In a brief order issued on Wednesday, Boston-based US District Judge Myong Joun granted an administrative stay blocking the directive – which was first announced on Friday by Secretary of State Marco Rubio – through at least January 8 in order to give the court time to weigh a broader constitutional challenge. Rubio had leaned on a seldom-used section of the Immigration and Nationality Act (INA) to declare that Somali refugees who lack permanent residency, or green cards, posed “serious adverse foreign policy consequences” to the US. He offered no evidence of the alleged consequences. On the same day, Assistant Secretary of State Dylan Johnson claimed that a “persistent terrorist threat emanates from Somalia’s territory” and argued that the East African country “remains a destination for individuals attempting to join terrorist groups that threaten the national security of the United States”. He did not cite any supporting intelligence or data either. The legal intervention by Judge Joun comes in response to a sweeping lawsuit filed on Tuesday in Massachusetts by three advocacy groups – African Communities Together, the International Institute of New England and Church World Service – arguing that the government cannot lawfully target an entire class of vetted refugees for mass expulsion based solely on nationality grounds. Ghita Schwarz, senior director of US litigation at the International Refugee Assistance Project (IRAP) – which is co-representing the three plaintiff advocacy groups alongside Democracy Forward – welcomed the stay by District Judge Joun. She said she was grateful that the court “recognized the immediate threat posed by this baseless attack on Somali refugees”. Federal officials have defended the directive as a matter of national security and democratic mandate. Trump’s new chief of staff, Stephen Miller, criticised the ruling on X, saying: “A system which says Americans cannot vote to reclaim their homes is not a democracy.” He added: “The ‘refugees’ will go back.” The stay order came after Secretary of the Department of Homeland Security (DHS) Markwayne Mullin issued an ultimatum, ordering all Somali nationals with refugee status to leave the US by February 15. Otherwise, they face “immediate deportation and removal”, he said. The White House has said more than 4,440 Somali nationals are set to be impacted by the directive. The advocacy groups seeking to overturn the removal order described the Trump administration’s rationale as pretextual. They contended that the December 18 White House fact sheet – outlining the administration’s justification for the impending expulsion blitz – incorrectly claimed Somali refugees “cannot be screened or vetted properly”, arguing that the Somali government had “lost control of large parts of its own country”. The groups pushed back against the premise, insisting that the refugees were lawfully admitted after exhaustive security screenings, and pinned their lack of green cards on the administration’s own US Citizenship and Immigration Services (USCIS) adjustment freeze in late 2025. “What’s happening here is an absurd catch 22. The administration has frozen green card applications submitted by thousands of refugees. Now, it is threatening to deport these Somali refugees precisely because they don’t have green cards,” said Aaron Reichlin-Melnick, senior fellow at the American Immigration Council. The lawsuit also maintains that no provision of the INA or any other federal law empowers the secretary of state to declare an entire nationality deportable en masse without individualised assessments. If the administration succeeds in lifting the court-ordered pause, it still remains unclear whether DHS plans to deport the targeted refugees directly to Somalia or rely on third-country removal agreements the administration has struck with more than 30 nations, a practice currently before the Supreme Court. Since October 2022, the US has admitted roughly 8,600 Somali refugees, according to data from Global Refuge, a leading resettlement organisation."
+   },
+   {
+    "title": "Trump Signs $1.4T Farm Bill, Issues SNAP Fraud Order | 2026 | The Political Group",
+    "url": "https://www.thepoliticalgroup.com/news/trumps-14-trillion-farm-bill-signing-sets-the-stage-for-a-contentious-power-shif",
+    "source": "thepoliticalgroup.com",
+    "published": "",
+    "excerpt": "The five-year Farm, Food and National Security Act of 2026 reauthorizes federal farm programs through 2031, raises farm loan limits, permits year-round sales of E15 ethanol gasoline, and delays for two years certain changes that would shift some SNAP"
+   },
+   {
+    "title": "Politics Desk: War Powers pressure builds as Iran resolutions stall; 9-justice amendment falls | Apprised.news",
+    "url": "https://apprised.news/desk/pressure/2026-12-24",
+    "source": "apprised.news",
+    "published": "",
+    "excerpt": "AI-generated analysis from ... Multiple House concurrent resolutions directing removal of U.S. forces from Iran hostilities remain referred to Foreign Affairs ... 75 gained procedural traction via unanimous consent for potential floor consideration."
+   },
+   {
+    "title": "Local Wire: Trump signs farm bill and weakens SNAP food assistance via executive order | Apprised.news",
+    "url": "https://apprised.news/desk/local/2026-12-24",
+    "source": "apprised.news",
+    "published": "",
+    "excerpt": "AI-generated analysis from Apprised's automated desks, synthesized from cited sources and editorially accountable to J.A. Watte. How we report · Corrections. Written by Moonshot AI’s Kimi from 600 local-news items by 131 sources in a 48-hour window."
+   },
+   {
+    "title": "Head Start Lawsuit Against Trump • Musk Donation Alienates Democrats • Trump Open to Bipartisanship | US News",
+    "url": "https://podimo.com/en/shows/us-news-today-2-min-news/episode/ed1d92f0-ce19-5288-af79-8fb213bfb1c9",
+    "source": "podimo.com",
+    "published": "",
+    "excerpt": "Head Start providers have sued the Trump administration over its overhaul of the federal preschool program, pollster Robert Allocco said Democratic voters broadly oppose Elon Musks recent political gift, and President Trump signaled willingness to work"
+   },
+   {
+    "title": "Campaigns & Elections — Politics Brief",
+    "url": "https://politics.sailorbob.org/category/campaigns-and-elections",
+    "source": "politics.sailorbob.org",
+    "published": "",
+    "excerpt": "### Trump calls the Fed the ‘Biggest Problem’ (opens publisher in a new tab) President Trump, on Wednesday, blamed the Federal Reserve and its “ridiculous” interest rates for the country’s debt and rising costs. “The Biggest Problem we have isn’t China,"
+   },
+   {
+    "title": "GMT EIGHT - Latest - Today's Trump Top Stories",
+    "url": "https://gmteight.com/flash/detail/1561069",
+    "source": "gmteight.com",
+    "published": "",
+    "excerpt": "The White House issued an executive order: Trump exempted multiple Russia-related sanctions, restrictive measures, and tariffs under the \"2026 Lindsey Graham Sanctions on Russia and Iran Act,\" suspending the implementation of relevant provisions, but did"
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\nPresident Trump told Axios in a brief phone interview on Wednesday that while he's still considering resuming major combat operations in Iran, he isn't in a rush to make a decision. - \"I am thinking about it. But nothing urgent. Nothing quick,\" he said.\n\n[2] Reuters US Domestic News Summary | International (devdiscourse.com)\nDemocrats demand answers on Trump overhaul of US ... Two senior Democratic lawmakers on Wednesday called on the Trump administration to halt a sweeping reorganization of four federal agencies that oversee public lands, wildlife and national parks, demanding more information about changes they said would affect nearly 8,800 employees. In a letter to Interior Secretary Doug Burgum, Senator Jeff Merkley of Oregon and Representative Chellie Pingree of Maine, the top Democrats on congressional subcommittees overseeing Interior Department funding, said the changes would require congressional …\n\n[3] Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – as it happened | Trump administration | The Guardian (theguardian.com)\nThe Justice Department is seeking an unredacted copy of Texas’s voter roll, as it probes whether residents were ... During the midterms, Democrats won every statewide post in Texas, dealing a historic blow to the GOP’s decades-long stronghold.\n\n[4] US judge halts Trump administration’s bid to expel Somali refugees | Migration News | Al Jazeera (aljazeera.com)\nBy Al Jazeera Staff and AP Published On 24 Dec 2026 24 Dec 2026 A federal judge in the United States has temporarily halted a push by President Donald Trump’s administration to deport more than 4,400 Somali refugees, a day after a top immigration official told them to leave by February 15 or face immediate deportation. In a brief order issued on Wednesday, Boston-based US District Judge Myong Joun granted an administrative stay blocking the directive – which was first announced on Friday by Secretary of State Marco Rubio – through at least January 8 in order to give the court time to weigh a …\n\n[5] Trump Signs $1.4T Farm Bill, Issues SNAP Fraud Order | 2026 | The Political Group (thepoliticalgroup.com)\nThe five-year Farm, Food and National Security Act of 2026 reauthorizes federal farm programs through 2031, raises farm loan limits, permits year-round sales of E15 ethanol gasoline, and delays for two years certain changes that would shift some SNAP\n\n[6] Politics Desk: War Powers pressure builds as Iran resolutions stall; 9-justice amendment falls | Apprised.news (apprised.news)\nAI-generated analysis from ... Multiple House concurrent resolutions directing removal of U.S. forces from Iran hostilities remain referred to Foreign Affairs ... 75 gained procedural traction via unanimous consent for potential floor consideration.\n\n[7] Local Wire: Trump signs farm bill and weakens SNAP food assistance via executive order | Apprised.news (apprised.news)\nAI-generated analysis from Apprised's automated desks, synthesized from cited sources and editorially accountable to J.A. Watte. How we report · Corrections. Written by Moonshot AI’s Kimi from 600 local-news items by 131 sources in a 48-hour window.\n\n[8] Head Start Lawsuit Against Trump • Musk Donation Alienates Democrats • Trump Open to Bipartisanship | US News (podimo.com)\nHead Start providers have sued the Trump administration over its overhaul of the federal preschool program, pollster Robert Allocco said Democratic voters broadly oppose Elon Musks recent political gift, and President Trump signaled willingness to work\n\n[9] Campaigns & Elections — Politics Brief (politics.sailorbob.org)\n### Trump calls the Fed the ‘Biggest Problem’ (opens publisher in a new tab) President Trump, on Wednesday, blamed the Federal Reserve and its “ridiculous” interest rates for the country’s debt and rising costs. “The Biggest Problem we have isn’t China,\n\n[10] GMT EIGHT - Latest - Today's Trump Top Stories (gmteight.com)\nThe White House issued an executive order: Trump exempted multiple Russia-related sanctions, restrictive measures, and tariffs under the \"2026 Lindsey Graham Sanctions on Russia and Iran Act,\" suspending the implementation of relevant provisions, but did",
+  "hash": "fe94817dd26b270523bbc50782e398d4621a1c35b814ebb488b5193dad898cff",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T05:05:08+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Today's entertainment wrap | Nine.com.au",
+    "url": "https://www.nine.com.au/entertainment/videos/todays-entertainment-wrap/cmy0k5ylv001m0hmhkz6uw8sc",
+    "source": "nine.com.au",
+    "published": "",
+    "excerpt": "Zoe Sugg, aka Zoella, returns to social media after a year away ... Bloodaxe - Official trailer for new Vikings spin-off ... Nick Cannon reveals how much it costs to support his ... Britney Spears breaks silence on Justin Timberlake documentary"
+   },
+   {
+    "title": "Entertainment News of Thursday, 24 December 2026",
+    "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/browse.archive.php?date=20261224",
+    "source": "ghanaweb.com",
+    "published": "",
+    "excerpt": "Burna Boy's sister Ronami Ogulu shares how she quit investment Banking to manage him ... Watch as Davido brings Burna Boy on stage at Lagos concert ... 'Stonebwoy introduced me to Ghana when I first started music' – Kranium ... 'I was caught up"
+   },
+   {
+    "title": "King Movie Release and Review Live: SRK, Suhana’s royal rampage hits theatres - India Today",
+    "url": "https://www.indiatoday.in/movies/bollywood/story/king-movie-release-and-review-live-updates-shah-rukh-khan-suhana-khan-deepika-padukone-film-3067844-2026-12-24",
+    "source": "indiatoday.in",
+    "published": "",
+    "excerpt": "India Today Entertainment Desk New Delhi, UPDATED: Dec 24, 2026 09:06 IST King Movie Review and Release Live Updates: Shah Rukh Khan returns to the big screen with a high-octane action spectacle, this time alongside his daughter Suhana. ... Shah Rukh Khan is back, and he's got his daughter Suhana Khan by his side this time! Three years after Dunki, the superstar returns to the big screen with Siddharth Anand's King, which hit theatres worldwide on December 24, just in time for Christmas. The action thriller, which marks Suhana's theatrical debut, has been riding high on anticipation, with fans gearing up for grand celebrations, complete with dhols, rallies and early morning shows. According to industry tracker Sacnilk, the film has already raked in over Rs 70 crore in advance bookings in India, including blocked seats, across its first five days (Rs 33 crore alone for Day 1). Apart from SRK and Suhana, King boasts a formidable ensemble cast, including Deepika Padukone, Abhishek Bachchan, Anil Kapoor, Rani Mukerji and Kareena Kapoor Khan."
+   },
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "## Karan Johar on CarryMinati controversy, says 'I'm protecting men who’re shamed for being effeminate' IANS | December 24, 2026 9:30 AM Mumbai, Dec 24 (IANS) Filmmaker Karan Johar has opened up about his decision to take legal action against YouTuber CarryMinati, saying that his objection was not to insult comedy but to the manner in which he was being mocked."
+   },
+   {
+    "title": "What Dakota Johnson And MGK Are Reportedly Planning For Their First Christmas As A Couple | Cinemablend",
+    "url": "https://www.cinemablend.com/movies/dakota-johnson-mgk-reportedly-planning-first-christmas-couple",
+    "source": "cinemablend.com",
+    "published": "",
+    "excerpt": "Published 24 December 2026 ... One sneaky celebrity couple that seems to have emerged this year is MGK and Dakota Johnson. The pair apparently met at Taylor Swift and Travis Kelce's wedding and have been spending a ton of time with each other since. Now that the holidays are here, a new report claims they plan to share the season together. According to People, MGK (aka Colson Baker) always likes to spend Christmas morning with his 17-year-old daughter Casie, and this year he also wants Dakota Johnson right by his side. That, plus they'll allegedly head off to see Johnson's family over in Colorado. As the source claims: > They’re planning on hopping from California to Colorado to see her family as well. ... Additionally, the report says that the musician and actress will go on “a trip to somewhere tropical” for New Year’s Eve after being in the snowy Colorado mountains on Christmas. We don't quite know where Johnson and MGK are in their relationship, but meeting one's family during the holidays is usually a pretty big step towards a more serious commitment."
+   },
+   {
+    "title": "Entertainment News, December 24, 2026",
+    "url": "https://www.aceshowbiz.com/news/detail/2026-12-24.html",
+    "source": "aceshowbiz.com",
+    "published": "",
+    "excerpt": "### ... ### Pehla Pyaar Doosri Baar Now Streaming on Netflix, A 2026 Romantic Drama - Thu Dec 24, 2026, 1:16 AM GMT Pehla Pyaar Doosri Baar hits Netflix Dec 23, 2026. Three friends chase teenage crushes at their reunion in this mature romantic drama."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4025354-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Trump lauds Clint Eastwood's ​conservative politics after actor's death President Donald Trump paid tribute to Clint Eastwood ‌on Wednesday, ​crediting the actor and director who died on Tuesday with paving the way for other Hollywood figures to speak openly about their conservative political views. In a post on Truth Social, the president said Eastwood, 96, was among the few who \"had the Courage in Hollywood to come out and spew Conservative thought,\" adding that others had followed his ‌lead. ... Andrew Garfield says the film 'Artificial' almost didn't have a studio home \"Artificial,\" a film by Oscar-nominated director Luca Guadagnino starring Andrew Garfield as OpenAI CEO Sam Altman, is set for a wide release in US theaters on January 8, 2027, after being dropped by distributor Amazon MGM Studios in June. Speaking to ⁠Reuters from ​New York, Garfield said he did not know why the Amazon-owned ⁠studio abandoned the film. ... Chinese movie-goers still hoping to see 'Dune' after Dalai Lama costume clash Fans in China of the \"Dune\" movie trilogy are hoping they will still get to see the last instalment of the popular sci-fi series ​after initial screenings were axed over the film's reported links to the Dalai Lama. The premiere and early showings of \"Dune: Part Three\" were scrapped after the film's costume designer said an outfit worn by the protagonist ⁠was inspired by the Dalai Lama, the exiled Tibetan spiritual leader and Nobel Peace Prize winner whom Beijing sees as a separatist. ... The ... Spain boycotts 2027 Eurovision contest over Israel's presence Spain will not take part in next year's edition of the Eurovision Song Contest in protest at Israel's participation in the ‌event, state broadcaster RTVE said on ‌Wednesday. Spain had already boycotted the 2026 edition after its leftist coalition government, now in a caretaker capacity after losing last month's ​election, harshly criticised Israel's military action in Gaza and Iran."
+   },
+   {
+    "title": "Rosalia LUX Tour Film on Amazon: Release Date, Details",
+    "url": "https://www.billboard.com/music/latin/rosalia-lux-tour-film-amazon-release-date-1236404563/",
+    "source": "billboard.com",
+    "published": "",
+    "excerpt": "Amazon Music Presents: Rosalía: The LUX Tour — Live From Miami arrives on Dec. 24, and it’ll be available to view worldwide. The film streams on demand on Amazon Music, Prime Video and Amazon Live starting at 9 p.m. PT (immediately following the Christmas"
+   },
+   {
+    "title": "How to watch the ROSALÍA LUX Tour concert film on Amazon Music and Prime Video",
+    "url": "https://www.aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video",
+    "source": "aboutamazon.com",
+    "published": "",
+    "excerpt": "Amazon Music presents: ROSALÍA - The LUX TOUR - Live from Miami will be available on demand to fans worldwide on Amazon Music and Prime Video beginning December 24 at 9 p.m. PST. ... PST, and viewers in the U.S. can watch it on Prime Video immediately"
+   },
+   {
+    "title": "Rosalía Announces Lux Concert Film | Pitchfork",
+    "url": "https://pitchfork.com/story/rosalia-announces-lux-concert-film/",
+    "source": "pitchfork.com",
+    "published": "",
+    "excerpt": "Rosalía has documented the Lux Tour, the latest benchmark in her supernova rise to pop supremacy, in a new concert film for Amazon Music. ... The film will stream on Twitch ... Pacific that night, and go live on-demand via Prime Video at the same time."
+   }
+  ],
+  "text": "[1] Today's entertainment wrap | Nine.com.au (nine.com.au)\nZoe Sugg, aka Zoella, returns to social media after a year away ... Bloodaxe - Official trailer for new Vikings spin-off ... Nick Cannon reveals how much it costs to support his ... Britney Spears breaks silence on Justin Timberlake documentary\n\n[2] Entertainment News of Thursday, 24 December 2026 (ghanaweb.com)\nBurna Boy's sister Ronami Ogulu shares how she quit investment Banking to manage him ... Watch as Davido brings Burna Boy on stage at Lagos concert ... 'Stonebwoy introduced me to Ghana when I first started music' – Kranium ... 'I was caught up\n\n[3] King Movie Release and Review Live: SRK, Suhana’s royal rampage hits theatres - India Today (indiatoday.in)\nIndia Today Entertainment Desk New Delhi, UPDATED: Dec 24, 2026 09:06 IST King Movie Review and Release Live Updates: Shah Rukh Khan returns to the big screen with a high-octane action spectacle, this time alongside his daughter Suhana. ... Shah Rukh Khan is back, and he's got his daughter Suhana Khan by his side this time! Three years after Dunki, the superstar returns to the big screen with Siddharth Anand's King, which hit theatres worldwide on December 24, just in time for Christmas. The action thriller, which marks Suhana's theatrical debut, has been riding high on anticipation, with …\n\n[4] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\n## Karan Johar on CarryMinati controversy, says 'I'm protecting men who’re shamed for being effeminate' IANS | December 24, 2026 9:30 AM Mumbai, Dec 24 (IANS) Filmmaker Karan Johar has opened up about his decision to take legal action against YouTuber CarryMinati, saying that his objection was not to insult comedy but to the manner in which he was being mocked.\n\n[5] What Dakota Johnson And MGK Are Reportedly Planning For Their First Christmas As A Couple | Cinemablend (cinemablend.com)\nPublished 24 December 2026 ... One sneaky celebrity couple that seems to have emerged this year is MGK and Dakota Johnson. The pair apparently met at Taylor Swift and Travis Kelce's wedding and have been spending a ton of time with each other since. Now that the holidays are here, a new report claims they plan to share the season together. According to People, MGK (aka Colson Baker) always likes to spend Christmas morning with his 17-year-old daughter Casie, and this year he also wants Dakota Johnson right by his side. That, plus they'll allegedly head off to see Johnson's family over in …\n\n[6] Entertainment News, December 24, 2026 (aceshowbiz.com)\n### ... ### Pehla Pyaar Doosri Baar Now Streaming on Netflix, A 2026 Romantic Drama - Thu Dec 24, 2026, 1:16 AM GMT Pehla Pyaar Doosri Baar hits Netflix Dec 23, 2026. Three friends chase teenage crushes at their reunion in this mature romantic drama.\n\n[7] Reuters Entertainment News Summary | International (devdiscourse.com)\nTrump lauds Clint Eastwood's ​conservative politics after actor's death President Donald Trump paid tribute to Clint Eastwood ‌on Wednesday, ​crediting the actor and director who died on Tuesday with paving the way for other Hollywood figures to speak openly about their conservative political views. In a post on Truth Social, the president said Eastwood, 96, was among the few who \"had the Courage in Hollywood to come out and spew Conservative thought,\" adding that others had followed his ‌lead. ... Andrew Garfield says the film 'Artificial' almost didn't have a studio home \"Artificial,\" a …\n\n[8] Rosalia LUX Tour Film on Amazon: Release Date, Details (billboard.com)\nAmazon Music Presents: Rosalía: The LUX Tour — Live From Miami arrives on Dec. 24, and it’ll be available to view worldwide. The film streams on demand on Amazon Music, Prime Video and Amazon Live starting at 9 p.m. PT (immediately following the Christmas\n\n[9] How to watch the ROSALÍA LUX Tour concert film on Amazon Music and Prime Video (aboutamazon.com)\nAmazon Music presents: ROSALÍA - The LUX TOUR - Live from Miami will be available on demand to fans worldwide on Amazon Music and Prime Video beginning December 24 at 9 p.m. PST. ... PST, and viewers in the U.S. can watch it on Prime Video immediately\n\n[10] Rosalía Announces Lux Concert Film | Pitchfork (pitchfork.com)\nRosalía has documented the Lux Tour, the latest benchmark in her supernova rise to pop supremacy, in a new concert film for Amazon Music. ... The film will stream on Twitch ... Pacific that night, and go live on-demand via Prime Video at the same time.",
+  "hash": "436e60f2c465f5d61b51caea718c45eefe7d1896dde1063e9962adf647192fc4",
+  "notes": []
+ }
+}
