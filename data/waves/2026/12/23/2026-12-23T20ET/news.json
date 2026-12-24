@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-24T01:04:18+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 23, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T01:04:18+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "AP Top Stories December 23 | AP News",
+    "url": "https://apnews.com/video/ap-top-stories-december-23-b54ff0b821634b3d81d6acf3d9c793ed",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Here is the latest for Wednesday, December 23: Oscar-winning actor and filmmaker Clint Eastwood dies at 96; Trump holds his first face-to-face talks with Israeli Prime Minister Gadi Eisenkot; Trump’s presidential library foundation plans to buy historic"
+   },
+   {
+    "title": "Up First briefing: Gadi Eisenkot; American Red Cross; Holiday travel : NPR",
+    "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "President Trump says that the U.S. and Israel don't plan to attack Iran again soon. He made his announcement at his Mar-a-Lago resort after meeting with Israeli Prime Minister Gadi Eisenkot. ... The American Red Cross is opposing the Trump administration's plan to sell its historic Washington, D.C., headquarters to the Trump Library Foundation. Democrats and watchdog groups have called the administration's move unlawful and pledged to fight it. The federal government owns the campus, but in 1913 it granted the Red Cross permanent use of the campus as its headquarters. ... Millions of Americans are traveling today as the Federal Aviation Administration anticipates the busiest Christmas travel week in decades. Many of those travelers will contend with a major winter storm hitting much of the country, bringing heavy snow, severe thunderstorms and strong winds."
+   },
+   {
+    "title": "The 7 things to know for Wednesday, December 23 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/23/7-things-know-wednesday-december-23/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: Red Cross plan; Clint Eastwood; Flock cameras Today’s seven most important and interesting stories. Just now By Jamie Ross Izin Akhabau ## 1 President Donald Trump raised the possibility that he could back off his Red Cross plan."
+   },
+   {
+    "title": "World - Axios",
+    "url": "https://www.axios.com/world/2026/12/23",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## U.S. and China agree to extend trade truce by 6 months ... Treasury Secretary Scott Bessent said on Wednesday that the U.S. and China had agreed to extend their trade truce through July 10. Why it matters: That extension comes amid fears — including from President Trump himself — about a renewed trade war over U.S. legislation that would tighten restrictions on China's access to advanced chips. ... - \"I am thinking ... Nothing quick,\" he said."
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "# Morning news brief December 23, 2026 4:42 AM ET Heard on Morning Edition ... Steve Inskeep ... Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel."
+   },
+   {
+    "title": "News 23 December 2026 - Archive Euronews",
+    "url": "https://www.euronews.com/2026/12/23",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack Russian strikes killed at least 17 people across Ukraine and left more than 330,000 without power in Kyiv on Wednesday, hours before a US-brokered Christmas ceasefire. A"
+   },
+   {
+    "title": "Morning Briefing: Dec. 23, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "- Ukraine says 8 killed, over 20 injured due to overnight strikes on Kyiv, Zaporizhzhia Ukraine said on Wednesday that at least eight people were killed and 27 others were injured due to overnight Russian strikes. Ukraine’s State Emergency Service said"
+   },
+   {
+    "title": "Headlines for December 23, 2026 | Democracy Now!",
+    "url": "https://www.democracynow.org/2026/12/23/headlines",
+    "source": "democracynow.org",
+    "published": "",
+    "excerpt": "President Trump confirmed Tuesday that the General Services Administration, GSA, has reached a pending agreement to sell the American Red Cross headquarters to his Presidential Library Foundation for $25 million, well below the market rate of over $111"
+   },
+   {
+    "title": "Top News from AP - SooLeader",
+    "url": "https://www.sooleader.com/michigan-news-ap",
+    "source": "sooleader.com",
+    "published": "",
+    "excerpt": "## An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine Ukrainian officials say that a Russian missile and drone barrage on the eve of a U.S.-brokered Christmas ceasefire has killed 17 people and wounded dozens of others"
+   },
+   {
+    "title": "Headlines Pulse · 23 Dec 2026 · Headlines",
+    "url": "https://headlines.graficial.com/pulse/2026-12-23",
+    "source": "headlines.graficial.com",
+    "published": "",
+    "excerpt": "### SpaceX completes first double catch of Starship SpaceX completed its first-ever double catch of both the Starship spacecraft and its booster, returning both halves of the rocket to the launch site. ... President Trump has remained noncommittal on"
+   }
+  ],
+  "text": "[1] AP Top Stories December 23 | AP News (apnews.com)\nHere is the latest for Wednesday, December 23: Oscar-winning actor and filmmaker Clint Eastwood dies at 96; Trump holds his first face-to-face talks with Israeli Prime Minister Gadi Eisenkot; Trump’s presidential library foundation plans to buy historic\n\n[2] Up First briefing: Gadi Eisenkot; American Red Cross; Holiday travel : NPR (npr.org)\nPresident Trump says that the U.S. and Israel don't plan to attack Iran again soon. He made his announcement at his Mar-a-Lago resort after meeting with Israeli Prime Minister Gadi Eisenkot. ... The American Red Cross is opposing the Trump administration's plan to sell its historic Washington, D.C., headquarters to the Trump Library Foundation. Democrats and watchdog groups have called the administration's move unlawful and pledged to fight it. The federal government owns the campus, but in 1913 it granted the Red Cross permanent use of the campus as its headquarters. ... Millions of …\n\n[3] The 7 things to know for Wednesday, December 23 - The Washington Post (washingtonpost.com)\n# Catch up quickly: Red Cross plan; Clint Eastwood; Flock cameras Today’s seven most important and interesting stories. Just now By Jamie Ross Izin Akhabau ## 1 President Donald Trump raised the possibility that he could back off his Red Cross plan.\n\n[4] World - Axios (axios.com)\n## U.S. and China agree to extend trade truce by 6 months ... Treasury Secretary Scott Bessent said on Wednesday that the U.S. and China had agreed to extend their trade truce through July 10. Why it matters: That extension comes amid fears — including from President Trump himself — about a renewed trade war over U.S. legislation that would tighten restrictions on China's access to advanced chips. ... - \"I am thinking ... Nothing quick,\" he said.\n\n[5] Morning news brief : NPR (npr.org)\n# Morning news brief December 23, 2026 4:42 AM ET Heard on Morning Edition ... Steve Inskeep ... Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel.\n\n[6] News 23 December 2026 - Archive Euronews (euronews.com)\nUkraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack Russian strikes killed at least 17 people across Ukraine and left more than 330,000 without power in Kyiv on Wednesday, hours before a US-brokered Christmas ceasefire. A\n\n[7] Morning Briefing: Dec. 23, 2026 (aa.com.tr)\n- Ukraine says 8 killed, over 20 injured due to overnight strikes on Kyiv, Zaporizhzhia Ukraine said on Wednesday that at least eight people were killed and 27 others were injured due to overnight Russian strikes. Ukraine’s State Emergency Service said\n\n[8] Headlines for December 23, 2026 | Democracy Now! (democracynow.org)\nPresident Trump confirmed Tuesday that the General Services Administration, GSA, has reached a pending agreement to sell the American Red Cross headquarters to his Presidential Library Foundation for $25 million, well below the market rate of over $111\n\n[9] Top News from AP - SooLeader (sooleader.com)\n## An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine Ukrainian officials say that a Russian missile and drone barrage on the eve of a U.S.-brokered Christmas ceasefire has killed 17 people and wounded dozens of others\n\n[10] Headlines Pulse · 23 Dec 2026 · Headlines (headlines.graficial.com)\n### SpaceX completes first double catch of Starship SpaceX completed its first-ever double catch of both the Starship spacecraft and its booster, returning both halves of the rocket to the launch site. ... President Trump has remained noncommittal on",
+  "hash": "ed72c803c0828d11acb62aa8f54ef944052c5b9283633193b2845f54cedbfc0f",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 23, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T01:04:32+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "url": "https://apnews.com/article/consumer-spending-inflation-tariff-layoffs-0024a851f47057354a90936febbffbc7",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "economy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending ... Private investment (excluding housing) surged at a 15.4% rate, reflecting a boom in artificial intelligence."
+   },
+   {
+    "title": "PCE inflation November",
+    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "October's inflation figure was revised higher ... The Dow Jones consensus estimate for core inflation was also 3.3%. The core reading is viewed as a more dependable indicator of longer-term trends. ... economic growth was still strong for the period."
+   },
+   {
+    "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated By Reuters",
+    "url": "https://www.investing.com/news/economy-news/monthly-us-inflation-slows-as-expected-in-november-5102424",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 23 (Reuters) - Monthly US inflation slowed as expected in November against the backdrop of lower energy costs, but underlying price pressures persisted, bolstering financial market expectations that the Federal Reserve would raise interest rates again in January. The respite from higher gasoline prices helped households boost spending heading into the holiday season last month, the report from the Commerce Department on Wednesday showed. Resilient consumer spending and businesses aggressively investing in AI are keeping inflation elevated. \"Given the continued upward push for non-energy price areas, there will be pressure on the Fed to hike rates further in early 2027,\" said Ben Ayers, senior economist at Nationwide. \"We expect two additional 25-basis-point increases in the first quarter as the Fed looks to control downstream impacts from the recent surge in energy costs.\" The Personal Consumption Expenditures Price Index edged up 0.1%, or 0.06% before rounding, last month after increasing 0.3% in October, the Commerce Department’s Bureau of Economic Analysis said. PCE inflation was restrained by a 7.9% drop in gasoline prices. Oil prices in November marked their first monthly drop since June as Middle East producers pressed ahead with crude exports despite the ongoing conflict. Food prices increased 0.4% for a second straight month in November. In the 12 months through November, PCE inflation advanced 3.8% after rising 3.9% in October. Excluding the volatile food and energy components, the PCE Price Index climbed 0.2% last month, in line with expectations, after increasing 0.3% in October. Before rounding, the so-called core PCE inflation rose 0.246%. ... Core PCE inflation was tempered by a 0.6% decline in the prices of long-lasting manufactured goods after they rose 0.4% in October. Durable goods prices were depressed by drops in the costs of automobiles and parts as well as recreational goods and vehicles. But prices of other durable goods shot up 1.4%. The cost of services increased 0.3% for a second consecutive month amid rises in the prices of housing and utilities, as well as transportation services, including airfares, which rebounded 0.8%. The cost of services at restaurants, bars, motels and hotels jumped 0.8%. Prices for recreation services rose 0.5%. The cost of financial services and insurance also increased, as did other services. Core PCE inflation increased 3.4% year-on-year in November, the largest gain since November 2023, after advancing 3.3% in October. It was running at a 3.7% annualized pace in the last three months. The US central bank tracks the PCE price measures for its 2% inflation target. Financial markets saw an 85.0% chance of a quarter-point rate hike at the Fed’s January 26-27 policy meeting from the current 4.00%-4.25% range, CME’s FedWatch tool showed. The Fed raised its benchmark overnight interest rate twice this year. Economists attributed some of the stickiness in core inflation to businesses not passing on lower energy costs to consumers. ... Despite inflation raising the cost of living and eroding confidence in the economy, consumers continued to spend, in part thanks to the retreat in gasoline prices. Consumer spending, which accounts for more than two-thirds of economic activity, rose 0.4% last month after gaining 0.2% in October, the BEA said. Spending, which has been supported by a stable labor market and earlier stock market gains, increased 0.3% after adjusting for inflation. So-called real consumer spending dipped 0.1% in October. Economists expect a moderation in the fourth quarter, reflecting the fading boost from generous tax refunds earlier this year, a tech-led stock market selloff and the need by households to beef up savings. Personal income increased 0.3% after surging 0.8% in October. Income at households’ disposal after accounting for inflation and taxes rose 0.3% after increasing 0.5% in October. Consumers saved less and tapped their nest eggs. The saving rate eased to 4.2% from 4.3% in October. ... The anticipated slowdown in spending will curb economic growth in the fourth quarter. That was reinforced by a separate report from the Commerce Department’s Census Bureau showing an unexpected 1.5% decline in November in non-defense capital goods orders excluding aircraft, a closely watched proxy for business spending. These so-called core capital goods orders surged 1.1% in October. Economists had expected core capital goods orders would increase 0.7%. Shipments of these goods, which go into the calculation of the business spending on equipment component in the GDP report, were unchanged after rising 0.5% in October. Business spending on equipment has notched three straight quarters of double-digit growth, powered by investment in AI. But growing questions over funding of AI investments and opposition to data-center ... New home sales plunged 11.1% to a seasonally adjusted annualized rate of 562,000 units in November, the lowest level since September 2022, the Census Bureau said in a third report. The economy grew at a 4.3% rate in the third quarter, the BEA confirmed in a fourth report."
+   },
+   {
+    "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip : NPR",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "December 23, 2026 6:27 PM ET Heard on All Things Considered Scott ... A new report shows inflation in November was somewhat hotter than forecasters had expected. The Federal Reserve is expected to respond by raising interest rates again next month."
+   },
+   {
+    "title": "Core PCE inflation hits 3-year high as Fed weighs more rate hikes - The Washington Post",
+    "url": "https://www.washingtonpost.com/business/2026/12/23/core-pce-inflation-hits-3-year-high-fed-weighs-more-rate-hikes/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The measure, known as core inflation, rose 3.4 percent from a year earlier, up from 3.3 ... Falling gas prices have brought some relief, with drivers paying an average of $3.36 per gallon, according to AAA, down more than a dollar from this year’s peak."
+   },
+   {
+    "title": "PCE inflation remains steady amid fluctuating energy demands",
+    "url": "https://thehill.com/business/6297651-bea-pce-inflation-november/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "Prices as measured by the consumer price index (CPI), another gauge of inflation, were up 3.7 percent on an annual basis in November. The Bureau of Labor Statistics will release CPI data for December on Jan 13. ... The national average price of a gallon"
+   },
+   {
+    "title": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds",
+    "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "But James Thorne, chief market strategist for Wellington-Altus, said he's struggling to find the impact of AI on inflation in Wednesday's report. ... He pointed out that in November, prices for information processing equipment declined by 1.14% — the"
+   },
+   {
+    "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
+    "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Treasury yields ticked higher Wednesday after the Federal Reserve's preferred inflation ... The yield on the 10-year Treasury Add To Watchlist note — the benchmark for mortgages, auto loans and credit card debt — rose less than 1 basis point to 5.02%."
+   },
+   {
+    "title": "High inflation, strong GDP reports bolster Fed outlook | American Banker",
+    "url": "https://www.americanbanker.com/news/high-inflation-strong-gdp-reports-bolster-fed-outlook",
+    "source": "americanbanker.com",
+    "published": "",
+    "excerpt": "- Expert quote: “Recent data confirm that the underlying trends in inflation are not yet moving in the desired direction, and at the same time the economy is, if anything, strengthening. What does this mean for monetary policy? It’s imperative that we get"
+   },
+   {
+    "title": "Hot US inflation reading bolsters case for Fed hike | Semafor",
+    "url": "https://www.semafor.com/article/12/23/2026/hot-us-inflation-reading-bolsters-case-for-fed-hike",
+    "source": "semafor.com",
+    "published": "",
+    "excerpt": "The inflation reading coincided with a release showing that sales of new US homes dropped to a four-year low in November, suggesting that higher interest rates have begun to bite in one area of the economy, even as AI-related investment remained strong"
+   }
+  ],
+  "text": "[1] Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target (apnews.com)\neconomy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending ... Private investment (excluding housing) surged at a 15.4% rate, reflecting a boom in artificial intelligence.\n\n[2] PCE inflation November (cnbc.com)\nOctober's inflation figure was revised higher ... The Dow Jones consensus estimate for core inflation was also 3.3%. The core reading is viewed as a more dependable indicator of longer-term trends. ... economic growth was still strong for the period.\n\n[3] Gasoline tempers monthly US PCE inflation, but price pressures remain elevated By Reuters (investing.com)\nWASHINGTON, Dec 23 (Reuters) - Monthly US inflation slowed as expected in November against the backdrop of lower energy costs, but underlying price pressures persisted, bolstering financial market expectations that the Federal Reserve would raise interest rates again in January. The respite from higher gasoline prices helped households boost spending heading into the holiday season last month, the report from the Commerce Department on Wednesday showed. Resilient consumer spending and businesses aggressively investing in AI are keeping inflation elevated. \"Given the continued upward push for …\n\n[4] Despite higher inflation than expected, experts say economy is growing at healthy clip : NPR (npr.org)\nDecember 23, 2026 6:27 PM ET Heard on All Things Considered Scott ... A new report shows inflation in November was somewhat hotter than forecasters had expected. The Federal Reserve is expected to respond by raising interest rates again next month.\n\n[5] Core PCE inflation hits 3-year high as Fed weighs more rate hikes - The Washington Post (washingtonpost.com)\nThe measure, known as core inflation, rose 3.4 percent from a year earlier, up from 3.3 ... Falling gas prices have brought some relief, with drivers paying an average of $3.36 per gallon, according to AAA, down more than a dollar from this year’s peak.\n\n[6] PCE inflation remains steady amid fluctuating energy demands (thehill.com)\nPrices as measured by the consumer price index (CPI), another gauge of inflation, were up 3.7 percent on an annual basis in November. The Bureau of Labor Statistics will release CPI data for December on Jan 13. ... The national average price of a gallon\n\n[7] PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds (finance.yahoo.com)\nBut James Thorne, chief market strategist for Wellington-Altus, said he's struggling to find the impact of AI on inflation in Wednesday's report. ... He pointed out that in November, prices for information processing equipment declined by 1.14% — the\n\n[8] 10-year Treasury yield rises above 5.03% as inflation remains elevated (cnbc.com)\nTreasury yields ticked higher Wednesday after the Federal Reserve's preferred inflation ... The yield on the 10-year Treasury Add To Watchlist note — the benchmark for mortgages, auto loans and credit card debt — rose less than 1 basis point to 5.02%.\n\n[9] High inflation, strong GDP reports bolster Fed outlook | American Banker (americanbanker.com)\n- Expert quote: “Recent data confirm that the underlying trends in inflation are not yet moving in the desired direction, and at the same time the economy is, if anything, strengthening. What does this mean for monetary policy? It’s imperative that we get\n\n[10] Hot US inflation reading bolsters case for Fed hike | Semafor (semafor.com)\nThe inflation reading coincided with a release showing that sales of new US homes dropped to a four-year low in November, suggesting that higher interest rates have begun to bite in one area of the economy, even as AI-related investment remained strong",
+  "hash": "63e15afb55b2abce7f8ccb599610e8b7697da2d97290581fc3b0d5921c9b0d27",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 23, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T01:04:48+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Tracking Trump: Core inflation's three-year high; judge blocks Somali refugee deportations; Trump on the Red Cross HQ; and more",
+    "url": "https://www.washingtonpost.com/the-seven-trump/2026/12/23/tracking-trump-core-inflations-three-year-high-judge-blocks-somali-refugee-deportations-trump-red-cross-hq-more/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "**Core inflation hit a three-year high.** **A judge temporarily halted Trump officials’ efforts to expel Somali refugees.** **Democrats called for Trump’s construction project donors to be revealed.** ... **Trump suggested he may back off the plan to"
+   },
+   {
+    "title": "Live updates: Donald Trump to sign farm bill; US, China extend trade deal",
+    "url": "https://thehill.com/homenews/administration/6298710-live-updates-trump-farm-bill-dc-red-cross/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "The trade truce between the U.S. and China has been extended by six months, the Trump administration announced Wednesday. ... Trump indicated to The Wall Street Journal that the legislative package would “likely cause a large-scale trade war, and worse.”"
+   },
+   {
+    "title": "Up First briefing: Gadi Eisenkot; American Red Cross; Holiday travel : NPR",
+    "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "That would be enough time for the incoming Democratic-controlled Congress to ... The decision could also be reversed by a future president, but if Trump starts construction there, it could draw legal challenges and be put in limbo like his other projects."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/23",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## U.S. and China agree to extend trade truce by 6 months ... Treasury Secretary Scott Bessent said on Wednesday that the U.S. and China had agreed to extend their trade truce through July 10. Why it matters: That extension comes amid fears — including from President Trump himself — about a renewed trade war over U.S. legislation that would tighten restrictions on China's access to advanced chips."
+   },
+   {
+    "title": "Trump signs bipartisan farm bill into law - POLITICO",
+    "url": "https://www.politico.com/news/2026/12/23/trump-signs-bipartisan-farm-bill-into-law-01227162",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "President ... Trump signed the bill at Mar-a-Lago, where he was joined by Republican lawmakers and a group of farmers — but none of the Democrats whose support was crucial to getting the massive package through Congress for the first time since 2018."
+   },
+   {
+    "title": "Trump signs farm bill, adding order aimed at food stamp fraud",
+    "url": "https://www.washingtonpost.com/politics/2026/12/23/trump-signs-farm-bill-adds-his-own-policy-aimed-rooting-out-fraud/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "About 12 percent of food stamp payments had errors nationwide in 2023, according to the Congressional Research Service — amounting to about $10.7 billion ... Mistakes can come from recipients or state agencies and are not the same as fraud, the CRS said."
+   },
+   {
+    "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live | Trump administration | The Guardian",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "## US judge temporarily blocks Trump effort to deport Somali refugees A federal ⁠judge has temporarily blocked an order from the Department of Homeland Security for the immediate deportation of more ‌than 4,400 Somali refugees, according to a Reuters report. On Friday, the secretary of state, Marco Rubio, determined that thousands of Somalis admitted to the US who have not acquired permanent residence status are a potential national security threat and may be deported. In response, three advocacy groups filed suit in federal court to block implementation of the directive. They argued the state department order violates Somali refugees’ rights to due process and equal protection under the law. ... ## DOJ seeks 'unredacted' Texas voter rolls The Justice Department is seeking an unredacted copy of Texas’s voter roll, as it probes whether residents were disenfranchised during the 2026 midterms, according to a Wednesday court filing. Federal prosecutors say a “software error”"
+   },
+   {
+    "title": "Capitol agenda: Warren pitches Senate ethics shake-up - Live Updates - POLITICO",
+    "url": "https://www.politico.com/live-updates/2026/12/23/congress/warren-pitches-senate-ethics-shake-up-01225767",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "12/23/2026, 8:00am ET Democrats won control of Congress promising to clean out corruption in government. Senators may soon signal how serious they are about including themselves in that effort. Sen. Elizabeth Warren, the incoming No. 3 Senate Democrat, is actively shopping a proposal that would bring the Senate under the jurisdiction of the independent, nonpartisan Office of Congressional Conduct: an investigative body which currently only applies to the House. Under her vision, that expanded office would have the power to recommend disciplinary and corrective action to both House and Senate Ethics committees. It would also have authority to probe lawmakers and staff, issue subpoenas and make referrals to the Justice Department. “We need better ethics rules enforcement and the urgency is growing every day. So yes, I’ll keep trying to build support for that and push it on through,” Warren told POLITICO earlier this month. “I think as more people hear about it we’ll get more"
+   },
+   {
+    "title": "WATCH: Trump signs 5-year farm bill to expand ethanol in gasoline and delay SNAP changes | PBS News",
+    "url": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago",
+    "source": "pbs.org",
+    "published": "",
+    "excerpt": "(AP) — President Donald Trump signed a five-year farm bill Wednesday that aims to expand the use of ... The package won strong bipartisan support in Congress, though some Republicans opposed delaying a requirement for states to start paying some of the costs of Supplemental Nutrition Assistance Program benefits unless they keep their error rates down. The requirement had been a centerpiece of the Republican-backed tax-and-spend package that Trump signed into law just last year. But the delay proved critical to bringing Democrats on board, helping the measure earn final passage in the Senate this month by a vote of 88-9, sending it to Trump. ... The bill also delays for two years some of the changes to SNAP, which helped increase Democratic support for the measure. Republicans had approved changes to the nutrition program to help offset the costs of their sweeping 2025 tax and spending cut bill — alterations that had been projected to cut $187 billion in spending on the program over a 10-year period had they gone into effect. Some of those projected savings were to come from states picking up a share of the program's costs. The government currently pays 100% of the costs of SNAP benefits. But states administer the benefits and participate in a quality control survey that measures whether households received the correct benefit amount. The payment error rate includes underpayments and overpayments. Under the change, states will have to cover a portion of SNAP benefit costs if their payment error rates are 6% or higher. The Congressional Budget Office had said the cost-sharing requirements would have prompted states to limit benefits or eligibility for beneficiaries."
+   },
+   {
+    "title": "The Senate rejected Trump’s pick to run GAO. Now what? - POLITICO",
+    "url": "https://www.politico.com/news/2026/12/23/trump-gao-watchdog-confirmation-01224764",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "After the Senate took its final votes of 2026 without confirming longtime White House aide Eric Ueland to be comptroller general and head of the Government Accountability Office, Democrats who will be in charge of both chambers come January are planning"
+   }
+  ],
+  "text": "[1] Tracking Trump: Core inflation's three-year high; judge blocks Somali refugee deportations; Trump on the Red Cross HQ; and more (washingtonpost.com)\n**Core inflation hit a three-year high.** **A judge temporarily halted Trump officials’ efforts to expel Somali refugees.** **Democrats called for Trump’s construction project donors to be revealed.** ... **Trump suggested he may back off the plan to\n\n[2] Live updates: Donald Trump to sign farm bill; US, China extend trade deal (thehill.com)\nThe trade truce between the U.S. and China has been extended by six months, the Trump administration announced Wednesday. ... Trump indicated to The Wall Street Journal that the legislative package would “likely cause a large-scale trade war, and worse.”\n\n[3] Up First briefing: Gadi Eisenkot; American Red Cross; Holiday travel : NPR (npr.org)\nThat would be enough time for the incoming Democratic-controlled Congress to ... The decision could also be reversed by a future president, but if Trump starts construction there, it could draw legal challenges and be put in limbo like his other projects.\n\n[4] Politics & Policy - Axios (axios.com)\n## U.S. and China agree to extend trade truce by 6 months ... Treasury Secretary Scott Bessent said on Wednesday that the U.S. and China had agreed to extend their trade truce through July 10. Why it matters: That extension comes amid fears — including from President Trump himself — about a renewed trade war over U.S. legislation that would tighten restrictions on China's access to advanced chips.\n\n[5] Trump signs bipartisan farm bill into law - POLITICO (politico.com)\nPresident ... Trump signed the bill at Mar-a-Lago, where he was joined by Republican lawmakers and a group of farmers — but none of the Democrats whose support was crucial to getting the massive package through Congress for the first time since 2018.\n\n[6] Trump signs farm bill, adding order aimed at food stamp fraud (washingtonpost.com)\nAbout 12 percent of food stamp payments had errors nationwide in 2023, according to the Congressional Research Service — amounting to about $10.7 billion ... Mistakes can come from recipients or state agencies and are not the same as fraud, the CRS said.\n\n[7] Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live | Trump administration | The Guardian (theguardian.com)\n## US judge temporarily blocks Trump effort to deport Somali refugees A federal ⁠judge has temporarily blocked an order from the Department of Homeland Security for the immediate deportation of more ‌than 4,400 Somali refugees, according to a Reuters report. On Friday, the secretary of state, Marco Rubio, determined that thousands of Somalis admitted to the US who have not acquired permanent residence status are a potential national security threat and may be deported. In response, three advocacy groups filed suit in federal court to block implementation of the directive. They argued the …\n\n[8] Capitol agenda: Warren pitches Senate ethics shake-up - Live Updates - POLITICO (politico.com)\n12/23/2026, 8:00am ET Democrats won control of Congress promising to clean out corruption in government. Senators may soon signal how serious they are about including themselves in that effort. Sen. Elizabeth Warren, the incoming No. 3 Senate Democrat, is actively shopping a proposal that would bring the Senate under the jurisdiction of the independent, nonpartisan Office of Congressional Conduct: an investigative body which currently only applies to the House. Under her vision, that expanded office would have the power to recommend disciplinary and corrective action to both House and Senate …\n\n[9] WATCH: Trump signs 5-year farm bill to expand ethanol in gasoline and delay SNAP changes | PBS News (pbs.org)\n(AP) — President Donald Trump signed a five-year farm bill Wednesday that aims to expand the use of ... The package won strong bipartisan support in Congress, though some Republicans opposed delaying a requirement for states to start paying some of the costs of Supplemental Nutrition Assistance Program benefits unless they keep their error rates down. The requirement had been a centerpiece of the Republican-backed tax-and-spend package that Trump signed into law just last year. But the delay proved critical to bringing Democrats on board, helping the measure earn final passage in the Senate …\n\n[10] The Senate rejected Trump’s pick to run GAO. Now what? - POLITICO (politico.com)\nAfter the Senate took its final votes of 2026 without confirming longtime White House aide Eric Ueland to be comptroller general and head of the Government Accountability Office, Democrats who will be in charge of both chambers come January are planning",
+  "hash": "d48f2a9ff5306ff858bf235a04b8cc3d0515a8f4364beeeeebeb78c18dbbc632",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 23, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T01:05:02+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Music News Dec. 23: Clint Eastwood, movie star, director, and musician, dies at 96",
+    "url": "https://www.thecurrent.org/feature/2026/12/23/music-news-dec-23-clint-eastwood-movie-star-director-and-musician-dies-at-96",
+    "source": "thecurrent.org",
+    "published": "",
+    "excerpt": "### Mariah Carey Celebrates 25 Weeks at No. 1 as ‘All I Want for Christmas’ Goes 2x Diamond: ‘Thank You Lambily!’ (Billboard) We call Mariah Carey “The Queen of Christmas” for good reason. Her annual hit “All I Want for Christmas” has now been at number one on the Billboard Hot 100 for a whopping 25 weeks total and has hit the number one spot 19 times since the song’s release in 1994. Carey announced on Instagram that the song has been certified 2x Diamond, meaning that it has sold 10 million certified units two times over. As icing on the cake, her versions of “Silent Night” and “Joy to the World” both went Gold. Up next for Carey – returning to the Super Bowl after 25 years to sing the National Anthem. ### Sault Return With Surprise Album Untitled (Courage) (Pitchfork) British music collective Sault has surprise dropped a new album. It’s called Untitled (Courage), and it’s the group’s second project of the year and their 14th studio album. It’s available for streaming now."
+   },
+   {
+    "title": "December 23, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/23/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "### Holly Robinson Peete backs 'Michael' star Colman Domingo after Golden Globes 'snub' ... Peete praised Domingo's \"transformative\" performance as Joe Jackson, and said she \"would love, love, love to be involved\" in his reported Nat King Cole project."
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 12:10 p.m. EST | Entertainment | santamariatimes.com",
+    "url": "https://santamariatimes.com/ap/entertainment/ap-entertainment-summarybrief-at-12-10-p-m-est/article_c7ef50e7-b35e-55b4-bccb-dc93dd40899b.html",
+    "source": "santamariatimes.com",
+    "published": "",
+    "excerpt": "6 major revelations from Apple TV's Justin Timberlake docuseries NEW YORK (AP) — Apple TV's Justin Timberlake docuseries has wrapped up, covering his journey from NSYNC fame to solo success and controversies. The series reveals Timberlake's struggles with early trauma, including sexual abuse at age 3. It also delves into his issues with alcohol, leading to a 2024 DUI arrest. Notably absent from interviews are Britney Spears and NSYNC's JC Chasez, though both are discussed. Timberlake addresses his past with Spears and the infamous 2004 Super Bowl incident with Janet Jackson. The series also explores race and Timberlake's “Man of the Woods” album amid cultural tensions. Clint Eastwood has died of natural causes at age 96. The lean, laconic Hollywood giant starred in such films as “Dirty Harry” and “A Fistful of Dollars.” He later had an Oscar-winning run as the director of “Unforgiven,” “Million Dollar Baby” and other anguished stories of violence and vengeance and earned some of the best reviews of his career in his 90s for “Juror #2.” Eastwood was the rare artist to leave indelible legacies on both sides of the camera. As a performer, Eastwood was the acknowledged heir to John Wayne as the embodiment of charismatic ruggedness, muttered straight talk and frontier justice. ... NEW YORK (AP) — New York Gov. Kathy Hochul has pardoned rapper and actor Curtis “50 Cent” Jackson for drug convictions from more than three decades ago. Hochul announced the pardon Tuesday. In a statement, Jackson said the convictions occurred when he was 19 years old. He said they have continued to present barriers to travel and his business operations. The governor’s office said Jackson was convicted of criminal possession of a controlled substance and attempted criminal sale of a controlled substance 32 years ago. His pardon is part of a wider effort in Hochul’s office to grant clemency to individuals on a rolling basis. ... Tuggle was the last pick in the 1983 NFL draft, earning him the ... David Corenswet, who recently played Superman, is perfectly cast as the bleached-blond, warm-spirited Tuggle, writes Associated Press critic Jocelyn Noveck in her review. While the script can feel overly similar to other sports tragedies, Corenswet's charm and chemistry with co-star Isabel May shine through and ground the film."
+   },
+   {
+    "title": "Bunnie Xo's NDA Amid Jelly Roll Divorce, More Top Us Stories",
+    "url": "https://www.usmagazine.com/celebrity-news/news/bunnie-xos-nda-amid-jelly-roll-divorce-more-top-us-stories/",
+    "source": "usmagazine.com",
+    "published": "",
+    "excerpt": "• Bunnie Xo told “Dumb Blonde” podcast listeners that she signed an “ ironclad NDA, borderline gag order” in her divorce from Jelly Roll and is “completely silenced” from discussing him. The former couple finalized their split in July. Bunnie has since moved on with Calabasas Confidential star Dylan Wolf."
+   },
+   {
+    "title": "December 23, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/23/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### ‘Death of a Salesman’ revival missing $13M as Broadway insiders demand: ‘Where the f–k is the money?’ December 23, 2026 | 5:50pm The recent Broadway revival of Arthur Miller's \"Death of a Salesman\" was a smashing success, scoring six Tony awards"
+   },
+   {
+    "title": "Consequence News: Music, TV, and Film",
+    "url": "https://consequence.net/category/entertainment-news/",
+    "source": "consequence.net",
+    "published": "",
+    "excerpt": "It has been a difficult time for guitarist Dave Keuning of The Killers: In November, the guitarist suffered a stroke, and then on December 11th, his Brentwood home was burglarized, with his wife Emilie sustaining multiple injuries after jumping off a balcony with their infant daughter. Dave is still seeking the public’s help in tracking down the perpetrators of that crime, but he’s also now facing heart surgery before the end of the year, per an Instagram post from Emilie. In the post, Emilie revealed that “we close out the year with Dave undergoing heart surgery next week to close two holes in his heart, hopefully protecting him from any future strokes.” She also wrote that although she’s grateful to 2026 for the birth of her daughter, the above events have “tested us in ways we never could have imagined.” ... You can now pre-order Alejandro G. Iñárritu’s social satire Digger, starring a nigh-unrecognizable Tom Cruise as a billionaire maybe responsible for the end of the world, via Amazon. Here’s the official description: “The most powerful man in the world embarks on a frantic mission to prove he is humanity’s savior before the disaster he’s unleashed destroys everything.” In addition to Cruise, the movie also stars Riz Ahmed, John Goodman, Sandra Hüller, Michael Stuhlbarg, and Jesse Plemons, as well as animatronic Maggie the Cat. No release date or special features have been announced yet for Digger, but you can still pre-order the film now."
+   },
+   {
+    "title": "Us Mag: Latest Celebrity News, Entertainment & Pictures Charlotte Observer",
+    "url": "https://www.charlotteobserver.com/entertainment/us-magazine/",
+    "source": "charlotteobserver.com",
+    "published": "",
+    "excerpt": "### WNBA Star Brittney Griner's Estranged Wife Accuses Her of 'Cheating' WNBA star Brittney Griner's estranged wife, Cherelle Griner, has accused the athlete of infidelity amid their messy divorce. Updated December 23, 2026 at 6:41 PM ... ### 16"
+   },
+   {
+    "title": "Clint Eastwood's death dominates entertainment news | Entertainment Roundup · 23 Dec",
+    "url": "https://feedbagel.com/roundup/entertainment/2026-12-23",
+    "source": "feedbagel.com",
+    "published": "",
+    "excerpt": "‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’ Disney's $355 million promotional campaign for 'Avengers: Doomsday' is a new industry record, leveraging partnerships with KFC, Jeep, and more. ... The"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4024855-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Frankie Valli, Four Seasons lead ⁠singer with soaring falsetto, dies at 92 Frankie Valli, the lead singer of the Four Seasons whose soaring falsetto powered 1960s hits such as \"Sherry\" and \"Rag Doll\" and inspired the musical \"Jersey Boys,\" died on Sunday at the age of 92, his family and the Four Seasons Organization said in a post on social media. ​Valli, who also had success as a solo act with \"Can't Take My Eyes Off You\" and the theme song from the movie \"Grease,\" had been hospitalized earlier this month for treatment of undisclosed health issues, according to People magazine, which first reported his ⁠death."
+   },
+   {
+    "title": "‘Timberlake’: All the Major Reveals From the Documentary",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/timberlake-5-biggest-reveals-documentary-230537378.html",
+    "source": "yahoo.com",
+    "published": "",
+    "excerpt": "Episode 3 explored his relationship with Biel, how he handled Spear's pregnancy, ... The last episode shared his journey with drinking and how he is sober now. Timberlake ended by saying he doesn't know what's next and he doesn't think he will tour again."
+   }
+  ],
+  "text": "[1] Music News Dec. 23: Clint Eastwood, movie star, director, and musician, dies at 96 (thecurrent.org)\n### Mariah Carey Celebrates 25 Weeks at No. 1 as ‘All I Want for Christmas’ Goes 2x Diamond: ‘Thank You Lambily!’ (Billboard) We call Mariah Carey “The Queen of Christmas” for good reason. Her annual hit “All I Want for Christmas” has now been at number one on the Billboard Hot 100 for a whopping 25 weeks total and has hit the number one spot 19 times since the song’s release in 1994. Carey announced on Instagram that the song has been certified 2x Diamond, meaning that it has sold 10 million certified units two times over. As icing on the cake, her versions of “Silent Night” and “Joy to the …\n\n[2] December 23, 2026 | News Headlines | Decider (decider.com)\n### Holly Robinson Peete backs 'Michael' star Colman Domingo after Golden Globes 'snub' ... Peete praised Domingo's \"transformative\" performance as Joe Jackson, and said she \"would love, love, love to be involved\" in his reported Nat King Cole project.\n\n[3] AP Entertainment SummaryBrief at 12:10 p.m. EST | Entertainment | santamariatimes.com (santamariatimes.com)\n6 major revelations from Apple TV's Justin Timberlake docuseries NEW YORK (AP) — Apple TV's Justin Timberlake docuseries has wrapped up, covering his journey from NSYNC fame to solo success and controversies. The series reveals Timberlake's struggles with early trauma, including sexual abuse at age 3. It also delves into his issues with alcohol, leading to a 2024 DUI arrest. Notably absent from interviews are Britney Spears and NSYNC's JC Chasez, though both are discussed. Timberlake addresses his past with Spears and the infamous 2004 Super Bowl incident with Janet Jackson. The series also …\n\n[4] Bunnie Xo's NDA Amid Jelly Roll Divorce, More Top Us Stories (usmagazine.com)\n• Bunnie Xo told “Dumb Blonde” podcast listeners that she signed an “ ironclad NDA, borderline gag order” in her divorce from Jelly Roll and is “completely silenced” from discussing him. The former couple finalized their split in July. Bunnie has since moved on with Calabasas Confidential star Dylan Wolf.\n\n[5] December 23, 2026 | News Headlines | Page Six (pagesix.com)\n### ‘Death of a Salesman’ revival missing $13M as Broadway insiders demand: ‘Where the f–k is the money?’ December 23, 2026 | 5:50pm The recent Broadway revival of Arthur Miller's \"Death of a Salesman\" was a smashing success, scoring six Tony awards\n\n[6] Consequence News: Music, TV, and Film (consequence.net)\nIt has been a difficult time for guitarist Dave Keuning of The Killers: In November, the guitarist suffered a stroke, and then on December 11th, his Brentwood home was burglarized, with his wife Emilie sustaining multiple injuries after jumping off a balcony with their infant daughter. Dave is still seeking the public’s help in tracking down the perpetrators of that crime, but he’s also now facing heart surgery before the end of the year, per an Instagram post from Emilie. In the post, Emilie revealed that “we close out the year with Dave undergoing heart surgery next week to close two holes …\n\n[7] Us Mag: Latest Celebrity News, Entertainment & Pictures Charlotte Observer (charlotteobserver.com)\n### WNBA Star Brittney Griner's Estranged Wife Accuses Her of 'Cheating' WNBA star Brittney Griner's estranged wife, Cherelle Griner, has accused the athlete of infidelity amid their messy divorce. Updated December 23, 2026 at 6:41 PM ... ### 16\n\n[8] Clint Eastwood's death dominates entertainment news | Entertainment Roundup · 23 Dec (feedbagel.com)\n‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’ Disney's $355 million promotional campaign for 'Avengers: Doomsday' is a new industry record, leveraging partnerships with KFC, Jeep, and more. ... The\n\n[9] Reuters Entertainment News Summary | International (devdiscourse.com)\nFrankie Valli, Four Seasons lead ⁠singer with soaring falsetto, dies at 92 Frankie Valli, the lead singer of the Four Seasons whose soaring falsetto powered 1960s hits such as \"Sherry\" and \"Rag Doll\" and inspired the musical \"Jersey Boys,\" died on Sunday at the age of 92, his family and the Four Seasons Organization said in a post on social media. ​Valli, who also had success as a solo act with \"Can't Take My Eyes Off You\" and the theme song from the movie \"Grease,\" had been hospitalized earlier this month for treatment of undisclosed health issues, according to People magazine, which first …\n\n[10] ‘Timberlake’: All the Major Reveals From the Documentary (yahoo.com)\nEpisode 3 explored his relationship with Biel, how he handled Spear's pregnancy, ... The last episode shared his journey with drinking and how he is sober now. Timberlake ended by saying he doesn't know what's next and he doesn't think he will tour again.",
+  "hash": "94de67f74f815b4ba7a6632408a14fe9e03c640e074f9b9dc320f195e81ade1e",
+  "notes": []
+ }
+}
