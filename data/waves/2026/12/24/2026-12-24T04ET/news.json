@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-24T09:04:16+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T09:04:16+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Kyodo News Digest: Dec. 24",
+    "url": "https://english.kyodonews.net/articles/-/95451",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "U.S., China agree to extend pause on trade war for 6 months: U.S. officials WASHINGTON - The United States and China have agreed to extend a pause in their trade war for six months beyond the Jan. 10 deadline, senior U.S. officials said Wednesday. The"
+   },
+   {
+    "title": "World - Axios",
+    "url": "https://www.axios.com/world/2026/12/24",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## SpaceX admits to throttling Ukraine's Starlink, hampering its defenses ... Elon Musk's SpaceX has admitted to throttling the Ukrainian military's Starlink connection, two months after the restrictions were first put in place. Why it matters: SpaceX's"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 24-Xinhua",
+    "url": "http://english.news.cn/20261224/be89ff48e77f467ca043ad6b104b1e8f/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "The UN General Assembly on Wednesday appointed Under-Secretary-General Catherine Pollard as caretaker secretary-general upon the recommendation of the Security ... The General Assembly adopted a resolution by acclamation on Pollard's appointment."
+   },
+   {
+    "title": "Morning Briefing: Dec. 24, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-24-2026/4169327",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "## TOP STORIES - UN General Assembly appoints Catherine Pollard as first woman to lead world body The UN General Assembly appointed Catherine Pollard as caretaker secretary-general, making her the first woman set to lead the world body. The assembly adopted by acclamation a resolution establishing her two-month term from Jan. 1 to Feb. 28, 2027. “For the first time ever, a woman is set to head this organization. This is a milestone for the United Nations and for every woman, every girl, everywhere,” General Assembly President Khalilur Rahman said at the opening of the session. - Saudi-led coalition intercepts Houthi ballistic missile targeting eastern Saudi Arabia The Saudi-led coalition supporting Yemen’s internationally recognized government said early Thursday that its air defenses intercepted and destroyed a ballistic missile fired by the Houthi group toward eastern Saudi Arabia. Coalition spokesman Maj. Gen. Turki al-Maliki said on the US social media platform X that debris from the interception fell without causing any injuries. Earlier, Saudi Civil Defense said the National Early Warning Platform had issued an alert in the Eastern Province warning of potential danger. The interception comes amid recurring missile and drone attacks by Yemen’s Houthis targeting Saudi Arabia. - Trump warns Iran to 'behave' or face further US action US President Donald Trump warned Iran on Wednesday that Washington could take further military action if Tehran does not change its behavior. \"Hopefully, they'll behave. Otherwise, we'll just finish it off. They are at the end of the line,\" Trump said at his Mar-a-Lago estate in Florida. He made the remarks ahead of signing a sweeping five-year farm bill into law. - Christmas ceasefire between Russia, Ukraine goes into effect A Christmas ceasefire between Russia and Ukraine has gone into effect. The 48-hour truce officially began at 2101GMT (11.01 pm Wednesday in Kyiv and 12.01 am Thursday in Moscow) and is scheduled to last until 2101GMT on Friday, covering both Christmas Eve and Christmas Day. The ceasefire, the first of three, was announced after US President Donald Trump held separate phone calls with his Russian and Ukrainian counterparts on Dec. 11, after which both presidents expressed support for the ceasefire proposals. Two more ceasefires between Russia and Ukraine will be implemented over the next two weeks for the New Year and Orthodox Christmas holidays."
+   },
+   {
+    "title": "The Day's Top 10 Stories · December 24th · Storyflo",
+    "url": "https://www.storyflo.com/story/daily-brief-2026-12-24",
+    "source": "storyflo.com",
+    "published": "",
+    "excerpt": "## SpaceX says it slowed Starlink in Ukraine over unauthorised drone use - SpaceX said it slowed Starlink in Ukraine in October after finding unauthorised drone use. ... It said military use was allowed only in “discrete, limited cases” and the contract"
+   },
+   {
+    "title": "The Hindu Morning Digest: December 24, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-24-2026/article71850530.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "The NHRC has issued notices to the coal ministry, the West Bengal government, Eastern Coalfields Limited authorities and the Directorate General of Mines Safety in connection with the mine tragedy near Asansol in Bengal, saying it took cognisance of a"
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 24, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-24-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "## Rogue bus driver on CTE dies after being shot by police The driver of a bus that barrelled down the BKE on Dec 23 and rammed into multiple vehicles along the CTE has died after he was shot by the police. ... Russia launched missiles and drones at"
+   },
+   {
+    "title": "AP News Summary at 12:05 a.m. EST | National | timesargus.com",
+    "url": "https://www.timesargus.com/news/national/ap-news-summary-at-12-05-a-m-est/article_8ef74f86-ebb3-5e49-bc95-32b801357df0.html",
+    "source": "timesargus.com",
+    "published": "",
+    "excerpt": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine KYIV, Ukraine (AP) — Ukrainian officials say that a Russian missile and drone barrage on the eve of a U.S.-brokered Christmas ceasefire has killed 17 people and wounded dozens of others across Ukraine. Authorities were forced to close a key bridge in Kyiv that was damaged by a strike. Ukrainian President Volodymyr Zelenskyy said on Wednesday on X that Russia fired a total of 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 attack drones in a sustained attack that began late Tuesday night. Moscow said that it struck military targets as it showed no sign of"
+   },
+   {
+    "title": "Morning Briefing: 5 Things to Know Today — December 24, 2026",
+    "url": "https://amk.news/article/morning-briefing-2026-12-24",
+    "source": "amk.news",
+    "published": "",
+    "excerpt": "## 5. Hezbollah-Linked Protests Disrupt Beirut Airport and City Transit Weeks of escalating protests by Hezbollah supporters have brought Beirut to a near-standstill, blocking major roads and severely disrupting access to the city’s international airport."
+   },
+   {
+    "title": "World News Brief 24 Dec 2026: Top Events and Risks | MonitorWorld",
+    "url": "https://monitorworld.app/brief/2026-12-24",
+    "source": "monitorworld.app",
+    "published": "",
+    "excerpt": "## Top events of the past 24 hours ... Pakistani airstrikes kill several in Afghanistan as cross-border fighting escalates France 24 · 04:19 UTC · 2h ago HIGH ... Finnish fighter jets shoot down suspected drone or missile in country’s airspace AP News"
+   }
+  ],
+  "text": "[1] Kyodo News Digest: Dec. 24 (english.kyodonews.net)\nU.S., China agree to extend pause on trade war for 6 months: U.S. officials WASHINGTON - The United States and China have agreed to extend a pause in their trade war for six months beyond the Jan. 10 deadline, senior U.S. officials said Wednesday. The\n\n[2] World - Axios (axios.com)\n## SpaceX admits to throttling Ukraine's Starlink, hampering its defenses ... Elon Musk's SpaceX has admitted to throttling the Ukrainian military's Starlink connection, two months after the restrictions were first put in place. Why it matters: SpaceX's\n\n[3] Daily World Briefing, Dec. 24-Xinhua (english.news.cn)\nThe UN General Assembly on Wednesday appointed Under-Secretary-General Catherine Pollard as caretaker secretary-general upon the recommendation of the Security ... The General Assembly adopted a resolution by acclamation on Pollard's appointment.\n\n[4] Morning Briefing: Dec. 24, 2026 (aa.com.tr)\n## TOP STORIES - UN General Assembly appoints Catherine Pollard as first woman to lead world body The UN General Assembly appointed Catherine Pollard as caretaker secretary-general, making her the first woman set to lead the world body. The assembly adopted by acclamation a resolution establishing her two-month term from Jan. 1 to Feb. 28, 2027. “For the first time ever, a woman is set to head this organization. This is a milestone for the United Nations and for every woman, every girl, everywhere,” General Assembly President Khalilur Rahman said at the opening of the session. - Saudi-led …\n\n[5] The Day's Top 10 Stories · December 24th · Storyflo (storyflo.com)\n## SpaceX says it slowed Starlink in Ukraine over unauthorised drone use - SpaceX said it slowed Starlink in Ukraine in October after finding unauthorised drone use. ... It said military use was allowed only in “discrete, limited cases” and the contract\n\n[6] The Hindu Morning Digest: December 24, 2026 - The Hindu (thehindu.com)\nThe NHRC has issued notices to the coal ministry, the West Bengal government, Eastern Coalfields Limited authorities and the Directorate General of Mines Safety in connection with the mine tragedy near Asansol in Bengal, saying it took cognisance of a\n\n[7] While You Were Sleeping: 5 stories you might have missed, Dec 24, 2026 | The Straits Times (straitstimes.com)\n## Rogue bus driver on CTE dies after being shot by police The driver of a bus that barrelled down the BKE on Dec 23 and rammed into multiple vehicles along the CTE has died after he was shot by the police. ... Russia launched missiles and drones at\n\n[8] AP News Summary at 12:05 a.m. EST | National | timesargus.com (timesargus.com)\nAn hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine KYIV, Ukraine (AP) — Ukrainian officials say that a Russian missile and drone barrage on the eve of a U.S.-brokered Christmas ceasefire has killed 17 people and wounded dozens of others across Ukraine. Authorities were forced to close a key bridge in Kyiv that was damaged by a strike. Ukrainian President Volodymyr Zelenskyy said on Wednesday on X that Russia fired a total of 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 attack drones in a sustained attack that began late Tuesday …\n\n[9] Morning Briefing: 5 Things to Know Today — December 24, 2026 (amk.news)\n## 5. Hezbollah-Linked Protests Disrupt Beirut Airport and City Transit Weeks of escalating protests by Hezbollah supporters have brought Beirut to a near-standstill, blocking major roads and severely disrupting access to the city’s international airport.\n\n[10] World News Brief 24 Dec 2026: Top Events and Risks | MonitorWorld (monitorworld.app)\n## Top events of the past 24 hours ... Pakistani airstrikes kill several in Afghanistan as cross-border fighting escalates France 24 · 04:19 UTC · 2h ago HIGH ... Finnish fighter jets shoot down suspected drone or missile in country’s airspace AP News",
+  "hash": "c87a355be9967b99b27c1c2b1b95c7ed2822b72a4a7ce97abba7e5b211cad068",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T09:04:29+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "url": "https://apnews.com/article/consumer-spending-inflation-tariff-layoffs-0024a851f47057354a90936febbffbc7",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "economy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending ... Private investment (excluding housing) surged at a 15.4% rate, reflecting a boom in artificial intelligence."
+   },
+   {
+    "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip : NPR",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "Inflation is pretty widespread. ... Revised figures show consumer spending was not quite as strong during that quarter as we thought, but higher ... Ayers expects to see somewhat slower growth of consumer spending in the final months of the year."
+   },
+   {
+    "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated By Reuters",
+    "url": "https://www.investing.com/news/economy-news/monthly-us-inflation-slows-as-expected-in-november-5102424",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 23 (Reuters) - Monthly US inflation slowed as expected in November against the backdrop of lower energy costs, but underlying price pressures persisted, bolstering financial market expectations that the Federal Reserve would raise interest rates again in January. The respite from higher gasoline prices helped households boost spending heading into the holiday season last month, the report from the Commerce Department on Wednesday showed. Resilient consumer spending and businesses aggressively investing in AI are keeping inflation elevated. \"Given the continued upward push for non-energy price areas, there will be pressure on the Fed to hike rates further in early 2027,\" said Ben Ayers, senior economist at Nationwide. \"We expect two additional 25-basis-point increases in the first quarter as the Fed looks to control downstream impacts from the recent surge in energy costs.\" The Personal Consumption Expenditures Price Index edged up 0.1%, or 0.06% before rounding, last month after increasing 0.3% in October, the Commerce Department’s Bureau of Economic Analysis said. PCE inflation was restrained by a 7.9% drop in gasoline prices. Oil prices in November marked their first monthly drop since June as Middle East producers pressed ahead with crude exports despite the ongoing conflict. Food prices increased 0.4% for a second straight month in November. In the 12 months through November, PCE inflation advanced 3.8% after rising 3.9% in October. Excluding the volatile food and energy components, the PCE Price Index climbed 0.2% last month, in line with expectations, after increasing 0.3% in October. Before rounding, the so-called core PCE inflation rose 0.246%. \"From a distance, the inflation data do not look bad,\" said Stephen Stanley, chief US economist at Santander US Capital Markets. \"On closer examination, however, the data are not good. One might say that we escaped by the skin of our teeth.\" Core PCE inflation was tempered by a 0.6% decline in the prices of long-lasting manufactured goods after they rose 0.4% in October. Durable goods prices were depressed by drops in the costs of automobiles and parts as well as recreational goods and vehicles. But prices of other durable goods shot up 1.4%. The cost of services increased 0.3% for a second consecutive month amid rises in the prices of housing and utilities, as well as transportation services, including airfares, which rebounded 0.8%. The cost of services at restaurants, bars, motels and hotels jumped 0.8%. Prices for recreation services rose 0.5%. The cost of financial services and insurance also increased, as did other services. Core PCE inflation increased 3.4% year-on-year in November, the largest gain since November 2023, after advancing 3.3% in October. It was running at a 3.7% annualized pace in the last three months. The US central bank tracks the PCE price measures for its 2% inflation target. Financial markets saw an 85.0% chance of a quarter-point rate hike at the Fed’s January 26-27 policy meeting from the current 4.00%-4.25% range, CME’s FedWatch tool showed. The Fed raised its benchmark overnight interest rate twice this year. Economists attributed some of the stickiness in core inflation to businesses not passing on lower energy costs to consumers. \"The data in hand do not offer evidence that inflation is returning to target at sufficient speed,\" said Pooja Sriram, an economist at Barclays. ... Despite inflation raising the cost of living and eroding confidence in the economy, consumers continued to spend, in part thanks to the retreat in gasoline prices. Consumer spending, which accounts for more than two-thirds of economic activity, rose 0.4% last month after gaining 0.2% in October, the BEA said. Spending, which has been supported by a stable labor market and earlier stock market gains, increased 0.3% after adjusting for inflation. So-called real consumer spending dipped 0.1% in October. Economists expect a moderation in the fourth quarter, reflecting the fading boost from generous tax refunds earlier this year, a tech-led stock market selloff and the need by households to beef up savings. Personal income increased 0.3% after surging 0.8% in October. Income at households’ disposal after accounting for inflation and taxes rose 0.3% after increasing 0.5% in October. Consumers saved less and tapped their nest eggs. The saving rate eased to 4.2% from 4.3% in October. \"Consumers are still spending, but they have less financial breathing room to sustain the recent strong momentum,\" said Lydia Boussour, senior economist at EY-Parthenon. The anticipated slowdown in spending will curb economic growth in the fourth quarter. That was reinforced by a separate report from the Commerce Department’s Census Bureau showing an unexpected 1.5% decline in November in non-defense capital goods orders excluding aircraft, a closely watched proxy for business spending. These so-called core capital goods orders surged 1.1% in October. Economists had expected core capital goods orders would increase 0.7%. Shipments of these goods, which go into the calculation of the business spending on equipment component in the GDP"
+   },
+   {
+    "title": "U.S. core PCE inflation in November rises to highest in last 3 years-Xinhua",
+    "url": "https://english.news.cn/northamerica/20261224/b3b8125eeb8742049ef2962b36b5fbab/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Measured in current dollars, U.S. personal income rose 0.3 percent in November, and consumer spending increased 0.4 percent, supported by a stable labor market. Adjusted for inflation, real consumer spending rose 0.3 percent after slipping in October,"
+   },
+   {
+    "title": "December 24 | Federal Reserve: Core PCE Inflation Reaches 3.4%, January Rate-Hike Expectations Edge Higher · Goodman Macro",
+    "url": "https://www.goodman-macro.com/en/articles/20261224-fed/",
+    "source": "goodman-macro.com",
+    "published": "",
+    "excerpt": "The rise in annual core PCE inflation partly reflects a low comparison base a year earlier. Calculations using the Bureau of Economic Analysis price index show monthly core PCE increases of approximately 0.353%, 0.313% and 0.246% in September, October and"
+   },
+   {
+    "title": "U.S. Core Inflation Hits Three-Year High, Fueling Fed Rate Hike Expectations",
+    "url": "https://www.chosun.com/english/market-money-en/2026/12/24/SXPPRRREXFGIZH6R5UZNUFDWTY/",
+    "source": "chosun.com",
+    "published": "",
+    "excerpt": "Real personal consumption expenditures, which ... Also released separately that day, the finalized figure for U.S. third-quarter gross domestic product (GDP) growth came in at an annualized 4.3% from the previous quarter, matching the preliminary estimate."
+   },
+   {
+    "title": "US Core PCE Rises 3.4% YoY in Nov, GDP Growth Confirmed at 4.3%; Jan Rate Hike Bets Increase - Shanghai Metals Market (SMM)",
+    "url": "https://news.metal.com/newscontent/AHXCQVYADWE42ZAFLV2OPBXUEKK7RADCFXTTRSY-us-core-pce-rises-34-yoy-in-nov-gdp-growth-confirmed-at-43-jan-rate-hike-bets-increase",
+    "source": "news.metal.com",
+    "published": "",
+    "excerpt": "[SMM Precious ... Headline PCE rose 3.8% year-on-year, slightly above the expected 3.7%, and 0.1% month-on-month (expected flat); Q3 real GDP annualized final reading was confirmed at 4.3%. After the data, market bets on a January rate hike rose to 85%."
+   },
+   {
+    "title": "Core PCE Inflation Hits 3-Year High Amid Sticky Services Pressures",
+    "url": "https://capwolf.com/core-pce-inflation-hits-3-year-high-amid-sticky-services-pressures/",
+    "source": "capwolf.com",
+    "published": "",
+    "excerpt": "Three line items stood out more than the rest. Hotel prices jumped 5 percent in a single month, the largest gain in years. Legal services climbed more than 3 percent. Airfares rose another 2.4 percent and are now up more than 17 percent over the past year."
+   },
+   {
+    "title": "GMT EIGHT - Latest - Federal Reserve's Hammack: A succession of supply shocks could trigger inflation psychology.",
+    "url": "https://gmteight.com/flash/detail/1558861",
+    "source": "gmteight.com",
+    "published": "",
+    "excerpt": "\"One of the things I worry about is that because we've had these successive supply shocks, at some point businesses will start to develop an expectation that there will be more of these shocks coming and that prices will just keep going up,\" Hammack said."
+   },
+   {
+    "title": "WRAPUP 2-Gasoline tempers monthly US PCE inflation, but price pressures remain elevated | International",
+    "url": "https://www.devdiscourse.com/article/international/4025326-wrapup-2-gasoline-tempers-monthly-us-pce-inflation-but-price-pressures-remain-elevated",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Prices for recreation services rose 0.5%. ... It was running at a 3.7% annualized pace in the ⁠last three months. The US central bank tracks the PCE price measures for its 2% inflation target. Financial markets saw an 85.0% chance of a quarter-point rate"
+   }
+  ],
+  "text": "[1] Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target (apnews.com)\neconomy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending ... Private investment (excluding housing) surged at a 15.4% rate, reflecting a boom in artificial intelligence.\n\n[2] Despite higher inflation than expected, experts say economy is growing at healthy clip : NPR (npr.org)\nInflation is pretty widespread. ... Revised figures show consumer spending was not quite as strong during that quarter as we thought, but higher ... Ayers expects to see somewhat slower growth of consumer spending in the final months of the year.\n\n[3] Gasoline tempers monthly US PCE inflation, but price pressures remain elevated By Reuters (investing.com)\nWASHINGTON, Dec 23 (Reuters) - Monthly US inflation slowed as expected in November against the backdrop of lower energy costs, but underlying price pressures persisted, bolstering financial market expectations that the Federal Reserve would raise interest rates again in January. The respite from higher gasoline prices helped households boost spending heading into the holiday season last month, the report from the Commerce Department on Wednesday showed. Resilient consumer spending and businesses aggressively investing in AI are keeping inflation elevated. \"Given the continued upward push for …\n\n[4] U.S. core PCE inflation in November rises to highest in last 3 years-Xinhua (english.news.cn)\nMeasured in current dollars, U.S. personal income rose 0.3 percent in November, and consumer spending increased 0.4 percent, supported by a stable labor market. Adjusted for inflation, real consumer spending rose 0.3 percent after slipping in October,\n\n[5] December 24 | Federal Reserve: Core PCE Inflation Reaches 3.4%, January Rate-Hike Expectations Edge Higher · Goodman Macro (goodman-macro.com)\nThe rise in annual core PCE inflation partly reflects a low comparison base a year earlier. Calculations using the Bureau of Economic Analysis price index show monthly core PCE increases of approximately 0.353%, 0.313% and 0.246% in September, October and\n\n[6] U.S. Core Inflation Hits Three-Year High, Fueling Fed Rate Hike Expectations (chosun.com)\nReal personal consumption expenditures, which ... Also released separately that day, the finalized figure for U.S. third-quarter gross domestic product (GDP) growth came in at an annualized 4.3% from the previous quarter, matching the preliminary estimate.\n\n[7] US Core PCE Rises 3.4% YoY in Nov, GDP Growth Confirmed at 4.3%; Jan Rate Hike Bets Increase - Shanghai Metals Market (SMM) (news.metal.com)\n[SMM Precious ... Headline PCE rose 3.8% year-on-year, slightly above the expected 3.7%, and 0.1% month-on-month (expected flat); Q3 real GDP annualized final reading was confirmed at 4.3%. After the data, market bets on a January rate hike rose to 85%.\n\n[8] Core PCE Inflation Hits 3-Year High Amid Sticky Services Pressures (capwolf.com)\nThree line items stood out more than the rest. Hotel prices jumped 5 percent in a single month, the largest gain in years. Legal services climbed more than 3 percent. Airfares rose another 2.4 percent and are now up more than 17 percent over the past year.\n\n[9] GMT EIGHT - Latest - Federal Reserve's Hammack: A succession of supply shocks could trigger inflation psychology. (gmteight.com)\n\"One of the things I worry about is that because we've had these successive supply shocks, at some point businesses will start to develop an expectation that there will be more of these shocks coming and that prices will just keep going up,\" Hammack said.\n\n[10] WRAPUP 2-Gasoline tempers monthly US PCE inflation, but price pressures remain elevated | International (devdiscourse.com)\nPrices for recreation services rose 0.5%. ... It was running at a 3.7% annualized pace in the ⁠last three months. The US central bank tracks the PCE price measures for its 2% inflation target. Financial markets saw an 85.0% chance of a quarter-point rate",
+  "hash": "bbd9c4825eedbd0414b4fff694fc52b59b2cae743bf09eaac2d18044c479b61f",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T09:04:44+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/24",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "Treasury Secretary Scott Bessent said on Wednesday that the U.S. and China had agreed to extend their trade truce through July 10. Why it matters: That extension comes amid fears — including from President Trump himself — about a renewed trade war over U.S. legislation that would tighten restrictions on China's access to advanced chips. ... - \"I am thinking about it. But nothing urgent. Nothing quick,\" he said."
+   },
+   {
+    "title": "AP Top U.S. News at 12:53 a.m. EST - AccessNorthGA",
+    "url": "https://accessnorthga.com/ap_article/ap-top-u-s-news-at-1253-a-m-est",
+    "source": "accessnorthga.com",
+    "published": "",
+    "excerpt": "12:00 am on December 24, 2026 ... ESTThe Associated Press Democrats seek to halt Trump's overhaul of agencies that oversee national parks, wildlife and energy ... The Department of Homeland Security has fired an ICE officer who fatally shot a man in"
+   },
+   {
+    "title": "Judge dismisses lawsuit to block Trump’s presidential library in Florida",
+    "url": "https://www.nbcnews.com/politics/donald-trump/judge-dismisses-lawsuit-block-trumps-presidential-library-florida-rcna616263",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "A federal judge in Florida on Wednesday dismissed a lawsuit seeking to block President Donald Trump’s planned presidential library in downtown Miami, saying the challengers did not show its construction would cause them actual harm. The lawsuit, filed in May by a Miami-based nonprofit, a college student and two nearby residents, alleged that the transfer of public land to Trump’s presidential library foundation violated the Constitution by providing an unlawful financial benefit to the president and his family. “Just because you dislike something doesn’t mean you can sue to stop it from happening,” U.S. District Judge Rodolfo Ruiz wrote, finding that those who brought the lawsuit had failed to demonstrate how the project would cause them “actual and imminent harm.”"
+   },
+   {
+    "title": "US judge halts Trump administration’s bid to expel Somali refugees | Migration News | Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees",
+    "source": "aljazeera.com",
+    "published": "",
+    "excerpt": "A federal judge in the United States has temporarily halted a push by President Donald Trump’s administration to deport more than 4,400 Somali refugees, a day after a top immigration official told them to leave by February 15 or face immediate deportation. In a brief order issued on Wednesday, Boston-based US District Judge Myong Joun granted an administrative stay blocking the directive – which was first announced on Friday by Secretary of State Marco Rubio – through at least January 8 in order to give the court time to weigh a broader constitutional challenge. Rubio had leaned on a seldom-used section of the Immigration and Nationality Act (INA) to declare that Somali refugees who lack permanent residency, or green cards, posed “serious adverse foreign policy consequences” to the US. He offered no evidence of the alleged consequences. On the same day, Assistant Secretary of State Dylan Johnson claimed that a “persistent terrorist threat emanates from Somalia’s territory” and argued that the East African country “remains a destination for individuals attempting to join terrorist groups that threaten the national security of the United States”. He did not cite any supporting intelligence or data either. The legal intervention by Judge Joun comes in response to a sweeping lawsuit filed on Tuesday in Massachusetts by three advocacy groups – African Communities Together, the International Institute of New England and Church World Service – arguing that the government cannot lawfully target an entire class of vetted refugees for mass expulsion based solely on nationality grounds. Ghita Schwarz, senior director of US litigation at the International Refugee Assistance Project (IRAP) – which is co-representing the three plaintiff advocacy groups alongside Democracy Forward – welcomed the stay by District Judge Joun. She said she was grateful that the court “recognized the immediate threat posed by this baseless attack on Somali refugees”. Federal officials have defended the directive as a matter of national security and democratic mandate. Trump’s new chief of staff, Stephen Miller, criticised the ruling on X, saying: “A system which says Americans cannot vote to reclaim their homes is not a democracy.” He added: “The ‘refugees’ will go back.” The stay order came after Secretary of the Department of Homeland Security (DHS) Markwayne Mullin issued an ultimatum, ordering all Somali nationals with refugee status to leave the US by February 15. Otherwise, they face “immediate deportation and removal”, he said. The White House has said more than 4,440 Somali nationals are set to be impacted by the directive. The advocacy groups seeking to overturn the removal order described the Trump administration’s rationale as pretextual. They contended that the December 18 White House fact sheet – outlining the administration’s justification for the impending expulsion blitz – incorrectly claimed Somali refugees “cannot be screened or vetted properly”, arguing that the Somali government had “lost control of large parts of its own country”. The groups pushed back against the premise, insisting that the refugees were lawfully admitted after exhaustive security screenings, and pinned their lack of green cards on the administration’s own US Citizenship and Immigration Services (USCIS) adjustment freeze in late 2025. ... The lawsuit also maintains that no provision of the INA or any other federal law empowers the secretary of state to declare an entire nationality deportable en masse without individualised assessments. If the administration succeeds in lifting the court-ordered pause, it still remains unclear whether DHS plans to deport the targeted refugees directly to Somalia or rely on third-country removal agreements the administration has struck with more than 30 nations, a practice currently before the Supreme Court."
+   },
+   {
+    "title": "Reuters US Domestic News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4025380-reuters-us-domestic-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Two senior Democratic lawmakers on Wednesday called on the Trump administration to halt a sweeping reorganization of four federal agencies that oversee public lands, wildlife and national parks, demanding more information about changes they said would affect nearly 8,800 employees. In a letter to Interior Secretary Doug Burgum, Senator Jeff Merkley of Oregon and Representative Chellie Pingree of Maine, the top Democrats on congressional subcommittees overseeing Interior Department funding, said the changes would require congressional review, public engagement and tribal consultation. They requested detailed implementation plans and urged Burgum not to proceed until Congress had reviewed the proposals."
+   },
+   {
+    "title": "US morning wrap: Judge pauses removals, Trump signs farm bill",
+    "url": "https://crispng.com/us-morning-wrap-december-24-2026/",
+    "source": "crispng.com",
+    "published": "",
+    "excerpt": "The new legislation runs to 1,370 pages. The package supports farmers and ranchers through subsidies and higher borrowing limits for ... Estimates put the cost over ten years at roughly $1.4 trillion, a longer period than the five-year policy cycle."
+   },
+   {
+    "title": "Acting Homeland Security Secretary Chad Wolf is resigning | Just The News",
+    "url": "https://justthenews.com/video/acting-homeland-security-secretary-chad-wolf-resigning",
+    "source": "justthenews.com",
+    "published": "",
+    "excerpt": "# Acting Homeland Security Secretary Chad Wolf is resigning Updated: December 24, 2026 - 12:21am \"I am saddened to take this step, as it was my intention to serve the Department until the end of this Administration,\" Wolf noted in a message to staff."
+   },
+   {
+    "title": "Acordo de princípio para evitar novo \"shutdown\" do governo nos EUA",
+    "url": "https://www.correiodopovo.com.br/not%C3%ADcias/mundo/acordo-de-princ%C3%ADpio-para-evitar-novo-shutdown-do-governo-nos-eua-1.319294",
+    "source": "correiodopovo.com.br",
+    "published": "",
+    "excerpt": "Fontes do Congresso afirmaram à AFP que o acordo inclui a quantia de US$ ... O valor acordado poderia financiar 89 km de muro na área do vale do Rio Grande, sul do Texas, segundo as mesmas fontes. O acordo ainda precisa obter a aprovação da Casa Branca."
+   },
+   {
+    "title": "Thursday, December 24, 2026 — US Politics",
+    "url": "https://morningupdate.org/us-politics/episodes/us-politics-thursday-december-24-2026-2026-12-24/",
+    "source": "morningupdate.org",
+    "published": "",
+    "excerpt": "- New York Post — Trump and Jeffries discuss bipartisan priorities ahead of Dems' takeover ... - USA Today — GOP-controlled Senate heads home without passing key defense bill - Associated Press — Senate fails to advance $1 trillion defense policy bill"
+   },
+   {
+    "title": "United States News, 24 December 2026: Daily Briefing | Mundi Fact",
+    "url": "https://mundifact.com/briefing/united-states/2026-12-24",
+    "source": "mundifact.com",
+    "published": "",
+    "excerpt": "- The Personal ... Written by AI from the reports linked here and checked automatically against them. No person has reviewed it, so it can contain mistakes: the reports are the reference. Follow the publisher names to read the original reports."
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\nTreasury Secretary Scott Bessent said on Wednesday that the U.S. and China had agreed to extend their trade truce through July 10. Why it matters: That extension comes amid fears — including from President Trump himself — about a renewed trade war over U.S. legislation that would tighten restrictions on China's access to advanced chips. ... - \"I am thinking about it. But nothing urgent. Nothing quick,\" he said.\n\n[2] AP Top U.S. News at 12:53 a.m. EST - AccessNorthGA (accessnorthga.com)\n12:00 am on December 24, 2026 ... ESTThe Associated Press Democrats seek to halt Trump's overhaul of agencies that oversee national parks, wildlife and energy ... The Department of Homeland Security has fired an ICE officer who fatally shot a man in\n\n[3] Judge dismisses lawsuit to block Trump’s presidential library in Florida (nbcnews.com)\nA federal judge in Florida on Wednesday dismissed a lawsuit seeking to block President Donald Trump’s planned presidential library in downtown Miami, saying the challengers did not show its construction would cause them actual harm. The lawsuit, filed in May by a Miami-based nonprofit, a college student and two nearby residents, alleged that the transfer of public land to Trump’s presidential library foundation violated the Constitution by providing an unlawful financial benefit to the president and his family. “Just because you dislike something doesn’t mean you can sue to stop it from …\n\n[4] US judge halts Trump administration’s bid to expel Somali refugees | Migration News | Al Jazeera (aljazeera.com)\nA federal judge in the United States has temporarily halted a push by President Donald Trump’s administration to deport more than 4,400 Somali refugees, a day after a top immigration official told them to leave by February 15 or face immediate deportation. In a brief order issued on Wednesday, Boston-based US District Judge Myong Joun granted an administrative stay blocking the directive – which was first announced on Friday by Secretary of State Marco Rubio – through at least January 8 in order to give the court time to weigh a broader constitutional challenge. Rubio had leaned on a …\n\n[5] Reuters US Domestic News Summary | International (devdiscourse.com)\nTwo senior Democratic lawmakers on Wednesday called on the Trump administration to halt a sweeping reorganization of four federal agencies that oversee public lands, wildlife and national parks, demanding more information about changes they said would affect nearly 8,800 employees. In a letter to Interior Secretary Doug Burgum, Senator Jeff Merkley of Oregon and Representative Chellie Pingree of Maine, the top Democrats on congressional subcommittees overseeing Interior Department funding, said the changes would require congressional review, public engagement and tribal consultation. They …\n\n[6] US morning wrap: Judge pauses removals, Trump signs farm bill (crispng.com)\nThe new legislation runs to 1,370 pages. The package supports farmers and ranchers through subsidies and higher borrowing limits for ... Estimates put the cost over ten years at roughly $1.4 trillion, a longer period than the five-year policy cycle.\n\n[7] Acting Homeland Security Secretary Chad Wolf is resigning | Just The News (justthenews.com)\n# Acting Homeland Security Secretary Chad Wolf is resigning Updated: December 24, 2026 - 12:21am \"I am saddened to take this step, as it was my intention to serve the Department until the end of this Administration,\" Wolf noted in a message to staff.\n\n[8] Acordo de princípio para evitar novo \"shutdown\" do governo nos EUA (correiodopovo.com.br)\nFontes do Congresso afirmaram à AFP que o acordo inclui a quantia de US$ ... O valor acordado poderia financiar 89 km de muro na área do vale do Rio Grande, sul do Texas, segundo as mesmas fontes. O acordo ainda precisa obter a aprovação da Casa Branca.\n\n[9] Thursday, December 24, 2026 — US Politics (morningupdate.org)\n- New York Post — Trump and Jeffries discuss bipartisan priorities ahead of Dems' takeover ... - USA Today — GOP-controlled Senate heads home without passing key defense bill - Associated Press — Senate fails to advance $1 trillion defense policy bill\n\n[10] United States News, 24 December 2026: Daily Briefing | Mundi Fact (mundifact.com)\n- The Personal ... Written by AI from the reports linked here and checked automatically against them. No person has reviewed it, so it can contain mistakes: the reports are the reference. Follow the publisher names to read the original reports.",
+  "hash": "d23be47167e490aa857f7fe330c59f7438eb0216cc9677b734ab9bea49d6c386",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T09:05:02+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4025437-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Andrew Garfield says the film 'Artificial' almost didn't have a studio home \"Artificial,\" a film by Oscar-nominated director Luca Guadagnino starring Andrew Garfield as OpenAI CEO Sam Altman, is set for a wide release in US theaters on January 8, 2027, after being dropped by distributor Amazon MGM Studios in June. Speaking to Reuters from New York, Garfield said he did not know why the Amazon-owned studio abandoned the film. ... Chinese movie-goers still hoping to see 'Dune' after Dalai Lama costume clash Fans in China of the \"Dune\" movie trilogy are hoping they will still get to see the last instalment of the popular sci-fi series after ⁠initial screenings were axed over the film's reported links to the Dalai Lama. The premiere and early showings of \"Dune: Part Three\" were scrapped after the film's costume designer said an outfit worn by the protagonist was inspired by the Dalai Lama, the exiled Tibetan spiritual leader and Nobel Peace Prize winner ​whom Beijing sees as a separatist."
+   },
+   {
+    "title": "Entertainment News Today (Dec 24): Listen to Dijon’s New Compilation Album Unfinished Bizness (2023i",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "## Top stories - Listen to Dijon’s New Compilation Album Unfinished Bizness (2023ish-2025) Pitchfork - THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH Is Now Streaming Netflix - Stillz Reveals 'Homeless' Album Collaborations With Bad Bunny, Karol G and More"
+   },
+   {
+    "title": "Today's entertainment wrap | Nine.com.au",
+    "url": "https://www.nine.com.au/entertainment/videos/todays-entertainment-wrap/cmy0k5ylv001m0hmhkz6uw8sc",
+    "source": "nine.com.au",
+    "published": "",
+    "excerpt": "Zoe Sugg, aka Zoella, returns to social media ... Bloodaxe - Official trailer for new Vikings spin-off ... Chris Hemsworth thanks fans for support ... Britney Spears breaks silence on Justin Timberlake documentary ... Frankie Valli dies aged 92"
+   },
+   {
+    "title": "Entertainment News of Thursday, 24 December 2026",
+    "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/browse.archive.php?date=20261224",
+    "source": "ghanaweb.com",
+    "published": "",
+    "excerpt": "Watch as Davido brings Burna Boy on stage at Lagos concert - Detty Rave announces 15+ DJ line-up for 2026 ... 'Stonebwoy introduced me to Ghana when I first started ... 'I was caught up between Burna Boy and Davido's rivalry for years' – Stonebwoy"
+   },
+   {
+    "title": "December 24, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/24/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### Taylor Sheridan refunded Jennifer Lawrence after one acting lesson when she was 17 December 24, 2026 | 2:40am \"Never take an acting class. Don’t do it. You are perfect,\" Sheridan recalled telling Lawrence. ### ... December 24, 2026 | 1:26am"
+   },
+   {
+    "title": "Bruce Willis can no longer say iconic line from ‘Die Hard’ amid dementia battle, wife Emma reveals",
+    "url": "https://pagesix.com/2026/12/24/celebrity-news/bruce-willis-can-no-longer-say-iconic-line-from-die-hard-amid-dementia-battle-wife-emma-reveals/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "Published Dec. 24, 2026, 1:26 a.m. ET Bruce Willis can no longer deliver his iconic “yippee-ki-yay” line from “Die Hard” as dementia takes a toll on his ability to communicate, wife Emma Heming Willis has revealed. Heming Willis, 50, said that the Hollywood actor, 71, can no longer find and form words as he battles frontotemporal dementia (FTD), a rare form of the brain disease. “You can’t think of the film without John McClane’s ‘yippee-ki-yay’ popping into your head,” Heming Willis wrote in an op-ed for USA Today on Tuesday. ... “It’s become a kind of shorthand for holiday joy,” she continued, referring to the ongoing debate over whether the 1988 action classic is a Christmas movie. “Bruce can no longer say the line that made him globally famous, and the disease that took it from him is, on paper, mostly invisible,” she added. ... FTD is a progressive neurological condition affecting an estimated 50,000 to 60,000 Americans and can cause changes in speech, behavior and communication, according to the Alzheimer’s Association."
+   },
+   {
+    "title": "Entertainment News, December 24, 2026",
+    "url": "https://www.aceshowbiz.com/news/detail/2026-12-24.html",
+    "source": "aceshowbiz.com",
+    "published": "",
+    "excerpt": "### Pehla Pyaar Doosri Baar Now Streaming on Netflix, A 2026 Romantic Drama - Thu Dec 24, 2026, 1:16 AM GMT Pehla Pyaar Doosri Baar hits Netflix Dec 23, 2026. Three friends chase teenage crushes at their reunion in this mature romantic drama. ... ###"
+   },
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "## Manoj Manchu-starrer David Reddy's shooting wrapped! IANS | December 24, 2026 2:09 PM Hyderabad, Dec 24 (IANS) The makers of director Hanuma Reddy Yakkanti's eagerly awaited period action drama 'David Reddy, featuring actor Manoj Manchu in the lead, have now announced that shooting for the film had been wrapped. ## Salman ... Mumbai, Dec 24 (IANS) Bollywood hunk Salman Khan reunited with his 'Partner' co-star Lara Dutta during veteran actor Anil Kapoor's 70th birthday celebration on Wednesday night. ... ## Yogi Babu's next film 'Ramu From Pallavaram' launched with grand pooja ceremony IANS | December 24, 2026 1:44 PM Chennai, Dec 24 (IANS) Director Thiyagarajan Mani's upcoming Tamil film, 'Ramu From Pallavaram', featuring actors Yogi Babu and 'Lollu Sabha' Maaran in the lead, was officially launched with a grand pooja ceremony at a hotel in the city on Thursday."
+   },
+   {
+    "title": "Avengers mystery and GTA 6 rivalries dominate | Entertainment Roundup · 24 Dec",
+    "url": "https://feedbagel.com/roundup/entertainment/2026-12-24",
+    "source": "feedbagel.com",
+    "published": "",
+    "excerpt": "## Marvel mysteries A quiet detail in the biggest movie of the year is getting a second look. polygon.com · 9 min ‘Avengers: Doomsday’ Ends With an Overlooked Mystery About Steve Rogers Three outlets are picking up on a detail from Avengers: Doomsday, Steve Rogers losing the ability to lift Mjolnir. The piece argues it's not a simple power loss but a character beat worth unpacking, which is more than most post-release analysis bothered to do. ... ## GTA 6's cultural pull The game's influence is showing up in music, memes, and even fake rivalries. rollingstone.com · 5 min Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ‘Burn This Shit Down’ Video Travis Scott's new video for 'Burn This Shit Down' features Manni L. Perez, who plays Lucia in GTA VI. It's a direct tie between the game's soundtrack and its cast, blurring the line between promotion and canon. polygon.com · 10 min GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar The most talked-about GTA 6 rival is a game that doesn't exist. Devolver Digital's joke about 'Volvy's Adventure: Reslimed' launching opposite Rockstar's blockbuster has turned into a genuine online conversation about marketing and timing."
+   },
+   {
+    "title": "Celebs & TV News Today (Dec 24): Streaming Ratings: ‘Murder of JonBenet Ramsey’ Premieres at No. 1",
+    "url": "https://todayin.email/e/t-celebs-and-tv",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Today in Celebs & TV (Thursday, December 24, 2026): Streaming Ratings: ‘Murder of JonBenet Ramsey’ Premieres at No. 1. Also: I Watch TV for a ... ## Top stories - Streaming Ratings: ‘Murder of JonBenet Ramsey’ Premieres at No. 1 The Hollywood Reporter"
+   }
+  ],
+  "text": "[1] Reuters Entertainment News Summary | International (devdiscourse.com)\nAndrew Garfield says the film 'Artificial' almost didn't have a studio home \"Artificial,\" a film by Oscar-nominated director Luca Guadagnino starring Andrew Garfield as OpenAI CEO Sam Altman, is set for a wide release in US theaters on January 8, 2027, after being dropped by distributor Amazon MGM Studios in June. Speaking to Reuters from New York, Garfield said he did not know why the Amazon-owned studio abandoned the film. ... Chinese movie-goers still hoping to see 'Dune' after Dalai Lama costume clash Fans in China of the \"Dune\" movie trilogy are hoping they will still get to see the last …\n\n[2] Entertainment News Today (Dec 24): Listen to Dijon’s New Compilation Album Unfinished Bizness (2023i (todayin.email)\n## Top stories - Listen to Dijon’s New Compilation Album Unfinished Bizness (2023ish-2025) Pitchfork - THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH Is Now Streaming Netflix - Stillz Reveals 'Homeless' Album Collaborations With Bad Bunny, Karol G and More\n\n[3] Today's entertainment wrap | Nine.com.au (nine.com.au)\nZoe Sugg, aka Zoella, returns to social media ... Bloodaxe - Official trailer for new Vikings spin-off ... Chris Hemsworth thanks fans for support ... Britney Spears breaks silence on Justin Timberlake documentary ... Frankie Valli dies aged 92\n\n[4] Entertainment News of Thursday, 24 December 2026 (ghanaweb.com)\nWatch as Davido brings Burna Boy on stage at Lagos concert - Detty Rave announces 15+ DJ line-up for 2026 ... 'Stonebwoy introduced me to Ghana when I first started ... 'I was caught up between Burna Boy and Davido's rivalry for years' – Stonebwoy\n\n[5] December 24, 2026 | News Headlines | Page Six (pagesix.com)\n### Taylor Sheridan refunded Jennifer Lawrence after one acting lesson when she was 17 December 24, 2026 | 2:40am \"Never take an acting class. Don’t do it. You are perfect,\" Sheridan recalled telling Lawrence. ### ... December 24, 2026 | 1:26am\n\n[6] Bruce Willis can no longer say iconic line from ‘Die Hard’ amid dementia battle, wife Emma reveals (pagesix.com)\nPublished Dec. 24, 2026, 1:26 a.m. ET Bruce Willis can no longer deliver his iconic “yippee-ki-yay” line from “Die Hard” as dementia takes a toll on his ability to communicate, wife Emma Heming Willis has revealed. Heming Willis, 50, said that the Hollywood actor, 71, can no longer find and form words as he battles frontotemporal dementia (FTD), a rare form of the brain disease. “You can’t think of the film without John McClane’s ‘yippee-ki-yay’ popping into your head,” Heming Willis wrote in an op-ed for USA Today on Tuesday. ... “It’s become a kind of shorthand for holiday joy,” she …\n\n[7] Entertainment News, December 24, 2026 (aceshowbiz.com)\n### Pehla Pyaar Doosri Baar Now Streaming on Netflix, A 2026 Romantic Drama - Thu Dec 24, 2026, 1:16 AM GMT Pehla Pyaar Doosri Baar hits Netflix Dec 23, 2026. Three friends chase teenage crushes at their reunion in this mature romantic drama. ... ###\n\n[8] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\n## Manoj Manchu-starrer David Reddy's shooting wrapped! IANS | December 24, 2026 2:09 PM Hyderabad, Dec 24 (IANS) The makers of director Hanuma Reddy Yakkanti's eagerly awaited period action drama 'David Reddy, featuring actor Manoj Manchu in the lead, have now announced that shooting for the film had been wrapped. ## Salman ... Mumbai, Dec 24 (IANS) Bollywood hunk Salman Khan reunited with his 'Partner' co-star Lara Dutta during veteran actor Anil Kapoor's 70th birthday celebration on Wednesday night. ... ## Yogi Babu's next film 'Ramu From Pallavaram' launched with grand pooja ceremony IANS …\n\n[9] Avengers mystery and GTA 6 rivalries dominate | Entertainment Roundup · 24 Dec (feedbagel.com)\n## Marvel mysteries A quiet detail in the biggest movie of the year is getting a second look. polygon.com · 9 min ‘Avengers: Doomsday’ Ends With an Overlooked Mystery About Steve Rogers Three outlets are picking up on a detail from Avengers: Doomsday, Steve Rogers losing the ability to lift Mjolnir. The piece argues it's not a simple power loss but a character beat worth unpacking, which is more than most post-release analysis bothered to do. ... ## GTA 6's cultural pull The game's influence is showing up in music, memes, and even fake rivalries. rollingstone.com · 5 min Travis Scott Teams Up …\n\n[10] Celebs & TV News Today (Dec 24): Streaming Ratings: ‘Murder of JonBenet Ramsey’ Premieres at No. 1 (todayin.email)\nToday in Celebs & TV (Thursday, December 24, 2026): Streaming Ratings: ‘Murder of JonBenet Ramsey’ Premieres at No. 1. Also: I Watch TV for a ... ## Top stories - Streaming Ratings: ‘Murder of JonBenet Ramsey’ Premieres at No. 1 The Hollywood Reporter",
+  "hash": "cd21ac265d628a6d9c93e7f673d1e7249caa329c7161bc71e637054317a22222",
+  "notes": []
+ }
+}
