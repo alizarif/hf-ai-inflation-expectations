@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-24T17:05:30+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T17:05:30+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Inside a Maine factory hurt by Trump’s immigration crackdown, SpaceX explains Ukraine’s Starlink restrictions | AP News",
+    "url": "https://apnews.com/newsletter/morning-wire/december-24-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Elon Musk’s company offered a detailed explanation Wednesday for why its satellite systems restricted the speeds of Ukrainian drones battling Russia, saying that Kyiv never had permission to use the crucial Starlink and military-grade Starshield services"
+   },
+   {
+    "title": "The 7 things to know for Thursday, December 24 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/24/7-things-know-thursday-december-24/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "# Catch up quickly: Christmas Eve storm; better sleep; holiday memories Today’s seven most important and interesting stories. 2 ... By Jamie Ross Izin Akhabau ## 1 The White House has opened a back channel with Democrats to explore possible deals."
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "# ... December 24, 2026 4:48 AM ET Heard on Morning Edition ... Severe weather disrupts holiday travel across parts of the country, how Americans' 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia."
+   },
+   {
+    "title": "Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown",
+    "url": "https://www.nbcnews.com/news/us-news/winter-storm-us-russia-ukraine-christmas-ceasefire-morning-rundown-rcna616262",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "24, 2026, ... A massive winter storm blankets large swaths of the United States. Three people are killed in a Texas warehouse collapse. And Russia says Ukraine violated the U.S.-brokered ceasefire. Here’s what to know today. ## Massive winter storm threatens Christmas plans 03:00 A major winter storm is blanketing the U.S., stretching more than 1,000 miles and disrupting holiday travel plans for tens of thousands of people. On the East Coast, between 2 and 4 inches of rain are forecast from New Jersey to central Maine today, with as much as 6 inches possible in parts of the New York metropolitan area. Officials were still in the Christmas spirit — Gov. Kathy Hochul said she spoke to Santa, who’s ready to deliver toys to all New Yorkers on the nice list. In Iowa, there were at least 67 crashes and 206 calls for motorist assists as blizzard conditions hit the state. Winds could gust up to 45 mph and visibility may drop to 1/4 of a mile, the National Weather Service said, adding that travel should be restricted to emergencies only. The system has also triggered tornadoes in the South, killing at least one person in Texas. Some airlines were waiving change fees for those concerned their flights might be affected by the weather. ## Three dead in Texas warehouse collapse Three people died and three were injured when a South Texas warehouse collapsed yesterday, officials said. The tragedy occurred “in a matter of seconds,” Tim Tubbs of the Webb County Sheriff’s Office said, adding that there were many people working inside. It isn’t clear what caused the collapse. An investigation is in its preliminary stages, according to Sheriff Martin Cuellar. “Grateful to the local officials who responded promptly and are actively investigating the cause of this tragedy,” Gov.-elect Gina Hinojosa wrote on social media. Read the full story here. ## Ukrainians skeptical as Christmas ceasefire with Russia takes effect The first of three holiday ceasefires brokered by the U.S. is now in effect, but Ukrainians are skeptical it will last — or lead to lasting peace with Russia. “We have been at war for years, so we know exactly what promises from the enemy are worth,” a Ukrainian soldier said. Russia has unilaterally announced ceasefires over Christmas and Easter in previous years, but most did not hold. Both sides have targeted each other in the days leading up to this first truce. Ukrainian forces have repeatedly attacked President Vladimir Putin’s flagship Kerch Bridge, which links the Russian mainland to the Crimean Peninsula. Meanwhile, Russia has pummeled Ukrainian cities and their power grids with rockets and drones as colder weather sets in. “Putin cannot celebrate Christmas without destruction and deaths,” President Volodymyr Zelenskyy said after several people were killed in strikes yesterday. Early Thursday, Russia’s defense ministry said that there had been “346 violations of the ceasefire” by Ukraine and it had shot down hundreds of drones."
+   },
+   {
+    "title": "Up First briefing: Holiday travel; Economy; Ukraine-Russia ceasefires : NPR",
+    "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "The holiday shopping season concludes today. ... economy, and retailers are reporting record sales driven by higher prices and increased consumer spending. ... The Federal Reserve has released new data showing that personal incomes are growing at a"
+   },
+   {
+    "title": "Top 10 National News Stories - December 24, 2026",
+    "url": "https://www.stcroixtimes.com/post/top-10-national-news-stories-december-21-2026",
+    "source": "stcroixtimes.com",
+    "published": "",
+    "excerpt": "1. ... Middle East Tanker Attack and Iran Tensions: ... 3. Sweeping 5-year Farm Bill Signed into Law: The roughly $1.4 trillion package - the first since 2018 - expands ethanol rules, adjusts agriculture policy, and delays certain SNAP changes,"
+   },
+   {
+    "title": "Morning Briefing: Dec. 24, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-24-2026/4169327",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "- UN General Assembly appoints Catherine Pollard as first woman to lead world body The UN General Assembly appointed Catherine Pollard as caretaker secretary-general, making her the first woman set to lead the world body. The assembly adopted by acclamation a resolution establishing her two-month term from Jan. 1 to Feb. 28, 2027. “For the first time ever, a woman is set to head this organization. This is a milestone for the United Nations and for every woman, every girl, everywhere,” General Assembly President Khalilur Rahman said at the opening of the session. - Saudi-led coalition intercepts Houthi ballistic missile targeting eastern Saudi Arabia The Saudi-led coalition supporting Yemen’s internationally recognized government said early Thursday that its air defenses intercepted and destroyed a ballistic missile fired by the Houthi group toward eastern Saudi Arabia. Coalition spokesman Maj. Gen. Turki al-Maliki said on the US social media platform X that debris from the interception fell without causing any injuries. Earlier, Saudi Civil Defense said the National Early Warning Platform had issued an alert in the Eastern Province warning of potential danger. The interception comes amid recurring missile and drone attacks by Yemen’s Houthis targeting Saudi Arabia. - Trump warns Iran to 'behave' or face further US action US President Donald Trump warned Iran on Wednesday that Washington could take further military action if Tehran does not change its behavior. \"Hopefully, they'll behave. Otherwise, we'll just finish it off. They are at the end of the line,\" Trump said at his Mar-a-Lago estate in Florida. He made the remarks ahead of signing a sweeping five-year farm bill into law. - Christmas ceasefire between Russia, Ukraine goes into effect A Christmas ceasefire between Russia and Ukraine has gone into effect. The 48-hour truce officially began at 2101GMT (11.01 pm Wednesday in Kyiv and 12.01 am Thursday in Moscow) and is scheduled to last until 2101GMT on Friday, covering both Christmas Eve and Christmas Day. The ceasefire, the first of three, was announced after US President Donald Trump held separate phone calls with his Russian and Ukrainian counterparts on Dec. 11, after which both presidents expressed support for the ceasefire proposals. Two more ceasefires between Russia and Ukraine will be implemented over the next two weeks for the New Year and Orthodox Christmas holidays."
+   },
+   {
+    "title": "Christmas ceasefire in Ukraine, U.S.-China trade truce extended, Minnesota storm, first woman to lead the U.N. — While You Were Out (6 AM Thursday, December 24, 2026)",
+    "url": "https://whileyouwereoutnews.com/briefings/2026-12-24-am/",
+    "source": "whileyouwereoutnews.com",
+    "published": "",
+    "excerpt": "and China agreed to extend their trade truce by six months, through July 10, 2027, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced Wednesday. ... China's Ministry of Commerce confirmed the extension on Thursday. ... The"
+   },
+   {
+    "title": "Morning Brief: A U.S.-brokered Christmas ceasefire begins between Russia and Ukraine as Moscow accuses Kyiv of violations, a suicide bomber kills at least 27 at a funeral in Pakistan, and the Wall Street Journal reports Trump is weighing military strikes in Cuba (6 AM CT, Thu, Dec 24) | World Brief Now",
+    "url": "https://worldbriefnow.com/editions/2026-12-24/0600/",
+    "source": "worldbriefnow.com",
+    "published": "",
+    "excerpt": "The bombing took place in the village of Qambar Khel in Khyber Pakhtunkhwa province, which borders Afghanistan, and emergency services spokesman Bilal Faizi said the death toll was likely to rise because some of the wounded were in critical condition."
+   },
+   {
+    "title": "2026-12-24 Briefing — Minutes",
+    "url": "https://mins.news/en/briefing/2026-12-24",
+    "source": "mins.news",
+    "published": "",
+    "excerpt": "At least 27 people were killed and dozens wounded when a suicide bomber detonated an explosive vest among mourners gathered for funeral prayers for a mediator on a local peace committee. ... It destroyed 19 homes and a 2km stretch of highway, while"
+   }
+  ],
+  "text": "[1] Inside a Maine factory hurt by Trump’s immigration crackdown, SpaceX explains Ukraine’s Starlink restrictions | AP News (apnews.com)\nElon Musk’s company offered a detailed explanation Wednesday for why its satellite systems restricted the speeds of Ukrainian drones battling Russia, saying that Kyiv never had permission to use the crucial Starlink and military-grade Starshield services\n\n[2] The 7 things to know for Thursday, December 24 - The Washington Post (washingtonpost.com)\n# Catch up quickly: Christmas Eve storm; better sleep; holiday memories Today’s seven most important and interesting stories. 2 ... By Jamie Ross Izin Akhabau ## 1 The White House has opened a back channel with Democrats to explore possible deals.\n\n[3] Morning news brief : NPR (npr.org)\n# ... December 24, 2026 4:48 AM ET Heard on Morning Edition ... Severe weather disrupts holiday travel across parts of the country, how Americans' 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia.\n\n[4] Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown (nbcnews.com)\n24, 2026, ... A massive winter storm blankets large swaths of the United States. Three people are killed in a Texas warehouse collapse. And Russia says Ukraine violated the U.S.-brokered ceasefire. Here’s what to know today. ## Massive winter storm threatens Christmas plans 03:00 A major winter storm is blanketing the U.S., stretching more than 1,000 miles and disrupting holiday travel plans for tens of thousands of people. On the East Coast, between 2 and 4 inches of rain are forecast from New Jersey to central Maine today, with as much as 6 inches possible in parts of the New York …\n\n[5] Up First briefing: Holiday travel; Economy; Ukraine-Russia ceasefires : NPR (npr.org)\nThe holiday shopping season concludes today. ... economy, and retailers are reporting record sales driven by higher prices and increased consumer spending. ... The Federal Reserve has released new data showing that personal incomes are growing at a\n\n[6] Top 10 National News Stories - December 24, 2026 (stcroixtimes.com)\n1. ... Middle East Tanker Attack and Iran Tensions: ... 3. Sweeping 5-year Farm Bill Signed into Law: The roughly $1.4 trillion package - the first since 2018 - expands ethanol rules, adjusts agriculture policy, and delays certain SNAP changes,\n\n[7] Morning Briefing: Dec. 24, 2026 (aa.com.tr)\n- UN General Assembly appoints Catherine Pollard as first woman to lead world body The UN General Assembly appointed Catherine Pollard as caretaker secretary-general, making her the first woman set to lead the world body. The assembly adopted by acclamation a resolution establishing her two-month term from Jan. 1 to Feb. 28, 2027. “For the first time ever, a woman is set to head this organization. This is a milestone for the United Nations and for every woman, every girl, everywhere,” General Assembly President Khalilur Rahman said at the opening of the session. - Saudi-led coalition …\n\n[8] Christmas ceasefire in Ukraine, U.S.-China trade truce extended, Minnesota storm, first woman to lead the U.N. — While You Were Out (6 AM Thursday, December 24, 2026) (whileyouwereoutnews.com)\nand China agreed to extend their trade truce by six months, through July 10, 2027, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced Wednesday. ... China's Ministry of Commerce confirmed the extension on Thursday. ... The\n\n[9] Morning Brief: A U.S.-brokered Christmas ceasefire begins between Russia and Ukraine as Moscow accuses Kyiv of violations, a suicide bomber kills at least 27 at a funeral in Pakistan, and the Wall Street Journal reports Trump is weighing military strikes in Cuba (6 AM CT, Thu, Dec 24) | World Brief Now (worldbriefnow.com)\nThe bombing took place in the village of Qambar Khel in Khyber Pakhtunkhwa province, which borders Afghanistan, and emergency services spokesman Bilal Faizi said the death toll was likely to rise because some of the wounded were in critical condition.\n\n[10] 2026-12-24 Briefing — Minutes (mins.news)\nAt least 27 people were killed and dozens wounded when a suicide bomber detonated an explosive vest among mourners gathered for funeral prayers for a mediator on a local peace committee. ... It destroyed 19 homes and a 2km stretch of highway, while",
+  "hash": "0e2d5c505ec5a79eb62906a6992e234f059031ead698bcf55e664f7bc3447f29",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T17:05:47+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Sticky inflation keeps Fed on track for 2027 rate hikes | West Hawaii Today",
+    "url": "https://www.westhawaiitoday.com/2026/12/24/nation-world-news/sticky-inflation-keeps-fed-on-track-for-2027-rate-hikes/",
+    "source": "westhawaiitoday.com",
+    "published": "",
+    "excerpt": "Other data also released on Wednesday showed unemployment insurance claims remain at historically low levels, giving Fed policymakers little reason to fret about the state of the job market as they focus on trying to cool inflation. The Fed increased its"
+   },
+   {
+    "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "url": "https://apnews.com/article/consumer-spending-inflation-tariff-layoffs-0024a851f47057354a90936febbffbc7",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "economy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending ... Private investment (excluding housing) surged at a 15.4% rate, reflecting a boom in artificial intelligence."
+   },
+   {
+    "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip : NPR",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "Even though diesel prices have come down from their peak, those higher costs from earlier months are still making their way into higher prices for everything that gets trucked around the country, like groceries. ... Inflation is pretty widespread. ... Ay"
+   },
+   {
+    "title": "U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets By Investing.com",
+    "url": "https://www.investing.com/news/economy-news/us-inflation-sticky-washingtonbeijing-truce-extended--whats-moving-markets-5103707",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "Oil prices fell for a second ... Brent crude futures fell 76 cents, or 0.8%, to $89.89 a barrel by 07:26 GMT, while U.S. West Texas Intermediate futures slipped 43 cents, or 0.5%, to $80.86. Both benchmarks had dropped more than 3% on Wednesday."
+   },
+   {
+    "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated By Reuters",
+    "url": "https://www.investing.com/news/economy-news/monthly-us-inflation-slows-as-expected-in-november-5102424",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 23 (Reuters) - Monthly US inflation slowed as expected in November against the backdrop of lower energy costs, but underlying price pressures persisted, bolstering financial market expectations that the Federal Reserve would raise interest rates again in January. The respite from higher gasoline prices helped households boost spending heading into the holiday season last month, the report from the Commerce Department on Wednesday showed. Resilient consumer spending and businesses aggressively investing in AI are keeping inflation elevated. \"Given the continued upward push for non-energy price areas, there will be pressure on the Fed to hike rates further in early 2027,\" said Ben Ayers, senior economist at Nationwide. \"We expect two additional 25-basis-point increases in the first quarter as the Fed looks to control downstream impacts from the recent surge in energy costs.\" The Personal Consumption Expenditures Price Index edged up 0.1%, or 0.06% before rounding, last month after increasing 0.3% in October, the Commerce Department’s Bureau of Economic Analysis said. PCE inflation was restrained by a 7.9% drop in gasoline prices. Oil prices in November marked their first monthly drop since June as Middle East producers pressed ahead with crude exports despite the ongoing conflict. Food prices increased 0.4% for a second straight month in November. In the 12 months through November, PCE inflation advanced 3.8% after rising 3.9% in October. Excluding the volatile food and energy components, the PCE Price Index climbed 0.2% last month, in line with expectations, after increasing 0.3% in October. Before rounding, the so-called core PCE inflation rose 0.246%. \"From a distance, the inflation data do not look bad,\" said Stephen Stanley, chief US economist at Santander US Capital Markets. \"On closer examination, however, the data are not good. One might say that we escaped by the skin of our teeth.\" Core PCE inflation was tempered by a 0.6% decline in the prices of long-lasting manufactured goods after they rose 0.4% in October. Durable goods prices were depressed by drops in the costs of automobiles and parts as well as recreational goods and vehicles. But prices of other durable goods shot up 1.4%. The cost of services increased 0.3% for a second consecutive month amid rises in the prices of housing and utilities, as well as transportation services, including airfares, which rebounded 0.8%. The cost of services at restaurants, bars, motels and hotels jumped 0.8%. Prices for recreation services rose 0.5%. The cost of financial services and insurance also increased, as did other services. Core PCE inflation increased 3.4% year-on-year in November, the largest gain since November 2023, after advancing 3.3% in October. It was running at a 3.7% annualized pace in the last three months. The US central bank tracks the PCE price measures for its 2% inflation target. Financial markets saw an 85.0% chance of a quarter-point rate hike at the Fed’s January 26-27 policy meeting from the current 4.00%-4.25% range, CME’s FedWatch tool showed. The Fed raised its benchmark overnight interest rate twice this year. Economists attributed some of the stickiness in core inflation to businesses not passing on lower energy costs to consumers. \"The data in hand do not offer evidence that inflation is returning to target at sufficient speed,\" said Pooja Sriram, an economist at Barclays. ... Despite inflation raising the cost of living and eroding confidence in the economy, consumers continued to spend, in part thanks to the retreat in gasoline prices. Consumer spending, which accounts for more than two-thirds of economic activity, rose 0.4% last month after gaining 0.2% in October, the BEA said. Spending, which has been supported by a stable labor market and earlier stock market gains, increased 0.3% after adjusting for inflation. So-called real consumer spending dipped 0.1% in October. Economists expect a moderation in the fourth quarter, reflecting the fading boost from generous tax refunds earlier this year, a tech-led stock market selloff and the need by households to beef up savings. Personal income increased 0.3% after surging 0.8% in October. Income at households’ disposal after accounting for inflation and taxes rose 0.3% after increasing 0.5% in October. Consumers saved less and tapped their nest eggs. The saving rate eased to 4.2% from 4.3% in October. ... That was reinforced by a separate report from the Commerce Department’s Census Bureau showing an unexpected 1.5% decline in November in non-defense capital goods orders excluding aircraft, a closely watched proxy for business spending. These so-called core capital goods orders surged 1.1% in October. Economists had expected core capital goods orders would increase 0.7%. Shipments of these goods, which go into the calculation of the business spending on equipment component in the GDP report, were unchanged after rising 0.5% in October. ... New home sales plunged 11.1% to a seasonally adjusted annualized rate of 562,000 units in November, the lowest level since September 2022, the Census Bureau said in a third report. The economy grew at a 4.3% rate in the"
+   },
+   {
+    "title": "U.S. core PCE inflation in November rises to highest in last 3 years-Xinhua",
+    "url": "https://english.news.cn/20261224/fff2cd1c10e949fa9ffaf558e8a2bae4/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Measured in current dollars, U.S. personal income rose 0.3 percent in November, and consumer spending ... Adjusted for inflation, real consumer spending rose 0.3 percent after slipping in October, while the personal saving rate stood at 4.2 percent."
+   },
+   {
+    "title": "U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets",
+    "url": "https://finance.yahoo.com/economy/policy/articles/u-inflation-sticky-washington-beijing-093251016.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "Oil prices fell for a second consecutive session on Thursday, extending ... President Donald Trump said Washington had no immediate plans for further military action against Iran. ... West Texas Intermediate futures slipped 43 cents, or 0.5%, to $80.86."
+   },
+   {
+    "title": "December 24 | Federal Reserve: Core PCE Inflation Reaches 3.4%, January Rate-Hike Expectations Edge Higher · Goodman Macro",
+    "url": "https://www.goodman-macro.com/en/articles/20261224-fed/",
+    "source": "goodman-macro.com",
+    "published": "",
+    "excerpt": "The rise in annual core PCE inflation partly reflects a low comparison base a year earlier. Calculations using the Bureau of Economic Analysis price index show monthly core PCE increases of approximately 0.353%, 0.313% and 0.246% in September, October and"
+   },
+   {
+    "title": "U.S. Core PCE Inflation Rises 3.4%... Hits 3-Year High, Strengthening Case for Further Tightening - The Asia Business Daily",
+    "url": "https://view.asiae.co.kr/en/article/2026122401203937462",
+    "source": "view.asiae.co.kr",
+    "published": "",
+    "excerpt": "U.S. ... real gross domestic product (GDP) growth for the third quarter, released separately that day, was an annualized 4.3% from the previous quarter, unchanged from the advance estimate. This was well above the 2.2% growth recorded in the second"
+   },
+   {
+    "title": "Core PCE Inflation Hits 3-Year High Amid Sticky Services Pressures",
+    "url": "https://capwolf.com/core-pce-inflation-hits-3-year-high-amid-sticky-services-pressures/",
+    "source": "capwolf.com",
+    "published": "",
+    "excerpt": "Three line items stood out more than the rest. Hotel prices jumped 5 percent in a single month, the largest gain in years. Legal services climbed more than 3 percent. Airfares rose another 2.4 percent and are now up more than 17 percent over the past year."
+   }
+  ],
+  "text": "[1] Sticky inflation keeps Fed on track for 2027 rate hikes | West Hawaii Today (westhawaiitoday.com)\nOther data also released on Wednesday showed unemployment insurance claims remain at historically low levels, giving Fed policymakers little reason to fret about the state of the job market as they focus on trying to cool inflation. The Fed increased its\n\n[2] Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target (apnews.com)\neconomy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending ... Private investment (excluding housing) surged at a 15.4% rate, reflecting a boom in artificial intelligence.\n\n[3] Despite higher inflation than expected, experts say economy is growing at healthy clip : NPR (npr.org)\nEven though diesel prices have come down from their peak, those higher costs from earlier months are still making their way into higher prices for everything that gets trucked around the country, like groceries. ... Inflation is pretty widespread. ... Ay\n\n[4] U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets By Investing.com (investing.com)\nOil prices fell for a second ... Brent crude futures fell 76 cents, or 0.8%, to $89.89 a barrel by 07:26 GMT, while U.S. West Texas Intermediate futures slipped 43 cents, or 0.5%, to $80.86. Both benchmarks had dropped more than 3% on Wednesday.\n\n[5] Gasoline tempers monthly US PCE inflation, but price pressures remain elevated By Reuters (investing.com)\nWASHINGTON, Dec 23 (Reuters) - Monthly US inflation slowed as expected in November against the backdrop of lower energy costs, but underlying price pressures persisted, bolstering financial market expectations that the Federal Reserve would raise interest rates again in January. The respite from higher gasoline prices helped households boost spending heading into the holiday season last month, the report from the Commerce Department on Wednesday showed. Resilient consumer spending and businesses aggressively investing in AI are keeping inflation elevated. \"Given the continued upward push for …\n\n[6] U.S. core PCE inflation in November rises to highest in last 3 years-Xinhua (english.news.cn)\nMeasured in current dollars, U.S. personal income rose 0.3 percent in November, and consumer spending ... Adjusted for inflation, real consumer spending rose 0.3 percent after slipping in October, while the personal saving rate stood at 4.2 percent.\n\n[7] U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets (finance.yahoo.com)\nOil prices fell for a second consecutive session on Thursday, extending ... President Donald Trump said Washington had no immediate plans for further military action against Iran. ... West Texas Intermediate futures slipped 43 cents, or 0.5%, to $80.86.\n\n[8] December 24 | Federal Reserve: Core PCE Inflation Reaches 3.4%, January Rate-Hike Expectations Edge Higher · Goodman Macro (goodman-macro.com)\nThe rise in annual core PCE inflation partly reflects a low comparison base a year earlier. Calculations using the Bureau of Economic Analysis price index show monthly core PCE increases of approximately 0.353%, 0.313% and 0.246% in September, October and\n\n[9] U.S. Core PCE Inflation Rises 3.4%... Hits 3-Year High, Strengthening Case for Further Tightening - The Asia Business Daily (view.asiae.co.kr)\nU.S. ... real gross domestic product (GDP) growth for the third quarter, released separately that day, was an annualized 4.3% from the previous quarter, unchanged from the advance estimate. This was well above the 2.2% growth recorded in the second\n\n[10] Core PCE Inflation Hits 3-Year High Amid Sticky Services Pressures (capwolf.com)\nThree line items stood out more than the rest. Hotel prices jumped 5 percent in a single month, the largest gain in years. Legal services climbed more than 3 percent. Airfares rose another 2.4 percent and are now up more than 17 percent over the past year.",
+  "hash": "b46ba920415bae708606b90769c7276974922bc7e8a5b9bd40d37021eff0f1f2",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T17:06:04+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Democrats prepare to put Trump under the microscope",
+    "url": "https://thehill.com/newsletters/morning-report/6300955-trump-braces-democratic-probes/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "Democrats are ramping up their investigations into President Trump and his inner circle as they prepare to take control of Congress in 10 days. Rep. Jamie Raskin (D-Md.), the incoming chair of the House Judiciary Committee, sent letters to several Trump allies seeking to preserve records as part of a broader investigation into a “cottage industry of corruption” under the Trump administration, The Hill’s Rebecca Beitsch reported this week. The letters were sent to six individuals who, according to Raskin, “improperly directed and influenced official governmental action” to benefit their clients. The recipients include two daughters of former White House chief of staff Susie Wiles, Trump’s longtime lawyer Boris Epshteyn and Brad Bondi, the brother of former Attorney General Pam Bondi. Incoming Speaker Hakeem Jeffries (D-N.Y.), meanwhile, announced Wednesday that he will appoint David O’Neil, a former senior Justice Department official, as the House’s general counsel as Democrats prepare to ramp up their oversight of the Trump administration, The Hill’s Sudiksha Kochi reported. “Dave’s substantial legal expertise will be invaluable in supporting our efforts to restore the People’s House as the Article I authority and a check on an out-of-control executive branch,” Jeffries wrote in a statement, thanking O’Neil for “taking on this important position at this critical time in the history of our nation.” The Wall Street Journal, citing people familiar with O’Neil’s plans, reported that he is expected to more than double the size of the chamber’s legal office to more than a dozen people in anticipation of legal battles with the White House. The White House is developing a strategy to stymie Democrats’ investigations by challenging congressional subpoenas in court and tightly controlling which administration officials testify and what information federal agencies release, Reuters reported last week. White House chief of staff Stephen Miller, who could himself face scrutiny over his role in the immigration crackdown, is helping craft the strategy, according to Reuters, with the goal of prolonging legal disputes, potentially until Trump leaves office in January 2029. Politico reported yesterday that Trump allies outside the administration are preparing for the investigations and taking lessons from the Jan. 6, 2021, congressional probe. Former administration officials and conservative groups, according to Politico, are organizing efforts to provide legal representation to Trump officials and push back against Democrats’ allegations. Trump, however, expressed optimism yesterday about his ability to work with the incoming Democratic majorities, saying at a bill signing that he had spoken earlier in the day with Senate Minority Leader Chuck Schumer (D-N.Y.) and Jeffries. “I feel like I’m a ship standing alone in the ocean. I have the power of veto so I can veto everything they do, but I don’t want to veto. I want to negotiate great things for the country, and I believe they do too,” Trump said. NewsNation’s Hannah Brandt reported that Trump and Jeffries had a quick and “forward-looking discussion,” talking about immigration and healthcare, according to a source familiar with the call. They did not get into specifics about the issues, but did talk about meeting in the new year after the new Congress is sworn in on Jan. 3. Democrats have sought to coordinate their investigative efforts across committees, with Jeffries tapping Rep. Joe Neguse (D-Colo.) earlier this month to lead a task force focused on corruption, accountability and litigation. ... sent his own letters to Trump allies and"
+   },
+   {
+    "title": "Christmas comes early for Trump as federal judge tosses lawsuit and more top headlines | Fox News",
+    "url": "https://www.foxnews.com/us/christmas-comes-early-trump-federal-judge-tosses-lawsuit-more-top-headlines",
+    "source": "foxnews.com",
+    "published": "",
+    "excerpt": "Published December 24, 2026 7:54am EST ### TOP 3 1. Federal judge tosses lawsuit against Trump's presidential library ... ### POLITICS WAR FOOTING — Jeffries taps David O'Neil, veteran Trump legal foe, to lead House counsel team. Continue reading …"
+   },
+   {
+    "title": "What to know to start your day - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/24/what-know-start-your-day/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "House Minority Leader Hakeem Jeffries (D-New York) cited O’Neil’s combination of having clerked for a Supreme Court justice, worked as a federal prosecutor and worked in private practice as factors that make him highly qualified to lead the party’s legal"
+   },
+   {
+    "title": "White House opens back channel with Democrats as Trump faces new reality",
+    "url": "https://www.washingtonpost.com/politics/2026/12/24/white-house-staff-open-back-channel-democrats-possible-deals/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "White House Chief of Staff Stephen Miller has empowered a handful of West Wing staffers to back-channel with Democrats as the Trump White House explores potential deals with a wary Congress, according to three people familiar with the internal planning. How Democrats will respond to the overture remains uncertain. After two years of President Donald Trump’s ramming GOP priorities through Washington via executive orders, slashing the federal workforce and supercharging a mass-deportation agenda, many Democrats are wary of following his lead — on anything. Democrats intend, first, to introduce a raft of targeted bills in the new Congress as a test."
+   },
+   {
+    "title": "Trump signs sweeping farm bill into law as Snap cuts delayed | Donald Trump | The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "It will require states to audit the eligibility of up to 10% of their food stamp rolls and mandates anti-fraud training for state employees handing out Snap benefits – potentially softening the food assistance program rules that were modified when the"
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/24",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "Why it matters: Democrats insist they want to spend their first 100 days in power addressing voters' concerns about affordability. But Trump is daring them to fight on his preferred terrain: land use, real estate development and D.C. beautification."
+   },
+   {
+    "title": "Inside Congress Live - Live Updates - POLITICO",
+    "url": "https://www.politico.com/live-updates/2026/12/24/congress",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "New York is getting the biggest power upgrade, as Hakeem Jeffries and Chuck Schumer usher in Democratic control in both chambers. Meanwhile, two Louisianans — Mike Johnson and Steve Scalise — will relinquish the top House leadership posts. ... J ... Sen."
+   },
+   {
+    "title": "Republican trifecta closes with some hits, a few misses and several lost opportunities | Roll Call",
+    "url": "https://rollcall.com/2026/12/24/republican-trifecta-closes-with-some-hits-a-few-misses-and-several-lost-opportunities/",
+    "source": "rollcall.com",
+    "published": "",
+    "excerpt": "Last month, voters slammed the lid on Republican control of Washington. As Democrats are set to reclaim the Capitol, Republicans are celebrating the victories they achieved while lamenting how they squandered an opportunity to do more. ... But they also"
+   },
+   {
+    "title": "Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown",
+    "url": "https://www.nbcnews.com/news/us-news/winter-storm-us-russia-ukraine-christmas-ceasefire-morning-rundown-rcna616262",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "The first of three holiday ceasefires brokered by the U.S. is now in effect, but Ukrainians are skeptical it will last — or lead to lasting peace with Russia. ... Russia has unilaterally announced ceasefires over Christmas and Easter in previous years,"
+   },
+   {
+    "title": "United States News, 24 December 2026: Daily Briefing | Mundi Fact",
+    "url": "https://mundifact.com/briefing/united-states/2026-12-24",
+    "source": "mundifact.com",
+    "published": "",
+    "excerpt": "- A federal judge ... Written by AI from the reports linked here and checked automatically against them. No person has reviewed it, so it can contain mistakes: the reports are the reference. Follow the publisher names to read the original reports."
+   }
+  ],
+  "text": "[1] Democrats prepare to put Trump under the microscope (thehill.com)\nDemocrats are ramping up their investigations into President Trump and his inner circle as they prepare to take control of Congress in 10 days. Rep. Jamie Raskin (D-Md.), the incoming chair of the House Judiciary Committee, sent letters to several Trump allies seeking to preserve records as part of a broader investigation into a “cottage industry of corruption” under the Trump administration, The Hill’s Rebecca Beitsch reported this week. The letters were sent to six individuals who, according to Raskin, “improperly directed and influenced official governmental action” to benefit their …\n\n[2] Christmas comes early for Trump as federal judge tosses lawsuit and more top headlines | Fox News (foxnews.com)\nPublished December 24, 2026 7:54am EST ### TOP 3 1. Federal judge tosses lawsuit against Trump's presidential library ... ### POLITICS WAR FOOTING — Jeffries taps David O'Neil, veteran Trump legal foe, to lead House counsel team. Continue reading …\n\n[3] What to know to start your day - The Washington Post (washingtonpost.com)\nHouse Minority Leader Hakeem Jeffries (D-New York) cited O’Neil’s combination of having clerked for a Supreme Court justice, worked as a federal prosecutor and worked in private practice as factors that make him highly qualified to lead the party’s legal\n\n[4] White House opens back channel with Democrats as Trump faces new reality (washingtonpost.com)\nWhite House Chief of Staff Stephen Miller has empowered a handful of West Wing staffers to back-channel with Democrats as the Trump White House explores potential deals with a wary Congress, according to three people familiar with the internal planning. How Democrats will respond to the overture remains uncertain. After two years of President Donald Trump’s ramming GOP priorities through Washington via executive orders, slashing the federal workforce and supercharging a mass-deportation agenda, many Democrats are wary of following his lead — on anything. Democrats intend, first, to introduce …\n\n[5] Trump signs sweeping farm bill into law as Snap cuts delayed | Donald Trump | The Guardian (theguardian.com)\nIt will require states to audit the eligibility of up to 10% of their food stamp rolls and mandates anti-fraud training for state employees handing out Snap benefits – potentially softening the food assistance program rules that were modified when the\n\n[6] Politics & Policy - Axios (axios.com)\nWhy it matters: Democrats insist they want to spend their first 100 days in power addressing voters' concerns about affordability. But Trump is daring them to fight on his preferred terrain: land use, real estate development and D.C. beautification.\n\n[7] Inside Congress Live - Live Updates - POLITICO (politico.com)\nNew York is getting the biggest power upgrade, as Hakeem Jeffries and Chuck Schumer usher in Democratic control in both chambers. Meanwhile, two Louisianans — Mike Johnson and Steve Scalise — will relinquish the top House leadership posts. ... J ... Sen.\n\n[8] Republican trifecta closes with some hits, a few misses and several lost opportunities | Roll Call (rollcall.com)\nLast month, voters slammed the lid on Republican control of Washington. As Democrats are set to reclaim the Capitol, Republicans are celebrating the victories they achieved while lamenting how they squandered an opportunity to do more. ... But they also\n\n[9] Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown (nbcnews.com)\nThe first of three holiday ceasefires brokered by the U.S. is now in effect, but Ukrainians are skeptical it will last — or lead to lasting peace with Russia. ... Russia has unilaterally announced ceasefires over Christmas and Easter in previous years,\n\n[10] United States News, 24 December 2026: Daily Briefing | Mundi Fact (mundifact.com)\n- A federal judge ... Written by AI from the reports linked here and checked automatically against them. No person has reviewed it, so it can contain mistakes: the reports are the reference. Follow the publisher names to read the original reports.",
+  "hash": "a6f45fd5682e5ac8aee4162bbfd63e0eeb17069448580177951aad19b5d2d10b",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-24T17:06:17+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "AP Entertainment SummaryBrief at 5:04 a.m. EST | Entertainment | wvnews.com",
+    "url": "https://www.wvnews.com/newsfeed/entertainment/ap-entertainment-summarybrief-at-5-04-a-m-est/article_79cf46bd-4f8e-5440-bc17-775f5e3c7b3e.html",
+    "source": "wvnews.com",
+    "published": "",
+    "excerpt": "Movie Review: ‘Artificial’ is a tragicomic portrait of progress, betrayal and the birth of OpenAI Yura Borisov portrays OpenAI co-founder Ilya Sutskever in “Artificial,” which opens in limited release on Christmas Day. The film, directed by Luca Guadagnino and written by Simon Rich, is about the founding of the once idealistic nonprofit and how Sam Altman, played by Andrew Garfield, became its face. In her review for The Associated Press, film writer Lindsey Bahr writes that “where ‘The Social Reckoning’ felt heavy-handed and like yesterday’s news, ‘Artificial’ feels urgent, a rare film that captures the paradigm shift we’re living through in vibrant, undeniable color.” “Artificial” is rated PG-13 and will be in theaters nationwide in January. NEW YORK (AP) — Apple TV's Justin Timberlake docuseries has wrapped up, covering his journey from NSYNC fame to solo success and controversies. The series reveals Timberlake's struggles with early trauma, including sexual abuse at age 3. It also delves into his issues with alcohol, leading to a 2024 DUI arrest. Notably absent from interviews are Britney Spears and NSYNC's JC Chasez, though both are discussed. Timberlake addresses his past with Spears and the infamous 2004 Super Bowl incident with Janet Jackson. The series also explores race and Timberlake's “Man of the Woods” album amid cultural tensions."
+   },
+   {
+    "title": "December 24, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/24/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "### Will there be an 'Emily in Paris' Season 7? ... 2 ... ### Is the 'Mr. Irrelevant' movie streaming on Netflix or Amazon Prime Video? By Anna Menta • Dec. 24, 2026, 11:00 a.m. ET This feel-good sports biopic tells the true story of John Tuggle."
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4025686-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "\"Artificial,\" a film by Oscar-nominated director Luca Guadagnino starring Andrew Garfield as OpenAI CEO Sam Altman, is set for a wide release in US theaters on January 8, 2027, after being dropped by distributor Amazon MGM Studios in June. Speaking ⁠to"
+   },
+   {
+    "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens | Bollywood | The Guardian",
+    "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Thu 24 Dec 2026 06.29 EST Last modified on Thu 24 Dec 2026 10.34 EST From Mumbai to the Malabar Coast, the multiplexes of Pune to the village halls of rural Punjab, Indian film fans are out in their droves because of the return of one man: Shah Rukh Khan. The Bollywood idol’s latest action thriller, King, opened in theatres on Thursday with fans across India, and as far afield as Detroit and Dubai, celebrating its global release through early-morning screenings, fireworks and revelry on a grand scale. Directed by Siddharth Anand, the film marks Khan’s return after a three-year hiatus and features his daughter Suhana Khan in her debut, alongside an extensive ensemble cast, including female stars Kareena Kapoor and Deepika Padukone. ... In Pune, a fan group unfurled a 40ft paper effigy of the actor at an event. Fans in Kolkata attended dawn screenings, with cakes and Indian sweets bearing the actor’s likeness handed out, a few depicting him wearing a Santa hat. Fans in the"
+   },
+   {
+    "title": "Top Ent News, Dec 24: Aryan Khan's Cameo Confirms King 2; MC Stan To Give Away His Bigg Boss 16 Trophy? | Bollywood News - News18",
+    "url": "https://www.news18.com/movies/bollywood/top-ent-news-dec-24-aryan-khans-cameo-confirms-king-2-mc-stan-to-give-away-his-bigg-boss-16-trophy-ws-kl-10482408.html",
+    "source": "news18.com",
+    "published": "",
+    "excerpt": "Shah Rukh Khan’s King has finally dropped in theatres, and the post-credit scene features a rather interesting surprise—it confirms King 2 with Aryan Khan. After Suhana Khan, Aryan Khan is all set to make his acting debut with his superstar father in King 2. As per the first film, Aryan Khan plays a contract killer and Shah Rukh Khan‘s enemy. In the post-credit scene, Aryan appears in a red and black jacket. His slow-motion entry has gone viral across social media platforms as fans are excited to see him seemingly face off against Shah Rukh Khan in King 2. Rapper MC Stan has found himself in the middle of a controversy after his latest posts about his Bigg Boss 16 trophy. ... A few days after this, fans noticed that MC Stan has deleted all Bigg Boss related ... Stan then threw his Bigg Boss 16 trophy inside the toilet and shared its photo, leaving fans shocked. Now, in his latest Instagram story, he appears to be offering his Bigg Boss 16 winner’s trophy to anyone who wants to take it."
+   },
+   {
+    "title": "Songwire Daily · Thursday, December 24, 2026",
+    "url": "https://songwire.net/edition/2026-12-24",
+    "source": "songwire.net",
+    "published": "",
+    "excerpt": "1284 stories from 427 outlets in 45 countries over the previous 24 hours; 25 were covered by ... ### Robert Bell, founding member of The Blue Nile, dies aged 74 Robert Bell, the bassist and founding member of The Blue Nile, has died at the age of 74."
+   },
+   {
+    "title": "Ent Top Stories: Shah Rukh Khan's King review; Divya Agarwal confirms divorce",
+    "url": "https://www.mid-day.com/entertainment/bollywood-news/photo/ent-top-stories-shah-rukh-khans-king-review-divya-agarwal-confirms-divorce-114405",
+    "source": "mid-day.com",
+    "published": "",
+    "excerpt": "Divya Agarwal confirms she and husband Apurva Padgaonkar are filing for divorce after living separately for over two years. Read more After Suhana Khan, Aryan Khan is all set to make his acting debut with his superstar father in King 2. While fans eagerly await the father-son duo’s on-screen collaboration, details about the sequel remain under wraps. ... Shah Rukh Khan’s King has received mixed reactions from audiences following its theatrical release. While viewers have praised SRK and Suhana Khan's performances, action sequences and climax, others have found the first half underwhelming."
+   },
+   {
+    "title": "December 24, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/24/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### How Ariana Grande and Ricky Alvarez plan to celebrate first Christmas since rekindling romance December 24, 2026 | 9:16am The \"Wicked\" star previously spent Thanksgiving in New York City with her boyfriend and family. ... ### Lizzo undergoes"
+   },
+   {
+    "title": "Official Christmas Number 1 2026: Who will win? Meet the contenders | Official Charts",
+    "url": "https://www.officialcharts.com/chart-news/christmas-number-1-2026-contenders/",
+    "source": "officialcharts.com",
+    "published": "",
+    "excerpt": "By Carl Smith | 24 December 2026 It's Christmas Eve! Christmas jumpers on. Gloves off. With just hours of sales and streams left to count, Wham! lead the race for Christmas Number 1 according to the latest Official Singles Chart Update, ahead of reigning chart-toppers Elton John & CMAT and Mariah Carey. Could Last Christmas make history with a third Christmas crown, or is there one final twist in this year's festive tale? The race closes at 11.59pm GMT tonight, with the UK's landmark 75th Official Christmas Number 1 crowned tomorrow, on Christmas Day itself. ... #### Wham! - Last Christmas Wham! remain on course to make Official Chart history this Christmas. With 13 non-consecutive weeks at Number 1 under their belts, George Michael and Andrew Ridgeley could see Last Christmas become the first song to secure three Christmas Number 1s, following its back-to-back victories in 2023 and 2024. Their bid is bolstered by new physical formats, including a special snowflake-sequin-filled 12-inch vinyl, with Christmas Day poignantly marking 10 years since George Michael's passing. #### Elton John & CMAT - Step Into Christmas 53 years after its original release, Step Into Christmas finally reached Number 1 on Friday, bolstered by Elton John and CMAT's Amazon Music Original reworking. Elton's 11th UK Number 1 single and CMAT's first, the festive favourite finished just 712 chart units ahead of Wham! last week and remains their closest challenger. Can Elton & CMAT turn their record-breaking Number 1 into a Christmas Number 1?"
+   },
+   {
+    "title": "Music News 12/24/26 - 977 Rocks 97.7 FM - Butler PA",
+    "url": "https://www.977rocks.com/music-news-12-24-26/",
+    "source": "977rocks.com",
+    "published": "",
+    "excerpt": "Spotify unveiled its annual Wrapped recap, with Bad Bunny making history as the platform’s most-streamed global artist for the ... In the U.S., Drake led the domestic chart, followed by Taylor Swift, Morgan Wallen, Bad Bunny, and Kanye West. ... charts."
+   }
+  ],
+  "text": "[1] AP Entertainment SummaryBrief at 5:04 a.m. EST | Entertainment | wvnews.com (wvnews.com)\nMovie Review: ‘Artificial’ is a tragicomic portrait of progress, betrayal and the birth of OpenAI Yura Borisov portrays OpenAI co-founder Ilya Sutskever in “Artificial,” which opens in limited release on Christmas Day. The film, directed by Luca Guadagnino and written by Simon Rich, is about the founding of the once idealistic nonprofit and how Sam Altman, played by Andrew Garfield, became its face. In her review for The Associated Press, film writer Lindsey Bahr writes that “where ‘The Social Reckoning’ felt heavy-handed and like yesterday’s news, ‘Artificial’ feels urgent, a rare film that …\n\n[2] December 24, 2026 | News Headlines | Decider (decider.com)\n### Will there be an 'Emily in Paris' Season 7? ... 2 ... ### Is the 'Mr. Irrelevant' movie streaming on Netflix or Amazon Prime Video? By Anna Menta • Dec. 24, 2026, 11:00 a.m. ET This feel-good sports biopic tells the true story of John Tuggle.\n\n[3] Reuters Entertainment News Summary | International (devdiscourse.com)\n\"Artificial,\" a film by Oscar-nominated director Luca Guadagnino starring Andrew Garfield as OpenAI CEO Sam Altman, is set for a wide release in US theaters on January 8, 2027, after being dropped by distributor Amazon MGM Studios in June. Speaking ⁠to\n\n[4] Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens | Bollywood | The Guardian (theguardian.com)\nThu 24 Dec 2026 06.29 EST Last modified on Thu 24 Dec 2026 10.34 EST From Mumbai to the Malabar Coast, the multiplexes of Pune to the village halls of rural Punjab, Indian film fans are out in their droves because of the return of one man: Shah Rukh Khan. The Bollywood idol’s latest action thriller, King, opened in theatres on Thursday with fans across India, and as far afield as Detroit and Dubai, celebrating its global release through early-morning screenings, fireworks and revelry on a grand scale. Directed by Siddharth Anand, the film marks Khan’s return after a three-year hiatus and …\n\n[5] Top Ent News, Dec 24: Aryan Khan's Cameo Confirms King 2; MC Stan To Give Away His Bigg Boss 16 Trophy? | Bollywood News - News18 (news18.com)\nShah Rukh Khan’s King has finally dropped in theatres, and the post-credit scene features a rather interesting surprise—it confirms King 2 with Aryan Khan. After Suhana Khan, Aryan Khan is all set to make his acting debut with his superstar father in King 2. As per the first film, Aryan Khan plays a contract killer and Shah Rukh Khan‘s enemy. In the post-credit scene, Aryan appears in a red and black jacket. His slow-motion entry has gone viral across social media platforms as fans are excited to see him seemingly face off against Shah Rukh Khan in King 2. Rapper MC Stan has found himself in …\n\n[6] Songwire Daily · Thursday, December 24, 2026 (songwire.net)\n1284 stories from 427 outlets in 45 countries over the previous 24 hours; 25 were covered by ... ### Robert Bell, founding member of The Blue Nile, dies aged 74 Robert Bell, the bassist and founding member of The Blue Nile, has died at the age of 74.\n\n[7] Ent Top Stories: Shah Rukh Khan's King review; Divya Agarwal confirms divorce (mid-day.com)\nDivya Agarwal confirms she and husband Apurva Padgaonkar are filing for divorce after living separately for over two years. Read more After Suhana Khan, Aryan Khan is all set to make his acting debut with his superstar father in King 2. While fans eagerly await the father-son duo’s on-screen collaboration, details about the sequel remain under wraps. ... Shah Rukh Khan’s King has received mixed reactions from audiences following its theatrical release. While viewers have praised SRK and Suhana Khan's performances, action sequences and climax, others have found the first half underwhelming.\n\n[8] December 24, 2026 | News Headlines | Page Six (pagesix.com)\n### How Ariana Grande and Ricky Alvarez plan to celebrate first Christmas since rekindling romance December 24, 2026 | 9:16am The \"Wicked\" star previously spent Thanksgiving in New York City with her boyfriend and family. ... ### Lizzo undergoes\n\n[9] Official Christmas Number 1 2026: Who will win? Meet the contenders | Official Charts (officialcharts.com)\nBy Carl Smith | 24 December 2026 It's Christmas Eve! Christmas jumpers on. Gloves off. With just hours of sales and streams left to count, Wham! lead the race for Christmas Number 1 according to the latest Official Singles Chart Update, ahead of reigning chart-toppers Elton John & CMAT and Mariah Carey. Could Last Christmas make history with a third Christmas crown, or is there one final twist in this year's festive tale? The race closes at 11.59pm GMT tonight, with the UK's landmark 75th Official Christmas Number 1 crowned tomorrow, on Christmas Day itself. ... #### Wham! - Last Christmas …\n\n[10] Music News 12/24/26 - 977 Rocks 97.7 FM - Butler PA (977rocks.com)\nSpotify unveiled its annual Wrapped recap, with Bad Bunny making history as the platform’s most-streamed global artist for the ... In the U.S., Drake led the domestic chart, followed by Taylor Swift, Morgan Wallen, Bad Bunny, and Kanye West. ... charts.",
+  "hash": "c987ffb9a43c61bd83e5bf8342f6707d6891076a63ca6b8df9d2a30310ac9e44",
+  "notes": []
+ }
+}
