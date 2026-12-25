@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-25T17:04:51+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 25, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-25T17:04:51+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "AP Top Stories December 25",
+    "url": "https://www.yahoo.com/news/videos/ap-top-stories-december-25-120102264.html",
+    "source": "yahoo.com",
+    "published": "",
+    "excerpt": "Here's the latest for Friday, December 25: Trump says he will sign a bill restricting China's access to advanced U.S. computing chips; Russia and Ukraine accuse each other of violating a Christmas truce; OpenAI CEO Sam Altman calls for stronger federal"
+   },
+   {
+    "title": "Morning Edition for December 25, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6058578/morning-edition-for-december-25-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Flooding, heavy winds disrupt travel for millions of Americans by JD Allen, Leila Fadel ... ### Catherine Pollard to become first female UN secretary general, ... ### U.S. and China extend trade truce for 6 months by Deepa Shivaram, Leila Fadel"
+   },
+   {
+    "title": "Morning Briefing: Dec. 25, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-25-2026/4170572",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Here's a rundown of all the news you need to start your Friday, including US President Donald Trump saying his administration would determine in the coming weeks whether to take military action against Cuba, Sudanese army reporting clashes with RSF fighters allegedly crossing border from Ethiopia, the first prototype of Türkiye's 5th generation homegrown fighter jet KAAN completing its maiden flight, and Trump announcing that he would ... ## TOP STORIES - Trump says US to decide in coming weeks on possible military action against Cuba US President Donald Trump said his administration would determine in the coming weeks whether to take military action against Cuba, leaving open the possibility of intervention. “We don’t know, but over the next couple of weeks we’ll figure it out,” he told NBC News in a phone interview when asked about the prospect of US military involvement in Cuba. Trump also raised questions about Cuba’s potential weapons capabilities, without presenting evidence. “We don’t know if they are making weapons or anything, but we’ll figure it out,” he said. Asked whether US military intervention could bring about a change in Cuba’s leadership, Trump declined to give a definitive answer, drawing comparisons with Washington’s ongoing confrontation with Iran. - Sudanese army reports clashes with RSF fighters allegedly crossing border from Ethiopia The Sudanese army said Friday that its forces were engaged in clashes with members of the paramilitary Rapid Support Forces (RSF) who allegedly crossed into Sudan from neighboring Ethiopia. “Our forces are dealing decisively with groups of the RSF militia that have crossed the border from Ethiopia since dawn today,” the army’s spokesman said in a statement. The statement did not provide further details about the clashes or possible casualties. On Thursday, the Ethiopian Prime Minister’s Office said it had told the RSF to stay away from the shared border and pledged that no attacks against Sudan would be launched from Ethiopian territory. - New prototype of Türkiye’s 5th-generation fighter jet Kaan takes to skies for 1st time The first prototype of Türkiye's 5th generation homegrown fighter jet KAAN, which will serve as the basis for mass production, completed its maiden flight, President Recep Tayyip Erdogan announced. \"The first prototype of our homegrown fighter jet KAAN that will form the basis for mass production completed its maiden flight today in our sky homeland,\" Erdogan said on the Turkish social media platform NSosyal. ... - Trump to sign bill restricting AI chip exports to China US President Donald Trump said he would sign sweeping new export controls legislation passed unanimously by Congress, NBC News reported, a move that would tighten restrictions on China’s access to sensitive US technologies, including advanced artificial intelligence chips and semiconductor manufacturing equipment. “I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump told NBC News by phone from Florida. “I’m not going to do a veto.” Trump said he would sign the legislation “soon, as it gets sent to me,” ending days of uncertainty over whether he would approve the measure."
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "and ... # Morning news brief December 25, 2026 4:47 AM ET Heard on Morning Edition Leila Fadel Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise."
+   },
+   {
+    "title": "Friday, December 25, 2026 | News 9000",
+    "url": "https://news9000.com/archive/2026-12-25",
+    "source": "news9000.com",
+    "published": "",
+    "excerpt": "## Trump says he will sign a bill curbing China's access to advanced U.S. computing chips ... ## 'Highly likely' object shot down was Russian cruise missile, Finland's president says ... ## US storms leave over 200,000 without power and travel"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 25-Xinhua",
+    "url": "http://english.news.cn/20261225/f62bfdda9bd94ded838ed7199eb68bb3/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Death toll from mudslide in southern Peru rises to 61 The death toll has risen to 61 from a mudslide that swept several vehicles off a road in Peru's southern region of Puno on Monday, with 60 people still missing, local media reported Thursday. Accordin"
+   },
+   {
+    "title": "Morning Briefing, Dec. 25: Ukraine Truce, Storm | TBR",
+    "url": "https://thebostonreport.com/2026/12/25/morning-briefing-december-25-2026/",
+    "source": "thebostonreport.com",
+    "published": "",
+    "excerpt": "- New York flights. ... - Pakistan. A suicide bomber struck a funeral in Khyber Pakhtunkhwa, killing at least 27, a provincial official says. The Pakistani Taliban denies a role. ... - Kinshasa. Four days of heavy rain killed at least 115 people and"
+   },
+   {
+    "title": "Headlines Pulse · 25 Dec 2026 · Headlines",
+    "url": "https://headlines.graficial.com/pulse/2026-12-25",
+    "source": "headlines.graficial.com",
+    "published": "",
+    "excerpt": "Front pages are dominated by ... ### US AI chip export controls bill to be signed Trump says he will sign a bill curbing China's access to advanced US computing chips, which Congress passed unanimously, despite reservations he has expressed about it."
+   },
+   {
+    "title": "World News Brief 25 Dec 2026: Top Events and Risks | MonitorWorld",
+    "url": "https://monitorworld.app/brief/2026-12-25",
+    "source": "monitorworld.app",
+    "published": "",
+    "excerpt": "## Top events of the past 24 hours ... War in Ukraine: Christmas truce holds despite ... Gaza’s Christians mark fourth Christmas amid genocide Al Jazeera · 01:19 UTC · 5h ago CRIT ... At least 19 people killed in suicide bombing at Pakistan funeral"
+   },
+   {
+    "title": "Morning Brief: The Christmas ceasefire is largely holding on Christmas Day as Ukrainian police say Russian attacks killed two in Donetsk, Trump warns Iran it had 'better behave,' and Pentagon memos show military planes authorized for deportation flights (6 AM CT, Fri, Dec 25) | World Brief Now",
+    "url": "https://worldbriefnow.com/editions/2026-12-25/0600/",
+    "source": "worldbriefnow.com",
+    "published": "",
+    "excerpt": "Ukrainian police said Friday that Russian attacks on Christmas Eve killed two people and wounded six more in the eastern Donetsk region, and Ukraine's State Emergency Service said a separate drone attack wounded two other people when it hit a residential"
+   }
+  ],
+  "text": "[1] AP Top Stories December 25 (yahoo.com)\nHere's the latest for Friday, December 25: Trump says he will sign a bill restricting China's access to advanced U.S. computing chips; Russia and Ukraine accuse each other of violating a Christmas truce; OpenAI CEO Sam Altman calls for stronger federal\n\n[2] Morning Edition for December 25, 2026 : NPR (npr.org)\n### Flooding, heavy winds disrupt travel for millions of Americans by JD Allen, Leila Fadel ... ### Catherine Pollard to become first female UN secretary general, ... ### U.S. and China extend trade truce for 6 months by Deepa Shivaram, Leila Fadel\n\n[3] Morning Briefing: Dec. 25, 2026 (aa.com.tr)\nHere's a rundown of all the news you need to start your Friday, including US President Donald Trump saying his administration would determine in the coming weeks whether to take military action against Cuba, Sudanese army reporting clashes with RSF fighters allegedly crossing border from Ethiopia, the first prototype of Türkiye's 5th generation homegrown fighter jet KAAN completing its maiden flight, and Trump announcing that he would ... ## TOP STORIES - Trump says US to decide in coming weeks on possible military action against Cuba US President Donald Trump said his administration would …\n\n[4] Morning news brief : NPR (npr.org)\nand ... # Morning news brief December 25, 2026 4:47 AM ET Heard on Morning Edition Leila Fadel Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.\n\n[5] Friday, December 25, 2026 | News 9000 (news9000.com)\n## Trump says he will sign a bill curbing China's access to advanced U.S. computing chips ... ## 'Highly likely' object shot down was Russian cruise missile, Finland's president says ... ## US storms leave over 200,000 without power and travel\n\n[6] Daily World Briefing, Dec. 25-Xinhua (english.news.cn)\nDeath toll from mudslide in southern Peru rises to 61 The death toll has risen to 61 from a mudslide that swept several vehicles off a road in Peru's southern region of Puno on Monday, with 60 people still missing, local media reported Thursday. Accordin\n\n[7] Morning Briefing, Dec. 25: Ukraine Truce, Storm | TBR (thebostonreport.com)\n- New York flights. ... - Pakistan. A suicide bomber struck a funeral in Khyber Pakhtunkhwa, killing at least 27, a provincial official says. The Pakistani Taliban denies a role. ... - Kinshasa. Four days of heavy rain killed at least 115 people and\n\n[8] Headlines Pulse · 25 Dec 2026 · Headlines (headlines.graficial.com)\nFront pages are dominated by ... ### US AI chip export controls bill to be signed Trump says he will sign a bill curbing China's access to advanced US computing chips, which Congress passed unanimously, despite reservations he has expressed about it.\n\n[9] World News Brief 25 Dec 2026: Top Events and Risks | MonitorWorld (monitorworld.app)\n## Top events of the past 24 hours ... War in Ukraine: Christmas truce holds despite ... Gaza’s Christians mark fourth Christmas amid genocide Al Jazeera · 01:19 UTC · 5h ago CRIT ... At least 19 people killed in suicide bombing at Pakistan funeral\n\n[10] Morning Brief: The Christmas ceasefire is largely holding on Christmas Day as Ukrainian police say Russian attacks killed two in Donetsk, Trump warns Iran it had 'better behave,' and Pentagon memos show military planes authorized for deportation flights (6 AM CT, Fri, Dec 25) | World Brief Now (worldbriefnow.com)\nUkrainian police said Friday that Russian attacks on Christmas Eve killed two people and wounded six more in the eastern Donetsk region, and Ukraine's State Emergency Service said a separate drone attack wounded two other people when it hit a residential",
+  "hash": "86ba48a7838cf40c1caf83912befd362b766f2f36ef090cf2299247bf8622502",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 25, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-25T17:05:05+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "December 25 | Federal Reserve: U.S. Core Trend Inflation Holds at 3.4%, Keeping January Rate-Hike Pressure Alive · Goodman Macro",
+    "url": "https://www.goodman-macro.com/en/articles/20261225-fed/",
+    "source": "goodman-macro.com",
+    "published": "",
+    "excerpt": "The New York Fed noted that common factors in core goods and non-housing services prices were the main reason inflation remained elevated. Even a full return of housing to its pre-pandemic norm would deliver only a limited reduction. Sustained disinflation"
+   },
+   {
+    "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "url": "https://apnews.com/article/consumer-spending-inflation-tariff-layoffs-0024a851f47057354a90936febbffbc7",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "economy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending advanced at a vigorous 3.9% pace. Private investment (excluding housing) surged at a 15.4% rate, reflecting a"
+   },
+   {
+    "title": "The Headline Said Prices Fell. The Grocery — The Paycheck Report",
+    "url": "https://thepaycheckreport.com/columns/the-headline-said-prices-fell-the-grocery-receipt-said-otherwise/",
+    "source": "thepaycheckreport.com",
+    "published": "",
+    "excerpt": "The CPI-U fell 0.1 percent in November on a seasonally adjusted basis, the first monthly decline since June, after rising 0.4 percent in October and 0.6 percent in September. Over 12 months, prices rose 3.7 percent. Core prices, leaving out food and"
+   },
+   {
+    "title": "US inflation slows in November, but underlying price pressures persist | The Daily Star",
+    "url": "https://www.thedailystar.net/business/global-economy/news/us-inflation-slows-november-underlying-price-pressures-persist-4369041",
+    "source": "thedailystar.net",
+    "published": "",
+    "excerpt": "The US central bank tracks the PCE price measures for its 2 percent inflation target. Financial markets saw an 85.0 percent chance of a quarter-point rate hike at the Fed’s January 26-27 policy meeting from the current 4.00 percent-4.25 percent range,"
+   },
+   {
+    "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated | Business News | mvariety.com",
+    "url": "https://www.mvariety.com/business/business_news/gasoline-tempers-monthly-us-pce-inflation-but-price-pressures-remain-elevated/article_c6a86c62-011d-40ad-8bab-3235a20cf321.html",
+    "source": "mvariety.com",
+    "published": "",
+    "excerpt": "WASHINGTON (Reuters) — Monthly U.S. inflation slowed as expected in November against the backdrop of lower energy costs, but underlying price pressures persisted, bolstering financial market expectations that the Federal Reserve would raise interest rates again ​in January. The respite from higher gasoline prices helped households boost spending heading into the holiday season last month, the report from the Commerce Department on Wednesday showed. Resilient consumer spending and businesses aggressively investing in ‌AI are keeping inflation elevated. \"Given the continued upward push for non-energy price areas, there will be pressure on the Fed to hike rates further in early 2027,\" said Ben Ayers, senior economist at Nationwide. \"We expect two additional 25-basis-point increases in the first quarter as the Fed looks to control downstream impacts from the recent surge in energy costs.\" The Personal Consumption Expenditures Price Index edged up 0.1%, or 0.06% before rounding, last month after increasing 0.3% in October, the Commerce Department's Bureau of Economic Analysis said. PCE inflation was restrained by a 7.9% drop in gasoline prices. Oil prices in ​November marked their first monthly drop since June as Middle East producers pressed ahead with crude exports despite the ongoing conflict. Food prices increased 0.4% for a second straight month in November. In the 12 months through November, PCE ​inflation advanced 3.8% after rising 3.9% in October. Excluding the volatile food and energy components, the PCE Price Index climbed 0.2% last month, in line with expectations, after increasing 0.3% in ⁠October. Before rounding, the so-called core PCE inflation rose 0.246%. \"From a distance, the inflation data do not look bad,\" said Stephen Stanley, chief U.S. economist at Santander U.S. Capital Markets. \"On closer examination, however, the data are not good. One might say that ​we escaped by the skin of our teeth.\" Core PCE inflation was tempered by a 0.6% decline in the prices of long-lasting manufactured goods after they rose 0.4% in October. Durable goods prices were depressed by drops in the costs of automobiles and parts ​as well as recreational goods and vehicles. But prices of other durable goods shot up 1.4%. The cost of services increased 0.3% for a second consecutive month amid rises in the prices of housing and utilities, as well as transportation services, including airfares, which rebounded 0.8%. The cost of services at restaurants, bars, motels and hotels jumped 0.8%. Prices for recreation services rose 0.5%. The cost of financial services and insurance also increased, as did other services. Core PCE inflation increased 3.4% year-on-year in November, the largest gain since November 2023, after advancing 3.3% in October. It was running ​at a 3.7% annualized pace in the last three months. The U.S. central bank tracks the PCE price measures for its 2% inflation target. Financial markets saw an 85.0% chance of a quarter-point rate hike at the Fed's January 26-27 policy meeting from the ​current 4.00%-4.25% range, CME's FedWatch tool showed. The Fed raised its benchmark overnight interest rate twice this year. Economists attributed some of the stickiness in core inflation to businesses not passing on lower energy costs to consumers. \"The data in hand do not offer evidence that ‌inflation is returning ⁠to target at sufficient speed,\" said Pooja Sriram, an economist at Barclays. ... Despite inflation raising the cost of living and eroding confidence in the economy, consumers continued to spend, in part thanks to the retreat in gasoline prices. Consumer spending, which accounts for more than two-thirds of economic activity, rose 0.4% last month after gaining 0.2% in October, the BEA said. Spending, which has been supported by a stable labor market and earlier stock market gains, increased 0.3% after adjusting for inflation. So-called real consumer spending dipped 0.1% in October. Economists expect a moderation in the fourth quarter, reflecting the fading boost from generous tax refunds earlier this ​year, a tech-led stock market selloff and the need by households ​to beef up savings. Personal income increased 0.3% after surging ⁠0.8% in October. Income at households' disposal after accounting for inflation and taxes rose 0.3% after increasing 0.5% in October. Consumers saved less and tapped their nest eggs. The saving rate eased to 4.2% from 4.3% in October. \"Consumers are still spending, but they have less financial breathing room to sustain the recent strong momentum,\" said Lydia Boussour, senior economist at EY-Parthenon. The anticipated slowdown ​in spending will curb economic growth in the fourth quarter. That was reinforced by a separate report from the Commerce Department's Census Bureau showing an unexpected 1.5% decline in November ​in non-defense capital goods orders excluding aircraft, ⁠a closely watched proxy for business spending. These so-called core capital goods orders surged 1.1% in October. Economists had expected core capital goods orders would increase 0.7%. Shipments of these goods, which go into the calculation of the business spending on equipment component"
+   },
+   {
+    "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President | The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/25/donald-trump-told-fed-there-is-no-inflation-economists-link-2-of-3-biggest-inflation-drivers-to-president/",
+    "source": "fool.com",
+    "published": "",
+    "excerpt": "In \"How Fast Do Tariffs Pass Through into Consumer Prices?\" the economists estimate that the president's tariffs increased goods price inflation by 2.9 percentage points by February 2026. The real kicker is that goods prices would have declined if not for"
+   },
+   {
+    "title": "Fed gets another warning as inflation reaches a 3-year high – Trades Prophet",
+    "url": "https://tradesprophet.com/2026/12/25/fed-gets-another-warning-as-inflation-reaches-a-3-year-high/",
+    "source": "tradesprophet.com",
+    "published": "",
+    "excerpt": "“It’s more about demand-driven inflation, which we ... Fed Governor Michelle Bowman said that conditions could “change materially to the upside or to the downside,” noting that the high energy costs that pushed up core inflation are beginning to shift."
+   },
+   {
+    "title": "GMT EIGHT - Latest - St. Louis Fed President: Further rate hikes still needed over the next 6 to 9 months; inflation is the top problem for the U.S. economy",
+    "url": "https://www.gmt8press.com/flash/detail/1547715",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "Louis Fed President Musalem said on Thursday that the Federal Reserve still needs to raise interest rates further in order to bring U.S. inflation back to its 2% target in a timely manner. However, he did not explicitly support taking action at the"
+   },
+   {
+    "title": "US PCE Inflation Holds at 3.8% in November, Core at 3.4% | FinExplained",
+    "url": "https://finexplained.org/us-pce-inflation-november-2026-bea/",
+    "source": "finexplained.org",
+    "published": "",
+    "excerpt": "Other price data ... US wholesale prices fell 0.1% in November, a sign that pipeline pressures were not building, but wholesale prices cover a different basket from the consumer spending measured by PCE, so the two should not be read as the same thing."
+   },
+   {
+    "title": "Why the Dollar Fell as Traders Repriced Inflation and Rate Risks | E8 Markets Blog",
+    "url": "https://blog.e8markets.com/article/why-the-dollar-fell-as-traders-repriced-inflation-and-rate-risks",
+    "source": "blog.e8markets.com",
+    "published": "",
+    "excerpt": "Friday, December 25, 2026· 12:31 AM UTC 5 min read A weekly decline in the US dollar has put traders on alert, but it does not necessarily signal the end of the currency’s broader strength. The greenback’s first weekly loss since October reflects a market"
+   }
+  ],
+  "text": "[1] December 25 | Federal Reserve: U.S. Core Trend Inflation Holds at 3.4%, Keeping January Rate-Hike Pressure Alive · Goodman Macro (goodman-macro.com)\nThe New York Fed noted that common factors in core goods and non-housing services prices were the main reason inflation remained elevated. Even a full return of housing to its pre-pandemic norm would deliver only a limited reduction. Sustained disinflation\n\n[2] Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target (apnews.com)\neconomy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending advanced at a vigorous 3.9% pace. Private investment (excluding housing) surged at a 15.4% rate, reflecting a\n\n[3] The Headline Said Prices Fell. The Grocery — The Paycheck Report (thepaycheckreport.com)\nThe CPI-U fell 0.1 percent in November on a seasonally adjusted basis, the first monthly decline since June, after rising 0.4 percent in October and 0.6 percent in September. Over 12 months, prices rose 3.7 percent. Core prices, leaving out food and\n\n[4] US inflation slows in November, but underlying price pressures persist | The Daily Star (thedailystar.net)\nThe US central bank tracks the PCE price measures for its 2 percent inflation target. Financial markets saw an 85.0 percent chance of a quarter-point rate hike at the Fed’s January 26-27 policy meeting from the current 4.00 percent-4.25 percent range,\n\n[5] Gasoline tempers monthly US PCE inflation, but price pressures remain elevated | Business News | mvariety.com (mvariety.com)\nWASHINGTON (Reuters) — Monthly U.S. inflation slowed as expected in November against the backdrop of lower energy costs, but underlying price pressures persisted, bolstering financial market expectations that the Federal Reserve would raise interest rates again ​in January. The respite from higher gasoline prices helped households boost spending heading into the holiday season last month, the report from the Commerce Department on Wednesday showed. Resilient consumer spending and businesses aggressively investing in ‌AI are keeping inflation elevated. \"Given the continued upward push for …\n\n[6] Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President | The Motley Fool (fool.com)\nIn \"How Fast Do Tariffs Pass Through into Consumer Prices?\" the economists estimate that the president's tariffs increased goods price inflation by 2.9 percentage points by February 2026. The real kicker is that goods prices would have declined if not for\n\n[7] Fed gets another warning as inflation reaches a 3-year high – Trades Prophet (tradesprophet.com)\n“It’s more about demand-driven inflation, which we ... Fed Governor Michelle Bowman said that conditions could “change materially to the upside or to the downside,” noting that the high energy costs that pushed up core inflation are beginning to shift.\n\n[8] GMT EIGHT - Latest - St. Louis Fed President: Further rate hikes still needed over the next 6 to 9 months; inflation is the top problem for the U.S. economy (gmt8press.com)\nLouis Fed President Musalem said on Thursday that the Federal Reserve still needs to raise interest rates further in order to bring U.S. inflation back to its 2% target in a timely manner. However, he did not explicitly support taking action at the\n\n[9] US PCE Inflation Holds at 3.8% in November, Core at 3.4% | FinExplained (finexplained.org)\nOther price data ... US wholesale prices fell 0.1% in November, a sign that pipeline pressures were not building, but wholesale prices cover a different basket from the consumer spending measured by PCE, so the two should not be read as the same thing.\n\n[10] Why the Dollar Fell as Traders Repriced Inflation and Rate Risks | E8 Markets Blog (blog.e8markets.com)\nFriday, December 25, 2026· 12:31 AM UTC 5 min read A weekly decline in the US dollar has put traders on alert, but it does not necessarily signal the end of the currency’s broader strength. The greenback’s first weekly loss since October reflects a market",
+  "hash": "3e45d8ba9e6a00956fa80f6591bdda2b6131ec93959fc47df3012071da8a5a44",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 25, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-25T17:05:23+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/25",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "President Trump on Thursday said he will sign a new export controls ... Why it matters: Trump himself has warned that the legislation — passed overwhelmingly by Congress as a response to the Nvidia scandal — could spark a renewed trade war with China."
+   },
+   {
+    "title": "US news | US news | The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/25/all",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Pentagon chief accused of abuse of power as ... - ### Epstein scandal to continue in 2027 after Congress overrides Trump veto Political and legal experts say voters will want concrete results after passage of Epstein Files Transparency Act II"
+   },
+   {
+    "title": "Christmas Storm Clears, US-China Extend Trade Truce, Winter Viruses Surge : Up First from NPR : NPR",
+    "url": "https://www.npr.org/2026/12/25/nx-s1-6091887/christmas-storm-clears-us-china-extend-trade-truce-winter-viruses-surge",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "December 25, 2026 5:24 AM ET ... Communities along the East Coast are cleaning up from flooding and ... The US and China agree to extend their trade truce for six months as Congress moves to further restrict China’s access to advanced American AI chips."
+   },
+   {
+    "title": "WATCH: Trump takes calls from kids and service members on Christmas Eve | PBS News",
+    "url": "https://www.pbs.org/newshour/politics/watch-trump-takes-calls-from-kids-and-service-members-on-christmas-eve",
+    "source": "pbs.org",
+    "published": "",
+    "excerpt": "The president said one of his top accomplishments of the year was ordering the raid that toppled Venezuelan President Nicolás Maduro. He later said, \"We're in the process of having a tremendous victory, as you know, in Iran.\" ... Terrible thing to say at"
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "and ... # Morning news brief December 25, 2026 4:47 AM ET Heard on Morning Edition Leila Fadel Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise."
+   },
+   {
+    "title": "Trump zeroes in on crime, midterm losses in Christmas message",
+    "url": "https://www.usatoday.com/story/news/politics/2026/12/25/president-trump-christmas-2026/93377406007/",
+    "source": "usatoday.com",
+    "published": "",
+    "excerpt": "ET President Donald Trump shared a Christmas message to Americans on Friday focused on crime in New York and other cities and Republicans' wide-reaching losses in November's midterm elections. \"MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick,\" Trump wrote in a Dec. 25 Truth Social post. The president in his post blamed \"the subways of New York City, the crime infested streets of Chicago, and the out of control illegal immigrants in L.A.\" for crime issues, while touting \"the best Crime Stats in its History.\" While Trump didn't reference specific incidents in his post, the killing of Liang \"Jacky\" Jie Cai, the New York City chef who was brutally beaten on a subway platform last month, has reignited crime and safety concerns for many Americans. According to the FBI Crime Data Explorer, rates for aggravated assaults, homicides, rapes and"
+   },
+   {
+    "title": "Morning Edition for December 25, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6058578/morning-edition-for-december-25-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### U.S. and China extend trade truce for 6 months by Deepa Shivaram, Leila Fadel 3 min #### U.S. and China extend trade truce for 6 months Listen · 3:38 3:38 ... ### How 'love thy neighbor' became a political rallying cry by Jack Jenkins 4 min #"
+   },
+   {
+    "title": "Today's Headlines: Populist storm puts 'exploitative' credit card interest rates in crosshairs of Congress and Trump",
+    "url": "https://www.washingtontimes.com/newsletters/alternate-morning-edition/",
+    "source": "washingtontimes.com",
+    "published": "",
+    "excerpt": "# Populist storm puts 'exploitative' credit card interest rates in crosshairs of Congress and Trump President Trump and congressional Democrats appear poised to cap credit card interest rates at 10% to quell consumer fury over … Read More By Susan"
+   },
+   {
+    "title": "Trump Says He Will Sign Unanimously Passed | SecureResearch US Politics Brief - Dec 25, 2026",
+    "url": "https://secureresearch.com/politics/2026-12-25.html",
+    "source": "secureresearch.com",
+    "published": "",
+    "excerpt": "## Executive Summary - AI chip export controls. President Trump said Thursday he will sign legislation tightening export controls on advanced AI chips. Congress passed the bill unanimously in both chambers. Earlier in the week he had sharply criticized the bill, and he may seek to limit its reach (NBC News, Washington Post). - U.S.-China trade truce. The U.S. and China agreed Wednesday to extend their trade truce by six months, through July 10. Under the extension, tariff rates stay low and export restrictions, including those on Chinese rare earth elements, are eased (CNBC, NPR). - Defense authorization. Congress did not pass the annual defense authorization bill. Fox News reports this is the first such failure in 65 years, as disagreements over the war in Iran divide lawmakers (Fox News). - ICE detainee locator. U.S. District Judge Allison D. Burroughs ordered ICE to restore detainees it had removed from its Online Detainee Locator System in September (CNN, Yahoo). - Farm bill and related orders. The President signed the farm bill. On the same day he signed an executive order undercutting the bill's provision delaying changes to food assistance, and he ordered EPA to accelerate four pesticide reviews (Stateline, The Hill). ... - Military support for deportations. Defense Secretary Pete Hegseth approved Pentagon support for ICE deportation flights in FY2027: 800 flight hours through September 2027, according to internal memos. AP-obtained documents also reference National Guard support (The Hill, CBS News, ABC News). - Anthracite coal tariff. The President signed documents to approve a 100% tariff on imported anthracite coal, a type used in steelmaking (The Hill). - Offshoring. A presidential memo directs Commerce Secretary Howard Lutnick, Labor Secretary Keith Sonderling and other officials to report on the causes and economic consequences of white-collar job offshoring (The Hill). ... - Cuba. The President said Cuba's leaders \"better behave,\" amid reports the Pentagon is weighing military options. He said a decision would come in a few weeks. Cuba's U.N. ambassador said Cuba is focused on dialogue but ready to respond (The Hill, Guardian, CBS News). ### Courts ICE detainee locator. The court found the removal of detainees from the locator arbitrary and capricious. On its first day, the policy had removed approximately 32% of people in ICE custody from the database, hindering attorney access (Yahoo, Guardian). Airport arrest. In a separate case, a federal judge ruled that ICE agents violated a man's rights by detaining him without a hearing after an arrest at Seattle-Tacoma airport (CBS News). ... A federal judge in Maryland ruled that drafted changes to the Title X family planning grant program ... New York and 20 other plaintiffs had sued HHS (Stateline). ... Presidential library. A federal judge dismissed a challenge to the planned presidential library in Miami, finding the residents who sued lacked standing (ABC News)."
+   },
+   {
+    "title": "US morning wrap: ICE ruling, 600 flights cancelled",
+    "url": "https://crispng.com/us-morning-wrap-december-25-2026/",
+    "source": "crispng.com",
+    "published": "",
+    "excerpt": "## 1. Judge orders US government to restore names to ICE locator A federal judge ordered the government on Thursday to put thousands of names back into the public system used to find people in immigration detention. District Judge Allison Burroughs ruled that officials had failed to explain the database change or show that they considered its impact on families and lawyers. Advocacy groups sued in October after people with final removal orders stopped appearing in the Immigration and Customs Enforcement locator. The plaintiffs estimated that more than 20,000 people disappeared from search results on the first day. The government argued that lawyers could use other methods. The order concerns access to custody information. Lawyers say some people with removal orders still have legal options and need to stay in contact with counsel."
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\nPresident Trump on Thursday said he will sign a new export controls ... Why it matters: Trump himself has warned that the legislation — passed overwhelmingly by Congress as a response to the Nvidia scandal — could spark a renewed trade war with China.\n\n[2] US news | US news | The Guardian (theguardian.com)\nPentagon chief accused of abuse of power as ... - ### Epstein scandal to continue in 2027 after Congress overrides Trump veto Political and legal experts say voters will want concrete results after passage of Epstein Files Transparency Act II\n\n[3] Christmas Storm Clears, US-China Extend Trade Truce, Winter Viruses Surge : Up First from NPR : NPR (npr.org)\nDecember 25, 2026 5:24 AM ET ... Communities along the East Coast are cleaning up from flooding and ... The US and China agree to extend their trade truce for six months as Congress moves to further restrict China’s access to advanced American AI chips.\n\n[4] WATCH: Trump takes calls from kids and service members on Christmas Eve | PBS News (pbs.org)\nThe president said one of his top accomplishments of the year was ordering the raid that toppled Venezuelan President Nicolás Maduro. He later said, \"We're in the process of having a tremendous victory, as you know, in Iran.\" ... Terrible thing to say at\n\n[5] Morning news brief : NPR (npr.org)\nand ... # Morning news brief December 25, 2026 4:47 AM ET Heard on Morning Edition Leila Fadel Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.\n\n[6] Trump zeroes in on crime, midterm losses in Christmas message (usatoday.com)\nET President Donald Trump shared a Christmas message to Americans on Friday focused on crime in New York and other cities and Republicans' wide-reaching losses in November's midterm elections. \"MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick,\" Trump wrote in a Dec. 25 Truth Social post. The president in his post blamed \"the subways of New York City, the crime infested streets of Chicago, and the out of control illegal immigrants in L.A.\" for crime …\n\n[7] Morning Edition for December 25, 2026 : NPR (npr.org)\n### U.S. and China extend trade truce for 6 months by Deepa Shivaram, Leila Fadel 3 min #### U.S. and China extend trade truce for 6 months Listen · 3:38 3:38 ... ### How 'love thy neighbor' became a political rallying cry by Jack Jenkins 4 min #\n\n[8] Today's Headlines: Populist storm puts 'exploitative' credit card interest rates in crosshairs of Congress and Trump (washingtontimes.com)\n# Populist storm puts 'exploitative' credit card interest rates in crosshairs of Congress and Trump President Trump and congressional Democrats appear poised to cap credit card interest rates at 10% to quell consumer fury over … Read More By Susan\n\n[9] Trump Says He Will Sign Unanimously Passed | SecureResearch US Politics Brief - Dec 25, 2026 (secureresearch.com)\n## Executive Summary - AI chip export controls. President Trump said Thursday he will sign legislation tightening export controls on advanced AI chips. Congress passed the bill unanimously in both chambers. Earlier in the week he had sharply criticized the bill, and he may seek to limit its reach (NBC News, Washington Post). - U.S.-China trade truce. The U.S. and China agreed Wednesday to extend their trade truce by six months, through July 10. Under the extension, tariff rates stay low and export restrictions, including those on Chinese rare earth elements, are eased (CNBC, NPR). - Defense …\n\n[10] US morning wrap: ICE ruling, 600 flights cancelled (crispng.com)\n## 1. Judge orders US government to restore names to ICE locator A federal judge ordered the government on Thursday to put thousands of names back into the public system used to find people in immigration detention. District Judge Allison Burroughs ruled that officials had failed to explain the database change or show that they considered its impact on families and lawyers. Advocacy groups sued in October after people with final removal orders stopped appearing in the Immigration and Customs Enforcement locator. The plaintiffs estimated that more than 20,000 people disappeared from search …",
+  "hash": "89b0009161d2b5684e18e6c1edc2fa9567b61be69186f368ac55e746bfcb379e",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 25, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-25T17:05:39+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "December 25, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/25/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "### Inde Navarrette reveals she worked with 'Obsession' director to confuse audience By Hope Sloop • Dec. 25, 2026, 10:30 a.m. ET Inde Navarrette is opening up about how she found Nikki's complex characteristics in Obsession. ... ### New shows &"
+   },
+   {
+    "title": "Rosalía releases LUX world tour concert film just in time for Christmas | Euronews",
+    "url": "https://www.euronews.com/2026/12/25/rosalia-releases-lux-world-tour-concert-film-just-in-time-for-christmas",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "By David Mouriquand Published on 25 December 2026 - 9:50 GMT+1 ## The new film captures the final night of the Spanish singer's sold-out world tour. It is now available to stream online. Rosalía has a Christmas gift for her fans. The acclaimed Spanish singer-songwriter has released a new concert film which documents her LUX world tour, titled Amazon Music Presents: Rosalía – The Lux Tour – Live From Miami. The film premiered this morning (25 December) in Europe and is available to stream on demand worldwide via Amazon Music and Prime Video. The concert was filmed on 16 September at Miami’s Kaseya Center, the final stop on the biggest tour of Rosalía’s career to date, which saw her tour across 17 countries. The film was co-directed by the singer and her sister Pili Vila Tobella, and captures how she incorporated elements of ballet and opera into her live shows. Ahead of the release, Rosalía took to Instagram to wish her fans a merry Christmas. She explained that she had put much love and many sleepless nights into the project, and wanted everyone who had been unable to attend the tour to experience it. ... Rosalía released her acclaimed fourth album 'LUX' last year. The album saw her move away from reggaeton-dance pop sounds and pivot to classical music. 'LUX' is an experimental baroque opera, propelled by soaring strings, electronic beats, and Rosalía’s crystalline soprano. In it, Rosalía sings in 13 different languages."
+   },
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "## Mariah Carey reveals her favourite Christmas song ... Los Angeles, Dec 25 (IANS) Singer-songwriter Mariah Carey has revealed her favourite ... On Friday, the singer took to her Instagram, and shared a video of herself enjoying Christmas festivities."
+   },
+   {
+    "title": "December 25, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/25/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### Clint Eastwood’s son breaks silence on dad’s death: ‘Our family can feel ... ### Tyga gives rare glimpse into Christmas morning traditions with son King Cairo December 25, 2026 | 9:20am The \"Rack City\" rapper shares his son with ex Blac Chyna."
+   },
+   {
+    "title": "New movies to watch this weekend: See 'Jumanji: Open World' and 'Werwulf' in theaters, rent or buy 'Club Kid,' stream 'The Further Mis-Adventures of Cliff Booth' on Netflix",
+    "url": "https://www.yahoo.com/entertainment/movies/article/new-movies-to-watch-this-weekend-see-jumanji-open-world-and-werwulf-in-theaters-rent-or-buy-club-kid-stream-the-further-mis-adventures-of-cliff-booth-on-netflix-120000733.html",
+    "source": "yahoo.com",
+    "published": "",
+    "excerpt": "## Christmas Day also sees the release of Andrew Garfield's \"Artificial\" and the NFL tearjerker \"Mr. Irrelevant.\" Brett Arnold Fri, December 25, 2026 at 12:00 PM UTC 27 min read ... If your family's Christmas Day tradition involves a trip to the cineplex, boy, are you in luck. There's a slew of new releases hitting theaters this Dec. 25 movie weekend — the last one of the year! — and there's something for every taste. Jumanji: Open World should scratch that mainstream family fare itch. The Debut (now expanded to a wide release) and Artificial (opening in select theaters) will appeal to those who take Oscar rankings seriously. The NFL tearjerker Mr. Irrelevant is a dad movie with lots of heart. And if all else fails, there's the ghastly Werwulf to really put all your domestic drama in perspective. If you prefer a movie night at home, Club Kid, the Jimmy Stewart biopic Jimmy and The Cat in the Hat are all now available to rent or buy. Over on streaming, The Further Mis-Adventures of Cliff Booth — returning Brad Pitt to his Oscar-winning role — moves from the multiplex to Netflix. There's lots more… let's dig in and see what Santa left us."
+   },
+   {
+    "title": "Page 5555 - Entertainment News, Latest Bollywood & Hollywood News and Celebrity Gossip Today | Hindustan Times",
+    "url": "https://www.hindustantimes.com/entertainment/page-5555",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "## Adhure Hum Adhure Tum review: Imran Khan, Bhumi Pednekkar's love triangle drama is too vanilla Published on Dec 25, 2026 15:16 IST ... ## ... ## Music composer Mickey J Meyer announces retirement from Tollywood film industry Published on Dec 25, 2026 09:51 IST"
+   },
+   {
+    "title": "The Hottest Entertainment and Celebrity News of the Day - Christmas Openings, a $1.253 Billion Film and a Wizarding Premiere - ZEITBLATT",
+    "url": "https://zeitblatt.com/entertainment-celebrity-news-december-25-2026-zeitblatt/",
+    "source": "zeitblatt.com",
+    "published": "",
+    "excerpt": "## The Harry Potter Series Begins With Two Episodes Today The first two episodes of the new Harry Potter television series arrive today, Friday, December 25, released worldwide at the same moment, at 3 a.m. Eastern time and 9 a.m. in Central Europe. ... The remaining six episodes will follow weekly, on Sundays from January 3, 2027 in the United States and on Mondays from January 4 in the United Kingdom."
+   },
+   {
+    "title": "Celebrities tell Deco what their go-to Christmas movies are each year - WSVN 7News | Miami News, Weather, Sports | Fort Lauderdale",
+    "url": "https://wsvn.com/entertainment/deco-drive/celebrity-christmas-movie-favorites/",
+    "source": "wsvn.com",
+    "published": "",
+    "excerpt": "Kieran Culkin: “I watch ‘Home Alone’ almost every Christmas. There was a certain batch of Christmas movies that I try to not do every year so that I don’t get bored of them. But ‘Home Alone’ is pretty much every year because my kids love it now too.”"
+   },
+   {
+    "title": "2026: The year in entertainment",
+    "url": "https://www.rte.ie/entertainment/2026/1225/1603969-2026-the-year-in-entertainment/",
+    "source": "rte.ie",
+    "published": "",
+    "excerpt": "Updated / Friday, 25 Dec 2026 07:30 ... Jessie Buckley made Oscar history, U2 went ... It was a year of long-awaited comebacks, record-breaking concerts, unexpected television hits and controversies that extended well beyond the entertainment world."
+   },
+   {
+    "title": "Entertainment News Today (Dec 25): 'The Traitors' S5 Premiere & Ariana Grande Concert Film To Air On",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Today in Entertainment (Friday, December 25, 2026): 'The Traitors' S5 Premiere & Ariana Grande Concert Film To Air On. ... ## Top stories - 'The Traitors' S5 Premiere & Ariana Grande Concert Film To Air On NBC Deadline - How to Watch HBO Max’s New"
+   }
+  ],
+  "text": "[1] December 25, 2026 | News Headlines | Decider (decider.com)\n### Inde Navarrette reveals she worked with 'Obsession' director to confuse audience By Hope Sloop • Dec. 25, 2026, 10:30 a.m. ET Inde Navarrette is opening up about how she found Nikki's complex characteristics in Obsession. ... ### New shows &\n\n[2] Rosalía releases LUX world tour concert film just in time for Christmas | Euronews (euronews.com)\nBy David Mouriquand Published on 25 December 2026 - 9:50 GMT+1 ## The new film captures the final night of the Spanish singer's sold-out world tour. It is now available to stream online. Rosalía has a Christmas gift for her fans. The acclaimed Spanish singer-songwriter has released a new concert film which documents her LUX world tour, titled Amazon Music Presents: Rosalía – The Lux Tour – Live From Miami. The film premiered this morning (25 December) in Europe and is available to stream on demand worldwide via Amazon Music and Prime Video. The concert was filmed on 16 September at Miami’s …\n\n[3] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\n## Mariah Carey reveals her favourite Christmas song ... Los Angeles, Dec 25 (IANS) Singer-songwriter Mariah Carey has revealed her favourite ... On Friday, the singer took to her Instagram, and shared a video of herself enjoying Christmas festivities.\n\n[4] December 25, 2026 | News Headlines | Page Six (pagesix.com)\n### Clint Eastwood’s son breaks silence on dad’s death: ‘Our family can feel ... ### Tyga gives rare glimpse into Christmas morning traditions with son King Cairo December 25, 2026 | 9:20am The \"Rack City\" rapper shares his son with ex Blac Chyna.\n\n[5] New movies to watch this weekend: See 'Jumanji: Open World' and 'Werwulf' in theaters, rent or buy 'Club Kid,' stream 'The Further Mis-Adventures of Cliff Booth' on Netflix (yahoo.com)\n## Christmas Day also sees the release of Andrew Garfield's \"Artificial\" and the NFL tearjerker \"Mr. Irrelevant.\" Brett Arnold Fri, December 25, 2026 at 12:00 PM UTC 27 min read ... If your family's Christmas Day tradition involves a trip to the cineplex, boy, are you in luck. There's a slew of new releases hitting theaters this Dec. 25 movie weekend — the last one of the year! — and there's something for every taste. Jumanji: Open World should scratch that mainstream family fare itch. The Debut (now expanded to a wide release) and Artificial (opening in select theaters) will appeal to those …\n\n[6] Page 5555 - Entertainment News, Latest Bollywood & Hollywood News and Celebrity Gossip Today | Hindustan Times (hindustantimes.com)\n## Adhure Hum Adhure Tum review: Imran Khan, Bhumi Pednekkar's love triangle drama is too vanilla Published on Dec 25, 2026 15:16 IST ... ## ... ## Music composer Mickey J Meyer announces retirement from Tollywood film industry Published on Dec 25, 2026 09:51 IST\n\n[7] The Hottest Entertainment and Celebrity News of the Day - Christmas Openings, a $1.253 Billion Film and a Wizarding Premiere - ZEITBLATT (zeitblatt.com)\n## The Harry Potter Series Begins With Two Episodes Today The first two episodes of the new Harry Potter television series arrive today, Friday, December 25, released worldwide at the same moment, at 3 a.m. Eastern time and 9 a.m. in Central Europe. ... The remaining six episodes will follow weekly, on Sundays from January 3, 2027 in the United States and on Mondays from January 4 in the United Kingdom.\n\n[8] Celebrities tell Deco what their go-to Christmas movies are each year - WSVN 7News | Miami News, Weather, Sports | Fort Lauderdale (wsvn.com)\nKieran Culkin: “I watch ‘Home Alone’ almost every Christmas. There was a certain batch of Christmas movies that I try to not do every year so that I don’t get bored of them. But ‘Home Alone’ is pretty much every year because my kids love it now too.”\n\n[9] 2026: The year in entertainment (rte.ie)\nUpdated / Friday, 25 Dec 2026 07:30 ... Jessie Buckley made Oscar history, U2 went ... It was a year of long-awaited comebacks, record-breaking concerts, unexpected television hits and controversies that extended well beyond the entertainment world.\n\n[10] Entertainment News Today (Dec 25): 'The Traitors' S5 Premiere & Ariana Grande Concert Film To Air On (todayin.email)\nToday in Entertainment (Friday, December 25, 2026): 'The Traitors' S5 Premiere & Ariana Grande Concert Film To Air On. ... ## Top stories - 'The Traitors' S5 Premiere & Ariana Grande Concert Film To Air On NBC Deadline - How to Watch HBO Max’s New",
+  "hash": "5d45fe624870f64bbb22b79fa684e4faee258a99a48bbbdb2e3f9363e918f58b",
+  "notes": []
+ }
+}
