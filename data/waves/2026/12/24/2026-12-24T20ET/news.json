@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-25T01:04:53+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-25T01:04:53+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "AP Top Stories December 24 | AP News",
+    "url": "https://apnews.com/video/ap-top-stories-december-24-80f6384a94ea40a9a3bd3073859bd581",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Here is the latest for Thursday, December 24: US and China agreed to extend their trade truce for 6 months; Russian sabotage was suspected to be behind deadly blasts at Serbian explosives plant; U.N. ... Here is the latest for Thursday, December 24: US"
+   },
+   {
+    "title": "Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown",
+    "url": "https://www.nbcnews.com/news/us-news/winter-storm-us-russia-ukraine-christmas-ceasefire-morning-rundown-rcna616262",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "## Massive winter storm threatens Christmas plans 03:00 A major winter storm is blanketing the U.S., stretching more than 1,000 miles and disrupting holiday travel plans for tens of thousands of people. On the East Coast, between 2 and 4 inches of rain are forecast from New Jersey to central Maine today, with as much as 6 inches possible in parts of the New York metropolitan area. Officials were still in the Christmas spirit — Gov. Kathy Hochul said she spoke to Santa, who’s ready to deliver toys to all New Yorkers on the nice list. In Iowa, there were at least 67 crashes and 206 calls for motorist assists as blizzard conditions hit the state. Winds could gust up to 45 mph and visibility may drop to 1/4 of a mile, the National Weather Service said, adding that travel should be restricted to emergencies only. The system has also triggered tornadoes in the South, killing at least one person in Texas. Some airlines were waiving change fees for those concerned their flights might be affected by the weather. ## Three dead in Texas warehouse collapse Three people died and three were injured when a South Texas warehouse collapsed yesterday, officials said. The tragedy occurred “in a matter of seconds,” Tim Tubbs of the Webb County ... An investigation is in its preliminary stages, according to Sheriff Martin Cuellar."
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "# ... December 24, 2026 4:48 AM ET Heard on Morning Edition ... Severe weather disrupts holiday travel across parts of the country, how Americans' 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia."
+   },
+   {
+    "title": "News 24 December 2026 - Archive Euronews",
+    "url": "https://www.euronews.com/2026/12/24",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "- Pakistan Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan Mourners had gathered for funeral prayers for a mediator at a local peace committee when a suicide bomber detonated his explosive vest among mourners. 15:02"
+   },
+   {
+    "title": "Up First briefing: Holiday travel; Economy; Ukraine-Russia ceasefires : NPR",
+    "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "Russia and Ukraine have started the first of three 48-hour ceasefires in their ongoing war. The pauses in fighting coincide with Western and Eastern Orthodox Christmas and New Year's. So far, Christmas Eve in Ukraine has been quiet following a day of"
+   },
+   {
+    "title": "Top News from AP - SooLeader",
+    "url": "https://www.sooleader.com/michigan-news-ap",
+    "source": "sooleader.com",
+    "published": "",
+    "excerpt": "## Trump says he will sign a bill curbing China's access to advanced US computing chips ... ## US wildlife officials were left in the dark when Trump upended an ... ## At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
+   },
+   {
+    "title": "Morning Briefing: Dec. 24, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-24-2026/4169327",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "- Saudi-led coalition intercepts Houthi ballistic missile targeting eastern Saudi Arabia The Saudi-led coalition supporting Yemen’s internationally recognized government said early Thursday that its air defenses intercepted ... Coalition spokesman Maj."
+   },
+   {
+    "title": "Christmas ceasefire in Ukraine, U.S.-China trade truce extended, Minnesota storm, first woman to lead the U.N. — While You Were Out (6 AM Thursday, December 24, 2026)",
+    "url": "https://whileyouwereoutnews.com/briefings/2026-12-24-am/",
+    "source": "whileyouwereoutnews.com",
+    "published": "",
+    "excerpt": "## Russia-Ukraine Christmas ceasefire takes effect after deadly strikes developing A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, the first of three U.S.-brokered holiday pauses, hours after Russian strikes killed at"
+   },
+   {
+    "title": "Top 10 National News Stories - December 24, 2026",
+    "url": "https://www.stcroixtimes.com/post/top-10-national-news-stories-december-21-2026",
+    "source": "stcroixtimes.com",
+    "published": "",
+    "excerpt": "Middle East Tanker Attack and Iran Tensions: Reports of an ... 3. Sweeping 5-year Farm Bill Signed into Law: The roughly $1.4 trillion package - the first since 2018 - expands ethanol rules, adjusts agriculture policy, and delays certain SNAP changes,"
+   },
+   {
+    "title": "Morning Edition, Thursday, Dec 24, 2026 | The Augerton Digest",
+    "url": "https://augerton.com/digest/2026/12/24/morning/",
+    "source": "augerton.com",
+    "published": "",
+    "excerpt": "### A Christmas Eve storm snarls ... FlightAware, a flight-tracking website, reported that 232 flights into or out of the United States were canceled and 454 delayed early Thursday; Boston Logan and John F. Kennedy airports were among the most affected."
+   }
+  ],
+  "text": "[1] AP Top Stories December 24 | AP News (apnews.com)\nHere is the latest for Thursday, December 24: US and China agreed to extend their trade truce for 6 months; Russian sabotage was suspected to be behind deadly blasts at Serbian explosives plant; U.N. ... Here is the latest for Thursday, December 24: US\n\n[2] Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown (nbcnews.com)\n## Massive winter storm threatens Christmas plans 03:00 A major winter storm is blanketing the U.S., stretching more than 1,000 miles and disrupting holiday travel plans for tens of thousands of people. On the East Coast, between 2 and 4 inches of rain are forecast from New Jersey to central Maine today, with as much as 6 inches possible in parts of the New York metropolitan area. Officials were still in the Christmas spirit — Gov. Kathy Hochul said she spoke to Santa, who’s ready to deliver toys to all New Yorkers on the nice list. In Iowa, there were at least 67 crashes and 206 calls for …\n\n[3] Morning news brief : NPR (npr.org)\n# ... December 24, 2026 4:48 AM ET Heard on Morning Edition ... Severe weather disrupts holiday travel across parts of the country, how Americans' 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia.\n\n[4] News 24 December 2026 - Archive Euronews (euronews.com)\n- Pakistan Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan Mourners had gathered for funeral prayers for a mediator at a local peace committee when a suicide bomber detonated his explosive vest among mourners. 15:02\n\n[5] Up First briefing: Holiday travel; Economy; Ukraine-Russia ceasefires : NPR (npr.org)\nRussia and Ukraine have started the first of three 48-hour ceasefires in their ongoing war. The pauses in fighting coincide with Western and Eastern Orthodox Christmas and New Year's. So far, Christmas Eve in Ukraine has been quiet following a day of\n\n[6] Top News from AP - SooLeader (sooleader.com)\n## Trump says he will sign a bill curbing China's access to advanced US computing chips ... ## US wildlife officials were left in the dark when Trump upended an ... ## At least 115 people killed in Congo during days of flooding in the capital Kinshasa\n\n[7] Morning Briefing: Dec. 24, 2026 (aa.com.tr)\n- Saudi-led coalition intercepts Houthi ballistic missile targeting eastern Saudi Arabia The Saudi-led coalition supporting Yemen’s internationally recognized government said early Thursday that its air defenses intercepted ... Coalition spokesman Maj.\n\n[8] Christmas ceasefire in Ukraine, U.S.-China trade truce extended, Minnesota storm, first woman to lead the U.N. — While You Were Out (6 AM Thursday, December 24, 2026) (whileyouwereoutnews.com)\n## Russia-Ukraine Christmas ceasefire takes effect after deadly strikes developing A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, the first of three U.S.-brokered holiday pauses, hours after Russian strikes killed at\n\n[9] Top 10 National News Stories - December 24, 2026 (stcroixtimes.com)\nMiddle East Tanker Attack and Iran Tensions: Reports of an ... 3. Sweeping 5-year Farm Bill Signed into Law: The roughly $1.4 trillion package - the first since 2018 - expands ethanol rules, adjusts agriculture policy, and delays certain SNAP changes,\n\n[10] Morning Edition, Thursday, Dec 24, 2026 | The Augerton Digest (augerton.com)\n### A Christmas Eve storm snarls ... FlightAware, a flight-tracking website, reported that 232 flights into or out of the United States were canceled and 454 delayed early Thursday; Boston Logan and John F. Kennedy airports were among the most affected.",
+  "hash": "5bb37710d5795c1fda7f92bf5e7ffe16cd4099d16d31349a14fec7d41ad785b5",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-25T01:05:07+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "url": "https://apnews.com/article/consumer-spending-inflation-tariff-layoffs-0024a851f47057354a90936febbffbc7",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "economy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending ... Private investment (excluding housing) surged at a 15.4% rate, reflecting a boom in artificial intelligence."
+   },
+   {
+    "title": "Sticky inflation keeps Fed on track for 2027 rate hikes | West Hawaii Today",
+    "url": "https://www.westhawaiitoday.com/2026/12/24/nation-world-news/sticky-inflation-keeps-fed-on-track-for-2027-rate-hikes/",
+    "source": "westhawaiitoday.com",
+    "published": "",
+    "excerpt": "Traders of interest-rate futures on Wednesday priced about an 85% chance of another quarter-point interest-rate hike at the Fed’s January meeting, according to CME FedWatch, with a better-than-even chance of ... “The job is not done on inflation.”"
+   },
+   {
+    "title": "US weekly economic data: growth holds, housing and sentiment weaken By Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/us-weekly-economic-data-growth-holds-housing-and-sentiment-weaken-93CH-5104000",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "| Release (date) | Actual | Forecast | Take | | --- | --- | --- | --- | | CB Consumer Confidence (Dec 22, Dec) | 92.2 | 101.6 | Sharp miss, down from 102.4 | ... | ... | Initial Jobless Claims (Dec 23) | 181K | 190K | Low, labor market steady |"
+   },
+   {
+    "title": "U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets By Investing.com",
+    "url": "https://www.investing.com/news/economy-news/us-inflation-sticky-washingtonbeijing-truce-extended--whats-moving-markets-5103707",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "The core personal consumption expenditures price index, which excludes volatile food and energy prices, rose 3.4% year over year, according to data from the Bureau of Economic Analysis. ... On a monthly basis, core PCE increased 0.2%, in line with"
+   },
+   {
+    "title": "U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets",
+    "url": "https://finance.yahoo.com/economy/policy/articles/u-inflation-sticky-washington-beijing-093251016.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "The core personal consumption expenditures price index, which excludes volatile food and energy prices, rose 3.4% year over year, according to data from the Bureau of Economic Analysis. ... On a monthly basis, core PCE increased 0.2%, in line with"
+   },
+   {
+    "title": "WRAPUP 2-Gasoline tempers monthly US PCE inflation, but price pressures remain elevated | International",
+    "url": "https://www.devdiscourse.com/article/international/4025326-wrapup-2-gasoline-tempers-monthly-us-pce-inflation-but-price-pressures-remain-elevated",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "### Key Takeaways Monthly US inflation slowed as expected ​in November against the backdrop of lower energy costs, but underlying price pressures persisted, bolstering financial market ‌expectations that ​the Federal Reserve would raise interest rates again in January. The respite from higher gasoline prices helped households boost spending heading into the holiday season last month, the report from the Commerce Department on Wednesday showed. Resilient consumer spending and businesses aggressively investing in AI are keeping inflation elevated. \"Given the continued upward push for non-energy price areas, there will be pressure on the Fed to hike rates further in early 2027,\" said Ben Ayers, senior economist at Nationwide. \"We expect two additional 25-basis-point ‌increases in the first quarter as the Fed looks to control downstream impacts from the recent surge in energy costs.\" The Personal Consumption Expenditures Price Index edged up 0.1%, or 0.06% before rounding, last month after increasing 0.3% in October, the Commerce Department's Bureau of Economic Analysis said. PCE inflation was restrained by a 7.9% drop in gasoline prices. Oil prices in November marked their first monthly drop since June as Middle East producers pressed ahead with crude exports despite the ongoing conflict. Food prices increased 0.4% for a second straight month in November. In the 12 months through November, PCE inflation advanced 3.8% after rising 3.9% in October. Excluding the volatile food and energy components, ‌the PCE Price Index climbed 0.2% last month, in line with expectations, after increasing 0.3% in October. Before rounding, the so-called core PCE inflation rose 0.246%. \"From a distance, the inflation data do not look bad,\" said Stephen Stanley, chief US economist at Santander US Capital Markets. \"On closer examination, however, the data are ‌not good. One might say that we escaped by the skin of our teeth.\" Core PCE inflation was tempered by a 0.6% decline in the prices of long-lasting manufactured goods after they rose 0.4% in October. Durable goods prices were depressed by drops in the costs of automobiles and parts as well as recreational goods and vehicles. But prices of other durable goods shot up 1.4%. The cost of services increased 0.3% for a second consecutive month amid rises in the prices of housing and utilities, as well as transportation services, including airfares, which rebounded 0.8%. The cost of services at restaurants, bars, motels and hotels jumped 0.8%. Prices for recreation services rose 0.5%. The cost of financial services and insurance also increased, as did other services. Core PCE inflation increased 3.4% year-on-year in November, the largest ⁠gain since November ​2023, after advancing 3.3% in October. It was running at a 3.7% annualized pace in the ⁠last three months. The US central bank tracks the PCE price measures for its 2% inflation target. Financial markets saw an 85.0% chance of a quarter-point rate hike at the Fed's January 26-27 policy meeting from the current 4.00%-4.25% range, CME's FedWatch tool showed. The Fed raised its benchmark overnight interest rate twice this year. Economists attributed some of the stickiness in core inflation to businesses not ⁠passing on lower energy costs to consumers. \"The data in hand do not offer evidence that inflation is returning to target at sufficient speed,\" said Pooja Sriram, an economist at Barclays. ... Despite inflation raising the cost ​of living and eroding confidence in the economy, consumers continued to spend, in part thanks to the retreat in gasoline prices. Consumer spending, which accounts for more than two-thirds of economic activity, rose 0.4% last month after gaining 0.2% in October, the BEA said. Spending, which has been supported ⁠by a stable labor market and earlier stock market gains, increased 0.3% after adjusting for inflation. So-called real consumer spending dipped 0.1% in October. Economists expect a moderation in the fourth quarter, reflecting the fading boost from generous tax refunds earlier this year, a tech-led stock market selloff and the need by households to beef up savings. Personal income increased 0.3% after surging 0.8% in October. Income at households' disposal after accounting ⁠for inflation ​and taxes rose 0.3% after increasing 0.5% in October. Consumers saved less and tapped their nest eggs. The saving rate eased to 4.2% from 4.3% in October. \"Consumers are still spending, but they have less financial breathing room to sustain the recent strong momentum,\" said Lydia Boussour, senior economist at EY-Parthenon. The anticipated slowdown in spending will curb economic growth in the fourth quarter. That was reinforced by a separate report from the Commerce Department's Census Bureau ... Economic growth estimates for the fourth quarter range from as low as a 1.5% annualized rate to as high as a 2.2% pace. No improvement is expected from the housing market. New home sales plunged 11.1% to a seasonally adjusted annualized rate of 562,000 units in November, the lowest level since September 2022, the Census Bureau said in a third report. The economy ‌grew at a 4.3% rate in the third quarter, ‌the BEA confirmed in a fourth report."
+   },
+   {
+    "title": "December 24 | Federal Reserve: Core PCE Inflation Reaches 3.4%, January Rate-Hike Expectations Edge Higher · Goodman Macro",
+    "url": "https://www.goodman-macro.com/en/articles/20261224-fed/",
+    "source": "goodman-macro.com",
+    "published": "",
+    "excerpt": "The rise in annual core PCE inflation partly reflects a low comparison base a year earlier. Calculations using the Bureau of Economic Analysis price index show monthly core PCE increases of approximately 0.353%, 0.313% and 0.246% in September, October and"
+   },
+   {
+    "title": "Core PCE Inflation Rises to 3.4%, Its Highest Since November 2023 | REI Prime",
+    "url": "https://reiprime.com/news/2026-12-24-core-pce-inflation-3-4-percent-highest-since-2023",
+    "source": "reiprime.com",
+    "published": "",
+    "excerpt": "Core services account for about 75% of the core index, Wolf Street reported. Prices in that group rose 3.74% over the year, the highest since November 2024, according to Wolf Street's breakdown of the BEA categories. ... That is slower than core"
+   },
+   {
+    "title": "Fed’s Inflation Problem Runs Deeper Than the Iran War | Investing.com",
+    "url": "https://www.investing.com/analysis/feds-inflation-problem-runs-deeper-than-the-iran-war-200694241",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "In March–April 2025, year-over-year CPI and PCE bottomed. Between those spring 2025 lows and the start of the Iran war on February 28, 2026, every measure except Core CPI rose significantly. Headline PCE rose from 2.3% to 2.8%, Headline CPI rose from 2.3%"
+   },
+   {
+    "title": "Neuberger Berman 'Optimistic' About US Inflation in 2027",
+    "url": "https://www.analystmarkets.com/news/320550/neuberger-berman-optimistic-about-us-inflation-in-2027/",
+    "source": "analystmarkets.com",
+    "published": "",
+    "excerpt": "Robert Dishner, senior portfolio manager and London ... \"We're still optimistic on inflation returning to target towards the end of the next year,\" Dishner tells Bloomberg Television. \"That requires, you know, a little bit of slowdown in growth,\" he adds."
+   }
+  ],
+  "text": "[1] Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target (apnews.com)\neconomy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending ... Private investment (excluding housing) surged at a 15.4% rate, reflecting a boom in artificial intelligence.\n\n[2] Sticky inflation keeps Fed on track for 2027 rate hikes | West Hawaii Today (westhawaiitoday.com)\nTraders of interest-rate futures on Wednesday priced about an 85% chance of another quarter-point interest-rate hike at the Fed’s January meeting, according to CME FedWatch, with a better-than-even chance of ... “The job is not done on inflation.”\n\n[3] US weekly economic data: growth holds, housing and sentiment weaken By Investing.com (investing.com)\n| Release (date) | Actual | Forecast | Take | | --- | --- | --- | --- | | CB Consumer Confidence (Dec 22, Dec) | 92.2 | 101.6 | Sharp miss, down from 102.4 | ... | ... | Initial Jobless Claims (Dec 23) | 181K | 190K | Low, labor market steady |\n\n[4] U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets By Investing.com (investing.com)\nThe core personal consumption expenditures price index, which excludes volatile food and energy prices, rose 3.4% year over year, according to data from the Bureau of Economic Analysis. ... On a monthly basis, core PCE increased 0.2%, in line with\n\n[5] U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets (finance.yahoo.com)\nThe core personal consumption expenditures price index, which excludes volatile food and energy prices, rose 3.4% year over year, according to data from the Bureau of Economic Analysis. ... On a monthly basis, core PCE increased 0.2%, in line with\n\n[6] WRAPUP 2-Gasoline tempers monthly US PCE inflation, but price pressures remain elevated | International (devdiscourse.com)\n### Key Takeaways Monthly US inflation slowed as expected ​in November against the backdrop of lower energy costs, but underlying price pressures persisted, bolstering financial market ‌expectations that ​the Federal Reserve would raise interest rates again in January. The respite from higher gasoline prices helped households boost spending heading into the holiday season last month, the report from the Commerce Department on Wednesday showed. Resilient consumer spending and businesses aggressively investing in AI are keeping inflation elevated. \"Given the continued upward push for non-energy …\n\n[7] December 24 | Federal Reserve: Core PCE Inflation Reaches 3.4%, January Rate-Hike Expectations Edge Higher · Goodman Macro (goodman-macro.com)\nThe rise in annual core PCE inflation partly reflects a low comparison base a year earlier. Calculations using the Bureau of Economic Analysis price index show monthly core PCE increases of approximately 0.353%, 0.313% and 0.246% in September, October and\n\n[8] Core PCE Inflation Rises to 3.4%, Its Highest Since November 2023 | REI Prime (reiprime.com)\nCore services account for about 75% of the core index, Wolf Street reported. Prices in that group rose 3.74% over the year, the highest since November 2024, according to Wolf Street's breakdown of the BEA categories. ... That is slower than core\n\n[9] Fed’s Inflation Problem Runs Deeper Than the Iran War | Investing.com (investing.com)\nIn March–April 2025, year-over-year CPI and PCE bottomed. Between those spring 2025 lows and the start of the Iran war on February 28, 2026, every measure except Core CPI rose significantly. Headline PCE rose from 2.3% to 2.8%, Headline CPI rose from 2.3%\n\n[10] Neuberger Berman 'Optimistic' About US Inflation in 2027 (analystmarkets.com)\nRobert Dishner, senior portfolio manager and London ... \"We're still optimistic on inflation returning to target towards the end of the next year,\" Dishner tells Bloomberg Television. \"That requires, you know, a little bit of slowdown in growth,\" he adds.",
+  "hash": "cf1110c20cc666094c35f1cbe78dd1e793e676f405806fddd73683b6ae67e626",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-25T01:05:23+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Tracking Trump: Trump back-channels with Democrats; U.S.-China trade truce extended; senators demand Red Cross HQ sale records; and more",
+    "url": "https://www.washingtonpost.com/the-seven-trump/2026/12/24/tracking-trump-trump-back-channels-with-democrats-us-china-trade-truce-extended-senators-demand-red-cross-hq-sale-records-more/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "**The White House has opened back channels with Democratic leaders.** **A judge threw out a challenge to Trump’s planned presidential library in Miami.** **The SEC pressed Anthropic ... **Democratic senators demanded records on the Red Cross HQ sale.**"
+   },
+   {
+    "title": "US news | US news | The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/24/all",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Thursday 24 December 2026 - ### Hegseth reportedly approves Pentagon support for ICE deportation flights Internal memo said military brass had approved 800 flight mission hours for support for next year ... - ### Is Trump’s cut-price deal to snaffle"
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/24",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "White House envoy Steve Witkoff conducted backchannel negotiations with the Taliban through a Pakistani mediator that led to the breakthrough this week in the case of missing Afghan-American citizen Mahmood Shah Habibi, according to two sources briefed on"
+   },
+   {
+    "title": "Democrats prepare to put Trump under the microscope",
+    "url": "https://thehill.com/newsletters/morning-report/6300955-trump-braces-democratic-probes/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "Democrats are ramping up their investigations into President Trump and his inner circle as they prepare to take control of Congress in 10 days. Rep. Jamie Raskin (D-Md.), the incoming chair of the House Judiciary Committee, sent letters to several Trump allies seeking to preserve records as part of a broader investigation into a “cottage industry of corruption” under the Trump administration, The Hill’s Rebecca Beitsch reported this week. The letters were sent to six individuals who, according to Raskin, “improperly directed and influenced official governmental action” to benefit their clients. The recipients include two daughters of former White House chief of staff Susie Wiles, Trump’s longtime lawyer Boris Epshteyn and Brad Bondi, the brother of former Attorney General Pam Bondi. Incoming Speaker Hakeem Jeffries (D-N.Y.), meanwhile, announced Wednesday that he will appoint David O’Neil, a former senior Justice Department official, as the House’s general counsel as Democrats prepare to ramp up their oversight of the Trump administration, The Hill’s Sudiksha Kochi reported. “Dave’s substantial legal expertise will be invaluable in supporting our efforts to restore the People’s House as the Article I authority and a check on an out-of-control executive branch,” Jeffries wrote in a statement, thanking O’Neil for “taking on this important position at this critical time in the history of our nation.” The Wall Street Journal, citing people familiar with O’Neil’s plans, reported that he is expected to more than double the size of the chamber’s legal office to more than a dozen people in anticipation of legal battles with the White House. The White House is developing a strategy to stymie Democrats’ investigations by challenging congressional subpoenas in court and tightly controlling which administration officials testify and what information federal agencies release, Reuters reported last week. White House chief of staff Stephen Miller, who could himself face scrutiny over his role in the immigration crackdown, is helping craft the strategy, according to Reuters, with the goal of prolonging legal disputes, potentially until Trump leaves office in January 2029. Politico reported yesterday that Trump allies outside the administration are preparing for the investigations and taking lessons from the Jan. 6, 2021, congressional probe. Former administration officials and conservative groups, according to Politico, are organizing efforts to provide legal representation to Trump officials and push back against Democrats’ allegations. Trump, however, expressed optimism yesterday about his ability to work with the incoming Democratic majorities, saying at a bill signing that he had spoken earlier in the day with Senate Minority Leader Chuck Schumer (D-N.Y.) and Jeffries."
+   },
+   {
+    "title": "White House opens back channel with Democrats as Trump faces new reality",
+    "url": "https://www.washingtonpost.com/politics/2026/12/24/white-house-staff-open-back-channel-democrats-possible-deals/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "White House Chief of Staff Stephen Miller has empowered a handful of West Wing staffers to back-channel with Democrats as the Trump White House explores potential deals with a wary Congress, according to three people familiar with the internal planning. How Democrats will respond to the overture remains uncertain. After two years of President Donald Trump’s ramming GOP priorities through Washington via executive orders, slashing the federal workforce and supercharging a mass-deportation agenda, many Democrats are wary of following his lead — on anything. Democrats intend, first, to introduce a raft of targeted bills in the new Congress as a test."
+   },
+   {
+    "title": "US, China extend trade truce but Trump says he’ll let controls on computer chip exports become law | YourCentralValley.com | CBS47 and KSEE24 KSEE24 | CBS47",
+    "url": "https://www.yourcentralvalley.com/news/politics/ap-trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
+    "source": "yourcentralvalley.com",
+    "published": "",
+    "excerpt": "WASHINGTON (AP) — China and the U.S. announced they are extending their trade truce by six months, following President Donald Trump’s meeting with Chinese leader Xi Jinping last week, as Beijing said it hoped Washington would stop measures it says harm China and undermine bilateral cooperation. But on Thursday, Trump told NBC News he planned to sign a bipartisan bill passed by Congress that curbs the export of advanced computer chips to countries such as China, which strongly objects to those controls. “I’m not going to do a veto,” Trump said, though “I think it’s a bill that can cause lots of problems but I’m going to sign it.” The world’s two largest economies agreed to keep tariff rates low and ease many export restrictions, such as those on China’s rare earth elements essential to manufacturing products ranging from electric vehicles to fighter jets and missiles. The truce, which will last until July 10, 2027, came after Trump waged a trade war with China in early 2025, pushing tariffs on Chinese imports as high as 145% in a cycle of tit-for-tat moves from both countries."
+   },
+   {
+    "title": "US wildlife officials were left in the dark when Trump upended an endangered species law - The Washington Post",
+    "url": "https://www.washingtonpost.com/politics/2026/12/24/trump-endangered-species-act-doge/3124b598-ffdc-11f1-80de-af242cb53285_story.html",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "— One of the biggest changes to the Endangered Species Act in its 53-year history surprised wildlife professionals charged with overseeing the landmark environmental law when it arrived, already drafted, from Trump administration higher-ups including an"
+   },
+   {
+    "title": "Inside Congress Live - Live Updates - POLITICO",
+    "url": "https://www.politico.com/live-updates/2026/12/24/congress",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "The relative clout of all 50 states’ congressional delegations is about to get a major shake-up as majorities flip and ... New York is getting the biggest power upgrade, as Hakeem Jeffries and Chuck Schumer usher in Democratic control in both chambers."
+   },
+   {
+    "title": "Ethics groups express concerns about Trump’s picks for inspector general positions : NPR",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6090368/ethics-groups-express-concerns-about-trumps-picks-for-inspector-general-positions",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "Scholars say that's a ... PAUL BUTLER: The Office of Inspector General of federal agencies was created in response to Watergate and the distrust of federal government, especially. And the idea was that these internal watchdogs would be independent of politics."
+   },
+   {
+    "title": "Republican trifecta closes with some hits, a few misses and several lost opportunities | Roll Call",
+    "url": "https://rollcall.com/2026/12/24/republican-trifecta-closes-with-some-hits-a-few-misses-and-several-lost-opportunities/",
+    "source": "rollcall.com",
+    "published": "",
+    "excerpt": "Last month, voters slammed the lid on Republican control of Washington. As Democrats are set to reclaim the Capitol, Republicans are celebrating the victories they achieved while lamenting how they squandered an opportunity to do more. The final weeks of"
+   }
+  ],
+  "text": "[1] Tracking Trump: Trump back-channels with Democrats; U.S.-China trade truce extended; senators demand Red Cross HQ sale records; and more (washingtonpost.com)\n**The White House has opened back channels with Democratic leaders.** **A judge threw out a challenge to Trump’s planned presidential library in Miami.** **The SEC pressed Anthropic ... **Democratic senators demanded records on the Red Cross HQ sale.**\n\n[2] US news | US news | The Guardian (theguardian.com)\nThursday 24 December 2026 - ### Hegseth reportedly approves Pentagon support for ICE deportation flights Internal memo said military brass had approved 800 flight mission hours for support for next year ... - ### Is Trump’s cut-price deal to snaffle\n\n[3] Politics & Policy - Axios (axios.com)\nWhite House envoy Steve Witkoff conducted backchannel negotiations with the Taliban through a Pakistani mediator that led to the breakthrough this week in the case of missing Afghan-American citizen Mahmood Shah Habibi, according to two sources briefed on\n\n[4] Democrats prepare to put Trump under the microscope (thehill.com)\nDemocrats are ramping up their investigations into President Trump and his inner circle as they prepare to take control of Congress in 10 days. Rep. Jamie Raskin (D-Md.), the incoming chair of the House Judiciary Committee, sent letters to several Trump allies seeking to preserve records as part of a broader investigation into a “cottage industry of corruption” under the Trump administration, The Hill’s Rebecca Beitsch reported this week. The letters were sent to six individuals who, according to Raskin, “improperly directed and influenced official governmental action” to benefit their …\n\n[5] White House opens back channel with Democrats as Trump faces new reality (washingtonpost.com)\nWhite House Chief of Staff Stephen Miller has empowered a handful of West Wing staffers to back-channel with Democrats as the Trump White House explores potential deals with a wary Congress, according to three people familiar with the internal planning. How Democrats will respond to the overture remains uncertain. After two years of President Donald Trump’s ramming GOP priorities through Washington via executive orders, slashing the federal workforce and supercharging a mass-deportation agenda, many Democrats are wary of following his lead — on anything. Democrats intend, first, to introduce …\n\n[6] US, China extend trade truce but Trump says he’ll let controls on computer chip exports become law | YourCentralValley.com | CBS47 and KSEE24 KSEE24 | CBS47 (yourcentralvalley.com)\nWASHINGTON (AP) — China and the U.S. announced they are extending their trade truce by six months, following President Donald Trump’s meeting with Chinese leader Xi Jinping last week, as Beijing said it hoped Washington would stop measures it says harm China and undermine bilateral cooperation. But on Thursday, Trump told NBC News he planned to sign a bipartisan bill passed by Congress that curbs the export of advanced computer chips to countries such as China, which strongly objects to those controls. “I’m not going to do a veto,” Trump said, though “I think it’s a bill that can cause lots …\n\n[7] US wildlife officials were left in the dark when Trump upended an endangered species law - The Washington Post (washingtonpost.com)\n— One of the biggest changes to the Endangered Species Act in its 53-year history surprised wildlife professionals charged with overseeing the landmark environmental law when it arrived, already drafted, from Trump administration higher-ups including an\n\n[8] Inside Congress Live - Live Updates - POLITICO (politico.com)\nThe relative clout of all 50 states’ congressional delegations is about to get a major shake-up as majorities flip and ... New York is getting the biggest power upgrade, as Hakeem Jeffries and Chuck Schumer usher in Democratic control in both chambers.\n\n[9] Ethics groups express concerns about Trump’s picks for inspector general positions : NPR (npr.org)\nScholars say that's a ... PAUL BUTLER: The Office of Inspector General of federal agencies was created in response to Watergate and the distrust of federal government, especially. And the idea was that these internal watchdogs would be independent of politics.\n\n[10] Republican trifecta closes with some hits, a few misses and several lost opportunities | Roll Call (rollcall.com)\nLast month, voters slammed the lid on Republican control of Washington. As Democrats are set to reclaim the Capitol, Republicans are celebrating the victories they achieved while lamenting how they squandered an opportunity to do more. The final weeks of",
+  "hash": "38bc39766b0b7bd4913f60eab7116881ccf42f6f12b711d12496789e5f5f5bb7",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 24, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-25T01:05:41+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "December 24, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/24/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "### ‘Heart of the Beast’ ending explained: Does Odin the dog die in the Brad Pitt film? By ... ### Stream It Or Skip It: 'Heart of the Beast' on Paramount+, a tear-jerking survival saga with Brad Pitt and one hell of a dog By John Serba • Dec."
+   },
+   {
+    "title": "December 24, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/24/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### Big Time Rush member hints at feud with fellow bandmate after wedding snub: ‘Wish I could’ve been there’ December 24, 2026 | 7:31pm \"I saw the photos online yesterday,\" the singer awkwardly told podcast listeners of his bandmate's nuptials. ##"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4025686-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "Andrew ... \"Artificial,\" a film by Oscar-nominated director Luca Guadagnino starring Andrew Garfield as OpenAI CEO Sam Altman, is set for a wide release in US theaters on January 8, 2027, after being dropped by distributor Amazon MGM Studios in June."
+   },
+   {
+    "title": "Top Ent News, Dec 24: Aryan Khan's Cameo Confirms King 2; MC Stan To Give Away His Bigg Boss 16 Trophy? | Bollywood News - News18",
+    "url": "https://www.news18.com/movies/bollywood/top-ent-news-dec-24-aryan-khans-cameo-confirms-king-2-mc-stan-to-give-away-his-bigg-boss-16-trophy-ws-kl-10482408.html",
+    "source": "news18.com",
+    "published": "",
+    "excerpt": "## Shah Rukh Khan’s King is now in theatres, and its post-credit scene teases a sequel featuring Aryan Khan. ... Shah Rukh Khan’s King has finally dropped in theatres, and the post-credit scene features a rather interesting surprise—it confirms King 2 with Aryan Khan. After Suhana Khan, Aryan Khan is all set to make his acting debut with his superstar father in King 2. As per the first film, Aryan Khan plays a contract killer and Shah Rukh Khan‘s enemy. In the post-credit scene, Aryan appears in a red and black jacket. His slow-motion entry has gone viral across social media platforms as fans are excited to see him seemingly face off against Shah Rukh Khan in King 2. Rapper MC Stan has found himself in the middle of a controversy after his latest posts about his Bigg Boss 16 trophy. His actions come after Salman Khan compared him to the latest season’s winner, Yung DSA, during the grand finale of Bigg Boss 20. The Bollywood superstar told Yung “Tumne MC Stan ki toh waat laga di.\" A few days after this, fans noticed that MC Stan has deleted all Bigg Boss related posts, including photos with Salman Khan. Stan then threw his Bigg Boss 16 trophy inside the toilet and shared its photo, leaving fans shocked. Now, in his latest Instagram story, he appears to be offering his Bigg Boss 16 winner’s trophy to anyone who wants to take it. Qazi Touqeer has finally addressed the criticism surrounding Salman Khan’s ‘gaana-waana’ remark during the Bigg Boss 20 grand finale. The Bollywood superstar had told Qazi that he would give him a song after the show. While several viewers found the comment patronising, Qazi has now clarified that Salman meant it as a gesture of affection. He said that people misunderstood Salman Khan’s remark, and that’s just the way he speaks."
+   },
+   {
+    "title": "Ent Top Stories: Shah Rukh Khan's King review; Divya Agarwal confirms divorce",
+    "url": "https://www.mid-day.com/entertainment/bollywood-news/photo/ent-top-stories-bigg-boss-20-finale-amitabh-bachchans-jalsa-property-row-114405",
+    "source": "mid-day.com",
+    "published": "",
+    "excerpt": "After ... Shah Rukh Khan’s King has received mixed reactions from audiences following its theatrical release. While viewers have praised SRK and Suhana Khan's performances, action sequences and climax, others have found the first half underwhelming."
+   },
+   {
+    "title": "How Zendaya and Tom Holland are celebrating Christmas",
+    "url": "https://ew.com/how-zendaya-tom-holland-celebrating-christmas-12389924",
+    "source": "ew.com",
+    "published": "",
+    "excerpt": "During a recent appearance on Good Morning America, Zendaya talked about what she and Holland ... “I think both of us have had enough traveling for a few years,” the Dune star said. “So I think we’re just gonna be with our family and just do nothing.”"
+   },
+   {
+    "title": "Music News 12/24/26 - 977 Rocks 97.7 FM - Butler PA",
+    "url": "https://www.977rocks.com/music-news-12-24-26/",
+    "source": "977rocks.com",
+    "published": "",
+    "excerpt": "Posted By: Jay Kline on: December 24, 2026 Jelly Roll and his 18-year-old daughter, Bailee Ann, bought Christmas gifts for 24 Angel Tree recipients at Walmart. ... Dick Clark’s New Year’s Rockin’ Eve with Ryan Seacrest has announced its 2027 lineup for its December 31st celebration. The special airs at 8 p.m. ET on ABC and Disney+, with Lainey Wilson headlining Times Square just before midnight. Ryan Seacrest and Rita Ora will co-host from New York, while Druski counts down from Chicago’s Navy Pier and Rob Gronkowski and Julianne Hough host from Las Vegas. Performers include Bebe Rexha, Becky G, Boyz II Men, Brooks & Dunn, Charlie Puth, Earth Wind & Fire, Hilary Duff, Journey, Luke Bryan, Megan Moroney, RAYE, Riley Green, Shaboozey, Smashing Pumpkins, Stella Lefty, Teddy Swims, Third Eye Blind, and Train. ... The Pasadena Tournament Of Roses has named Dolly Parton Grand Marshal of the ... Beyoncé will reportedly appear as a special guest during the Super Bowl LXI Apple Music Halftime Show, which Jay-Z is headlining, according to Page Six. It would be the 35-time Grammy winner’s third time on the game’s main stage. She sang the national anthem at Super Bowl XXXVIII in 2004, headlined the Super Bowl XLVII halftime show eleven years later with Kelly Rowland and Michelle Williams, and performed “Formation” at Super Bowl 50 in 2016 with Coldplay and Bruno Mars. Alicia Keys will perform at the opening ceremony, John Legend will sing “Lift Every Voice and Sing,” Mariah Carey will perform “The Star Spangled Banner,” and Lainey Wilson will sing “America the Beautiful.” Super Bowl LXI kicks off at 6 p.m. ET Sunday, Feb. 14, 2027, at SoFi Stadium in Inglewood, California, on ESPN, ABC and Disney+. ... Spotify unveiled its annual Wrapped recap, with Bad Bunny making history as the platform’s most-streamed global artist for the fifth time. In the U.S., Drake led the domestic chart, followed by Taylor Swift, Morgan Wallen, Bad Bunny, and Kanye West. Djo’s “End of Beginning” ranked as the top global song, while Ella Langley’s “Choosin’ Texas” topped U.S. charts. Bad Bunny’s Debí Tirar Más Fotos claimed the most-streamed global album. The Joe Rogan Experience retained its title as the top podcast globally and in the U.S. Spotify also introduced new personalized features, including an “audio twin” that matches users with strangers sharing similar listening habits. ... Top film picks include Disclosure Day, Dune: Part Three, Elsinore, The Further Mis-Adventures of Cliff Booth, I Play Rocky, The Invite, Obsession, The Odyssey, Project Hail Mary, and Wild Horse Nine."
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 12:25 p.m. EST | Entertainment | santamariatimes.com",
+    "url": "https://santamariatimes.com/ap/entertainment/ap-entertainment-summarybrief-at-12-25-p-m-est/article_2ced98f8-e014-5a05-8b6c-488f0ce2d673.html",
+    "source": "santamariatimes.com",
+    "published": "",
+    "excerpt": "Yura Borisov portrays OpenAI co-founder Ilya Sutskever in “Artificial,” which opens in limited release on Christmas Day. The film, directed by Luca Guadagnino and written by Simon Rich, is about the founding of the once idealistic nonprofit and how Sam"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 1:44 p.m. EST | Features | rutlandherald.com",
+    "url": "https://www.rutlandherald.com/features/ap-entertainment/ap-entertainment-summarybrief-at-1-44-p-m-est/article_86efa698-0545-5a11-bc3f-94b237d0f5a0.html",
+    "source": "rutlandherald.com",
+    "published": "",
+    "excerpt": "Movie Review: ‘Artificial’ is a tragicomic portrait of progress, betrayal and the birth of OpenAI Yura Borisov portrays OpenAI co-founder Ilya Sutskever in “Artificial,” which opens in limited release on Christmas Day. The film, directed by Luca"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 5:04 a.m. EST | Entertainment | wvnews.com",
+    "url": "https://www.wvnews.com/newsfeed/entertainment/ap-entertainment-summarybrief-at-5-04-a-m-est/article_79cf46bd-4f8e-5440-bc17-775f5e3c7b3e.html",
+    "source": "wvnews.com",
+    "published": "",
+    "excerpt": "In her review for The Associated Press, film writer Lindsey Bahr writes that “where ‘The Social Reckoning’ felt ... “Artificial” is rated PG-13 and will be in theaters nationwide in January. ... Clint Eastwood has died of natural causes at age 96."
+   }
+  ],
+  "text": "[1] December 24, 2026 | News Headlines | Decider (decider.com)\n### ‘Heart of the Beast’ ending explained: Does Odin the dog die in the Brad Pitt film? By ... ### Stream It Or Skip It: 'Heart of the Beast' on Paramount+, a tear-jerking survival saga with Brad Pitt and one hell of a dog By John Serba • Dec.\n\n[2] December 24, 2026 | News Headlines | Page Six (pagesix.com)\n### Big Time Rush member hints at feud with fellow bandmate after wedding snub: ‘Wish I could’ve been there’ December 24, 2026 | 7:31pm \"I saw the photos online yesterday,\" the singer awkwardly told podcast listeners of his bandmate's nuptials. ##\n\n[3] Reuters Entertainment News Summary | International (devdiscourse.com)\nAndrew ... \"Artificial,\" a film by Oscar-nominated director Luca Guadagnino starring Andrew Garfield as OpenAI CEO Sam Altman, is set for a wide release in US theaters on January 8, 2027, after being dropped by distributor Amazon MGM Studios in June.\n\n[4] Top Ent News, Dec 24: Aryan Khan's Cameo Confirms King 2; MC Stan To Give Away His Bigg Boss 16 Trophy? | Bollywood News - News18 (news18.com)\n## Shah Rukh Khan’s King is now in theatres, and its post-credit scene teases a sequel featuring Aryan Khan. ... Shah Rukh Khan’s King has finally dropped in theatres, and the post-credit scene features a rather interesting surprise—it confirms King 2 with Aryan Khan. After Suhana Khan, Aryan Khan is all set to make his acting debut with his superstar father in King 2. As per the first film, Aryan Khan plays a contract killer and Shah Rukh Khan‘s enemy. In the post-credit scene, Aryan appears in a red and black jacket. His slow-motion entry has gone viral across social media platforms as fans …\n\n[5] Ent Top Stories: Shah Rukh Khan's King review; Divya Agarwal confirms divorce (mid-day.com)\nAfter ... Shah Rukh Khan’s King has received mixed reactions from audiences following its theatrical release. While viewers have praised SRK and Suhana Khan's performances, action sequences and climax, others have found the first half underwhelming.\n\n[6] How Zendaya and Tom Holland are celebrating Christmas (ew.com)\nDuring a recent appearance on Good Morning America, Zendaya talked about what she and Holland ... “I think both of us have had enough traveling for a few years,” the Dune star said. “So I think we’re just gonna be with our family and just do nothing.”\n\n[7] Music News 12/24/26 - 977 Rocks 97.7 FM - Butler PA (977rocks.com)\nPosted By: Jay Kline on: December 24, 2026 Jelly Roll and his 18-year-old daughter, Bailee Ann, bought Christmas gifts for 24 Angel Tree recipients at Walmart. ... Dick Clark’s New Year’s Rockin’ Eve with Ryan Seacrest has announced its 2027 lineup for its December 31st celebration. The special airs at 8 p.m. ET on ABC and Disney+, with Lainey Wilson headlining Times Square just before midnight. Ryan Seacrest and Rita Ora will co-host from New York, while Druski counts down from Chicago’s Navy Pier and Rob Gronkowski and Julianne Hough host from Las Vegas. Performers include Bebe Rexha, Becky …\n\n[8] AP Entertainment SummaryBrief at 12:25 p.m. EST | Entertainment | santamariatimes.com (santamariatimes.com)\nYura Borisov portrays OpenAI co-founder Ilya Sutskever in “Artificial,” which opens in limited release on Christmas Day. The film, directed by Luca Guadagnino and written by Simon Rich, is about the founding of the once idealistic nonprofit and how Sam\n\n[9] AP Entertainment SummaryBrief at 1:44 p.m. EST | Features | rutlandherald.com (rutlandherald.com)\nMovie Review: ‘Artificial’ is a tragicomic portrait of progress, betrayal and the birth of OpenAI Yura Borisov portrays OpenAI co-founder Ilya Sutskever in “Artificial,” which opens in limited release on Christmas Day. The film, directed by Luca\n\n[10] AP Entertainment SummaryBrief at 5:04 a.m. EST | Entertainment | wvnews.com (wvnews.com)\nIn her review for The Associated Press, film writer Lindsey Bahr writes that “where ‘The Social Reckoning’ felt ... “Artificial” is rated PG-13 and will be in theaters nationwide in January. ... Clint Eastwood has died of natural causes at age 96.",
+  "hash": "cd768afd08d0713a03c631b2a0daaaa9c8896a4071deb5025cd3c6448863d4c2",
+  "notes": []
+ }
+}
