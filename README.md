@@ -3,15 +3,15 @@
 ## Run calendar
 
 <!-- CALENDAR:START -->
-**Next scheduled wave:** **Mon Dec 28, 12:00 New York** (EST)  
-**Completed waves:** 417 · calendar updated Dec 28, 08:10 New York (it refreshes after every wave)
+**Next scheduled wave:** **Mon Dec 28, 16:00 New York** (EST)  
+**Completed waves:** 418 · calendar updated Dec 28, 12:12 New York (it refreshes after every wave)
 
 🟢 completed · 🔴 missed · 🟡 due now · ⏳ next · ⚪ scheduled
 
 | New York date | 00:00 ET | 04:00 ET | 08:00 ET | 12:00 ET | 16:00 ET | 20:00 ET |
 |---|---|---|---|---|---|---|
 | Tue Dec 29 | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| Mon Dec 28 | 🟢 | 🟢 | 🟢 | ⏳ | ⚪ | ⚪ |
+| Mon Dec 28 | 🟢 | 🟢 | 🟢 | 🟢 | ⏳ | ⚪ |
 | Sun Dec 27 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 |
 | Sat Dec 26 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 |
 | Fri Dec 25 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 |

@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-28T17:04:38+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 28, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-28T17:04:38+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2026/12/28",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Exclusive: Hate crimes jump in multiple categories in 2026 ... ## Trump defends Cuba ... ## Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack ... ## China, Russia condemn U.S. strikes on Cuba, pledge support for Havana"
+   },
+   {
+    "title": "The 7 things to know for Monday, December 28 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/28/7-things-know-monday-december-28/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The ... # Catch up quickly: U.S. strikes on Cuba; coastal storm; how to do nothing Today’s seven most important and interesting stories. 29 minutes ago By Izin Akhabau ## 1 President Donald Trump said the U.S. struck Cuban drone and missile sites."
+   },
+   {
+    "title": "Up First briefing: U.S. strikes Cuba; Megaspeed; Eisenkot; Netanyahu : NPR",
+    "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "President Trump said this morning that the United States had launched \"a precision strike\" on Cuba to \"eliminate\" the country's drone and missile program. Trump said the attack destroyed a military facility and a naval shipyard in Havana and warned that any retaliation would be met with greater military force. Cuba's ambassador to the United Nations condemned the attack as a violation of international law. ... - 🎧 The attack marks an extraordinary escalation in the Trump administration's months-long campaign against Cuba, NPR's Eyder Peralta tells Up First. An oil blockade and mounting U.S. sanctions have crippled the island's economy and left much of the country without power. Peralta describes the limited military operation as a serious warning shot to the Cuban government. A Havana resident he spoke with early this morning reported calm streets, but the extent of the damage remains unclear. This is a developing story. Prosecutors in Singapore brought two criminal charges today against Megaspeed, a cloud computing company accused of conspiring with another local firm to illegally transfer 576 computer servers containing Nvidia chips. Police valued the servers at nearly $162 million. Megaspeed, once the biggest buyer of Nvidia chips in Southeast Asia, is also under investigation in the U.S. for allegedly helping divert advanced chips to China. - 🎧 The investigations come at an uncomfortable time for Singapore, one of Asia's leading AI hubs, reporter Adam Hancock tells Up First. Prime Minister Lawrence Wong has said that enforcing U.S. export controls isn't Singapore's responsibility. Across Southeast Asia, there are concerns about how Washington's crackdown on chip exports and potential retaliation from China could affect the region's AI boom. Israel is struggling to contain another wave of violence following protests against its new government. Former Prime Minister Benjamin Netanyahu has called on his supporters to protest every weekend to bring down the government that ousted him. After a peaceful rally in Tel Aviv this weekend, thousands flooded a highway, lit bonfires and attacked police, leaving protesters and officers injured. Meanwhile, groups of Israelis have been attacking Arab bus drivers, who are Palestinian citizens of Israel, nearly every day."
+   },
+   {
+    "title": "Headlines for December 28, 2026 | Democracy Now!",
+    "url": "https://www.democracynow.org/2026/12/28/headlines",
+    "source": "democracynow.org",
+    "published": "",
+    "excerpt": "## U.S. Attacks Cuba, Drawing Widespread ... The United States military bombed the Cuban capital Havana overnight in what President Trump called a “precision strike” targeting an “offensive drone and missile program.” ... Eastern time this morning."
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "December 28, 2026 4:49 AM ET Heard on Morning Edition ... President Trump says the ... launched \"a precision strike\" against Cuba, Singapore charges Megaspeed over alleged transfers of AI chips, demonstrators protests against Israel's new prime minister."
+   },
+   {
+    "title": "The Hindu's Top news of the day for December 28, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/top-news-of-the-day-sheikh-hasina-denied-entry-into-bangladesh-us-hit-military-targets-in-cuba-and-more/article71865164.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Sheikh Hasina denied entry into Bangladesh as she attempts to return two years after fleeing to India Former Bangladesh Prime Minister Sheikh Hasina attempted to return to her country via the Petrapole land terminal in West Bengal on Monday (December"
+   },
+   {
+    "title": "Morning Edition for December 28, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6068343/morning-edition-for-december-28-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack ... ### Nor'easter delays travel as millions head home after Christmas ... ### Sudan accuses Ethiopia of civil war involvement, threatening regional stability"
+   },
+   {
+    "title": "Top news stories of December 28, 2026 | Mathrubhumi English",
+    "url": "https://english.mathrubhumi.com/news/india/top-news-highlights-at-9-pm-national-international-updates-pti0ego17u7",
+    "source": "english.mathrubhumi.com",
+    "published": "",
+    "excerpt": "2. Bodies of four soldiers recovered after Kashmir avalanches; flight ops resume at Srinagar airport Srinagar: The bodies of four soldiers, including two junior commissioned officers (JCOs), swept away by an avalanche in the Machil sector along the Line"
+   },
+   {
+    "title": "Morning Briefing: Dec. 28, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Student-backed presidential candidate Radomir Saicic declared victory in Serbia’s snap presidential election Sunday amid low voter turnout and a boycott by the Serbian Progressive Party (SNS) led by former President Aleksandar Vucic. The civic group \"Students Win Again\" announced that its candidate, a 65-year-old chemistry professor and member of the Serbian Academy of Sciences and Arts, had secured 86.6% of the vote, according to its own data. The independent election watchdog CRTA projected Saicic to win 83.7% of the vote, followed by outgoing Interior Minister and ... Voter turnout was estimated at 33.2%, less than half the nearly 69% recorded in parliamentary elections two months ago. The final results have yet to be announced by the Republic Electoral Commission."
+   },
+   {
+    "title": "KVCR Public Media",
+    "url": "https://kvcr.org/news/npr-top-stories",
+    "source": "kvcr.org",
+    "published": "",
+    "excerpt": "## World leaders react to U.S. attack on Cuba, predominantly with condemnation Kate ... ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight."
+   }
+  ],
+  "text": "[1] Axios (axios.com)\n## Exclusive: Hate crimes jump in multiple categories in 2026 ... ## Trump defends Cuba ... ## Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack ... ## China, Russia condemn U.S. strikes on Cuba, pledge support for Havana\n\n[2] The 7 things to know for Monday, December 28 - The Washington Post (washingtonpost.com)\nThe ... # Catch up quickly: U.S. strikes on Cuba; coastal storm; how to do nothing Today’s seven most important and interesting stories. 29 minutes ago By Izin Akhabau ## 1 President Donald Trump said the U.S. struck Cuban drone and missile sites.\n\n[3] Up First briefing: U.S. strikes Cuba; Megaspeed; Eisenkot; Netanyahu : NPR (npr.org)\nPresident Trump said this morning that the United States had launched \"a precision strike\" on Cuba to \"eliminate\" the country's drone and missile program. Trump said the attack destroyed a military facility and a naval shipyard in Havana and warned that any retaliation would be met with greater military force. Cuba's ambassador to the United Nations condemned the attack as a violation of international law. ... - 🎧 The attack marks an extraordinary escalation in the Trump administration's months-long campaign against Cuba, NPR's Eyder Peralta tells Up First. An oil blockade and mounting U.S. …\n\n[4] Headlines for December 28, 2026 | Democracy Now! (democracynow.org)\n## U.S. Attacks Cuba, Drawing Widespread ... The United States military bombed the Cuban capital Havana overnight in what President Trump called a “precision strike” targeting an “offensive drone and missile program.” ... Eastern time this morning.\n\n[5] Morning news brief : NPR (npr.org)\nDecember 28, 2026 4:49 AM ET Heard on Morning Edition ... President Trump says the ... launched \"a precision strike\" against Cuba, Singapore charges Megaspeed over alleged transfers of AI chips, demonstrators protests against Israel's new prime minister.\n\n[6] The Hindu's Top news of the day for December 28, 2026 - The Hindu (thehindu.com)\n#### Sheikh Hasina denied entry into Bangladesh as she attempts to return two years after fleeing to India Former Bangladesh Prime Minister Sheikh Hasina attempted to return to her country via the Petrapole land terminal in West Bengal on Monday (December\n\n[7] Morning Edition for December 28, 2026 : NPR (npr.org)\n### War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack ... ### Nor'easter delays travel as millions head home after Christmas ... ### Sudan accuses Ethiopia of civil war involvement, threatening regional stability\n\n[8] Top news stories of December 28, 2026 | Mathrubhumi English (english.mathrubhumi.com)\n2. Bodies of four soldiers recovered after Kashmir avalanches; flight ops resume at Srinagar airport Srinagar: The bodies of four soldiers, including two junior commissioned officers (JCOs), swept away by an avalanche in the Machil sector along the Line\n\n[9] Morning Briefing: Dec. 28, 2026 (aa.com.tr)\nStudent-backed presidential candidate Radomir Saicic declared victory in Serbia’s snap presidential election Sunday amid low voter turnout and a boycott by the Serbian Progressive Party (SNS) led by former President Aleksandar Vucic. The civic group \"Students Win Again\" announced that its candidate, a 65-year-old chemistry professor and member of the Serbian Academy of Sciences and Arts, had secured 86.6% of the vote, according to its own data. The independent election watchdog CRTA projected Saicic to win 83.7% of the vote, followed by outgoing Interior Minister and ... Voter turnout was …\n\n[10] KVCR Public Media (kvcr.org)\n## World leaders react to U.S. attack on Cuba, predominantly with condemnation Kate ... ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+  "hash": "6ea3ef0f7753bcc235b62afd9137062f4ddd4fcc3239af49da4637c012814834",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 28, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-28T17:04:49+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "A look at the U.S. economy in 2026 : NPR",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "How did ... economy stack up? # A look at the U.S. economy in 2026 December 28, 2026 4:49 AM ET Heard on Morning Edition By Scott Horsley Leila Fadel 2026 was a year of low unemployment and high inflation. How did the U.S. economy stack up?"
+   },
+   {
+    "title": "US Core PCE Hits 3.4%: Why the Fed Still Has an Inflation Problem | Investing.com",
+    "url": "https://www.investing.com/analysis/us-core-pce-hits-34-why-the-fed-still-has-an-inflation-problem-200694322",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "When demand remains firm, businesses may have greater capacity to maintain higher prices, particularly in service industries. That does not mean stronger consumption automatically causes inflation. Supply conditions, wages, productivity and competition"
+   },
+   {
+    "title": "December 28 | Fed Weekly: U.S. Core PCE Inflation Rises to 3.4%, Lifting Expectations of a January Rate Hike · Goodman Macro",
+    "url": "https://www.goodman-macro.com/en/articles/20261228-fed/",
+    "source": "goodman-macro.com",
+    "published": "",
+    "excerpt": "Bureau of Economic Analysis reported that the personal consumption expenditures (PCE) price index excluding food and energy rose 3.4% year over year in November, up 0.1 percentage point from October. That day, interest rate futures markets put the"
+   },
+   {
+    "title": "Up week behind us, U.S. consumer buys while worrying - Inderes",
+    "url": "https://www.inderes.dk/en/articles/up-week-behind-us-us-consumer-buys-while-worrying",
+    "source": "inderes.dk",
+    "published": "",
+    "excerpt": "## Contradictory U.S. economy Core PCE inflation, tracked by the Fed, rose as expected to 3.4% in November from 3.3% in October. Headline inflation was 3.8%, slightly above forecasts. Nevertheless, the consumer did not let up: real consumption grew by 0.3% month-on-month. The labor market is also holding its ground, as only 181,000 initial jobless claims were filed in the previous week. In interest rate-sensitive sectors, the picture is different. New home sales plunged 11.1% to their lowest level since September 2022. Durable goods orders also contracted by 1.6%, clearly more than expected. The real puzzle of the week was consumer confidence. The Conference Board index dropped by 10.2 points in December to 92.2, even though the equivalent University of Michigan gauge had just risen. However, consumption figures show that for now, Americans mostly worry in confidence surveys and keep buying in stores. In the long run, the sustainability of consumption will be determined by the relationship between wages and prices: if everything on store shelves gets more expensive faster than one's own income grows, purchasing power will eventually hit a wall. According to a recent Wall Street Journal article, the pandemic, tariffs, the war in Iran, and the chip shortage have taught companies that the customer usually pays. According to the article, early in the year executives expected to raise their prices by 3.6% this year, but by November the estimate was already 6%. For next year, increases of 4.4% are expected, compared with ~2% before the pandemic. The price hikes are also substantial relative to historical averages."
+   },
+   {
+    "title": "Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front. | The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/28/forget-trumpflation-fed-chair-kevin-warsh-and-wall-street-have-new-worry-on-inflation-front/",
+    "source": "fool.com",
+    "published": "",
+    "excerpt": "On Dec. 17, the BLS reported that the Import Price Index for Computer and Electronic Product Manufacturing rose to 84.7. That's the highest reading in 16 years and an 18% increase since the start of 2026. The AI build-out has reversed a two-decade"
+   },
+   {
+    "title": "Sticky US PCE Inflation Points to More Rate Hikes: How to Position for 2027 | FSM Global",
+    "url": "https://fsm.global/sg/article/rcms415040",
+    "source": "fsm.global",
+    "published": "",
+    "excerpt": "## Lower energy prices eased headline inflation, but core kept rising The Personal Consumption Expenditures (PCE) Price Index, the Federal Reserve’s preferred measure of inflation, rose 3.8% year on year (YoY) in November, easing from 3.9% in October but exceeding the consensus forecast of 3.7%. On a month-on-month (MoM) basis, headline PCE prices rose 0.1%, down from 0.3% in October but above expectations of no change. Core PCE, which excludes the more volatile food and energy components, rose 3.4% YoY, up from 3.3% in October and above expectations of 3.3%. This was its highest reading since November 2023. On a monthly basis, core PCE rose 0.2%, in line with expectations and slower than October’s 0.3%. Core goods inflation was unchanged at 2.4% YoY, as faster price increases for clothing and footwear (3.2% vs. 3.0% in October) were offset by a steeper decline in used vehicle prices (-5.0% vs. -3.4%). Core services inflation edged up to 3.7% YoY from 3.6%, led by airfares (17.5% vs. 15.2%) and hotels (11.7% vs. 5.7%), although some economists linked the jump in hotel prices to the nationwide flight ground stop on 13 November. In contrast, inflation eased in healthcare (2.5% vs. 2.7%) and in financial services and insurance (4.3% vs. 4.4%). ... ## Energy relief should continue, but underlying inflation remains too high for the Fed We expect headline inflation to keep easing in the near term as energy prices decline. PCE energy inflation slowed to 14.8% YoY in November from 22.5% in October, and prices at the pump have fallen further since. According to the American Automobile Association (AAA), the national average price of regular gasoline stood at USD 3.36 per gallon on 23 December, down from USD 3.64 a month earlier, while diesel fell to USD 5.00 from USD 5.82. However, the decline is likely to be gradual, as food prices are moving in the opposite direction. Food inflation rose to 2.3% YoY from 1.9% in October, and adverse weather could add to the pressure. A very strong El Niño is raising the risk of adverse weather and weaker harvests in key agricultural-producing regions. Any resulting supply disruptions could keep food prices under pressure well into 2027, even after weather conditions begin to normalise. The World Bank expects global food commodity prices to rise a further 7% next year, partly because of El Niño. While headline inflation should ease, core inflation, which better reflects underlying price trends, is unlikely to come down quickly. Price pressures are broadening. Applying Fed Chair Kevin Warsh’s preferred approach to measuring underlying inflation, 56% of PCE components rose by more than 3% YoY in November, up from 51% in October and the highest share since August 2023. The six-month annualised measure also edged up to 47% from 46%. Elevated diesel prices are one reason core inflation is likely to stay firm. Although prices have fallen recently, diesel remains around 40% more expensive than a year ago, keeping costs high for the trucks and trains that move goods from producers to shelves. Relief is likely to be gradual as global supply stays tight, with the US Energy Information Administration (EIA) expecting diesel to average USD 4.66 per gallon in 2027, down from USD 5.21 in 2026 but still well above year-ago levels. Because higher freight costs reach consumers with a lag, past increases are likely still working their way into goods and services prices, even as falling energy prices pull the headline lower."
+   },
+   {
+    "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - Los Angeles Times",
+    "url": "https://www.latimes.com/business/story/2026-12-23/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-banks-target",
+    "source": "latimes.com",
+    "published": "",
+    "excerpt": "WASHINGTON — The Federal Reserve’s favorite measure of inflation showed that price pressures remained uncomfortably high last month. P ... Compared with October, prices rose 0.1% last month as gasoline prices fell sharply. ... Separately, the Commerce Department reported that the U.S. economy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending advanced at a vigorous 3.9% pace. Private investment (excluding housing) surged at a 15.4% rate, reflecting a boom in artificial intelligence."
+   },
+   {
+    "title": "Computers Cost 10% More. Why Is Goods Inflation Low? | Trefis",
+    "url": "https://www.trefis.com/stock/dell/articles/630359/your-laptop-costs-10-more-why-does-it-barely-show-up-in-inflation/2026-12-28",
+    "source": "trefis.com",
+    "published": "",
+    "excerpt": "| Inside goods | Share of spending | 12 months to Nov | Points | ... | Computers and smart-home devices | 0.3% | +10.5% | 0.03 | | Everything else (furniture, appliances, toys, tobacco) | 8.4% | about +1.8% | 0.15 | | All goods | 19.2% | +0.7% | 0.13 |"
+   },
+   {
+    "title": "Treasury yields hold steady as traders return from holidays",
+    "url": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Treasury yields were relatively unchanged on Monday as traders returned from the ... The benchmark 10-year Treasury Add To Watchlist yield was less than 1 basis point lower at 5.028%, but remained on track for its sharpest annual rise since 2022."
+   },
+   {
+    "title": "US annual core inflation has picked up, and fuel’s estimated first effect is not enough to explain the autumn rise — Eigen Radar",
+    "url": "https://eigenradar.com/en/analysis/2026-12-27-economics-markets-us-core-inflation/full/",
+    "source": "eigenradar.com",
+    "published": "",
+    "excerpt": "By our calculations from AAA data, regular petrol across the US was 5.8% cheaper on 27 December than a month earlier, and diesel was 13.9% cheaper [3] . ... Core PCE does not count fuel bought at the pump. It does include airfares and goods whose"
+   }
+  ],
+  "text": "[1] A look at the U.S. economy in 2026 : NPR (npr.org)\nHow did ... economy stack up? # A look at the U.S. economy in 2026 December 28, 2026 4:49 AM ET Heard on Morning Edition By Scott Horsley Leila Fadel 2026 was a year of low unemployment and high inflation. How did the U.S. economy stack up?\n\n[2] US Core PCE Hits 3.4%: Why the Fed Still Has an Inflation Problem | Investing.com (investing.com)\nWhen demand remains firm, businesses may have greater capacity to maintain higher prices, particularly in service industries. That does not mean stronger consumption automatically causes inflation. Supply conditions, wages, productivity and competition\n\n[3] December 28 | Fed Weekly: U.S. Core PCE Inflation Rises to 3.4%, Lifting Expectations of a January Rate Hike · Goodman Macro (goodman-macro.com)\nBureau of Economic Analysis reported that the personal consumption expenditures (PCE) price index excluding food and energy rose 3.4% year over year in November, up 0.1 percentage point from October. That day, interest rate futures markets put the\n\n[4] Up week behind us, U.S. consumer buys while worrying - Inderes (inderes.dk)\n## Contradictory U.S. economy Core PCE inflation, tracked by the Fed, rose as expected to 3.4% in November from 3.3% in October. Headline inflation was 3.8%, slightly above forecasts. Nevertheless, the consumer did not let up: real consumption grew by 0.3% month-on-month. The labor market is also holding its ground, as only 181,000 initial jobless claims were filed in the previous week. In interest rate-sensitive sectors, the picture is different. New home sales plunged 11.1% to their lowest level since September 2022. Durable goods orders also contracted by 1.6%, clearly more than expected. …\n\n[5] Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front. | The Motley Fool (fool.com)\nOn Dec. 17, the BLS reported that the Import Price Index for Computer and Electronic Product Manufacturing rose to 84.7. That's the highest reading in 16 years and an 18% increase since the start of 2026. The AI build-out has reversed a two-decade\n\n[6] Sticky US PCE Inflation Points to More Rate Hikes: How to Position for 2027 | FSM Global (fsm.global)\n## Lower energy prices eased headline inflation, but core kept rising The Personal Consumption Expenditures (PCE) Price Index, the Federal Reserve’s preferred measure of inflation, rose 3.8% year on year (YoY) in November, easing from 3.9% in October but exceeding the consensus forecast of 3.7%. On a month-on-month (MoM) basis, headline PCE prices rose 0.1%, down from 0.3% in October but above expectations of no change. Core PCE, which excludes the more volatile food and energy components, rose 3.4% YoY, up from 3.3% in October and above expectations of 3.3%. This was its highest reading …\n\n[7] Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - Los Angeles Times (latimes.com)\nWASHINGTON — The Federal Reserve’s favorite measure of inflation showed that price pressures remained uncomfortably high last month. P ... Compared with October, prices rose 0.1% last month as gasoline prices fell sharply. ... Separately, the Commerce Department reported that the U.S. economy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending advanced at a vigorous 3.9% pace. Private investment (excluding housing) surged at a 15.4% rate, reflecting a boom in artificial intelligence.\n\n[8] Computers Cost 10% More. Why Is Goods Inflation Low? | Trefis (trefis.com)\n| Inside goods | Share of spending | 12 months to Nov | Points | ... | Computers and smart-home devices | 0.3% | +10.5% | 0.03 | | Everything else (furniture, appliances, toys, tobacco) | 8.4% | about +1.8% | 0.15 | | All goods | 19.2% | +0.7% | 0.13 |\n\n[9] Treasury yields hold steady as traders return from holidays (cnbc.com)\nTreasury yields were relatively unchanged on Monday as traders returned from the ... The benchmark 10-year Treasury Add To Watchlist yield was less than 1 basis point lower at 5.028%, but remained on track for its sharpest annual rise since 2022.\n\n[10] US annual core inflation has picked up, and fuel’s estimated first effect is not enough to explain the autumn rise — Eigen Radar (eigenradar.com)\nBy our calculations from AAA data, regular petrol across the US was 5.8% cheaper on 27 December than a month earlier, and diesel was 13.9% cheaper [3] . ... Core PCE does not count fuel bought at the pump. It does include airfares and goods whose",
+  "hash": "f19f2ae45794d1e3e53660d416505f420139acbd0a7a7cfcc119583dd1cd9c2f",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 28, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-28T17:04:59+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/28",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "- The message warns that the legislation makes a Chinese attack on Taiwan \"inevitable,\" asserts that the island is part of China and calls for an emergency meeting with members of the House and Senate. - \"Why do we want to pick a ... the message says."
+   },
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2026/12/28",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "- Russell Contreras 20 mins ago - Politics & Policy ## Exclusive: Hate crimes jump in multiple categories in 2026 ... ## China, Russia condemn U.S. strikes on Cuba, pledge support for Havana ... ## Democrats' new power over public school classrooms"
+   },
+   {
+    "title": "U.S. strikes Cuba and nor’easter threatens year-end travel: Morning Rundown",
+    "url": "https://www.nbcnews.com/news/us-news/us-military-strength-cuba-marco-rubio-big-decision-morning-rundown-rcna616556",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "Diaz- ... The island is only 90 miles off the coast of Florida, but Cubans have faced years of humanitarian strain following a U.S. economic blockade, which has contributed to electricity blackouts and made food and medicine shortages part of daily life."
+   },
+   {
+    "title": "Dems vow to rein in Trump after ‘foolish and illegal’ Cuba strikes - POLITICO",
+    "url": "https://www.politico.com/news/2026/12/28/cuba-democrats-trump-impeachment-01228397",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "12/28/2026 11:06 AM EST Congressional Democrats, infuriated over President Donald Trump’s latest unilateral military action, promised to move quickly to limit a conflict between the U.S. and Cuba when they assume control of Congress in just a few days. Top lawmakers ripped the president, who announced a “precision strike” early Monday against a military installation in Havana after months of escalating pressure on the island, arguing the administration is plunging the U.S. into another open-ended war. In the hours after the attack, Democrats vowed to use their new levers of power — including cutting off funding for military operations and enacting war powers measures — to rein in Trump. Some party firebrands even raised the possibility of impeaching the president or other top officials. “The Congress must act to cut off funding for further strikes and pass a War Powers Resolution before Trump plunges more Americans and Cubans into more reckless war,” Rep. Chris Deluzio (D-Pa.),"
+   },
+   {
+    "title": "Reversing Medicaid cuts will be House Democrats’ first priority, Jeffries says - The Washington Post",
+    "url": "https://www.washingtonpost.com/politics/2026/12/28/reversing-medicaid-cuts-will-be-house-democrats-first-priority-jeffries-says/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The cuts were part of Trump’s One Big Beautiful Bill, his tax and immigration legislation. In a post shared on Instagram, Jeffries said that Democrats will immediately work to undo those cuts, saying that they want to “protect the health care of millions.” ... It is not yet clear what piece of legislation will carry the Medicaid cut reversal, but Jeffries and other leading Democrats have, for the past month, spoken about Democrats’ plans to improve Americans’ access to health care and lower costs. ... The Republican legislation was set to reduce federal Medicaid spending by nearly $1 trillion over the next"
+   },
+   {
+    "title": "Emboldened congressional Democrats are eager to reshape the Supreme Court",
+    "url": "https://www.washingtonpost.com/politics/2026/12/28/emboldened-congressional-democrats-are-eager-reshape-supreme-court/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Sen. Richard Blumenthal (D-Connecticut) issued an ultimatum to the Supreme Court days before it heard a major case on the constitutionality of state bans on AR-15-style rifles in December: Overturn the laws and the court could be remade. In an emotional news conference, Blumenthal described the toll a gunman armed with an AR-15 exacted at Sandy Hook Elementary School in 2012, a tragedy that led to Connecticut’s prohibition of the rifles. He bluntly warned that striking down similar laws in about 12 states would galvanize a push in Congress to add justices to the high court or impose term limits."
+   },
+   {
+    "title": "Up First briefing: U.S. strikes Cuba; Megaspeed; Eisenkot; Netanyahu : NPR",
+    "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "An oil blockade and mounting U.S. sanctions have crippled the island's economy and left much of the country without power. Peralta describes the limited military operation as a serious warning shot to the Cuban government. A Havana resident he spoke with"
+   },
+   {
+    "title": "The 7 things to know for Monday, December 28 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/28/7-things-know-monday-december-28/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The ... # Catch up quickly: U.S. strikes on Cuba; coastal storm; how to do nothing Today’s seven most important and interesting stories. 29 minutes ago By Izin Akhabau ## 1 President Donald Trump said the U.S. struck Cuban drone and missile sites."
+   },
+   {
+    "title": "Johnson, Thune want congressional briefings on Cuba strikes - Live Updates - POLITICO",
+    "url": "https://www.politico.com/live-updates/2026/12/28/congress/gop-leaders-cuba-strikes-01228404",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "## Johnson, Thune want congressional briefings on Cuba strikes Most other Republicans were quiet following the early morning strikes in Havana. Mia McCarthy 12/28/2026, 11:25am ET Speaker Mike Johnson and Senate Majority Leader John Thune said in statements Monday that they were notified about the overnight strikes on Cuba ordered by President Donald Trump and want further briefings on the attack for members of Congress. Johnson said in a statement Secretary of State Marco Rubio told him of the operation “shortly before it began early this morning.” Rubio, he added, is “coordinating a conference call” Monday afternoon for members of the Gang of Eight — consisting of the top party leaders and senior Intelligence Committee members in both chambers. The outgoing speaker said he requested the administration brief Congress on the strikes “as soon as possible.” Thune said in his statement that Rubio notified him of the strikes early this morning, though it was unclear whether"
+   },
+   {
+    "title": "Khanna calls for Trump’s impeachment after Cuba strike - Live Updates - POLITICO",
+    "url": "https://www.politico.com/live-updates/2026/12/28/congress/ro-khanna-trump-impeachment-01228346",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "12/28/2026, 10:56am ET Rep. Ro Khanna on Monday said the “first thing” Democrats must do after they’re sworn into the majority next month is impeach President Donald Trump. “The world needs to see that the American people reject a reckless president who launches illegal & immoral military strikes,” the California Democrat, who is expected to announce a 2028 presidential bid in the coming weeks, said in a post to social media. Khanna’s comments came in response to the U.S.’s long-threatened military strike early Monday that targeted a military installation at the port of Havana. Cuban President Miguel Díaz-Canel said the “limited strike” left one injured, damaged a military production facility and resulted in a now-extinguished blaze."
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\n- The message warns that the legislation makes a Chinese attack on Taiwan \"inevitable,\" asserts that the island is part of China and calls for an emergency meeting with members of the House and Senate. - \"Why do we want to pick a ... the message says.\n\n[2] Axios (axios.com)\n- Russell Contreras 20 mins ago - Politics & Policy ## Exclusive: Hate crimes jump in multiple categories in 2026 ... ## China, Russia condemn U.S. strikes on Cuba, pledge support for Havana ... ## Democrats' new power over public school classrooms\n\n[3] U.S. strikes Cuba and nor’easter threatens year-end travel: Morning Rundown (nbcnews.com)\nDiaz- ... The island is only 90 miles off the coast of Florida, but Cubans have faced years of humanitarian strain following a U.S. economic blockade, which has contributed to electricity blackouts and made food and medicine shortages part of daily life.\n\n[4] Dems vow to rein in Trump after ‘foolish and illegal’ Cuba strikes - POLITICO (politico.com)\n12/28/2026 11:06 AM EST Congressional Democrats, infuriated over President Donald Trump’s latest unilateral military action, promised to move quickly to limit a conflict between the U.S. and Cuba when they assume control of Congress in just a few days. Top lawmakers ripped the president, who announced a “precision strike” early Monday against a military installation in Havana after months of escalating pressure on the island, arguing the administration is plunging the U.S. into another open-ended war. In the hours after the attack, Democrats vowed to use their new levers of power — including …\n\n[5] Reversing Medicaid cuts will be House Democrats’ first priority, Jeffries says - The Washington Post (washingtonpost.com)\nThe cuts were part of Trump’s One Big Beautiful Bill, his tax and immigration legislation. In a post shared on Instagram, Jeffries said that Democrats will immediately work to undo those cuts, saying that they want to “protect the health care of millions.” ... It is not yet clear what piece of legislation will carry the Medicaid cut reversal, but Jeffries and other leading Democrats have, for the past month, spoken about Democrats’ plans to improve Americans’ access to health care and lower costs. ... The Republican legislation was set to reduce federal Medicaid spending by nearly $1 trillion …\n\n[6] Emboldened congressional Democrats are eager to reshape the Supreme Court (washingtonpost.com)\nSen. Richard Blumenthal (D-Connecticut) issued an ultimatum to the Supreme Court days before it heard a major case on the constitutionality of state bans on AR-15-style rifles in December: Overturn the laws and the court could be remade. In an emotional news conference, Blumenthal described the toll a gunman armed with an AR-15 exacted at Sandy Hook Elementary School in 2012, a tragedy that led to Connecticut’s prohibition of the rifles. He bluntly warned that striking down similar laws in about 12 states would galvanize a push in Congress to add justices to the high court or impose term …\n\n[7] Up First briefing: U.S. strikes Cuba; Megaspeed; Eisenkot; Netanyahu : NPR (npr.org)\nAn oil blockade and mounting U.S. sanctions have crippled the island's economy and left much of the country without power. Peralta describes the limited military operation as a serious warning shot to the Cuban government. A Havana resident he spoke with\n\n[8] The 7 things to know for Monday, December 28 - The Washington Post (washingtonpost.com)\nThe ... # Catch up quickly: U.S. strikes on Cuba; coastal storm; how to do nothing Today’s seven most important and interesting stories. 29 minutes ago By Izin Akhabau ## 1 President Donald Trump said the U.S. struck Cuban drone and missile sites.\n\n[9] Johnson, Thune want congressional briefings on Cuba strikes - Live Updates - POLITICO (politico.com)\n## Johnson, Thune want congressional briefings on Cuba strikes Most other Republicans were quiet following the early morning strikes in Havana. Mia McCarthy 12/28/2026, 11:25am ET Speaker Mike Johnson and Senate Majority Leader John Thune said in statements Monday that they were notified about the overnight strikes on Cuba ordered by President Donald Trump and want further briefings on the attack for members of Congress. Johnson said in a statement Secretary of State Marco Rubio told him of the operation “shortly before it began early this morning.” Rubio, he added, is “coordinating a …\n\n[10] Khanna calls for Trump’s impeachment after Cuba strike - Live Updates - POLITICO (politico.com)\n12/28/2026, 10:56am ET Rep. Ro Khanna on Monday said the “first thing” Democrats must do after they’re sworn into the majority next month is impeach President Donald Trump. “The world needs to see that the American people reject a reckless president who launches illegal & immoral military strikes,” the California Democrat, who is expected to announce a 2028 presidential bid in the coming weeks, said in a post to social media. Khanna’s comments came in response to the U.S.’s long-threatened military strike early Monday that targeted a military installation at the port of Havana. Cuban …",
+  "hash": "efe70cfdb0522ed5c08076ae7c80e6cf4363c7a7b48dae1456cf9034f7812c78",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 28, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-28T17:05:07+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "December 28, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/28/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "### What time does 'Spider-Man Brand New Day' come out ... ### 'Hunger Games: Sunrise on the Reaping' comes to digital, but when will 'Sunrise on the Reaping' be streaming? ... The new Hunger Games movie will soon be available to buy and rent at home."
+   },
+   {
+    "title": "Frank Ocean returns with rare new song featuring Taylor Russell",
+    "url": "https://www.nme.com/news/music/frank-ocean-returns-with-rare-new-song-featuring-taylor-russell-3979948",
+    "source": "nme.com",
+    "published": "",
+    "excerpt": "The untitled Christmas-themed track arrives a decade after the singer’s last studio album, ‘Blonde’ By Max Pilley| 28th December 2026 Frank Ocean. CREDIT: Andras Ladocsi Frank Ocean has surprised fans by sharing a new song featuring actress Taylor Russell – check it out below. The elusive singer-songwriter took to Instagram yesterday (December 27) to share the previously unheard track, accompanied by nearly six minutes of grainy footage of him singing along behind the wheel of a car. The stripped-back acoustic ballad opens with what sounds like a voicemail from Russell, the star of Bones And All. “Happy new year, merry Christmas, happy anniversary,” she says. “Sorry I was late by the way. Sorry I’m always late.” Ocean goes on to reflect on loneliness, longing and the pain of unrequited love over the festive period, singing: “ And I’ve been hopeless and profoundly afraid of being lone / It’s led me to loving all the ones that are unlovable.” “ And just like the seeds don’t see Christmas trees / I won’t see you open gifts I send overseas,” he continues, before adding: “ I wanted to meet your family but you said I can’t / I am a Christmas dinner conversation that you’re not ready to have.” Ocean has shared the lyrics in full in the caption, where Russell is credited simply as “Taylor”, with sources confirming her involvement to Rolling Stone. The song has not been given an official title and has yet to arrive on streaming services. Listen below."
+   },
+   {
+    "title": "December 28, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/28/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### Clint Eastwood’s daughter Morgan defends ‘old dad’ in first statement since legendary actor’s death December 28, 2026 | 11:36am ... ### ‘Days of Our Lives’ star reveals Tom Cruise’s failed audition for major role in hit series ... ### Victoria’s"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 7:13 a.m. EST | Features | rutlandherald.com",
+    "url": "https://www.rutlandherald.com/features/ap-entertainment/ap-entertainment-summarybrief-at-7-13-a-m-est/article_be167659-71f7-56c7-9543-ec65ad6f072f.html",
+    "source": "rutlandherald.com",
+    "published": "",
+    "excerpt": "A stampede ahead of ... Authorities say the tragedy took place on Saturday evening as fans headed to the Ngoa-Ekelle Military Stadium. Tiakola's production company expressed condolences and announced the cancellation of the rest of the African tour."
+   },
+   {
+    "title": "Mariah Carey serves Aspen glam with her dog in tow – plus more celebrity photos",
+    "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/aaron-taylor-johnson-maya-jama-144620993.html",
+    "source": "yahoo.com",
+    "published": "",
+    "excerpt": "Actors including Ryan Reynolds and Ben Stiller were among the stars seen arriving at the Knicks ... ## Mariah Carey takes a stroll in Aspen Mariah Carey walked a dog on a lead in Aspen, Colorado, wearing a long brown fur coat and shades on December 26."
+   },
+   {
+    "title": "King Box Office Collection Day 4: Shah Rukh Khan's film collects Rs 200 crore gross at domestic window in opening weekend",
+    "url": "https://www.moneycontrol.com/entertainment/king-box-office-collection-day-4-shah-rukh-khan-s-film-collects-rs-200-crore-gross-at-domestic-window-in-opening-weekend-article-14112152.html",
+    "source": "moneycontrol.com",
+    "published": "",
+    "excerpt": "Shah Rukh Khan's much-awaited action film King has wrapped up its extended first weekend at the box office with an impressive collection, crossing the Rs 200 crore mark in India gross and Rs 326 crore worldwide. The film directed by Siddharth Anand released in theatres on December 24 to cash in on the long Christmas holiday period. The film has managed to register a strong opening across domestic and international markets. According to latest figures by a trade tracking website, King has collected approximately Rs 168.30 crore net in India during its first four days. Its domestic gross collection is Rs 201.82 crore, while its worldwide gross has reached Rs 326.82 crore, including Rs 125 crore from overseas markets."
+   },
+   {
+    "title": "Entertainment News | ArcaMax Publishing",
+    "url": "https://www.arcamax.com/entertainment/entertainmenttoday/",
+    "source": "arcamax.com",
+    "published": "",
+    "excerpt": "## Jack Black tips Obsession star Inde Navarrette for Oscars success ... Jack Black hopes Inde Navarrette wins the Oscar for Best Actress. The 57-year-old star has tipped Inde, 25, to win an Oscar for her performance in Obsession, the supernatural"
+   },
+   {
+    "title": "#ICYMI: KING breaks box-office records, Ahaan Panday unveils a new Beparwah poster, and much more!",
+    "url": "https://www.socialketchup.in/entertainment-campaign-reviews/king-icymi-december-28-2026-12957116",
+    "source": "socialketchup.in",
+    "published": "",
+    "excerpt": "Bridgerton Season 5 gets a premiere date Dearest gentle readers, the wait for the next chapter of Bridgerton finally has an end date! Netflix has announced that all eight episodes of Season 5 will premiere on May 13, 2027. This time, the romance will centre on Francesca Bridgerton, played by Hannah Dodd, and Michaela Stirling, played by Masali Baduza. Set two years after the death of Francesca's husband, John, the season will follow her as she navigates love, loss and the possibility of a new beginning. ... Siddharth Anand clarifies King edits after controversy Director Siddharth Anand has confirmed that the makers of KING have removed a sequence that could have hurt people's sentiments. The decision follows criticism of a fight sequence set against the backdrop of a Durga Puja pandal. The revised version also includes seven other voluntary cuts, taking the total footage removed to 8 minutes and 54 seconds. Anand said the team had no intention of hurting anyone and that the shorter version was also intended to enhance the viewing experience."
+   },
+   {
+    "title": "Us Mag: Latest Celebrity News, Entertainment & Pictures Miami Herald",
+    "url": "https://www.miamiherald.com/entertainment/us-magazine/",
+    "source": "miamiherald.com",
+    "published": "",
+    "excerpt": "### 'Harry Potter' Actor Kit Harington Addresses J.K. Rowling's Trans Rights Views Updated December 28, 2026 at 6:57 AM ### Kim Kardashian Reunites With Jonathan Cheban Amid Claims of a 'Falling Out' Updated December 28, 2026 at 6:23 AM ... ###"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 10:22 a.m. EST | Lifestyles | tuscolatoday.com",
+    "url": "https://www.tuscolatoday.com/lifestyles/ap-entertainment-summarybrief-at-10-22-a-m-est/article_c6ef30c4-c42b-5a8d-80ed-e0a786f64391.html",
+    "source": "tuscolatoday.com",
+    "published": "",
+    "excerpt": "Lithuanian soprano rides in to rescue new Met production of Puccini's 'La Fanciulla del West' NEW YORK (AP) — Vida Miknevičiūtė steps into the spotlight at the Metropolitan Opera, taking on the lead role in Puccini’s “La Fanciulla del West.” This marks the Lithuanian soprano's Met debut, and her first time singing this role. She accepted the role after Sondra Radvanovsky withdrew from the production. Miknevičiūtė, already a star in Europe, was an obvious choice, according to the Met's general manager. The production opens on New Year’s Eve and runs through Jan. 30. Miknevičiūtė plays Minnie, a saloon keeper during California's Gold Rush."
+   }
+  ],
+  "text": "[1] December 28, 2026 | News Headlines | Decider (decider.com)\n### What time does 'Spider-Man Brand New Day' come out ... ### 'Hunger Games: Sunrise on the Reaping' comes to digital, but when will 'Sunrise on the Reaping' be streaming? ... The new Hunger Games movie will soon be available to buy and rent at home.\n\n[2] Frank Ocean returns with rare new song featuring Taylor Russell (nme.com)\nThe untitled Christmas-themed track arrives a decade after the singer’s last studio album, ‘Blonde’ By Max Pilley| 28th December 2026 Frank Ocean. CREDIT: Andras Ladocsi Frank Ocean has surprised fans by sharing a new song featuring actress Taylor Russell – check it out below. The elusive singer-songwriter took to Instagram yesterday (December 27) to share the previously unheard track, accompanied by nearly six minutes of grainy footage of him singing along behind the wheel of a car. The stripped-back acoustic ballad opens with what sounds like a voicemail from Russell, the star of Bones And …\n\n[3] December 28, 2026 | News Headlines | Page Six (pagesix.com)\n### Clint Eastwood’s daughter Morgan defends ‘old dad’ in first statement since legendary actor’s death December 28, 2026 | 11:36am ... ### ‘Days of Our Lives’ star reveals Tom Cruise’s failed audition for major role in hit series ... ### Victoria’s\n\n[4] AP Entertainment SummaryBrief at 7:13 a.m. EST | Features | rutlandherald.com (rutlandherald.com)\nA stampede ahead of ... Authorities say the tragedy took place on Saturday evening as fans headed to the Ngoa-Ekelle Military Stadium. Tiakola's production company expressed condolences and announced the cancellation of the rest of the African tour.\n\n[5] Mariah Carey serves Aspen glam with her dog in tow – plus more celebrity photos (yahoo.com)\nActors including Ryan Reynolds and Ben Stiller were among the stars seen arriving at the Knicks ... ## Mariah Carey takes a stroll in Aspen Mariah Carey walked a dog on a lead in Aspen, Colorado, wearing a long brown fur coat and shades on December 26.\n\n[6] King Box Office Collection Day 4: Shah Rukh Khan's film collects Rs 200 crore gross at domestic window in opening weekend (moneycontrol.com)\nShah Rukh Khan's much-awaited action film King has wrapped up its extended first weekend at the box office with an impressive collection, crossing the Rs 200 crore mark in India gross and Rs 326 crore worldwide. The film directed by Siddharth Anand released in theatres on December 24 to cash in on the long Christmas holiday period. The film has managed to register a strong opening across domestic and international markets. According to latest figures by a trade tracking website, King has collected approximately Rs 168.30 crore net in India during its first four days. Its domestic gross …\n\n[7] Entertainment News | ArcaMax Publishing (arcamax.com)\n## Jack Black tips Obsession star Inde Navarrette for Oscars success ... Jack Black hopes Inde Navarrette wins the Oscar for Best Actress. The 57-year-old star has tipped Inde, 25, to win an Oscar for her performance in Obsession, the supernatural\n\n[8] #ICYMI: KING breaks box-office records, Ahaan Panday unveils a new Beparwah poster, and much more! (socialketchup.in)\nBridgerton Season 5 gets a premiere date Dearest gentle readers, the wait for the next chapter of Bridgerton finally has an end date! Netflix has announced that all eight episodes of Season 5 will premiere on May 13, 2027. This time, the romance will centre on Francesca Bridgerton, played by Hannah Dodd, and Michaela Stirling, played by Masali Baduza. Set two years after the death of Francesca's husband, John, the season will follow her as she navigates love, loss and the possibility of a new beginning. ... Siddharth Anand clarifies King edits after controversy Director Siddharth Anand has …\n\n[9] Us Mag: Latest Celebrity News, Entertainment & Pictures Miami Herald (miamiherald.com)\n### 'Harry Potter' Actor Kit Harington Addresses J.K. Rowling's Trans Rights Views Updated December 28, 2026 at 6:57 AM ### Kim Kardashian Reunites With Jonathan Cheban Amid Claims of a 'Falling Out' Updated December 28, 2026 at 6:23 AM ... ###\n\n[10] AP Entertainment SummaryBrief at 10:22 a.m. EST | Lifestyles | tuscolatoday.com (tuscolatoday.com)\nLithuanian soprano rides in to rescue new Met production of Puccini's 'La Fanciulla del West' NEW YORK (AP) — Vida Miknevičiūtė steps into the spotlight at the Metropolitan Opera, taking on the lead role in Puccini’s “La Fanciulla del West.” This marks the Lithuanian soprano's Met debut, and her first time singing this role. She accepted the role after Sondra Radvanovsky withdrew from the production. Miknevičiūtė, already a star in Europe, was an obvious choice, according to the Met's general manager. The production opens on New Year’s Eve and runs through Jan. 30. Miknevičiūtė plays Minnie, …",
+  "hash": "cd6028e51f9b352a3fc10daddebbc78f89aa7a7e26bd5a60116b57f84a77808a",
+  "notes": []
+ }
+}
