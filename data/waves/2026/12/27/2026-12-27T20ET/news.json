@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-28T01:04:40+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 27, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-28T01:04:40+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "AP Top Stories December 27",
+    "url": "https://www.yahoo.com/news/videos/ap-top-stories-december-27-224001582.html",
+    "source": "yahoo.com",
+    "published": "",
+    "excerpt": "Here is the latest for Sunday, December 27: Serbia's student movement declared victory for candidate Radomir Saicic in ... Heavy snowfall unleashed avalanches and collapsed homes while triggering flash floods and landslides in Indian-controlled Kashmir."
+   },
+   {
+    "title": "KVCR Public Media",
+    "url": "https://kvcr.org/news/npr-top-stories",
+    "source": "kvcr.org",
+    "published": "",
+    "excerpt": "## Lawmakers warn Trump not to attack Cuba as US flexes its muscle The Associated Press | Dec 27, 2026, 9:12 PM UTC The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have"
+   },
+   {
+    "title": "Morning Briefing: Dec. 27, 2026",
+    "url": "https://aa.com.tr/en/world/morning-briefing-dec-27-2026/4172144",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "- US Air Force tankers land in Florida as tensions rise over Cuba More than a dozen US Air Force aerial-refueling tankers arrived in Florida on Friday and Saturday, adding to growing military ... The Pentagon has not publicly explained the movements."
+   },
+   {
+    "title": "Morning Edition, Sunday, Dec 27, 2026 | The Augerton Digest",
+    "url": "https://augerton.com/digest/2026/12/27/morning/",
+    "source": "augerton.com",
+    "published": "",
+    "excerpt": "### The U.S. deploys a warship off Cuba and moves military aircraft to Florida A U.S. warship has been spotted off ... Lawmakers in both parties warn that Cuba poses no imminent threat and that acting without congressional approval could be unlawful."
+   },
+   {
+    "title": "Sunday, December 27, 2026 | News 9000",
+    "url": "https://news9000.com/archive/2026-12-27",
+    "source": "news9000.com",
+    "published": "",
+    "excerpt": "## Trump says China export controls bill will become law without his signature Financial Times 19 sources↳ US AI chip export restrictions on China ... ## Trump moves to ban US money transfers to Somalia via executive order ... ## At least 21 killed"
+   },
+   {
+    "title": "The day in 5 events · 2026-12-27 · Most Covered News",
+    "url": "https://mostcovered.com/en/daily/2026-12-27",
+    "source": "mostcovered.com",
+    "published": "",
+    "excerpt": "## Deaths from Ebola outbreak in Democratic Republic of Congo top 7,000 ... The death toll from the Ebola outbreak in the Democratic Republic of Congo has passed 7,000, with a fatality rate above 50% and more than 13,000 cases recorded. According to the WHO, four provinces have gone at least 42 days without new cases of the Bundibugyo virus, but armed conflicts are hampering efforts to fight the disease."
+   },
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2026/12/27",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## ... Updated 2 hours ago - Politics & Policy ## Exclusive: Trump warns chip bill could lead to World War III ... ## Trump says he'll let chip export bill \"move forward\" but won't sign it ... ## Trump vows to ban U.S. money transfers to Somalia"
+   },
+   {
+    "title": "The Daily Briefing, December 27, 2026 — KioskNews",
+    "url": "https://kiosknews.app/briefing/2026-12-27",
+    "source": "kiosknews.app",
+    "published": "",
+    "excerpt": "6 stories · 111 publishers · 34 countries. Chosen from 257 monitored publishers in 41 countries. Built from the headlines themselves: no model writes or picks anything. A story enters when papers in at least two countries cover it. ## 1 What gets"
+   },
+   {
+    "title": "December 2026 News Archive | 4N.net",
+    "url": "https://www.4n.net/archive/2026-12",
+    "source": "4n.net",
+    "published": "",
+    "excerpt": "## Sunday, December 27 12 briefings Back to days ... - 21:16 Trump announces plans to restrict money transfers from US to ... - 20:16 CARICOM offers to mediate between Cuba and United States - 18:06 Deadly crowd crush before Tiakola concert in Yaoundé"
+   },
+   {
+    "title": "The Day's Top 10 Stories · December 27th · Storyflo",
+    "url": "https://www.storyflo.com/story/daily-brief-2026-12-27",
+    "source": "storyflo.com",
+    "published": "",
+    "excerpt": "At least 31 Israeli police officers have been injured in new clashes with anti-government protesters in Tel Aviv, police say. Riot police used stun grenades and water ... ## Brazil retirement home fire kills 14, leaves eight injured in Santa Catarina"
+   }
+  ],
+  "text": "[1] AP Top Stories December 27 (yahoo.com)\nHere is the latest for Sunday, December 27: Serbia's student movement declared victory for candidate Radomir Saicic in ... Heavy snowfall unleashed avalanches and collapsed homes while triggering flash floods and landslides in Indian-controlled Kashmir.\n\n[2] KVCR Public Media (kvcr.org)\n## Lawmakers warn Trump not to attack Cuba as US flexes its muscle The Associated Press | Dec 27, 2026, 9:12 PM UTC The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have\n\n[3] Morning Briefing: Dec. 27, 2026 (aa.com.tr)\n- US Air Force tankers land in Florida as tensions rise over Cuba More than a dozen US Air Force aerial-refueling tankers arrived in Florida on Friday and Saturday, adding to growing military ... The Pentagon has not publicly explained the movements.\n\n[4] Morning Edition, Sunday, Dec 27, 2026 | The Augerton Digest (augerton.com)\n### The U.S. deploys a warship off Cuba and moves military aircraft to Florida A U.S. warship has been spotted off ... Lawmakers in both parties warn that Cuba poses no imminent threat and that acting without congressional approval could be unlawful.\n\n[5] Sunday, December 27, 2026 | News 9000 (news9000.com)\n## Trump says China export controls bill will become law without his signature Financial Times 19 sources↳ US AI chip export restrictions on China ... ## Trump moves to ban US money transfers to Somalia via executive order ... ## At least 21 killed\n\n[6] The day in 5 events · 2026-12-27 · Most Covered News (mostcovered.com)\n## Deaths from Ebola outbreak in Democratic Republic of Congo top 7,000 ... The death toll from the Ebola outbreak in the Democratic Republic of Congo has passed 7,000, with a fatality rate above 50% and more than 13,000 cases recorded. According to the WHO, four provinces have gone at least 42 days without new cases of the Bundibugyo virus, but armed conflicts are hampering efforts to fight the disease.\n\n[7] Axios (axios.com)\n## ... Updated 2 hours ago - Politics & Policy ## Exclusive: Trump warns chip bill could lead to World War III ... ## Trump says he'll let chip export bill \"move forward\" but won't sign it ... ## Trump vows to ban U.S. money transfers to Somalia\n\n[8] The Daily Briefing, December 27, 2026 — KioskNews (kiosknews.app)\n6 stories · 111 publishers · 34 countries. Chosen from 257 monitored publishers in 41 countries. Built from the headlines themselves: no model writes or picks anything. A story enters when papers in at least two countries cover it. ## 1 What gets\n\n[9] December 2026 News Archive | 4N.net (4n.net)\n## Sunday, December 27 12 briefings Back to days ... - 21:16 Trump announces plans to restrict money transfers from US to ... - 20:16 CARICOM offers to mediate between Cuba and United States - 18:06 Deadly crowd crush before Tiakola concert in Yaoundé\n\n[10] The Day's Top 10 Stories · December 27th · Storyflo (storyflo.com)\nAt least 31 Israeli police officers have been injured in new clashes with anti-government protesters in Tel Aviv, police say. Riot police used stun grenades and water ... ## Brazil retirement home fire kills 14, leaves eight injured in Santa Catarina",
+  "hash": "6af09ef42d9cf4edd81ce5c7027353938b4871000e8dbb08b9a8e0eca461ac56",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 27, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-28T01:04:50+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Falling gas prices help ease inflation as annual rate drops to 3.8% | 13wmaz.com",
+    "url": "https://www.13wmaz.com/video/money/falling-gas-prices-help-ease-inflation-as-annual-rate-drops-to-38/93-5cfce821-d1ff-4eed-9a43-9f010eb77779",
+    "source": "13wmaz.com",
+    "published": "",
+    "excerpt": "Lower gas prices helped slow inflation last month, according to the Commerce Department. Annual inflation fell from 3.9% to 3.8%, offering some relief Author: 13wmaz.com Published: 10:55 AM EST December 27, 2026 Updated: 10:55 AM EST December 27,"
+   },
+   {
+    "title": "The Week: America Grows 4.3%, a Truce Runs to July, Britain Slows",
+    "url": "https://througheconomics.substack.com/p/the-week-america-grows-43-a-truce",
+    "source": "througheconomics.substack.com",
+    "published": "",
+    "excerpt": ". ... Households noticed. The Conference Board’s consumer confidence index fell 10.2 points to 92.2 in December, from 102.4 in November (Conference Board; AP, via Fast Company). Their wallets have not followed yet. Consumer spending rose 0.4% in"
+   },
+   {
+    "title": "Federal Reserve takes its fight against inflation into 2027 - Latest News",
+    "url": "https://www.hurriyetdailynews.com/federal-reserve-takes-its-fight-against-inflation-into-2027-231060",
+    "source": "hurriyetdailynews.com",
+    "published": "",
+    "excerpt": "The central bank is grappling with stubbornly high inflation. Every measure has put the rate of inflation above 3 percent, and the central bank has a long way to go to cool inflation ... Raising its benchmark interest rate is one of the tools it can use."
+   },
+   {
+    "title": "Core PCE Hits 3.4%, Dollar Slips and Dow Reclaims 50,000",
+    "url": "https://www.fedandmarkets.com/p/core-pce-inflation-dollar-falls-dow-50000-december-2026",
+    "source": "fedandmarkets.com",
+    "published": "",
+    "excerpt": "Consumer confidence dropped more than 10 points in December to 92.2, far below forecasts. Durable goods orders, which track big-ticket items like machinery and appliances, fell 1.6% in November. New home sales dropped 11% to an annual pace of 562,000, the"
+   },
+   {
+    "title": "Strong on paper. Expensive in fact.",
+    "url": "https://thethirdpocket.beehiiv.com/p/strong-on-paper-expensive-in-fact",
+    "source": "thethirdpocket.beehiiv.com",
+    "published": "",
+    "excerpt": "Visa's holiday spending measure put total spending up 5% over last year, after 2.5% a year earlier. Online sales rose 9.8%, against 3.5%. In-store spending rose 3.2% and still carried more than 70% of the total. Consumer prices are up 3.7% over the year,"
+   },
+   {
+    "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - Los Angeles Times",
+    "url": "https://www.latimes.com/business/story/2026-12-23/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-banks-target",
+    "source": "latimes.com",
+    "published": "",
+    "excerpt": "Separately, ... economy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. ... Private investment (excluding housing) surged at a 15.4% rate, reflecting a boom in artificial intelligence."
+   },
+   {
+    "title": "Charles Schwab Warns Stock Market Investors to Expect Less in 2027 - Summa Money",
+    "url": "https://summamoney.com/investing/the-daily/charles-schwab-warns-stock-market-investors-to-expect-less-in-2027/",
+    "source": "summamoney.com",
+    "published": "",
+    "excerpt": "Chris Ferrarone, head of equity research and strategy at Schwab, sees an ideal scenario where inflation falls while companies continue growing ... Ferrarone’s biggest concern is mild stagflation, where economic growth slows while inflation remains high."
+   },
+   {
+    "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
+    "url": "https://finance.yahoo.com/economy/policy/articles/monthly-us-inflation-slows-expected-134312995.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 23 (Reuters) - Monthly US inflation slowed as expected in November against the backdrop of lower energy costs, but underlying price pressures persisted, bolstering financial market expectations that the Federal Reserve would raise interest rates again in January. The respite from higher gasoline prices helped households boost spending heading into the holiday season last month, the report from the Commerce Department on Wednesday showed. Resilient consumer spending ‌and businesses aggressively investing in AI are keeping inflation elevated. \"Given the continued upward push for non-energy price areas, there will be pressure on the Fed to hike rates further in early 2027,\" said Ben Ayers, senior ‌economist at Nationwide. \"We expect two additional 25-basis-point increases in the first quarter as the Fed looks to control downstream impacts from the recent surge in energy costs.\" The Personal Consumption Expenditures Price Index edged up 0.1%, or 0.06% before rounding, last month after increasing 0.3% in October, the Commerce Department's Bureau of ​Economic Analysis said. PCE inflation was restrained by a 7.9% drop in gasoline prices. Oil prices in November marked their first monthly drop since June as Middle East producers pressed ahead with crude exports despite the ongoing conflict. Food prices increased 0.4% for a second straight month in November. In the 12 months through November, PCE inflation advanced 3.8% after rising 3.9% in October. Excluding the volatile food and energy components, the PCE Price Index climbed 0.2% last month, in line with expectations, after increasing 0.3% in October. Before rounding, the so-called core PCE inflation rose 0.246%. \"From a distance, the inflation data do not look bad,\" said Stephen Stanley, chief US economist at Santander US Capital Markets. \"On closer examination, however, the data are not good. One might say that we escaped by the skin of ‌our teeth.\" Core PCE inflation was tempered by a 0.6% decline in the prices of long-lasting ⁠manufactured goods after they rose 0.4% in October. Durable goods prices were depressed by drops in the costs of automobiles and parts as well as recreational goods and vehicles. But prices of other durable goods shot up 1.4%. The cost of services increased 0.3% for a second consecutive month amid rises in the prices of housing and utilities, as well as transportation services, including airfares, ⁠which rebounded 0.8%. The cost of services at restaurants, bars, motels and hotels jumped 0.8%. Prices for recreation services rose 0.5%. The cost of financial services and insurance also increased, as did other services. Core PCE inflation increased 3.4% year-on-year in November, the largest gain since November 2023, after advancing 3.3% in October. It was running at a 3.7% annualized pace in the last three months. The US central bank tracks the PCE price measures for its 2% inflation target. Financial markets saw an 85.0% chance of a quarter-point rate hike at the Fed's January ​26-27 ​policy meeting from the current 4.00%-4.25% range, CME's FedWatch tool showed. The Fed raised its benchmark overnight interest rate twice this year. Economists attributed ​some of the stickiness in core inflation to businesses not passing on lower energy costs ‌to consumers. \"The data in hand do not offer evidence that inflation is returning to target at sufficient speed,\" said Pooja Sriram, an economist at Barclays. ... Despite inflation raising the cost of living and eroding confidence in the economy, consumers continued to spend, in part thanks to the retreat in gasoline prices. Consumer spending, which accounts for more than two-thirds of economic activity, rose 0.4% last month after gaining 0.2% in October, the BEA said. Spending, which has been supported by a stable labor market and earlier stock market gains, increased 0.3% after adjusting for inflation. So-called real consumer spending dipped 0.1% in October. Economists expect a moderation in the fourth quarter, reflecting the fading boost from generous tax refunds earlier this year, a tech-led stock market selloff and the need by households to beef up savings. Personal income increased 0.3% after surging 0.8% in October. Income at households' ‌disposal after accounting for inflation and taxes rose 0.3% after increasing 0.5% in October. Consumers saved less and tapped their nest eggs. The ​saving rate eased to 4.2% from 4.3% in October. \"Consumers are still spending, but they have ... The anticipated slowdown in spending will curb economic growth in the fourth quarter. That ​was reinforced by a separate report from the Commerce Department's Census Bureau showing an unexpected 1.5% decline in November in non-defense capital goods orders excluding aircraft, a closely watched proxy for business spending. ‌These so-called core capital goods orders surged 1.1% in October. ... New home sales plunged 11.1% to a seasonally adjusted annualized rate of 562,000 units in November, the lowest level since September 2022, the Census Bureau ​said in a third report. The economy grew at a 4.3% rate in the third quarter, the BEA confirmed in a fourth report."
+   },
+   {
+    "title": "Underlying Inflation Rate Runs at a 3.6% Pace, Up From 2.0% Over the Summer, as Gasoline Cools – Cedar Global Markets",
+    "url": "https://cedarglobalmarkets.com/2026/12/27/underlying-inflation-rate-speeds-up/",
+    "source": "cedarglobalmarkets.com",
+    "published": "",
+    "excerpt": "Airline fares, a service where fuel is a large cost, were 25.0% higher in November than in December ... Shelter, the largest single item in the index, rose at a 4.5% annual rate in the latest three months, up from 2.1% in the three months through August."
+   },
+   {
+    "title": "U.S. PCE Inflation Reaches 3.8% Year Over Year in November – Trading Watch",
+    "url": "https://trading.watch/u-s-pce-inflation-reaches-3-8-year-over-year-in-november/",
+    "source": "trading.watch",
+    "published": "",
+    "excerpt": "Th ... Bureau of Economic Analysis reported on December 23 that the Personal Consumption Expenditures Price Index increased 0.1% in November and 3.8% compared with November 2025. ... Personal income increased 0.3%, while consumer spending increased 0.4%."
+   }
+  ],
+  "text": "[1] Falling gas prices help ease inflation as annual rate drops to 3.8% | 13wmaz.com (13wmaz.com)\nLower gas prices helped slow inflation last month, according to the Commerce Department. Annual inflation fell from 3.9% to 3.8%, offering some relief Author: 13wmaz.com Published: 10:55 AM EST December 27, 2026 Updated: 10:55 AM EST December 27,\n\n[2] The Week: America Grows 4.3%, a Truce Runs to July, Britain Slows (througheconomics.substack.com)\n. ... Households noticed. The Conference Board’s consumer confidence index fell 10.2 points to 92.2 in December, from 102.4 in November (Conference Board; AP, via Fast Company). Their wallets have not followed yet. Consumer spending rose 0.4% in\n\n[3] Federal Reserve takes its fight against inflation into 2027 - Latest News (hurriyetdailynews.com)\nThe central bank is grappling with stubbornly high inflation. Every measure has put the rate of inflation above 3 percent, and the central bank has a long way to go to cool inflation ... Raising its benchmark interest rate is one of the tools it can use.\n\n[4] Core PCE Hits 3.4%, Dollar Slips and Dow Reclaims 50,000 (fedandmarkets.com)\nConsumer confidence dropped more than 10 points in December to 92.2, far below forecasts. Durable goods orders, which track big-ticket items like machinery and appliances, fell 1.6% in November. New home sales dropped 11% to an annual pace of 562,000, the\n\n[5] Strong on paper. Expensive in fact. (thethirdpocket.beehiiv.com)\nVisa's holiday spending measure put total spending up 5% over last year, after 2.5% a year earlier. Online sales rose 9.8%, against 3.5%. In-store spending rose 3.2% and still carried more than 70% of the total. Consumer prices are up 3.7% over the year,\n\n[6] Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - Los Angeles Times (latimes.com)\nSeparately, ... economy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. ... Private investment (excluding housing) surged at a 15.4% rate, reflecting a boom in artificial intelligence.\n\n[7] Charles Schwab Warns Stock Market Investors to Expect Less in 2027 - Summa Money (summamoney.com)\nChris Ferrarone, head of equity research and strategy at Schwab, sees an ideal scenario where inflation falls while companies continue growing ... Ferrarone’s biggest concern is mild stagflation, where economic growth slows while inflation remains high.\n\n[8] Gasoline tempers monthly US PCE inflation, but price pressures remain elevated (finance.yahoo.com)\nWASHINGTON, Dec 23 (Reuters) - Monthly US inflation slowed as expected in November against the backdrop of lower energy costs, but underlying price pressures persisted, bolstering financial market expectations that the Federal Reserve would raise interest rates again in January. The respite from higher gasoline prices helped households boost spending heading into the holiday season last month, the report from the Commerce Department on Wednesday showed. Resilient consumer spending ‌and businesses aggressively investing in AI are keeping inflation elevated. \"Given the continued upward push for …\n\n[9] Underlying Inflation Rate Runs at a 3.6% Pace, Up From 2.0% Over the Summer, as Gasoline Cools – Cedar Global Markets (cedarglobalmarkets.com)\nAirline fares, a service where fuel is a large cost, were 25.0% higher in November than in December ... Shelter, the largest single item in the index, rose at a 4.5% annual rate in the latest three months, up from 2.1% in the three months through August.\n\n[10] U.S. PCE Inflation Reaches 3.8% Year Over Year in November – Trading Watch (trading.watch)\nTh ... Bureau of Economic Analysis reported on December 23 that the Personal Consumption Expenditures Price Index increased 0.1% in November and 3.8% compared with November 2025. ... Personal income increased 0.3%, while consumer spending increased 0.4%.",
+  "hash": "2cba7227e4e6376358ed68fb97743b9357c140af7ab5c02cd1952c80e82b7113",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 27, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-28T01:05:03+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "U.S. flexes muscle near Cuba, and a nor’easter threatens holiday travel: Weekend Rundown",
+    "url": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-27-rcna616374",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "A passenger on a nearby cruise ship captured video of the ... “The movement of U.S. forces in support of training and exercises around the world is a routine part of maintaining military readiness,” a Pentagon official said when asked about the photos."
+   },
+   {
+    "title": "Democrats, poised to control Congress, pledge to check Trump on Cuba",
+    "url": "https://www.washingtonpost.com/politics/2026/12/27/democrats-poised-control-congress-pledge-check-trump-cuba/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Democrats, poised to take over Congress next Sunday with big majorities in both chambers, are already threatening challenges to President Donald Trump’s war powers — and insisting that they must be consulted if he is considering a preemptive attack on Cuba. The dozens of members and members-elect of Congress issuing statements in recent days illustrate the challenges Trump will face fresh on the heels of a midterms GOP wipeout that was fueled in part by deep frustration among Americans with the Iran war. “Instead of listening to the voters, Donald Trump is poised to illegally attack yet another neighbor,” Sen. Raphael"
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/27",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Exclusive: Trump warns chip bill could lead to World War III ... The White House is warning Republican members of Congress that legislation restricting chip exports could lead to World War III, according to the full text of a message sent on President Trump's behalf over the holidays and obtained by Axios. - The message warns that the legislation makes a Chinese attack on Taiwan \"inevitable,\" asserts that the island is part of China and calls for an emergency meeting with members of the House and Senate. - \"Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?\" the message says. Why it matters: Trump is blaming Congress for the prospect of a Chinese attack on Taiwan while appearing to embrace Beijing's claim to sovereignty over the island — a departure from longstanding U.S. policy. ... President Trump on Sunday said he will not sign an export control bill aimed at China, just days after saying that he would. - But he did not say he plans to veto the bill, which means it would still become law."
+   },
+   {
+    "title": "Live updates: US raises pressure on Cuba, Democrats prepare to take control in Congress",
+    "url": "https://thehill.com/homenews/administration/6302864-live-updates-us-raises-pressure-on-cuba-democrats-prepare-to-take-control-in-congress/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "Incoming Senate Armed Services Committee Chair Jack Reed (D-R.I.) ... Ruben Gallego (Ariz.) and Andy Kim issued similar warnings. ... Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) will face the challenge of keeping his caucus unified as"
+   },
+   {
+    "title": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba : NPR",
+    "url": "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "More recently, the ... to win the AI race, the U.S. needs to be limiting these critical pieces of technology. On the other side, Commerce Secretary Howard Lutnick, who recently testified in Congress, has been more open to sharing chips with China."
+   },
+   {
+    "title": "Trump's Epstein veto signals broader fight over executive power",
+    "url": "https://www.washingtonpost.com/national-security/2026/12/27/new-epstein-files-law-could-turn-into-test-executive-privilege/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "In his message rejecting legislation to release more documents about disgraced financier Jeffrey Epstein, President Donald Trump broadly reasserted claims of executive privilege that would insulate him — and his successors — from virtually any congressional oversight — and even certain new laws. Trump wrote to lawmakers that they could not compel him, even by law, to disclose executive branch records or law enforcement documents and that his ability to withhold communications from the public and even other branches of government existed “without limitation,” especially concerning “National Security information.” “Congress cannot use legislation to abrogate the President’s authority to control the dissemination and"
+   },
+   {
+    "title": "December 27, 2026",
+    "url": "https://politicalwire.com/2026/12/27/",
+    "source": "politicalwire.com",
+    "published": "",
+    "excerpt": "## Reversing ... “Speaker-designate Hakeem Jeffries (D-NY) announced Sunday that Democrats’ first order of business in the new Congress will be to reverse Medicaid cuts made under President Donald ... ’s ‘One Big Beautiful bill,'” Politico reports."
+   },
+   {
+    "title": "Weekend Political Roundup: Cuba Tensions, Russia Threats, Healthcare and California Rail Debate - Benzinga",
+    "url": "https://www.benzinga.com/news/politics/26/12/64442368/weekend-political-news-cuba-russia-healthcare-california-rail",
+    "source": "benzinga.com",
+    "published": "",
+    "excerpt": "## Bernie Sanders Demands Universal Health Care, Paid Family Leave, Childhood Poverty Change Sanders called for universal health care, guaranteed paid family and medical leave, and stronger action against childhood poverty. As the U.S. approaches 2027, he"
+   },
+   {
+    "title": "Hobbled at home, Trump focuses on foreign policy. He'll face hurdles there, too - Los Angeles Times",
+    "url": "https://www.latimes.com/politics/story/2026-12-27/trump-focuses-on-foreign-policy",
+    "source": "latimes.com",
+    "published": "",
+    "excerpt": "WASHINGTON — A lame duck president facing an opposition Congress can rarely get big things done in ... But on foreign policy, presidents can often act without asking Congress for approval — and in that domain, President Trump has an ambitious wish list."
+   },
+   {
+    "title": "Bipartisan War Powers Warnings Follow Cuba Deployments | SecureResearch US Politics Brief - Dec 27, 2026",
+    "url": "https://secureresearch.com/politics/2026-12-27.html",
+    "source": "secureresearch.com",
+    "published": "",
+    "excerpt": "Farm bill enacted. The President signed a farm policy bill that permits year-round sales of 15% ethanol fuel and revises numerous agricultural programs for the first time since 2018. He also signed an executive order that, according to Stateline, undercuts"
+   }
+  ],
+  "text": "[1] U.S. flexes muscle near Cuba, and a nor’easter threatens holiday travel: Weekend Rundown (nbcnews.com)\nA passenger on a nearby cruise ship captured video of the ... “The movement of U.S. forces in support of training and exercises around the world is a routine part of maintaining military readiness,” a Pentagon official said when asked about the photos.\n\n[2] Democrats, poised to control Congress, pledge to check Trump on Cuba (washingtonpost.com)\nDemocrats, poised to take over Congress next Sunday with big majorities in both chambers, are already threatening challenges to President Donald Trump’s war powers — and insisting that they must be consulted if he is considering a preemptive attack on Cuba. The dozens of members and members-elect of Congress issuing statements in recent days illustrate the challenges Trump will face fresh on the heels of a midterms GOP wipeout that was fueled in part by deep frustration among Americans with the Iran war. “Instead of listening to the voters, Donald Trump is poised to illegally attack yet …\n\n[3] Politics & Policy - Axios (axios.com)\n## Exclusive: Trump warns chip bill could lead to World War III ... The White House is warning Republican members of Congress that legislation restricting chip exports could lead to World War III, according to the full text of a message sent on President Trump's behalf over the holidays and obtained by Axios. - The message warns that the legislation makes a Chinese attack on Taiwan \"inevitable,\" asserts that the island is part of China and calls for an emergency meeting with members of the House and Senate. - \"Why do we want to pick a fight with China, a fight that could end up, literally, in …\n\n[4] Live updates: US raises pressure on Cuba, Democrats prepare to take control in Congress (thehill.com)\nIncoming Senate Armed Services Committee Chair Jack Reed (D-R.I.) ... Ruben Gallego (Ariz.) and Andy Kim issued similar warnings. ... Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) will face the challenge of keeping his caucus unified as\n\n[5] Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba : NPR (npr.org)\nMore recently, the ... to win the AI race, the U.S. needs to be limiting these critical pieces of technology. On the other side, Commerce Secretary Howard Lutnick, who recently testified in Congress, has been more open to sharing chips with China.\n\n[6] Trump's Epstein veto signals broader fight over executive power (washingtonpost.com)\nIn his message rejecting legislation to release more documents about disgraced financier Jeffrey Epstein, President Donald Trump broadly reasserted claims of executive privilege that would insulate him — and his successors — from virtually any congressional oversight — and even certain new laws. Trump wrote to lawmakers that they could not compel him, even by law, to disclose executive branch records or law enforcement documents and that his ability to withhold communications from the public and even other branches of government existed “without limitation,” especially concerning “National …\n\n[7] December 27, 2026 (politicalwire.com)\n## Reversing ... “Speaker-designate Hakeem Jeffries (D-NY) announced Sunday that Democrats’ first order of business in the new Congress will be to reverse Medicaid cuts made under President Donald ... ’s ‘One Big Beautiful bill,'” Politico reports.\n\n[8] Weekend Political Roundup: Cuba Tensions, Russia Threats, Healthcare and California Rail Debate - Benzinga (benzinga.com)\n## Bernie Sanders Demands Universal Health Care, Paid Family Leave, Childhood Poverty Change Sanders called for universal health care, guaranteed paid family and medical leave, and stronger action against childhood poverty. As the U.S. approaches 2027, he\n\n[9] Hobbled at home, Trump focuses on foreign policy. He'll face hurdles there, too - Los Angeles Times (latimes.com)\nWASHINGTON — A lame duck president facing an opposition Congress can rarely get big things done in ... But on foreign policy, presidents can often act without asking Congress for approval — and in that domain, President Trump has an ambitious wish list.\n\n[10] Bipartisan War Powers Warnings Follow Cuba Deployments | SecureResearch US Politics Brief - Dec 27, 2026 (secureresearch.com)\nFarm bill enacted. The President signed a farm policy bill that permits year-round sales of 15% ethanol fuel and revises numerous agricultural programs for the first time since 2018. He also signed an executive order that, according to Stateline, undercuts",
+  "hash": "2608f406013f7878e3500d502f5bc311f78a9c1e2833c783ce3f7592b8d69fbd",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 27, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-28T01:05:14+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Frank Ocean Shares New Christmas Song With Taylor Russell",
+    "url": "https://www.rollingstone.com/music/music-news/frank-ocean-new-christmas-song-taylor-russell-1235683622/",
+    "source": "rollingstone.com",
+    "published": "",
+    "excerpt": "The track, which as of this writing doesn’t have a title, is a delicate, melancholy Christmas song, with ... Sources with knowledge of the matter confirmed to Rolling Stone that the voice at the beginning of the record belongs to actress Taylor Russell."
+   },
+   {
+    "title": "Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years",
+    "url": "https://variety.com/2026/music/news/frank-ocean-surprise-drop-new-song-1236981690/",
+    "source": "variety.com",
+    "published": "",
+    "excerpt": "It wasn’t a full-length album and feature film dropping on Christmas Day, as had been widely (if dubiously) rumored, but Frank Ocean did drop his first new music in six years in the wee hours of the holiday weekend. Posted early Sunday on his “Blonded”"
+   },
+   {
+    "title": "December 27, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/27/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "### Is 'Harry Potter and the Philosopher's Stone' airing a new episode tonight on HBO? By Josh Sorokach • Dec. 27, 2026, 2:30 p.m. ET The first two episodes are now streaming on HBO Max. ... The popular Netflix Scandi-noir returns with more drama"
+   },
+   {
+    "title": "December 27, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/27/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### Scott Disick and Kanye West’s names left off famed Kardashian-Jenner gingerbread house — but Tristan Thompson makes the cut December 27, 2026 | 7:06pm Kendall Jenner's boyfriend, Jacob Elordi, also made the cut this year. ... ### ‘Making the"
+   },
+   {
+    "title": "Film News Today — December 27, 2026 — FilmNews.net",
+    "url": "https://filmnews.net/news/daily-signal-20261227",
+    "source": "filmnews.net",
+    "published": "",
+    "excerpt": "Meanwhile, Aaron Taylor-Johnson is talking about the intense process of getting into character for his latest movie 'Werwulf', which involved a grueling 4-hour prosthetic application process and a staggering amount of blood. ... Today's signal: • Jamie"
+   },
+   {
+    "title": "Entertainment News: Latest Bollywood and Hollywood News, Celebrity News, Latest Movie News - ETV Bharat",
+    "url": "https://www.etvbharat.com/en/!entertainment",
+    "source": "etvbharat.com",
+    "published": "",
+    "excerpt": "King Box Office Collection Day 4: Shah Rukh Khan Starrer Crosses Rs 150 Cr India Net, Eyes Rs 300 Cr Worldwide December 27, 2026 at 9:03 PM IST ... Shah Rukh Khan Applauds Suhana's Hard Work In King, Shares Glimpse Of Her Action Training ... Shah"
+   },
+   {
+    "title": "Frank Ocean new song revealed on Instagram with Taylor Russell cameo",
+    "url": "https://www.usatoday.com/story/entertainment/music/2026/12/27/frank-ocean-new-song-taylor-russell/93387265007/",
+    "source": "usatoday.com",
+    "published": "",
+    "excerpt": "The voice was credited only as \"Taylor\" in Ocean's Instagram caption, but Rolling ... Ocean's track has not been released on music platforms and is currently only available through his Instagram post. The song's title was also not immediately clear."
+   },
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "## Sayli Kamble Patil and Ashish Kulkarni win ‘Indian Idol Legends Return’ IANS | ... Mumbai, Dec 27 (IANS) Contestants Sayli Kamble Patil and Ashish Kulkarni have emerged as the winning duo in the singing reality show ‘Indian Idol Legends Return’."
+   },
+   {
+    "title": "Entertainment News | The Brief",
+    "url": "https://www.thebrief.news/en/standard/category/entertainment",
+    "source": "thebrief.news",
+    "published": "",
+    "excerpt": "## Bing Crosby Returns to No. 1 on the Billboard 200 With 'Ultimate Christmas' Bing Crosby's compilation Ultimate Christmas has reached No. 1 on the Billboard 200, his first chart-topper since 1958, according to Rolling Stone citing Billboard. The album debuted at No. 2 before rising to the top, with most of its weekly units coming from streaming. ... Ye, formerly Kanye West, shared a nearly three-minute wedding video with Bianca Censori on Sunday, December 27, captioned \"Our Wedding.\""
+   },
+   {
+    "title": "Frank Ocean Debuts New Song | Pitchfork",
+    "url": "https://pitchfork.com/story/frank-ocean-debuts-new-song/",
+    "source": "pitchfork.com",
+    "published": "",
+    "excerpt": "Frank Ocean made a quiet return to music early Sunday morning, premiering a new song on Instagram. The sparse Christmas-themed track, which features Ocean singing over an acoustic guitar and a guest appearance from actress Taylor Russell, is currently"
+   }
+  ],
+  "text": "[1] Frank Ocean Shares New Christmas Song With Taylor Russell (rollingstone.com)\nThe track, which as of this writing doesn’t have a title, is a delicate, melancholy Christmas song, with ... Sources with knowledge of the matter confirmed to Rolling Stone that the voice at the beginning of the record belongs to actress Taylor Russell.\n\n[2] Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years (variety.com)\nIt wasn’t a full-length album and feature film dropping on Christmas Day, as had been widely (if dubiously) rumored, but Frank Ocean did drop his first new music in six years in the wee hours of the holiday weekend. Posted early Sunday on his “Blonded”\n\n[3] December 27, 2026 | News Headlines | Decider (decider.com)\n### Is 'Harry Potter and the Philosopher's Stone' airing a new episode tonight on HBO? By Josh Sorokach • Dec. 27, 2026, 2:30 p.m. ET The first two episodes are now streaming on HBO Max. ... The popular Netflix Scandi-noir returns with more drama\n\n[4] December 27, 2026 | News Headlines | Page Six (pagesix.com)\n### Scott Disick and Kanye West’s names left off famed Kardashian-Jenner gingerbread house — but Tristan Thompson makes the cut December 27, 2026 | 7:06pm Kendall Jenner's boyfriend, Jacob Elordi, also made the cut this year. ... ### ‘Making the\n\n[5] Film News Today — December 27, 2026 — FilmNews.net (filmnews.net)\nMeanwhile, Aaron Taylor-Johnson is talking about the intense process of getting into character for his latest movie 'Werwulf', which involved a grueling 4-hour prosthetic application process and a staggering amount of blood. ... Today's signal: • Jamie\n\n[6] Entertainment News: Latest Bollywood and Hollywood News, Celebrity News, Latest Movie News - ETV Bharat (etvbharat.com)\nKing Box Office Collection Day 4: Shah Rukh Khan Starrer Crosses Rs 150 Cr India Net, Eyes Rs 300 Cr Worldwide December 27, 2026 at 9:03 PM IST ... Shah Rukh Khan Applauds Suhana's Hard Work In King, Shares Glimpse Of Her Action Training ... Shah\n\n[7] Frank Ocean new song revealed on Instagram with Taylor Russell cameo (usatoday.com)\nThe voice was credited only as \"Taylor\" in Ocean's Instagram caption, but Rolling ... Ocean's track has not been released on music platforms and is currently only available through his Instagram post. The song's title was also not immediately clear.\n\n[8] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\n## Sayli Kamble Patil and Ashish Kulkarni win ‘Indian Idol Legends Return’ IANS | ... Mumbai, Dec 27 (IANS) Contestants Sayli Kamble Patil and Ashish Kulkarni have emerged as the winning duo in the singing reality show ‘Indian Idol Legends Return’.\n\n[9] Entertainment News | The Brief (thebrief.news)\n## Bing Crosby Returns to No. 1 on the Billboard 200 With 'Ultimate Christmas' Bing Crosby's compilation Ultimate Christmas has reached No. 1 on the Billboard 200, his first chart-topper since 1958, according to Rolling Stone citing Billboard. The album debuted at No. 2 before rising to the top, with most of its weekly units coming from streaming. ... Ye, formerly Kanye West, shared a nearly three-minute wedding video with Bianca Censori on Sunday, December 27, captioned \"Our Wedding.\"\n\n[10] Frank Ocean Debuts New Song | Pitchfork (pitchfork.com)\nFrank Ocean made a quiet return to music early Sunday morning, premiering a new song on Instagram. The sparse Christmas-themed track, which features Ocean singing over an acoustic guitar and a guest appearance from actress Taylor Russell, is currently",
+  "hash": "4fdd7b6581cdc1e1e3e26ba637e763b9370723593f2b6d5db243e53ebe483d5a",
+  "notes": []
+ }
+}
