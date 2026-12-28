@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-28T13:04:53+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 28, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-28T13:04:53+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2026/12/28",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Trump's Cuba strikes draw Republican cheers and rebukes ... ## Cuba denounces U.S. strikes as \"completely unjustified\" ... ## China, Russia condemn U.S. strikes on Cuba, pledge support for Havana ... ## Trump says he'll let chip export bill \"move"
+   },
+   {
+    "title": "The 7 things to know for Monday, December 28 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/28/7-things-know-monday-december-28/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The 7 ... # Catch up quickly: U.S. strikes on Cuba; coastal storm; how to do nothing Today’s seven most important and interesting stories. 1 minute ago By Izin Akhabau ## 1 President Donald Trump said the U.S. struck Cuban drone and missile sites."
+   },
+   {
+    "title": "The Hindu's Top news of the day for December 28, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/top-news-of-the-day-sheikh-hasina-denied-entry-into-bangladesh-us-hit-military-targets-in-cuba-and-more/article71865164.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion Taipei issued a rebuke against “false remarks” on ... President Donald Trump reportedly said new chip export controls by Washington will result in a Chinese invasion of Taiwan."
+   },
+   {
+    "title": "Up First briefing: U.S. strikes Cuba; Megaspeed; Eisenkot; Netanyahu : NPR",
+    "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "# U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers December 28, 2026 7:24 AM ET By Brittney Melton #### Strikes in Cuba, Charges Against Megaspeed, Israel’s Violent Protests President Trump said this morning that the United States had launched \"a precision strike\" on Cuba to \"eliminate\" the country's drone and missile program. Trump said the attack destroyed a military facility and a naval shipyard in Havana and warned that any retaliation would be met with greater military force. Cuba's ambassador to the United Nations condemned the attack as a violation of international law. ... - 🎧 The attack marks an extraordinary escalation in the Trump administration's months-long campaign against Cuba, NPR's Eyder Peralta tells Up First. An oil blockade and mounting U.S. sanctions have crippled the island's economy and left much of the country without power. Peralta describes the limited military operation as a serious warning shot to the Cuban government. A Havana resident he spoke with early this morning reported calm streets, but the extent of the damage remains unclear. This is a developing story. Prosecutors in Singapore brought two criminal charges today against Megaspeed, a cloud computing company accused of conspiring with another local firm to illegally transfer 576 computer servers containing Nvidia chips. Police valued the servers at nearly $162 million. Megaspeed, once the biggest buyer of Nvidia chips in Southeast Asia, is also under investigation in the U.S. for allegedly helping divert advanced chips to China. - 🎧 The investigations come at an uncomfortable time for Singapore, one of Asia's leading AI hubs, reporter Adam Hancock tells Up First. Prime Minister Lawrence Wong has said that enforcing U.S. export controls isn't Singapore's responsibility. Across Southeast Asia, there are concerns about how Washington's crackdown on chip exports and potential retaliation from China could affect the region's AI boom. Israel is struggling to contain another wave of violence following protests against its new government. Former Prime Minister Benjamin Netanyahu has called on his supporters to protest every weekend to bring down the government that ousted him. After a peaceful rally in Tel Aviv this weekend, thousands flooded a highway, lit bonfires and attacked police, leaving protesters and officers injured. Meanwhile, groups of Israelis have been attacking Arab bus drivers, who are Palestinian citizens of Israel, nearly every day. - 🎧 Netanyahu's campaign to bring down the government could backfire, a political scientist at Hebrew University tells NPR's Daniel Estrin. Though no Arab party is part of Israeli Prime Minister Gadi Eisenkot's coalition, anti-Arab incitement has made Arab lawmakers more determined to block a vote of no confidence. In response to the violence, Eisenkot's government has decided to enlist Israel's equivalent of the FBI, a government official not authorized to speak publicly tells NPR. The move could mean increased surveillance of far-right extremists, Estrin says."
+   },
+   {
+    "title": "Morning news brief : NPR",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "# Morning news brief December 28, 2026 4:49 AM ET Heard on Morning Edition ... P ... launched \"a precision strike\" against Cuba, Singapore charges Megaspeed over alleged transfers of AI chips, demonstrators protests against Israel's new prime minister."
+   },
+   {
+    "title": "Morning Edition for December 28, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6068343/morning-edition-for-december-28-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Trump says U.S. ... ### ... ### Nor'easter delays travel as millions head home after Christmas by Chandelis Duster less than 1 min ### Sudan accuses Ethiopia of civil war involvment, threatening regional stability by Kate Bartlett 2 min"
+   },
+   {
+    "title": "Asia | Financial Times",
+    "url": "https://www.ft.com/stream/1ce14256-65c6-3261-a16d-a45c974f1017",
+    "source": "ft.com",
+    "published": "",
+    "excerpt": "Bangladesh Bangladesh’s Sheikh Hasina blocked after attempting return ... Megaspeed Singapore charges Megaspeed over Nvidia chip transfers Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China"
+   },
+   {
+    "title": "Listen: Ceasefire in Lebanon begins | BBC World Service",
+    "url": "https://www.radio-ghana.org/podcasts/global-news-podcast",
+    "source": "radio-ghana.org",
+    "published": "",
+    "excerpt": "Published 28 Dec 2026 This episode of the BBC Global News Podcast covers major international developments, including Donald Trump's refusal to sign semiconductor export restrictions to China and the resulting potential for trade retaliation. The report"
+   },
+   {
+    "title": "Morning Briefing: Dec. 28, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Her appearance came after a series of announcements and postponements of her planned return ... Dhaka maintains that any attempt by Hasina to enter the country outside formal extradition proceedings would be illegal and has said she would be arrested immediately upon arrival. - Serbia’s student-backed candidate Radomir Saicic declares victory in presidential election Student-backed presidential candidate Radomir Saicic declared victory in Serbia’s snap presidential election Sunday amid low voter turnout and a boycott by the Serbian Progressive Party (SNS) led by former President Aleksandar Vucic. The civic group \"Students Win Again\" announced that its candidate, a 65-year-old chemistry professor and member of the Serbian Academy of Sciences and Arts, had secured 86.6% of the vote, according to its own data. The independent election watchdog CRTA projected Saicic to win 83.7% of the vote, followed by outgoing Interior Minister and Socialist Party of Serbia (SPS) leader Ivica Dacic with 9.2% and businessman Bogoljub Karic with 4%. Voter turnout was estimated at 33.2%, less than half the nearly 69% recorded in parliamentary elections two months ago. The final results have yet to be announced by the Republic Electoral Commission."
+   },
+   {
+    "title": "World News for December 28, 2026 — The Early Bulletin",
+    "url": "https://earlybulletin.com/edition/2026-12-28-world-news",
+    "source": "earlybulletin.com",
+    "published": "",
+    "excerpt": "### Cameroon detains concert organizers after crush ... ### Congo's confirmed Ebola cases pass 14,000 Congo’s Health Ministry said Sunday that it has recorded 14,001 confirmed Ebola cases, including 7,066 deaths, since the outbreak was declared in May."
+   }
+  ],
+  "text": "[1] Axios (axios.com)\n## Trump's Cuba strikes draw Republican cheers and rebukes ... ## Cuba denounces U.S. strikes as \"completely unjustified\" ... ## China, Russia condemn U.S. strikes on Cuba, pledge support for Havana ... ## Trump says he'll let chip export bill \"move\n\n[2] The 7 things to know for Monday, December 28 - The Washington Post (washingtonpost.com)\nThe 7 ... # Catch up quickly: U.S. strikes on Cuba; coastal storm; how to do nothing Today’s seven most important and interesting stories. 1 minute ago By Izin Akhabau ## 1 President Donald Trump said the U.S. struck Cuban drone and missile sites.\n\n[3] The Hindu's Top news of the day for December 28, 2026 - The Hindu (thehindu.com)\n#### Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion Taipei issued a rebuke against “false remarks” on ... President Donald Trump reportedly said new chip export controls by Washington will result in a Chinese invasion of Taiwan.\n\n[4] Up First briefing: U.S. strikes Cuba; Megaspeed; Eisenkot; Netanyahu : NPR (npr.org)\n# U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers December 28, 2026 7:24 AM ET By Brittney Melton #### Strikes in Cuba, Charges Against Megaspeed, Israel’s Violent Protests President Trump said this morning that the United States had launched \"a precision strike\" on Cuba to \"eliminate\" the country's drone and missile program. Trump said the attack destroyed a military facility and a naval shipyard in Havana and warned that any retaliation would be met with greater military force. Cuba's ambassador to the United Nations condemned the attack as a …\n\n[5] Morning news brief : NPR (npr.org)\n# Morning news brief December 28, 2026 4:49 AM ET Heard on Morning Edition ... P ... launched \"a precision strike\" against Cuba, Singapore charges Megaspeed over alleged transfers of AI chips, demonstrators protests against Israel's new prime minister.\n\n[6] Morning Edition for December 28, 2026 : NPR (npr.org)\n### Trump says U.S. ... ### ... ### Nor'easter delays travel as millions head home after Christmas by Chandelis Duster less than 1 min ### Sudan accuses Ethiopia of civil war involvment, threatening regional stability by Kate Bartlett 2 min\n\n[7] Asia | Financial Times (ft.com)\nBangladesh Bangladesh’s Sheikh Hasina blocked after attempting return ... Megaspeed Singapore charges Megaspeed over Nvidia chip transfers Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China\n\n[8] Listen: Ceasefire in Lebanon begins | BBC World Service (radio-ghana.org)\nPublished 28 Dec 2026 This episode of the BBC Global News Podcast covers major international developments, including Donald Trump's refusal to sign semiconductor export restrictions to China and the resulting potential for trade retaliation. The report\n\n[9] Morning Briefing: Dec. 28, 2026 (aa.com.tr)\nHer appearance came after a series of announcements and postponements of her planned return ... Dhaka maintains that any attempt by Hasina to enter the country outside formal extradition proceedings would be illegal and has said she would be arrested immediately upon arrival. - Serbia’s student-backed candidate Radomir Saicic declares victory in presidential election Student-backed presidential candidate Radomir Saicic declared victory in Serbia’s snap presidential election Sunday amid low voter turnout and a boycott by the Serbian Progressive Party (SNS) led by former President Aleksandar …\n\n[10] World News for December 28, 2026 — The Early Bulletin (earlybulletin.com)\n### Cameroon detains concert organizers after crush ... ### Congo's confirmed Ebola cases pass 14,000 Congo’s Health Ministry said Sunday that it has recorded 14,001 confirmed Ebola cases, including 7,066 deaths, since the outbreak was declared in May.",
+  "hash": "bb4fc9e94615bf84eff60c67f93c23db597aa2c4951aa140330ac1507df3eaba",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 28, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-28T13:05:16+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "A look at the U.S. economy in 2026 : NPR",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "How did ... economy stack up? # A look at the U.S. economy in 2026 December 28, 2026 4:49 AM ET Heard on Morning Edition By Scott Horsley Leila Fadel 2026 was a year of low unemployment and high inflation. How did the U.S. economy stack up?"
+   },
+   {
+    "title": "US Core PCE Hits 3.4%: Why the Fed Still Has an Inflation Problem | Investing.com",
+    "url": "https://www.investing.com/analysis/us-core-pce-hits-34-why-the-fed-still-has-an-inflation-problem-200694322",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "When demand remains firm, businesses may have greater capacity to maintain higher prices, particularly in ... That does not mean stronger consumption automatically causes inflation. Supply conditions, wages, productivity and competition also matter."
+   },
+   {
+    "title": "Treasury yields are slightly lower as traders return from holidays",
+    "url": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Treasury yields were slightly lower early Monday as traders return from ... The benchmark 10-year Treasury Add To Watchlist yield was around 1 basis point lower at 5.0175% at 3:30 a.m. ET, but remained on track for its sharpest annual rise since 2022."
+   },
+   {
+    "title": "December 28 | Fed Weekly: U.S. Core PCE Inflation Rises to 3.4%, Lifting Expectations of a January Rate Hike · Goodman Macro",
+    "url": "https://www.goodman-macro.com/en/articles/20261228-fed/",
+    "source": "goodman-macro.com",
+    "published": "",
+    "excerpt": "On December 23, 2026, the U.S. Bureau of Economic Analysis reported that the personal consumption ... That day, interest rate futures markets put the probability of a Federal Reserve rate hike of at least 25 basis points in January 2027 at 85%."
+   },
+   {
+    "title": "Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front. | The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/28/forget-trumpflation-fed-chair-kevin-warsh-and-wall-street-have-new-worry-on-inflation-front/",
+    "source": "fool.com",
+    "published": "",
+    "excerpt": "17, the BLS reported that the Import Price Index for Computer and Electronic Product Manufacturing rose to 84.7. That's the highest reading in 16 years and an 18% increase since the start of 2026. The AI build-out has reversed a two-decade downtrend in"
+   },
+   {
+    "title": "Up week behind us, U.S. consumer buys while worrying - Inderes",
+    "url": "https://www.inderes.dk/en/articles/up-week-behind-us-us-consumer-buys-while-worrying",
+    "source": "inderes.dk",
+    "published": "",
+    "excerpt": "New home sales plunged 11.1% to their lowest level since September 2022. Durable goods orders also contracted by 1.6%, clearly more than expected. The real puzzle of the week was consumer confidence. The Conference Board index dropped by 10.2 points in December to 92.2, even though the equivalent University of Michigan gauge had just risen. ... According to the article, early in the year executives expected to raise their prices by 3.6% ... For next year, increases of 4.4% are expected, compared with ~2% before the pandemic."
+   },
+   {
+    "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip : NPR",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "the ... . Revised figures show consumer spending was not quite as strong during that quarter as we thought, but higher business investment and exports made up for that. So the overall GDP growth figure was the same. Ayers expects to see somewhat slower"
+   },
+   {
+    "title": "Sticky US PCE Inflation Points to More Rate Hikes: How to Position for 2027 | FSM Global",
+    "url": "https://fsm.global/sg/article/rcms415040",
+    "source": "fsm.global",
+    "published": "",
+    "excerpt": "Food inflation rose to 2.3% YoY from 1.9% in October, and adverse weather could add to the pressure. A very strong El Niño is raising the risk of adverse weather and weaker harvests in key agricultural-producing regions. Any resulting supply disruptions"
+   },
+   {
+    "title": "US annual core inflation has picked up, and fuel’s estimated first effect is not enough to explain the autumn rise — Eigen Radar",
+    "url": "https://eigenradar.com/en/analysis/2026-12-27-economics-markets-us-core-inflation/full/",
+    "source": "eigenradar.com",
+    "published": "",
+    "excerpt": "Economics & Markets· Published: 28 December 2026· Information as of 27 December 2026 ... So the three-month rise in core prices grew by 0.36 points while fuel’s estimated contribution shrank by 0.01–0.03 points. ... The flat-price scenario may therefore"
+   },
+   {
+    "title": "Climate-driven food inflation lifts grocery costs | Adalytica",
+    "url": "https://adalytica.com/news/climate-food-inflation-grocery-costs-38cefd52",
+    "source": "adalytica.com",
+    "published": "",
+    "excerpt": "Even as headline consumer prices are forecast to edge up only 0.6% in December, the underlying pressure is building in the supply chain: broad producer prices are seen rising 1.97% in December, while retail food costs are expected to keep climbing as"
+   }
+  ],
+  "text": "[1] A look at the U.S. economy in 2026 : NPR (npr.org)\nHow did ... economy stack up? # A look at the U.S. economy in 2026 December 28, 2026 4:49 AM ET Heard on Morning Edition By Scott Horsley Leila Fadel 2026 was a year of low unemployment and high inflation. How did the U.S. economy stack up?\n\n[2] US Core PCE Hits 3.4%: Why the Fed Still Has an Inflation Problem | Investing.com (investing.com)\nWhen demand remains firm, businesses may have greater capacity to maintain higher prices, particularly in ... That does not mean stronger consumption automatically causes inflation. Supply conditions, wages, productivity and competition also matter.\n\n[3] Treasury yields are slightly lower as traders return from holidays (cnbc.com)\nTreasury yields were slightly lower early Monday as traders return from ... The benchmark 10-year Treasury Add To Watchlist yield was around 1 basis point lower at 5.0175% at 3:30 a.m. ET, but remained on track for its sharpest annual rise since 2022.\n\n[4] December 28 | Fed Weekly: U.S. Core PCE Inflation Rises to 3.4%, Lifting Expectations of a January Rate Hike · Goodman Macro (goodman-macro.com)\nOn December 23, 2026, the U.S. Bureau of Economic Analysis reported that the personal consumption ... That day, interest rate futures markets put the probability of a Federal Reserve rate hike of at least 25 basis points in January 2027 at 85%.\n\n[5] Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front. | The Motley Fool (fool.com)\n17, the BLS reported that the Import Price Index for Computer and Electronic Product Manufacturing rose to 84.7. That's the highest reading in 16 years and an 18% increase since the start of 2026. The AI build-out has reversed a two-decade downtrend in\n\n[6] Up week behind us, U.S. consumer buys while worrying - Inderes (inderes.dk)\nNew home sales plunged 11.1% to their lowest level since September 2022. Durable goods orders also contracted by 1.6%, clearly more than expected. The real puzzle of the week was consumer confidence. The Conference Board index dropped by 10.2 points in December to 92.2, even though the equivalent University of Michigan gauge had just risen. ... According to the article, early in the year executives expected to raise their prices by 3.6% ... For next year, increases of 4.4% are expected, compared with ~2% before the pandemic.\n\n[7] Despite higher inflation than expected, experts say economy is growing at healthy clip : NPR (npr.org)\nthe ... . Revised figures show consumer spending was not quite as strong during that quarter as we thought, but higher business investment and exports made up for that. So the overall GDP growth figure was the same. Ayers expects to see somewhat slower\n\n[8] Sticky US PCE Inflation Points to More Rate Hikes: How to Position for 2027 | FSM Global (fsm.global)\nFood inflation rose to 2.3% YoY from 1.9% in October, and adverse weather could add to the pressure. A very strong El Niño is raising the risk of adverse weather and weaker harvests in key agricultural-producing regions. Any resulting supply disruptions\n\n[9] US annual core inflation has picked up, and fuel’s estimated first effect is not enough to explain the autumn rise — Eigen Radar (eigenradar.com)\nEconomics & Markets· Published: 28 December 2026· Information as of 27 December 2026 ... So the three-month rise in core prices grew by 0.36 points while fuel’s estimated contribution shrank by 0.01–0.03 points. ... The flat-price scenario may therefore\n\n[10] Climate-driven food inflation lifts grocery costs | Adalytica (adalytica.com)\nEven as headline consumer prices are forecast to edge up only 0.6% in December, the underlying pressure is building in the supply chain: broad producer prices are seen rising 1.97% in December, while retail food costs are expected to keep climbing as",
+  "hash": "5c03e62f26e41da3f05f584e80da7e1cb06bafbf1a0152bb4d630b2f7f5d8ac5",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 28, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-28T13:05:26+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/28",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "Several Cuban-American politicians celebrated the Trump administration's strikes on Havana early Monday morning, with some hailing the operation as a national security success story. - But some Republicans immediately criticized the attack as unnecessary and unauthorized. Why it matters: The strikes were limited in scope, but still prompted fiery, bipartisan reactions — both for and against action. ... ## Exclusive: Trump warns chip bill could lead to World War III ... The White House is warning Republican members of Congress that legislation restricting chip exports could lead to World War III, according to the full text of a message sent on President Trump's behalf over the holidays and obtained by Axios. - The message warns that the legislation makes a Chinese attack on Taiwan \"inevitable,\" asserts that the island is part of China and calls for an emergency meeting with members of the House and Senate. - \"Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?\" the message says. Why it matters: Trump is blaming Congress for the prospect of a Chinese attack on Taiwan while appearing to embrace Beijing's claim to sovereignty over the island — a departure from longstanding U.S. policy. ... ## Trump says he'll let chip export bill \"move forward\" but won't sign it ... President Trump on Sunday said he will not sign an export control bill aimed at China, just days after saying that he would. - But he did not say he plans to veto the bill, which means it would still become law. The big picture: The White House believes that the legislation could lead to World War III, according to a message recently sent on Trump's behalf and obtained by Axios."
+   },
+   {
+    "title": "U.S. strikes Cuba and nor’easter threatens year-end travel: Morning Rundown",
+    "url": "https://www.nbcnews.com/news/us-news/us-military-strength-cuba-marco-rubio-big-decision-morning-rundown-rcna616556",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "The ... This weekend, U.S. lawmakers from both sides of the aisle urged Trump not to launch military action against Cuba, warning that an attack could be illegal without congressional approval and risk dragging the U.S. into another costly foreign war."
+   },
+   {
+    "title": "Emboldened congressional Democrats are eager to reshape the Supreme Court",
+    "url": "https://www.washingtonpost.com/politics/2026/12/28/emboldened-congressional-democrats-are-eager-reshape-supreme-court/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Sen. Richard Blumenthal (D-Connecticut) issued an ultimatum to the Supreme Court days before it heard a major case on the constitutionality of state bans on AR-15-style rifles in December: Overturn the laws and the court could be remade. In an emotional news conference, Blumenthal described the toll a gunman armed with an AR-15 exacted at Sandy Hook Elementary School in 2012, a tragedy that led to Connecticut’s prohibition of the rifles. He bluntly warned that striking down similar laws in about 12 states would galvanize a push in Congress to add justices to the high court or impose term limits."
+   },
+   {
+    "title": "US Strikes Cuba on Ten-Month Anniversary of Iran War, a Day of Wind and Rain, and Feds Try to Remove Judge From Case About President’s DC Projects - Washingtonian",
+    "url": "https://washingtonian.com/2026/12/28/cuba-war-bad-weather-ana-reyes/",
+    "source": "washingtonian.com",
+    "published": "",
+    "excerpt": "(NYT) Trump said he’ll sign an executive order banning money transfers to Somalia, ... The source of that information is unclear, and the “White House did not respond to a request for more information on the order’s timeline or how it would be enforced.”"
+   },
+   {
+    "title": "Morning Edition for December 28, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6068343/morning-edition-for-december-28-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Poll: Americans' support for U.S. involvement in China-Taiwan conflict has dropped by Jan Camenzind Broomby ... ### SNAP and Medicaid changes could affect millions. What can the new Congress do? by Sequoia Carrillo 2 min #### SNAP and Medicaid"
+   },
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2026/12/28",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Democrats' new power over public school classrooms ... ## Exclusive: Trump warns chip bill could lead to World ... ## Trump says he'll let chip export bill \"move forward\" but won't sign it ... ## Trump vows to ban U.S. money transfers to Somalia"
+   },
+   {
+    "title": "The 7 things to know for Monday, December 28 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/28/7-things-know-monday-december-28/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The 7 ... # Catch up quickly: U.S. strikes on Cuba; coastal storm; how to do nothing Today’s seven most important and interesting stories. 1 minute ago By Izin Akhabau ## 1 President Donald Trump said the U.S. struck Cuban drone and missile sites."
+   },
+   {
+    "title": "What to know to start your day - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/28/what-know-start-your-day/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Later on, a Post analysis explored the consequences of last year’s huge ICE hiring push. At least two recruits have been accused of shootings during ICE operations since July. ... based on mutual benefit and respect and noninterference in each other’s"
+   },
+   {
+    "title": "Up First briefing: U.S. strikes Cuba; Megaspeed; Eisenkot; Netanyahu : NPR",
+    "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "sanctions have crippled the island's economy and left much of the country without power. Peralta describes the limited military operation as a serious warning shot to the Cuban government. A Havana resident he spoke with early this morning reported calm"
+   },
+   {
+    "title": "December 28, 2026 | News Headlines | New York Post",
+    "url": "https://nypost.com/2026/12/28/",
+    "source": "nypost.com",
+    "published": "",
+    "excerpt": "### Democrats torn by racial tensions in special ... Racial tensions have erupted in the race in Westchester County to succeed former state Senate Majority Leader Andrea Stewart-Cousins, the first Black woman to lead a New York legislative body."
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\nSeveral Cuban-American politicians celebrated the Trump administration's strikes on Havana early Monday morning, with some hailing the operation as a national security success story. - But some Republicans immediately criticized the attack as unnecessary and unauthorized. Why it matters: The strikes were limited in scope, but still prompted fiery, bipartisan reactions — both for and against action. ... ## Exclusive: Trump warns chip bill could lead to World War III ... The White House is warning Republican members of Congress that legislation restricting chip exports could lead to World War …\n\n[2] U.S. strikes Cuba and nor’easter threatens year-end travel: Morning Rundown (nbcnews.com)\nThe ... This weekend, U.S. lawmakers from both sides of the aisle urged Trump not to launch military action against Cuba, warning that an attack could be illegal without congressional approval and risk dragging the U.S. into another costly foreign war.\n\n[3] Emboldened congressional Democrats are eager to reshape the Supreme Court (washingtonpost.com)\nSen. Richard Blumenthal (D-Connecticut) issued an ultimatum to the Supreme Court days before it heard a major case on the constitutionality of state bans on AR-15-style rifles in December: Overturn the laws and the court could be remade. In an emotional news conference, Blumenthal described the toll a gunman armed with an AR-15 exacted at Sandy Hook Elementary School in 2012, a tragedy that led to Connecticut’s prohibition of the rifles. He bluntly warned that striking down similar laws in about 12 states would galvanize a push in Congress to add justices to the high court or impose term …\n\n[4] US Strikes Cuba on Ten-Month Anniversary of Iran War, a Day of Wind and Rain, and Feds Try to Remove Judge From Case About President’s DC Projects - Washingtonian (washingtonian.com)\n(NYT) Trump said he’ll sign an executive order banning money transfers to Somalia, ... The source of that information is unclear, and the “White House did not respond to a request for more information on the order’s timeline or how it would be enforced.”\n\n[5] Morning Edition for December 28, 2026 : NPR (npr.org)\n### Poll: Americans' support for U.S. involvement in China-Taiwan conflict has dropped by Jan Camenzind Broomby ... ### SNAP and Medicaid changes could affect millions. What can the new Congress do? by Sequoia Carrillo 2 min #### SNAP and Medicaid\n\n[6] Axios (axios.com)\n## Democrats' new power over public school classrooms ... ## Exclusive: Trump warns chip bill could lead to World ... ## Trump says he'll let chip export bill \"move forward\" but won't sign it ... ## Trump vows to ban U.S. money transfers to Somalia\n\n[7] The 7 things to know for Monday, December 28 - The Washington Post (washingtonpost.com)\nThe 7 ... # Catch up quickly: U.S. strikes on Cuba; coastal storm; how to do nothing Today’s seven most important and interesting stories. 1 minute ago By Izin Akhabau ## 1 President Donald Trump said the U.S. struck Cuban drone and missile sites.\n\n[8] What to know to start your day - The Washington Post (washingtonpost.com)\nLater on, a Post analysis explored the consequences of last year’s huge ICE hiring push. At least two recruits have been accused of shootings during ICE operations since July. ... based on mutual benefit and respect and noninterference in each other’s\n\n[9] Up First briefing: U.S. strikes Cuba; Megaspeed; Eisenkot; Netanyahu : NPR (npr.org)\nsanctions have crippled the island's economy and left much of the country without power. Peralta describes the limited military operation as a serious warning shot to the Cuban government. A Havana resident he spoke with early this morning reported calm\n\n[10] December 28, 2026 | News Headlines | New York Post (nypost.com)\n### Democrats torn by racial tensions in special ... Racial tensions have erupted in the race in Westchester County to succeed former state Senate Majority Leader Andrea Stewart-Cousins, the first Black woman to lead a New York legislative body.",
+  "hash": "804cb9316e72366fdbf8fb0ae9e272345ecc7925186ca98e1b799302c77969ee",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 28, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-28T13:05:35+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Latest Entertainment News | WBAL Baltimore News",
+    "url": "https://www.wbal.com/latest-entertainment-news",
+    "source": "wbal.com",
+    "published": "",
+    "excerpt": "### How Rosalía’s Grammy-nominated ‘Lux’ came together, from the people who made it happen - December 28, 2026 12:18 am| NEW YORK (AP) — The ... ### Pirates ace Paul Skenes and gymnast turned actress/influencer Livvy Dunne announce their engagement"
+   },
+   {
+    "title": "Frank Ocean returns with rare new song featuring Taylor Russell",
+    "url": "https://www.nme.com/news/music/frank-ocean-returns-with-rare-new-song-featuring-taylor-russell-3979948",
+    "source": "nme.com",
+    "published": "",
+    "excerpt": "By Max Pilley| 28th December 2026 ... Frank Ocean has surprised fans by sharing a new song featuring actress Taylor Russell – check it out below. The elusive singer-songwriter took to Instagram yesterday (December 27) to share the previously unheard track, accompanied by nearly six minutes of grainy footage of him singing along behind the wheel of a car. The stripped-back acoustic ballad opens with what sounds like a voicemail from Russell, the star of Bones And All. “Happy new year, merry Christmas, happy anniversary,” she says. “Sorry I was late by the way. Sorry I’m always late.” Ocean goes on to reflect on loneliness, longing and the pain of unrequited love over the festive period, singing: “ And I’ve been hopeless and profoundly afraid of being lone / It’s led me to loving all the ones that are unlovable.” “ And just like the seeds don’t see Christmas trees / I won’t see you open gifts I send overseas,” he continues, before adding: “ I wanted to meet your family but you said I can’t / I am a Christmas dinner conversation that you’re not ready to have.” Ocean has shared the lyrics in full in the caption, where Russell is credited simply as “Taylor”, with sources confirming her involvement to Rolling Stone. The song has not been given an official title and has yet to arrive on streaming services. Listen below."
+   },
+   {
+    "title": "December 28, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/28/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### ‘Baywatch’ star Carmen Electra gives blunt warning to reboot cast about iconic red swimsuit December 28, 2026 | 7:14am The original star shared her experiences as she joined Stephen Amell and returning cast at the Fox reboot premiere ### Judi"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 7:13 a.m. EST | Lifestyles | tuscolatoday.com",
+    "url": "https://www.tuscolatoday.com/lifestyles/ap-entertainment-summarybrief-at-7-13-a-m-est/article_c6ef30c4-c42b-5a8d-80ed-e0a786f64391.html",
+    "source": "tuscolatoday.com",
+    "published": "",
+    "excerpt": "Sure, you could look at what’s worked and draw plenty of positive conclusions. But Hollywood is already hard at work duplicating any and all successes. Besides, this year, some of the most interesting movies were the bombs. That included Alejandro G. Iñárr"
+   },
+   {
+    "title": "December 28, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/28/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "December 28, 2026 | News Headlines | Decider # December 28, 2026 - ### 'Club Kid' By Anna Menta • Dec. 28, 2026, 12:00 a.m. ET Club Kid is the best NYC movie in years. © 2026 NYP Holdings, Inc. All rights reserved"
+   },
+   {
+    "title": "King Box Office Collection Day 4: Shah Rukh Khan's film collects Rs 200 crore gross at domestic window in opening weekend",
+    "url": "https://www.moneycontrol.com/entertainment/king-box-office-collection-day-4-shah-rukh-khan-s-film-collects-rs-200-crore-gross-at-domestic-window-in-opening-weekend-article-14112152.html",
+    "source": "moneycontrol.com",
+    "published": "",
+    "excerpt": "Shah Rukh Khan's much-awaited action film King has wrapped up its extended first weekend at the box office with an impressive collection, crossing the Rs 200 crore mark in India gross and Rs 326 crore worldwide. The film directed by Siddharth Anand released in theatres on December 24 to cash in on the long Christmas holiday period. The film has managed to register a strong opening across domestic and international markets. According to latest figures by a trade tracking website, King has collected approximately Rs 168.30 crore net in India during its first four days. Its domestic gross collection is Rs 201.82 crore, while its worldwide gross has reached Rs 326.82 crore, including Rs 125 crore from overseas markets."
+   },
+   {
+    "title": "Music News Today — December 28, 2026 — MusicNewsletter.com",
+    "url": "https://musicnewsletter.com/news/daily-signal-20261228",
+    "source": "musicnewsletter.com",
+    "published": "",
+    "excerpt": "Meanwhile, the industry is mourning the loss of two music legends: Darrell Mansfield, a Christian music pioneer who brought blues-rock sounds into contemporary Christian music in the 1970s, and Norbert Putnam, a renowned bassist for Elvis Presley and"
+   },
+   {
+    "title": "The Hottest Entertainment and Celebrity News of the Day - $118 Million in Studio Estimates, a Jakarta Encore and a Record Chart Gap - ZEITBLATT",
+    "url": "https://zeitblatt.com/entertainment-celebrity-news-december-28-2026-zeitblatt/",
+    "source": "zeitblatt.com",
+    "published": "",
+    "excerpt": "The 23-song set opened with Hooligan and closed with Into the Sun, and the evening’s two surprise songs were ON and Yet to Come, a different pairing from night one’s If I Ruled the World and Save Me. After the show, all seven members held a surprise live"
+   },
+   {
+    "title": "#ICYMI: KING breaks box-office records, Ahaan Panday unveils a new Beparwah poster, and much more!",
+    "url": "https://www.socialketchup.in/entertainment-campaign-reviews/king-icymi-december-28-2026-12957116",
+    "source": "socialketchup.in",
+    "published": "",
+    "excerpt": "Bridgerton Season 5 gets a premiere date Dearest gentle readers, the wait for the next chapter of Bridgerton finally has an end date! Netflix has announced that all eight episodes of Season 5 will premiere on May 13, 2027. This time, the romance will centre on Francesca Bridgerton, played by Hannah Dodd, and Michaela Stirling, played by Masali Baduza. Set two years after the death of Francesca's husband, John, the season will follow her as she navigates love, loss and the possibility of a new beginning. ... Birthday boy Ahaan Panday treated fans to a striking new solo poster from his upcoming film Beparwah. Sporting an intense, commanding look, the actor offers a glimpse of his character in the romantic action-drama, which also stars Sharvari. Directed by Ali Abbas Zafar and produced by Aditya Chopra, the film marks Zafar's return to Yash Raj Films after Sultan and Tiger Zinda Hai. Beparwah is scheduled for a worldwide theatrical release on March 26, 2027. ... Siddharth Anand clarifies King edits after controversy Director Siddharth Anand has confirmed that the makers of KING have removed a sequence that could have hurt people's sentiments. The decision follows criticism of a fight sequence set against the backdrop of a Durga Puja pandal. The revised version also includes seven other voluntary cuts, taking the total footage removed to 8 minutes and 54 seconds. Anand said the team had no intention of hurting anyone and that the shorter version was also intended to enhance the viewing experience."
+   },
+   {
+    "title": "Entertainment News | ArcaMax Publishing",
+    "url": "https://www.arcamax.com/entertainment/entertainmenttoday/",
+    "source": "arcamax.com",
+    "published": "",
+    "excerpt": "## Denis Villeneuve hopes to avoid trilogy pitfalls with Dune: Part Three ... Denis Villeneuve has admitted the third movie in a trilogy is frequently the least \"satisfying\" - but he hopes to have avoided the pattern with Dune: Part Three. ... ##"
+   }
+  ],
+  "text": "[1] Latest Entertainment News | WBAL Baltimore News (wbal.com)\n### How Rosalía’s Grammy-nominated ‘Lux’ came together, from the people who made it happen - December 28, 2026 12:18 am| NEW YORK (AP) — The ... ### Pirates ace Paul Skenes and gymnast turned actress/influencer Livvy Dunne announce their engagement\n\n[2] Frank Ocean returns with rare new song featuring Taylor Russell (nme.com)\nBy Max Pilley| 28th December 2026 ... Frank Ocean has surprised fans by sharing a new song featuring actress Taylor Russell – check it out below. The elusive singer-songwriter took to Instagram yesterday (December 27) to share the previously unheard track, accompanied by nearly six minutes of grainy footage of him singing along behind the wheel of a car. The stripped-back acoustic ballad opens with what sounds like a voicemail from Russell, the star of Bones And All. “Happy new year, merry Christmas, happy anniversary,” she says. “Sorry I was late by the way. Sorry I’m always late.” Ocean …\n\n[3] December 28, 2026 | News Headlines | Page Six (pagesix.com)\n### ‘Baywatch’ star Carmen Electra gives blunt warning to reboot cast about iconic red swimsuit December 28, 2026 | 7:14am The original star shared her experiences as she joined Stephen Amell and returning cast at the Fox reboot premiere ### Judi\n\n[4] AP Entertainment SummaryBrief at 7:13 a.m. EST | Lifestyles | tuscolatoday.com (tuscolatoday.com)\nSure, you could look at what’s worked and draw plenty of positive conclusions. But Hollywood is already hard at work duplicating any and all successes. Besides, this year, some of the most interesting movies were the bombs. That included Alejandro G. Iñárr\n\n[5] December 28, 2026 | News Headlines | Decider (decider.com)\nDecember 28, 2026 | News Headlines | Decider # December 28, 2026 - ### 'Club Kid' By Anna Menta • Dec. 28, 2026, 12:00 a.m. ET Club Kid is the best NYC movie in years. © 2026 NYP Holdings, Inc. All rights reserved\n\n[6] King Box Office Collection Day 4: Shah Rukh Khan's film collects Rs 200 crore gross at domestic window in opening weekend (moneycontrol.com)\nShah Rukh Khan's much-awaited action film King has wrapped up its extended first weekend at the box office with an impressive collection, crossing the Rs 200 crore mark in India gross and Rs 326 crore worldwide. The film directed by Siddharth Anand released in theatres on December 24 to cash in on the long Christmas holiday period. The film has managed to register a strong opening across domestic and international markets. According to latest figures by a trade tracking website, King has collected approximately Rs 168.30 crore net in India during its first four days. Its domestic gross …\n\n[7] Music News Today — December 28, 2026 — MusicNewsletter.com (musicnewsletter.com)\nMeanwhile, the industry is mourning the loss of two music legends: Darrell Mansfield, a Christian music pioneer who brought blues-rock sounds into contemporary Christian music in the 1970s, and Norbert Putnam, a renowned bassist for Elvis Presley and\n\n[8] The Hottest Entertainment and Celebrity News of the Day - $118 Million in Studio Estimates, a Jakarta Encore and a Record Chart Gap - ZEITBLATT (zeitblatt.com)\nThe 23-song set opened with Hooligan and closed with Into the Sun, and the evening’s two surprise songs were ON and Yet to Come, a different pairing from night one’s If I Ruled the World and Save Me. After the show, all seven members held a surprise live\n\n[9] #ICYMI: KING breaks box-office records, Ahaan Panday unveils a new Beparwah poster, and much more! (socialketchup.in)\nBridgerton Season 5 gets a premiere date Dearest gentle readers, the wait for the next chapter of Bridgerton finally has an end date! Netflix has announced that all eight episodes of Season 5 will premiere on May 13, 2027. This time, the romance will centre on Francesca Bridgerton, played by Hannah Dodd, and Michaela Stirling, played by Masali Baduza. Set two years after the death of Francesca's husband, John, the season will follow her as she navigates love, loss and the possibility of a new beginning. ... Birthday boy Ahaan Panday treated fans to a striking new solo poster from his upcoming …\n\n[10] Entertainment News | ArcaMax Publishing (arcamax.com)\n## Denis Villeneuve hopes to avoid trilogy pitfalls with Dune: Part Three ... Denis Villeneuve has admitted the third movie in a trilogy is frequently the least \"satisfying\" - but he hopes to have avoided the pattern with Dune: Part Three. ... ##",
+  "hash": "07712e094f4d6bdbd5e4be0dda9f7f2fa86152baf3eedd517a7b2f2b79dc5266",
+  "notes": []
+ }
+}
