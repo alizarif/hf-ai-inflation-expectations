@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-28T05:05:04+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 28, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-28T05:05:04+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2026/12/28",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Monday's top stories ... Updated 7 hours ago - Politics & Policy ## Exclusive: Trump warns chip bill could lead to World War III ... ## Trump says he'll let chip export bill \"move forward\" but won't sign it ... ## Scoop: Vance and Bessent told"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 28-Xinhua",
+    "url": "https://english.news.cn/20261228/3d06d7d8e3c94223a11767c335702356/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Boat sinks off northern Ecuador, leaving at least 6 dead, 3 missing At least six people were killed, two rescued and three remain missing after a boat sank off the coast of Esmeraldas province in northern Ecuador, local media reported Sunday, citing"
+   },
+   {
+    "title": "Breaking News December 28 Live Updates: Trump announces ban on 'remittances' from US to Somalia - The Times of India",
+    "url": "https://timesofindia.indiatimes.com/india/india-international-breaking-news-today-december-28/liveblog/137093184.cms",
+    "source": "timesofindia.indiatimes.com",
+    "published": "",
+    "excerpt": "Rescue and search operations at the blast-hit Chinakuri coal mine in West Bengal entered their 15th day on Monday, with teams continuing efforts to drain accumulated water and reach the damaged sections of the colliery, where at least 20 workers were"
+   },
+   {
+    "title": "World - Axios",
+    "url": "https://www.axios.com/world/2026/12/28",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Trump says he'll let chip export bill \"move forward\" but won't sign it ... President Trump on Sunday said he will not sign an export control bill aimed at China, just days after saying that he would. - But he did not say he plans to veto the bill, which means it would still become law. The big picture: The White House believes that the legislation could lead to World War III, according to a message recently sent on Trump's behalf and obtained by Axios. ... ## Trump vows to ban U.S. money transfers to Somalia ... President Trump announced plans Sunday to ban money transfers from the U.S. to Somalia, escalating his administration's campaign against the Somali American community. Why it matters: Trump's crackdown on Somali immigrants could stop Americans from supporting their overseas relatives and deepen a humanitarian crisis in one of the world's poorest countries. ... Vice President Vance and Treasury Secretary Scott Bessent sent a written message to Iran earlier this month proposing direct talks \"within days\" in order \"to avoid escalation,\" according to a copy of the message obtained by Axios and a source briefed on its contents. Why it"
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 28",
+    "url": "https://english.kyodonews.net/articles/-/95735",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "SAPPORO - Around 3,900 people spent the night at New Chitose Airport in Hokkaido after heavy snowfall disrupted air and ground transportation Saturday, the airport operator said Sunday. A total of 162 flights were canceled Saturday, prompting Hokkaido"
+   },
+   {
+    "title": "The Hindu Morning Digest: December 28, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/morning-digest-december-28-2026/article71862805.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Bengal mine blast: Rescue operation enters 14th day, 20 still feared trapped ... drain accumulated water raising concerns among family members of workers still feared trapped inside the mine. Of the 42 confirmed deaths in the December 13 explosion,"
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 28, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-28-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "The Caribbean Community (CARICOM) on Dec 27 offered to mediate talks between Cuba and the United States, as speculation grew that Washington could take military action to oust the communist island government, the regional bloc said. The regional bloc, which brings together 23 countries and territories in the region, said it “stands ready to engage” with both governments as an interlocutor to head off a confrontation. Neither the United States nor Cuba are members of the organisation. ... India’s West Bengal state promised to protect ousted former Bangladeshi prime minister Sheikh Hasina ahead of her planned return home on Dec 28, but Dhaka vowed to arrest her if she crosses the border, setting up a confrontation that could further strain bilateral relations and fuel more violent unrest. Hasina, 79, who fled to India in August 2024 after a deadly uprising, plans to return via a West Bengal land border crossing on the morning of Dec 28, despite Bangladesh’s demand that New Delhi officially extradite her following a death sentence handed down by a Bangladeshi court. Dhaka has also refused to renew her passport and other travel documents."
+   },
+   {
+    "title": "Morning Briefing: 5 Things to Know Today — Monday, December 28, 2026",
+    "url": "https://amk.news/article/morning-briefing-2026-12-28",
+    "source": "amk.news",
+    "published": "",
+    "excerpt": "## Key points - Israel killed Hezbollah chief of staff Bilal Abu Issa in a targeted air strike south of Beirut. - Academic Radomir Saicic secured a landslide victory in Serbia’s presidential election by garnering approximately 83-86 percent of the vote."
+   },
+   {
+    "title": "The Daily Edition, Monday, 28 December 2026 — urgent.news",
+    "url": "https://urgent.news/daily/2026-12-28",
+    "source": "urgent.news",
+    "published": "",
+    "excerpt": "## Key numbers ... - 20 people killed in explosions at Prva Iskra factory Serbia votes in presidential election ... - 7,021 people deaths in Congo's Ebola outbreak Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response"
+   },
+   {
+    "title": "Daily brief 2026-12-28-AM — No Man's Land",
+    "url": "https://nomansland.news/daily/2026-12-28-AM/",
+    "source": "nomansland.news",
+    "published": "",
+    "excerpt": "- ... - Confirmed Ukraine says it struck Russia's Elektrodetal plant with exclusively Ukrainian missiles for the first time; Russian drones killed 10–12 on Sunday; Poland's military police say the crashed drone was likely a Geran-5 with a warhead."
+   }
+  ],
+  "text": "[1] Axios (axios.com)\n## Monday's top stories ... Updated 7 hours ago - Politics & Policy ## Exclusive: Trump warns chip bill could lead to World War III ... ## Trump says he'll let chip export bill \"move forward\" but won't sign it ... ## Scoop: Vance and Bessent told\n\n[2] Daily World Briefing, Dec. 28-Xinhua (english.news.cn)\nBoat sinks off northern Ecuador, leaving at least 6 dead, 3 missing At least six people were killed, two rescued and three remain missing after a boat sank off the coast of Esmeraldas province in northern Ecuador, local media reported Sunday, citing\n\n[3] Breaking News December 28 Live Updates: Trump announces ban on 'remittances' from US to Somalia - The Times of India (timesofindia.indiatimes.com)\nRescue and search operations at the blast-hit Chinakuri coal mine in West Bengal entered their 15th day on Monday, with teams continuing efforts to drain accumulated water and reach the damaged sections of the colliery, where at least 20 workers were\n\n[4] World - Axios (axios.com)\n## Trump says he'll let chip export bill \"move forward\" but won't sign it ... President Trump on Sunday said he will not sign an export control bill aimed at China, just days after saying that he would. - But he did not say he plans to veto the bill, which means it would still become law. The big picture: The White House believes that the legislation could lead to World War III, according to a message recently sent on Trump's behalf and obtained by Axios. ... ## Trump vows to ban U.S. money transfers to Somalia ... President Trump announced plans Sunday to ban money transfers from the U.S. to …\n\n[5] Kyodo News Digest: Dec. 28 (english.kyodonews.net)\nSAPPORO - Around 3,900 people spent the night at New Chitose Airport in Hokkaido after heavy snowfall disrupted air and ground transportation Saturday, the airport operator said Sunday. A total of 162 flights were canceled Saturday, prompting Hokkaido\n\n[6] The Hindu Morning Digest: December 28, 2026 - The Hindu (thehindu.com)\n#### Bengal mine blast: Rescue operation enters 14th day, 20 still feared trapped ... drain accumulated water raising concerns among family members of workers still feared trapped inside the mine. Of the 42 confirmed deaths in the December 13 explosion,\n\n[7] While You Were Sleeping: 5 stories you might have missed, Dec 28, 2026 | The Straits Times (straitstimes.com)\nThe Caribbean Community (CARICOM) on Dec 27 offered to mediate talks between Cuba and the United States, as speculation grew that Washington could take military action to oust the communist island government, the regional bloc said. The regional bloc, which brings together 23 countries and territories in the region, said it “stands ready to engage” with both governments as an interlocutor to head off a confrontation. Neither the United States nor Cuba are members of the organisation. ... India’s West Bengal state promised to protect ousted former Bangladeshi prime minister Sheikh Hasina ahead …\n\n[8] Morning Briefing: 5 Things to Know Today — Monday, December 28, 2026 (amk.news)\n## Key points - Israel killed Hezbollah chief of staff Bilal Abu Issa in a targeted air strike south of Beirut. - Academic Radomir Saicic secured a landslide victory in Serbia’s presidential election by garnering approximately 83-86 percent of the vote.\n\n[9] The Daily Edition, Monday, 28 December 2026 — urgent.news (urgent.news)\n## Key numbers ... - 20 people killed in explosions at Prva Iskra factory Serbia votes in presidential election ... - 7,021 people deaths in Congo's Ebola outbreak Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response\n\n[10] Daily brief 2026-12-28-AM — No Man's Land (nomansland.news)\n- ... - Confirmed Ukraine says it struck Russia's Elektrodetal plant with exclusively Ukrainian missiles for the first time; Russian drones killed 10–12 on Sunday; Poland's military police say the crashed drone was likely a Geran-5 with a warhead.",
+  "hash": "79d2974a33a35010be01a7113e66a53d7b9f2b7ed433294da5f6bfbc13141dd9",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 28, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-28T05:05:17+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S.: Trump",
+    "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Back then, Fed Chairman Kevin Warsh had defended the decision, saying that inflation was still too high, while adding that he did not believe the situation was deteriorating. Inflation in the U.S. stood at 3.7% in November, sharply above the Fed's 2%"
+   },
+   {
+    "title": "A month of missing rents is still lifting the US inflation rate a year later | FinanceInTime",
+    "url": "https://financeintime.com/news/2026/12/28/a-month-of-missing-rents-is-still-lifting-the-us-inflation-rate-a-year-later",
+    "source": "financeintime.com",
+    "published": "",
+    "excerpt": "| Seasonally adjusted index | 12 months to November 2026 | Annualized since September 2025 | | --- | --- | --- | | Shelter | 3.7% | 3.4% | | Owners' equivalent rent | 3.5% | 3.3% | | Rent of primary residence | 3.0% | 2.8% | | Core CPI | 2.9% | 2.7% | Sou"
+   },
+   {
+    "title": "December 28 | Fed Weekly: U.S. Core PCE Inflation Rises to 3.4%, Lifting Expectations of a January Rate Hike · Goodman Macro",
+    "url": "https://www.goodman-macro.com/en/articles/20261228-fed/",
+    "source": "goodman-macro.com",
+    "published": "",
+    "excerpt": "On December 23, 2026, the U.S. Bureau of Economic Analysis reported that the personal consumption expenditures (PCE) price index excluding food and energy rose 3.4% year over year in November, up 0.1 percentage point from October. That day, interest rate"
+   },
+   {
+    "title": "Sticky US PCE Inflation Points to More Rate Hikes: How to Position for 2027 | FSM Global",
+    "url": "https://fsm.global/sg/article/rcms415040",
+    "source": "fsm.global",
+    "published": "",
+    "excerpt": "The Personal Consumption Expenditures (PCE) Price Index, the Federal Reserve’s preferred measure of inflation, rose 3.8% year on year (YoY) in November, easing from 3.9% in October but exceeding the consensus forecast of 3.7%. On a month-on-month (MoM) basis, headline PCE prices rose 0.1%, down from 0.3% in October but above expectations of no change. Core PCE, which excludes the more volatile food and energy components, rose 3.4% YoY, up from 3.3% in October and above expectations of 3.3%. This was its highest reading since November 2023. On a monthly basis, core PCE rose 0.2%, in line with expectations and slower than October’s 0.3%. Core goods inflation was unchanged at 2.4% YoY, as faster price increases for clothing and footwear (3.2% vs. 3.0% in October) were offset by a steeper decline in used vehicle prices (-5.0% vs. -3.4%). Core services inflation edged up to 3.7% YoY from 3.6%, led by airfares (17.5% vs. 15.2%) and hotels (11.7% vs. 5.7%), although some economists linked the jump in hotel prices to the nationwide flight ground stop on 13 November. In contrast, inflation eased in healthcare (2.5% vs. 2.7%) and in financial services and insurance (4.3% vs. 4.4%). ... PCE energy inflation slowed to 14.8% YoY in November from 22.5% in October, and prices at the pump have fallen ... However, the decline is likely to be gradual, as food prices are moving in the opposite direction. Food inflation rose to 2.3% YoY from 1.9% in October, and adverse weather could add to the pressure. A very strong El Niño is raising the risk of adverse weather and weaker harvests in key agricultural-producing regions. Any resulting supply disruptions could keep food prices under pressure well into 2027, even after weather conditions begin to normalise. ... While headline inflation should ease, core inflation, which better reflects underlying price trends, is unlikely to come down quickly. Price pressures are broadening. Applying Fed Chair Kevin Warsh’s preferred approach to measuring underlying inflation, 56% of PCE components rose by more than 3% YoY in November, up from 51% in October and the highest share since August 2023. The six-month annualised measure also edged up to 47% from 46%."
+   },
+   {
+    "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "url": "https://apnews.com/article/consumer-spending-inflation-tariff-layoffs-0024a851f47057354a90936febbffbc7",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "WASHINGTON (AP) — The Federal Reserve’s favorite measure of inflation showed that price pressures remained uncomfortably high last month. Prices were up 3.8% from a year earlier, above the central bank’s 2% target but down from a 3.9% year-over-year increase in October, the Commerce Department reported Wednesday. Compared to October, prices rose 0.1% last month as gasoline prices fell sharply. Excluding the volatile food and energy sectors, so-called core prices rose 0.2% from October"
+   },
+   {
+    "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip : NPR",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "It shows the economy grew at a healthy clip in ... Revised figures show consumer spending was not quite as strong during that quarter as we thought, but higher business investment and exports made up for that. So the overall GDP growth figure was the same."
+   },
+   {
+    "title": "GMT EIGHT - Latest - U.S. PPI posts largest increase since 2022, energy shock continues to pass through",
+    "url": "https://www.gmt8press.com/flash/detail/1558476",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "28/12/2026 U.S. producer prices rose in September at the fastest pace in more than four years, as the impact of higher energy costs rippled further through the economy. Data released Thursday by the U.S. Bureau of Labor Statistics showed that the producer price index rose 1.3% month over month in September, the largest increase since March 2022, and was up 6.3% year over year. Excluding food and energy, core PPI rose 0.7% month over month and 5% year over year. Both exceeded the expectations of all economists surveyed by Bloomberg. The report shows that while fuel prices are rising, underlying inflationary pressures remain firm. ... The report may also keep Federal Reserve officials on a path of further interest rate hikes in the coming months, especially after another report on Wednesday showed that a key consumer price gauge rose more than expected in September."
+   },
+   {
+    "title": "GMT EIGHT - Latest - Federal Reserve's Hammack: A succession of supply shocks could trigger inflation psychology.",
+    "url": "https://gmteight.com/flash/detail/1558861",
+    "source": "gmteight.com",
+    "published": "",
+    "excerpt": "Cleveland Fed President Beth Hammack said she worries that a succession of supply shocks could cause businesses to develop an inflationary mindset, making it harder for policymakers to contain price pressures. \"Businesses are feeling a lot of input cost pressure. They're seeing prices continue to rise more quickly than they've been used to,\" Hammack said at an event hosted by Goldman Sachs in New York. \"One of the things I worry about is that because we've had these successive supply shocks, at some point businesses will start to develop an expectation that there will be more of these shocks coming and that prices will just keep going up,\" Hammack said. \"If expectations develop that these price pressures are going to become more persistent, it will be much harder for monetary policy to do the work we need to do. We may need to take more significant action than would be the case without an inflationary mindset forming,\" Hammack said."
+   },
+   {
+    "title": "GMT EIGHT - Latest - Federal Reserve Beige Book: U.S. economy expands modestly but inflationary pressures intensify; AI boosts productivity while dampening hiring demand at some firms",
+    "url": "https://gmteight.com/flash/detail/1557012",
+    "source": "gmteight.com",
+    "published": "",
+    "excerpt": "Zhito Finance APP has learned that the latest Beige Book on economic conditions released by the Federal Reserve on Wednesday shows that U.S. economic activity generally continued to grow, but performance varied across regions, consumer spending was broadly weak, and the labor market changed little. At the same time, rising energy prices, tariffs, and climbing insurance costs continued to push up business operating costs, further intensifying inflationary pressure in some regions. Notably, as companies increase investment in artificial intelligence (AI), some firms have begun to reduce hiring needs by improving productivity, and AI's impact on the U.S. labor market is gradually emerging."
+   },
+   {
+    "title": "Inflation Phase Overview (2026-12-28): Core Price Breadth Clashes with the 2027 Rate-Hike Path · Unhidea",
+    "url": "https://unhidea.com/en/articles/topic-brief-t-b0673b8932-2026-12-28-en",
+    "source": "unhidea.com",
+    "published": "",
+    "excerpt": "- 3.41% and 2.29% should not be treated as one series: Goldman Sachs estimates ... The former weakens a single interpretation of “broad-based reacceleration,” but the measures have different methodologies, and it does not erase the elevated core reading."
+   }
+  ],
+  "text": "[1] The Federal Reserve is the 'most dangerous enemy' of the U.S.: Trump (cnbc.com)\nBack then, Fed Chairman Kevin Warsh had defended the decision, saying that inflation was still too high, while adding that he did not believe the situation was deteriorating. Inflation in the U.S. stood at 3.7% in November, sharply above the Fed's 2%\n\n[2] A month of missing rents is still lifting the US inflation rate a year later | FinanceInTime (financeintime.com)\n| Seasonally adjusted index | 12 months to November 2026 | Annualized since September 2025 | | --- | --- | --- | | Shelter | 3.7% | 3.4% | | Owners' equivalent rent | 3.5% | 3.3% | | Rent of primary residence | 3.0% | 2.8% | | Core CPI | 2.9% | 2.7% | Sou\n\n[3] December 28 | Fed Weekly: U.S. Core PCE Inflation Rises to 3.4%, Lifting Expectations of a January Rate Hike · Goodman Macro (goodman-macro.com)\nOn December 23, 2026, the U.S. Bureau of Economic Analysis reported that the personal consumption expenditures (PCE) price index excluding food and energy rose 3.4% year over year in November, up 0.1 percentage point from October. That day, interest rate\n\n[4] Sticky US PCE Inflation Points to More Rate Hikes: How to Position for 2027 | FSM Global (fsm.global)\nThe Personal Consumption Expenditures (PCE) Price Index, the Federal Reserve’s preferred measure of inflation, rose 3.8% year on year (YoY) in November, easing from 3.9% in October but exceeding the consensus forecast of 3.7%. On a month-on-month (MoM) basis, headline PCE prices rose 0.1%, down from 0.3% in October but above expectations of no change. Core PCE, which excludes the more volatile food and energy components, rose 3.4% YoY, up from 3.3% in October and above expectations of 3.3%. This was its highest reading since November 2023. On a monthly basis, core PCE rose 0.2%, in line with …\n\n[5] Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target (apnews.com)\nWASHINGTON (AP) — The Federal Reserve’s favorite measure of inflation showed that price pressures remained uncomfortably high last month. Prices were up 3.8% from a year earlier, above the central bank’s 2% target but down from a 3.9% year-over-year increase in October, the Commerce Department reported Wednesday. Compared to October, prices rose 0.1% last month as gasoline prices fell sharply. Excluding the volatile food and energy sectors, so-called core prices rose 0.2% from October\n\n[6] Despite higher inflation than expected, experts say economy is growing at healthy clip : NPR (npr.org)\nIt shows the economy grew at a healthy clip in ... Revised figures show consumer spending was not quite as strong during that quarter as we thought, but higher business investment and exports made up for that. So the overall GDP growth figure was the same.\n\n[7] GMT EIGHT - Latest - U.S. PPI posts largest increase since 2022, energy shock continues to pass through (gmt8press.com)\n28/12/2026 U.S. producer prices rose in September at the fastest pace in more than four years, as the impact of higher energy costs rippled further through the economy. Data released Thursday by the U.S. Bureau of Labor Statistics showed that the producer price index rose 1.3% month over month in September, the largest increase since March 2022, and was up 6.3% year over year. Excluding food and energy, core PPI rose 0.7% month over month and 5% year over year. Both exceeded the expectations of all economists surveyed by Bloomberg. The report shows that while fuel prices are rising, …\n\n[8] GMT EIGHT - Latest - Federal Reserve's Hammack: A succession of supply shocks could trigger inflation psychology. (gmteight.com)\nCleveland Fed President Beth Hammack said she worries that a succession of supply shocks could cause businesses to develop an inflationary mindset, making it harder for policymakers to contain price pressures. \"Businesses are feeling a lot of input cost pressure. They're seeing prices continue to rise more quickly than they've been used to,\" Hammack said at an event hosted by Goldman Sachs in New York. \"One of the things I worry about is that because we've had these successive supply shocks, at some point businesses will start to develop an expectation that there will be more of these shocks …\n\n[9] GMT EIGHT - Latest - Federal Reserve Beige Book: U.S. economy expands modestly but inflationary pressures intensify; AI boosts productivity while dampening hiring demand at some firms (gmteight.com)\nZhito Finance APP has learned that the latest Beige Book on economic conditions released by the Federal Reserve on Wednesday shows that U.S. economic activity generally continued to grow, but performance varied across regions, consumer spending was broadly weak, and the labor market changed little. At the same time, rising energy prices, tariffs, and climbing insurance costs continued to push up business operating costs, further intensifying inflationary pressure in some regions. Notably, as companies increase investment in artificial intelligence (AI), some firms have begun to reduce hiring …\n\n[10] Inflation Phase Overview (2026-12-28): Core Price Breadth Clashes with the 2027 Rate-Hike Path · Unhidea (unhidea.com)\n- 3.41% and 2.29% should not be treated as one series: Goldman Sachs estimates ... The former weakens a single interpretation of “broad-based reacceleration,” but the measures have different methodologies, and it does not erase the elevated core reading.",
+  "hash": "26578bfe867da9c29dafedd8ac1ad85f14f26424369c2c040d1c5e59616ee928",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 28, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-28T05:05:27+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/28",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Exclusive: Trump warns chip bill could lead to World War III ... The White House is warning Republican members of Congress that legislation restricting chip exports could lead to World War III, according to the full text of a message sent on President Trump's behalf over the holidays and obtained by Axios. - The message warns that the legislation makes a Chinese attack on Taiwan \"inevitable,\" asserts that the island is part of China and calls for an emergency meeting with members of the House and Senate. - \"Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?\" the message says. Why it matters: Trump is blaming Congress for the prospect of a Chinese attack on Taiwan while appearing to embrace Beijing's claim to sovereignty over the island — a departure from longstanding U.S. policy. ... ## Trump says he'll let chip export bill \"move forward\" but won't sign it ... President Trump on Sunday said he will not sign an export control bill aimed at China, just days after saying that he would. - But he did not say he plans to veto the bill, which means it would still become law. ... ## Trump ... President Trump announced plans Sunday to ban money transfers from the U.S. to Somalia, escalating his administration's campaign against the Somali American community. Why it matters: Trump's crackdown on Somali immigrants could stop Americans from supporting their overseas relatives and deepen a humanitarian crisis in one of the world's poorest countries."
+   },
+   {
+    "title": "US politicians warn Donald Trump against Cuba invasion, as Cuba's president vows 'no surrender' - ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-28/us-cuba-manoeuvres-prompt-politicians-speak-out-against-invasion/107540014",
+    "source": "abc.net.au",
+    "published": "",
+    "excerpt": "## In short: Both Democrats and Republicans in Congress have spoken out against a potential US invasion of Cuba. It comes as a Caribbean trading bloc offers to mediate discussions between Cuba and America to avoid conflict. ... Politicians from both major parties in the United States have voiced alarm at the possibility President Donald Trump will take military action against Cuba, amid tensions heightened by US aerial tanker deployments and the presence of an American warship off the Cuban coast. The US military has conducted a series of maritime and amphibious drills in the Caribbean over the past week, including near its naval base at Guantánamo Bay, prompting Cuba to step up defence preparations even as the Pentagon says the drills are related to efforts to counter drug smuggling. At least 22 fuel tanker aircraft were also repositioned to the southern state of Florida over the weekend, a telltale sign that air operations could be imminent, and the USS Hershel \"Woody\" Williams, a \"floating military base\", was spotted by cruise ship passengers near a Cuban coastal resort. ... \"We'll see what happens with Cuba … we have Cuba in a very weakened state,\" Mr Trump told reporters on Thursday, when asked whether toppling the island's government was in play. The situation prompted more than a dozen Democratic politicians to speak out against the possibility of military action over the weekend, with many citing the US and Israel's war against Iran, which has lasted for 10 months and sent global fuel prices soaring. House Minority Leader Hakeem Jeffries, who is set to become House speaker when Democrats take control of Congress on January 3, called any military strike against Cuba a \"war of aggression\". \"The United States must NOT launch military action against Cuba,\" Mr Jeffries wrote on X. Jason Crow, a Colorado Democrat and former US Army officer who served in Iraq and Afghanistan, said the Trump administration was \"yet again\" threatening to commit the US to an overseas conflict despite campaigning on a promise of \"no new wars\". \"Americans have made clear they're done with it,\" he said. Somewhat unusually, several of Mr Trump's fellow Republicans also voiced strong concerns about potential US action, calling for the president to seek approval from legislators. Senator Bill Cassidy, ‌a Louisiana Republican and occasional Trump opponent who is leaving Congress in the new year, reiterated that any military action would most likely be illegal without congressional approval. ... \"A pre-emptive attack on Cuba should be approved by Congress unless there is an imminent threat to the United States,\" Senator Cassidy said. > \"There has been zero effort to make the case that Cuba represents ‌a significant national security risk.\" Senator Rand Paul, a Kentucky Republican who has often decried US military actions over the years, also alluded to the Iran war, which is unpopular with most Americans. \"Can we not start a new war please, some ‌of us are ​still trying to stop the last one,\" he wrote on X. ... ## Cuba vows 'no surrender' to US invasion In Cuba, President Miguel Díaz-Canel reiterated his position that a US military strike against his country would lack legitimacy under any circumstances. \"Cuba is not a ‌threat to the United States and never will be,\" Mr Díaz-Canel said on Sunday. \"We are fully aware of the challenges we are facing and the latent danger of aggression against the country, a scenario for which we have been preparing,\" he told a meeting in Villa Clara, according to the state-run Granma newspaper. \"There will be no surrender and no surprises here.\" ... Meanwhile, CARICOM — a trading bloc made up 15 Caribbean nations including Haiti and Jamaica — said its leadership was willing to act as an \"interlocutor\" to mediate talks between Cuba and the United States, in an effort to head off potential conflict."
+   },
+   {
+    "title": "Evening Brief — United States — Mon Dec 28 2026 · Hero Intelligence",
+    "url": "https://leverageonheroesmedia.com/hero-intelligence/us/evening-brief/2026-12-28",
+    "source": "leverageonheroesmedia.com",
+    "published": "",
+    "excerpt": "# Evening Brief — United States — Mon Dec 28 2026 ... Concurrently, congressional Democrats fired off requests to investigate President Trump's business dealings, second-term plans, and the Epstein files, while lawmakers warned against unconstitutional"
+   },
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2026/12/28",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Monday's top stories - Alex Isenstadt Updated 7 hours ago - Politics & Policy ## Exclusive: Trump warns chip bill could lead to World War III ... ## Trump vows to ban U.S. ... 15 ... ## GOP women call out \"boys' club\" after midterm losses"
+   },
+   {
+    "title": "Skinny NDAA Gains Traction in Senate as Defence Hawks Demand Full Vote - US News Pulse",
+    "url": "https://usnewspulse.com/congress/skinny-ndaa-gains-traction-in-senate-as-defence-hawks-demand-full-vote",
+    "source": "usnewspulse.com",
+    "published": "",
+    "excerpt": "A skinny NDAA gains traction in Senate corridors this weekend as a slimmed-down defence bill, dismissed only days ago, picks up support on both sides of the aisle while defence ... President Donald Trump says the bill is needed to \"finish the job\" in Iran."
+   },
+   {
+    "title": "After-Christmas wish list: Democrats weigh their most consequential Senate move - IntelliNews",
+    "url": "https://intelli.news/2026/12/28/after-christmas-wish-list-democrats-weigh-their-most-consequential-senate-move/",
+    "source": "intelli.news",
+    "published": "",
+    "excerpt": "Cost ... Of course, the key on the legislative side hinges on how the Democrats handle the biggest ask of their progressive base: elimination of the filibuster. Unlocking the filibuster could empower Democrats to tackle a host of their legislative hopes."
+   },
+   {
+    "title": "",
+    "url": "https://links.morningconsult.com/s/vb/pFaoblS6hiLvx6pcZjcWPwOrx6Jq0aSR3DPyP_zZ5MO1koyugz8BdLAENU6qv9ddVZxmV4PoI-e_fEaioQ_yS9BGVmboLG6oxXpT3al4eUsD24H6xhEwjmnlN30r8FR5gXqWHaf9z862ZtvaybLW7k5ohk7gG66A1uVeEA/-3eB0SvwujfW5Jg1s-UDZlmI-jbfcV0L/27",
+    "source": "links.morningconsult.com",
+    "published": "",
+    "excerpt": "Two in 3 Americans would blame the Trump administration for tariff-related price increases amid news of his proposed levies on goods from China, Canada and Mexico, according to a new analysis of fresh data from our global political analysts Jason McMann"
+   },
+   {
+    "title": "",
+    "url": "https://links.morningconsult.com/s/vb/LKScfoGYiXXfyyzpfbMrNCZolzTkC9ujorvFG0TjYhnxDnNWpxUNZ2nIk2SxBso9OZGDRLQMWgh3b5tPPDVnADT3ZttSdcRYYNPeTAMD6gCyNQVfFdI8cCBWCPC90928YWq9cdWU7VjE4eB_aJxhRq2N4eg-lUONMAupHA/N6F5KfweEHjYzO1itjj8ciDvJCtglMtG/25",
+    "source": "links.morningconsult.com",
+    "published": "",
+    "excerpt": "Our latest survey shows half of voters disapprove of Trump’s executive order that moves to eliminate the Department of Education. Among more than two dozen actions tested since ... 6 Capitol attacks drew a larger percentage of disapproval among voters."
+   },
+   {
+    "title": "",
+    "url": "https://links.morningconsult.com/s/vb/dy14xxWocSbC8dRAtBZLx4hxEzJJj3LL4Yll4UFOAWLlHzvn6AILIhjcEyJztNUUs9KvH-PYFF7a7axYr4oXgJnkuyMqoFGu4R8PfAZlUP0OT0DnpX_t_9qLO3IJjy1ioR2vQcfiEUT4H-n8srImUCl8L_7rJOZU5UfOXw/Q3RS4ynZzeSWSemJODaugpalOH8sEqnj/25",
+    "source": "links.morningconsult.com",
+    "published": "",
+    "excerpt": "21 funding extension may need to change as Washington gets closer to the expiration date. Some conservatives are said to be pushing for a continuing resolution that would run until March or even next October, though the idea irks Senate Appropriations"
+   },
+   {
+    "title": "Local Wire weekly retrospective: Trump administration Cuba military buildup draws bipartisan congressional warnings | Apprised.news",
+    "url": "https://apprised.news/desk/local/weekly/2026-12-28",
+    "source": "apprised.news",
+    "published": "",
+    "excerpt": "AI-generated analysis from Apprised's automated desks, synthesized from cited sources and editorially accountable to J.A. Watte. ... Written by Moonshot AI’s Kimi from 594 local-news items by 104 sources in ... Not edited by a human before publication."
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\n## Exclusive: Trump warns chip bill could lead to World War III ... The White House is warning Republican members of Congress that legislation restricting chip exports could lead to World War III, according to the full text of a message sent on President Trump's behalf over the holidays and obtained by Axios. - The message warns that the legislation makes a Chinese attack on Taiwan \"inevitable,\" asserts that the island is part of China and calls for an emergency meeting with members of the House and Senate. - \"Why do we want to pick a fight with China, a fight that could end up, literally, in …\n\n[2] US politicians warn Donald Trump against Cuba invasion, as Cuba's president vows 'no surrender' - ABC News (abc.net.au)\n## In short: Both Democrats and Republicans in Congress have spoken out against a potential US invasion of Cuba. It comes as a Caribbean trading bloc offers to mediate discussions between Cuba and America to avoid conflict. ... Politicians from both major parties in the United States have voiced alarm at the possibility President Donald Trump will take military action against Cuba, amid tensions heightened by US aerial tanker deployments and the presence of an American warship off the Cuban coast. The US military has conducted a series of maritime and amphibious drills in the Caribbean over …\n\n[3] Evening Brief — United States — Mon Dec 28 2026 · Hero Intelligence (leverageonheroesmedia.com)\n# Evening Brief — United States — Mon Dec 28 2026 ... Concurrently, congressional Democrats fired off requests to investigate President Trump's business dealings, second-term plans, and the Epstein files, while lawmakers warned against unconstitutional\n\n[4] Axios (axios.com)\n## Monday's top stories - Alex Isenstadt Updated 7 hours ago - Politics & Policy ## Exclusive: Trump warns chip bill could lead to World War III ... ## Trump vows to ban U.S. ... 15 ... ## GOP women call out \"boys' club\" after midterm losses\n\n[5] Skinny NDAA Gains Traction in Senate as Defence Hawks Demand Full Vote - US News Pulse (usnewspulse.com)\nA skinny NDAA gains traction in Senate corridors this weekend as a slimmed-down defence bill, dismissed only days ago, picks up support on both sides of the aisle while defence ... President Donald Trump says the bill is needed to \"finish the job\" in Iran.\n\n[6] After-Christmas wish list: Democrats weigh their most consequential Senate move - IntelliNews (intelli.news)\nCost ... Of course, the key on the legislative side hinges on how the Democrats handle the biggest ask of their progressive base: elimination of the filibuster. Unlocking the filibuster could empower Democrats to tackle a host of their legislative hopes.\n\n[7]  (links.morningconsult.com)\nTwo in 3 Americans would blame the Trump administration for tariff-related price increases amid news of his proposed levies on goods from China, Canada and Mexico, according to a new analysis of fresh data from our global political analysts Jason McMann\n\n[8]  (links.morningconsult.com)\nOur latest survey shows half of voters disapprove of Trump’s executive order that moves to eliminate the Department of Education. Among more than two dozen actions tested since ... 6 Capitol attacks drew a larger percentage of disapproval among voters.\n\n[9]  (links.morningconsult.com)\n21 funding extension may need to change as Washington gets closer to the expiration date. Some conservatives are said to be pushing for a continuing resolution that would run until March or even next October, though the idea irks Senate Appropriations\n\n[10] Local Wire weekly retrospective: Trump administration Cuba military buildup draws bipartisan congressional warnings | Apprised.news (apprised.news)\nAI-generated analysis from Apprised's automated desks, synthesized from cited sources and editorially accountable to J.A. Watte. ... Written by Moonshot AI’s Kimi from 594 local-news items by 104 sources in ... Not edited by a human before publication.",
+  "hash": "80c37e9cb7e117e033669cd08f02e835a9f0a048cd945f3f4cef454658ba528f",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 28, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-28T05:05:38+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "‘Avengers: Doomsday’ fights off newcomers ‘Jumanji’ and ‘Werwulf’ at the box office",
+    "url": "https://www.nbcnews.com/pop-culture/movies/avengers-doomsday-fights-newcomers-jumanji-werwulf-box-office-rcna616689",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "Dwayne Johnson and his “Jumanji” crew were no match for the superhero extravaganza “Avengers: Doomsday” at movie theaters over the Christmas holiday. According to studio estimates Sunday, the Marvel juggernaut added $118 million in its second weekend in theaters, where it fended off a bevy of high-profile newcomers, including “Jumanji: Open World” and “The Angry Birds Movie 3,” plus the horror “Werwulf” and the football drama “Mr. Irrelevant.” Though nothing came close to “Doomsday” by even half, in aggregate it was a massive three days for the industry, generating a projected $275 million overall, which would make it the biggest Christmas weekend since 2015 (which still holds the record with $296.7 million), according to Rentrak. It should also bump the annual domestic box office to just over $10.4 billion. Much of the late-year boost is credited to “Avengers: Doomsday,” which in only 12 days of release has unseated “The Odyssey” as the second biggest domestic release of the year with a staggering $637.2 million. Globally, it has made $1.5 billion. With only a few days left in 2026, it also propelled Walt Disney Studios (also behind “Toy Story 5” and “The Devil Wears Prada 2”) past the $6 billion mark at the global box office, the first and only studio to reach that benchmark."
+   },
+   {
+    "title": "Celeb roundup: Thando Thabethe’s radio exit, Kehlani’s cancellation and more",
+    "url": "https://thenational.co.za/culture/2026-12-28-celeb-roundup-thando-thabethe-s-radio-exit-kehlani-s-cancellation-and-more/",
+    "source": "thenational.co.za",
+    "published": "",
+    "excerpt": "After more than five years on 947’s afternoon drive show, Thando Thabethe will leave the station at the end of December. Primedia Broadcasting and the actress have mutually agreed to end her tenure on December 31, allowing her to focus on acting, producing and her business ventures."
+   },
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "## Nagarjuna's 'King 100' makers release enchanting romantic melody 'Nee Chirunavvu' from film ... Hyderabad, Dec 28 (IANS) The makers of actor Nagarjuna Akkineni's 100th film 'King 100', which is being directed by R A Karthik, have now released the"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4025995-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "At least 21 ‌people died in a crush at a concert ⁠in ​Cameroon attended ⁠by thousands of fans ⁠of French-Congolese rap artist Tiakola ​on Saturday, according to ⁠a provisional toll provided ⁠by the ​prime minister's office. The concert ⁠had been due to"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 7:32 p.m. EST | Entertainment | santamariatimes.com",
+    "url": "https://santamariatimes.com/ap/entertainment/ap-entertainment-summarybrief-at-7-32-p-m-est/article_0cd4bc36-106f-5915-9118-f939c178fe2f.html",
+    "source": "santamariatimes.com",
+    "published": "",
+    "excerpt": "YAOUNDÉ, Cameroon (AP) — A stampede in ... Authorities say the tragedy took place on Saturday evening as fans headed to the Ngoa-Ekelle Military Stadium. ... Emergency response measures were deployed, and the government is investigating the incident."
+   },
+   {
+    "title": "Hollywood inches towards acceptance of AI",
+    "url": "https://www.france24.com/en/live-news/20261228-hollywood-inches-towards-acceptance-of-ai",
+    "source": "france24.com",
+    "published": "",
+    "excerpt": "Los Angeles (United States) (AFP) – When a production company said its new film would bring late actor Val Kilmer back to life with the use of AI, Hollywood issued a collective howl of anguish, fretting it could signify the begining of the end for people in America's movie capital. Issued on: 28/12/2026 - 02:29 ... But in the months since the March announcement, Tinseltown appears to have begun to make peace with the technology, and a growing number of voices are urging moviemakers to get on board with artificial intelligence or risk getting left behind. \"I think a year ago we were operating primarily out of a fear of the unknown, with the expectation that it somehow was going to have a uniformly negative impact on the the human contribution to creativity,\" said Ken Williams, director of the Entertainment Technology Center at the University of Southern California (USC). As 2026 draws to a close and AI worms its way into our daily lives, there are signs the film and television industry is \"going to be very much in an exploration phase,\" he said. For John and Coerte Voorhees, the brothers who produced and directed \"As Deep as the Grave\" with the consent of the Kilmer family, their film could serve as a model for projects navigating the use of AI-generated performers. \"If actors are working with filmmakers that are working ethically and collaboratively, it actually massively broadens out a lot more projects to get made,\" Coerte Voorhees told AFP."
+   },
+   {
+    "title": "Taylor Swift’s tour estimated to gross more than $1 billion, marking highest-grossing tour in music history",
+    "url": "https://www.thedanipost.com/world/taylor-swifts-tour-estimated-to-gross-more-than-1-billion-marking-highest-grossing-tour-in-music-history",
+    "source": "thedanipost.com",
+    "published": "",
+    "excerpt": "According to Bloomberg, The 33-year-old singer-songwriter is currently on pace to shatter the threshold to gross more than $1 billion, marking the highest-grossing tour in music history. Nonetheless, Swift’s US tour alone is estimated to have generated a"
+   },
+   {
+    "title": "Charli XCX Responds to Sky Ferreira's Soundtrack Claims",
+    "url": "https://www.yahoo.com/entertainment/music/articles/charli-xcx-responds-sky-ferreiras-021336459.html",
+    "source": "yahoo.com",
+    "published": "",
+    "excerpt": "Mon, December 28, 2026 at 2:13 AM UTC ... Charli XCX has pushed back against Sky Ferreira's claims about the use of her unreleased music on the *Wuthering Heights* soundtrack, sharing what she says is evidence that \"Chains of Love\" predates Ferreira's involvement with the song. On Tuesday evening (Dec. 22), Charli took to Instagram Stories to address allegations made by Ferreira earlier that day, in which the singer claimed she was misled about the extent to which her previous work would be used on the soundtrack and was \"treated like garbage\" throughout the process. According to Charli, \"Chains of Love\" dates back to 2011, when producer Justin Raisen pitched a demo of the song to producer Ariel Rechtshaid for her debut album, *True Romance*. Charli shared screenshots of the alleged correspondence, along with audio she identified as Raisen's original demo. Charli claimed that she rewrote the song's verses, pre-choruses, and post-chorus for *Wuthering Heights*, while producer Finn Keane reworked elements of its production. Raisen's original chorus remained intact, she said. She said that Ferreira did make a demo of the song, but in 2016, years after it was written. ... \"None of the evidence presented to us predates Justin's original 2011 demo,\" Charli wrote. \"Recording a version of a song and contributing to its composition are two different things.\" Charli also claimed that Ferreira's team agreed in writing that the singer was not a songwriter on \"Chains of Love.\" ... As for their collaboration \"Eyes of the World,\" Charli said that the song's four writers each received 25 percent of its publishing and that Ferreira received a featured artist fee and a royalty. \"I take songwriting credits seriously and have always tried to be fair and thorough in these conversations,\" Charli wrote. ... Earlier that day, Ferreira shared several Instagram Stories detailing her grievances with the soundtrack's creation. \"My team & I were lied to,\" Ferreira wrote. \"I wasn't aware of the full extent of what was happening until things were already publicly in motion.\" Ferreira also alleged that \"Eyes of the World,\" a reworking of her unreleased song \"Guardian,\" was the only track she knew would appear on the soundtrack. She claimed that she and her engineer weren't promised production credits until the night before its release. \"I never asked for money, and I never 'schemed,'\" she wrote. \"I was treated like garbage; this is a fact. I tried to discuss and fix this in person multiple times before it came out.\" The dispute initially surfaced in April, when Charli's management issued a statement maintaining that songwriting credits and splits had been agreed upon in writing."
+   },
+   {
+    "title": "Entertainment Buzz | The Shillong Times",
+    "url": "https://theshillongtimes.com/2026/12/28/entertainment-buzz-610/",
+    "source": "theshillongtimes.com",
+    "published": "",
+    "excerpt": "Shreya Ghoshal, Himesh Reshammiya pay tribute to ... Singer Shreya Ghoshal and music composer Himesh Reshammiya paid a heartfelt tribute to legendary singer Mohammed Rafi during the grand finale of the singing reality show ‘Indian Idol Legends Return’."
+   },
+   {
+    "title": "Suzy says she approached first affair role cautiously in new film - CHOSUNBIZ",
+    "url": "https://biz.chosun.com/en/en-entertainment/2026/12/28/TUGCUI7V5JGSDDHLA2OWLGIWMU/",
+    "source": "biz.chosun.com",
+    "published": "",
+    "excerpt": "\"Seven O′Clock Breakfast Club for the Brokenhearted,\" hereafter \"The Breakfast Club,\" follows Sagan (played by Suzy) and Ji-hoon (played by Lee Jin-uk), who meet at a special gathering for people carrying the pain of breakups and set out to find traces of a"
+   }
+  ],
+  "text": "[1] ‘Avengers: Doomsday’ fights off newcomers ‘Jumanji’ and ‘Werwulf’ at the box office (nbcnews.com)\nDwayne Johnson and his “Jumanji” crew were no match for the superhero extravaganza “Avengers: Doomsday” at movie theaters over the Christmas holiday. According to studio estimates Sunday, the Marvel juggernaut added $118 million in its second weekend in theaters, where it fended off a bevy of high-profile newcomers, including “Jumanji: Open World” and “The Angry Birds Movie 3,” plus the horror “Werwulf” and the football drama “Mr. Irrelevant.” Though nothing came close to “Doomsday” by even half, in aggregate it was a massive three days for the industry, generating a projected $275 million …\n\n[2] Celeb roundup: Thando Thabethe’s radio exit, Kehlani’s cancellation and more (thenational.co.za)\nAfter more than five years on 947’s afternoon drive show, Thando Thabethe will leave the station at the end of December. Primedia Broadcasting and the actress have mutually agreed to end her tenure on December 31, allowing her to focus on acting, producing and her business ventures.\n\n[3] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\n## Nagarjuna's 'King 100' makers release enchanting romantic melody 'Nee Chirunavvu' from film ... Hyderabad, Dec 28 (IANS) The makers of actor Nagarjuna Akkineni's 100th film 'King 100', which is being directed by R A Karthik, have now released the\n\n[4] Reuters Entertainment News Summary | International (devdiscourse.com)\nAt least 21 ‌people died in a crush at a concert ⁠in ​Cameroon attended ⁠by thousands of fans ⁠of French-Congolese rap artist Tiakola ​on Saturday, according to ⁠a provisional toll provided ⁠by the ​prime minister's office. The concert ⁠had been due to\n\n[5] AP Entertainment SummaryBrief at 7:32 p.m. EST | Entertainment | santamariatimes.com (santamariatimes.com)\nYAOUNDÉ, Cameroon (AP) — A stampede in ... Authorities say the tragedy took place on Saturday evening as fans headed to the Ngoa-Ekelle Military Stadium. ... Emergency response measures were deployed, and the government is investigating the incident.\n\n[6] Hollywood inches towards acceptance of AI (france24.com)\nLos Angeles (United States) (AFP) – When a production company said its new film would bring late actor Val Kilmer back to life with the use of AI, Hollywood issued a collective howl of anguish, fretting it could signify the begining of the end for people in America's movie capital. Issued on: 28/12/2026 - 02:29 ... But in the months since the March announcement, Tinseltown appears to have begun to make peace with the technology, and a growing number of voices are urging moviemakers to get on board with artificial intelligence or risk getting left behind. \"I think a year ago we were operating …\n\n[7] Taylor Swift’s tour estimated to gross more than $1 billion, marking highest-grossing tour in music history (thedanipost.com)\nAccording to Bloomberg, The 33-year-old singer-songwriter is currently on pace to shatter the threshold to gross more than $1 billion, marking the highest-grossing tour in music history. Nonetheless, Swift’s US tour alone is estimated to have generated a\n\n[8] Charli XCX Responds to Sky Ferreira's Soundtrack Claims (yahoo.com)\nMon, December 28, 2026 at 2:13 AM UTC ... Charli XCX has pushed back against Sky Ferreira's claims about the use of her unreleased music on the *Wuthering Heights* soundtrack, sharing what she says is evidence that \"Chains of Love\" predates Ferreira's involvement with the song. On Tuesday evening (Dec. 22), Charli took to Instagram Stories to address allegations made by Ferreira earlier that day, in which the singer claimed she was misled about the extent to which her previous work would be used on the soundtrack and was \"treated like garbage\" throughout the process. According to Charli, …\n\n[9] Entertainment Buzz | The Shillong Times (theshillongtimes.com)\nShreya Ghoshal, Himesh Reshammiya pay tribute to ... Singer Shreya Ghoshal and music composer Himesh Reshammiya paid a heartfelt tribute to legendary singer Mohammed Rafi during the grand finale of the singing reality show ‘Indian Idol Legends Return’.\n\n[10] Suzy says she approached first affair role cautiously in new film - CHOSUNBIZ (biz.chosun.com)\n\"Seven O′Clock Breakfast Club for the Brokenhearted,\" hereafter \"The Breakfast Club,\" follows Sagan (played by Suzy) and Ji-hoon (played by Lee Jin-uk), who meet at a special gathering for people carrying the pain of breakups and set out to find traces of a",
+  "hash": "1b05e690cc2c74f6bde6374f4db8a6f674a13a0a950b6d087c76defe947fa136",
+  "notes": []
+ }
+}
