@@ -1,0 +1,332 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-29T09:04:44+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-29T09:04:44+00:00",
+  "n_items": 9,
+  "items": [
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2026/12/29",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Tuesday's top stories ... ## Inside Democrats' game plan to fight Trump on Cuba ... ## ... ## Analysts cast doubt on White House claims of a Cuban threat to U.S. ... ## China, Russia condemn U.S. strikes on Cuba, pledge support for Havana"
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 29",
+    "url": "https://english.kyodonews.net/articles/-/95815",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "military has ... Following the predawn airstrikes, the first U.S. military action against Cuba in 65 years, Cuban President Miguel Diaz-Canel rejected Trump's justification and declared the severing of diplomatic relations with the United States."
+   },
+   {
+    "title": "Morning Briefing: Dec. 29, 2026",
+    "url": "https://aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Diyar Guldogan 29 December 2026• Update: 29 December 2026 WASHINGTON Here’s a rundown of all the news you need to start your Tuesday, including Cuba severing diplomatic ties with the US following airstrikes on Havana, US President Donald Trump warning Cuba of overwhelming force if it retaliates against Dec. 28 airstrikes, Iran’s Revolutionary Guard Navy says 3 more tankers hit sea mines in Strait of Hormuz, and Taiwan rejecting Trump's remarks referring to island as part of China. ## TOP STORIES - Cuba severs diplomatic ties with US after Monday's airstrikes on Havana Cuba severed diplomatic relations with the US following Dec. 28 airstrikes on a military facility and naval shipyard in the Port of Havana, Foreign Minister Bruno Rodriguez announced. \"On behalf of the government of the Republic of Cuba, I declare the severance of diplomatic relations with the United States of America,\" Rodriguez told reporters in the capital. \"I further announce that a specific timeframe will be established for the departure of US diplomatic personnel from our national territory.\" Rodriguez also announced the suspension of the return of Cuban migrants from the US under existing migration agreements. He called for urgent meetings of the UN General Assembly and Security Council to \"preserve international peace and security,\" urging the international community and Cubans abroad \"to mobilize in defense of peace and against aggression. - US will 'never' be threatened in hemisphere, Trump says after Cuba strikes US President Donald Trump vowed Monday that Washington will ensure it is \"never threatened\" in the Western Hemisphere, warning Cuba of overwhelming force if it retaliates against Dec. 28 airstrikes. \"Under the principles of our renewed and strengthened Monroe Doctrine, the United States will ensure that America is never threatened in our own hemisphere,\" Trump told reporters, adding: \"That includes not only Cuba but other places.\" Calling the strikes a \"precision strike,\" he said they had reached their objectives fully. Trump warned Havana that retaliation would be \"the most foolish thing\" and would meet a \"crippling, devastating, and overwhelming attack.\" \"We don't think it'll be necessary,\" he added, however. - Iran’s Revolutionary Guard Navy says 3 more tankers hit sea mines in Strait of Hormuz Iran’s Islamic Revolutionary Guard Corps (IRGC) Navy said early Tuesday that three tankers caught fire after striking sea mines while attempting to transit the Strait of Hormuz. In a statement, its public relations office said the vessels were simultaneously attempting to use “unauthorized routes” when the explosions occurred. One tanker was north of Oman’s Khasab port and the other two were in the western Strait of Hormuz, the statement said. The IRGC Navy also claimed the vessels were operating under air cover provided by US fighter jets. The statement did not identify the tankers, their flags or cargoes, or provide information about possible casualties. - Taiwan rejects Trump's remarks referring to island as part of China Taiwan rejected US President Donald Trump's remarks in which he referred to the island as part of China. In a statement, the Foreign Ministry said Taiwan is not subordinate to Beijing and that China has never exercised jurisdiction over it. The ministry was referring to Trump's Truth Social post in which he said: “Remember, almost all Chips are made in China (Taiwan!).” “The world’s most advanced semiconductors originate primarily from Taiwan—a democratic nation defined by its love for freedom, industrious spirit, and creative vitality,” the ministry said. “‘Taiwan is Taiwan,’ and ‘Made in Taiwan’ means manufactured in Taiwan.”"
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 29, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-29-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "Russian ... ## Palestinian death toll from Gaza war reaches 75,000, Gaza’s health ministry says ... Gaza’s health ministry announced on Dec 28 that 75,000 people have been killed in the Palestinian territory since the start of Israel’s war with Hamas, triggered by Hamas’ Oct 7, 2023 attack. The ministry, which operates under the Hamas authority, is responsible for counting deaths in the Gaza Strip, and its figures are considered reliable by the UN. With the death of health worker Anwar Abu Riyala, the overall toll from the war “now stands at 75,000”, the ministry said in a statement."
+   },
+   {
+    "title": "Morning world news summary for December 29 - Summarized News",
+    "url": "https://summarizednews.com/2026/12/29/morning-world-news-summary-for-december-29/",
+    "source": "summarizednews.com",
+    "published": "",
+    "excerpt": "Nigeria 18 dead after militant attack ... North Korea stole nearly $7b in crypto and other assets https://www.reuters.com/legal/government/north-korea-stole-virtual-assets-worth-69-billion-2026-seoul-says-2026-12-29/"
+   },
+   {
+    "title": "Tuesday, December 29, 2026 | News 9000",
+    "url": "https://news9000.com/archive/2026-12-29",
+    "source": "news9000.com",
+    "published": "",
+    "excerpt": "## Thousands rally in Europe against US strikes on Cuba ... ## Trump warns Cuba he’s ‘not finished,’ ... ## Pentagon removes Chinese RAM manufacturer CXMT from its blacklist ... ## Trump signs bill ending retirement pay cuts for combat-injured vets"
+   },
+   {
+    "title": "The Day's Top 10 Stories · December 29th · Storyflo",
+    "url": "https://www.storyflo.com/story/daily-brief-2026-12-29",
+    "source": "storyflo.com",
+    "published": "",
+    "excerpt": "strikes on Cuba ordered by President Donald Trump will take place on ... This session requested by Russia and China will start at 1500 GMT, the council's current chair Liberia announced, confirming an earlier statement from Russia about the meeting."
+   },
+   {
+    "title": "Big News Stories Overnight - Tuesday, December 29,… | Go Local Prov",
+    "url": "https://www.golocalprov.com/news/big-news-stories-overnight-tuesday-december-29-2026",
+    "source": "golocalprov.com",
+    "published": "",
+    "excerpt": "### Waymo wins PennDot clearance to operate fully autonomous vehicles in Philadelphia ... PennDot on Monday authorized Waymo for the first time to run its self-driving vehicles in Philadelphia and parts of Delaware and Montgomery Counties without trained"
+   },
+   {
+    "title": "Morning Brief, 29 December: US strike pushes Cuba to UN · Pollar",
+    "url": "https://pollar.news/en/brief/2026-12-29/morning",
+    "source": "pollar.news",
+    "published": "",
+    "excerpt": "## Donald Trump defends Havana strike before UN meeting ... Reports ... Cuban authorities reported one person injured and material damage, while Miguel Díaz-Canel said Cuba had no such drone or missile programme and would not negotiate under pressure."
+   }
+  ],
+  "text": "[1] Axios (axios.com)\n## Tuesday's top stories ... ## Inside Democrats' game plan to fight Trump on Cuba ... ## ... ## Analysts cast doubt on White House claims of a Cuban threat to U.S. ... ## China, Russia condemn U.S. strikes on Cuba, pledge support for Havana\n\n[2] Kyodo News Digest: Dec. 29 (english.kyodonews.net)\nmilitary has ... Following the predawn airstrikes, the first U.S. military action against Cuba in 65 years, Cuban President Miguel Diaz-Canel rejected Trump's justification and declared the severing of diplomatic relations with the United States.\n\n[3] Morning Briefing: Dec. 29, 2026 (aa.com.tr)\nDiyar Guldogan 29 December 2026• Update: 29 December 2026 WASHINGTON Here’s a rundown of all the news you need to start your Tuesday, including Cuba severing diplomatic ties with the US following airstrikes on Havana, US President Donald Trump warning Cuba of overwhelming force if it retaliates against Dec. 28 airstrikes, Iran’s Revolutionary Guard Navy says 3 more tankers hit sea mines in Strait of Hormuz, and Taiwan rejecting Trump's remarks referring to island as part of China. ## TOP STORIES - Cuba severs diplomatic ties with US after Monday's airstrikes on Havana Cuba severed diplomatic …\n\n[4] While You Were Sleeping: 5 stories you might have missed, Dec 29, 2026 | The Straits Times (straitstimes.com)\nRussian ... ## Palestinian death toll from Gaza war reaches 75,000, Gaza’s health ministry says ... Gaza’s health ministry announced on Dec 28 that 75,000 people have been killed in the Palestinian territory since the start of Israel’s war with Hamas, triggered by Hamas’ Oct 7, 2023 attack. The ministry, which operates under the Hamas authority, is responsible for counting deaths in the Gaza Strip, and its figures are considered reliable by the UN. With the death of health worker Anwar Abu Riyala, the overall toll from the war “now stands at 75,000”, the ministry said in a statement.\n\n[5] Morning world news summary for December 29 - Summarized News (summarizednews.com)\nNigeria 18 dead after militant attack ... North Korea stole nearly $7b in crypto and other assets https://www.reuters.com/legal/government/north-korea-stole-virtual-assets-worth-69-billion-2026-seoul-says-2026-12-29/\n\n[6] Tuesday, December 29, 2026 | News 9000 (news9000.com)\n## Thousands rally in Europe against US strikes on Cuba ... ## Trump warns Cuba he’s ‘not finished,’ ... ## Pentagon removes Chinese RAM manufacturer CXMT from its blacklist ... ## Trump signs bill ending retirement pay cuts for combat-injured vets\n\n[7] The Day's Top 10 Stories · December 29th · Storyflo (storyflo.com)\nstrikes on Cuba ordered by President Donald Trump will take place on ... This session requested by Russia and China will start at 1500 GMT, the council's current chair Liberia announced, confirming an earlier statement from Russia about the meeting.\n\n[8] Big News Stories Overnight - Tuesday, December 29,… | Go Local Prov (golocalprov.com)\n### Waymo wins PennDot clearance to operate fully autonomous vehicles in Philadelphia ... PennDot on Monday authorized Waymo for the first time to run its self-driving vehicles in Philadelphia and parts of Delaware and Montgomery Counties without trained\n\n[9] Morning Brief, 29 December: US strike pushes Cuba to UN · Pollar (pollar.news)\n## Donald Trump defends Havana strike before UN meeting ... Reports ... Cuban authorities reported one person injured and material damage, while Miguel Díaz-Canel said Cuba had no such drone or missile programme and would not negotiate under pressure.",
+  "hash": "c9b78fd7ccc40221dc36e8ce6ad7a4365ae33ec99b662f537171a4b11eb603ce",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-29T09:04:56+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "December 29 | Federal Reserve: Texas Selling Price Increases Reach a Three-Year High as Pricing Expectations Hold Firm · Goodman Macro",
+    "url": "https://www.goodman-macro.com/en/articles/20261229-fed/",
+    "source": "goodman-macro.com",
+    "published": "",
+    "excerpt": "On December 28, 2026, a survey released by the Dallas Fed showed that selling prices at surveyed Texas businesses had risen by an average of 3.5% over the past 12 months, up from 3.0% in the September survey and the largest increase in three years. Although businesses lowered their expectations for input cost increases, they still expected selling prices to rise by 3.5% over the next 12 months, unchanged from September. For the Federal Reserve, even an easing of cost pressures may not quickly feed through to consumer prices. ... The Dallas Fed received 260 responses to its special questions survey between December 14 and 22: 59 from manufacturing and 201 from services. Compared with the September survey, manufacturers' average selling price increase over the past year rose from 4.4% to 5.8%, while the increase in services rose from 2.7% to 2.9%. Excluding wages, manufacturers' input prices increased by an average of 7.5% over the same period, substantially above the 4.4% increase in services. ... The Dallas Fed's monthly manufacturing report, released the same day, showed that the Texas manufacturing general business activity index fell from 6.8 to minus 1.9 in December, indicating a deterioration in businesses' assessment of the overall business environment. At their own factories, however, 32.3% of respondents reported higher production and 12.1% reported lower production, lifting the production index from 4.4 to 20.2. The new orders index also recovered from minus 1.0 to 5.1, with manufacturers reporting an increase in orders once again outnumbering those reporting a decline. Despite the recovery in new orders, the finished goods prices index fell from 29.4 to 25.7. This index is the difference between the shares of manufacturers raising and lowering prices. The share reporting price increases was virtually unchanged, at 29.5% in November and 29.6% in December. What pulled the index down was the share cutting prices, which rose from 0.1% to 3.9%. Looking six months ahead, 56.9% of surveyed manufacturers expected selling prices to rise; the rest expected no change. ... The special questions survey combining manufacturing and services showed that businesses expected nonwage input costs to rise by 4.1% over the coming year, down from the 4.6% expected in September."
+   },
+   {
+    "title": "Bianco Says U.S. Trade Shift Could Keep Inflation Near 3% | EconoTimes",
+    "url": "https://econotimes.com/Bianco-Says-U-S-Trade-Shift-Could-Keep-Inflation-Near-3-1790336",
+    "source": "econotimes.com",
+    "published": "",
+    "excerpt": "inflation could remain near 3% as efforts to protect manufacturing jobs reduce the influence of low-cost imports on consumer prices, Bianco Research President Jim Bianco said. ... 28 interview with David Lin, Bianco argued that the United States has"
+   },
+   {
+    "title": "News Briefing: Fed Rate Expectations, Inflation and Policy Outlook, December 29, 2026 | Mayors & Cities",
+    "url": "https://mayorsandcities.com/article/news-briefing-fed-rate-expectations-inflation-policy-outlook-decemb-2",
+    "source": "mayorsandcities.com",
+    "published": "",
+    "excerpt": "Traders on prediction market platform Kalshi priced in an 89% probability on Tuesday, ... The odds for a quarter-point increase at the January 26-27 meeting rose from 88% a day earlier, while the probability of rates remaining unchanged stood at 11%."
+   },
+   {
+    "title": "The November PCE Report Shows Core Inflation at a 3-Year High - Money Under 30",
+    "url": "https://www.moneyunder30.com/november-pce-report-core-inflation/",
+    "source": "moneyunder30.com",
+    "published": "",
+    "excerpt": "Personal income rose 0.3% in November, driven mainly by wages, self-employment income, and interest income. Spending rose 0.4%, with services outpacing goods. The personal ... Gasoline and energy prices drove most of November’s modest monthly cooling."
+   },
+   {
+    "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "url": "https://apnews.com/article/consumer-spending-inflation-tariff-layoffs-0024a851f47057354a90936febbffbc7",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "WASHINGTON (AP) — The Federal Reserve’s favorite measure of inflation showed that price pressures remained uncomfortably high last month. Prices were up 3.8% from a year earlier, above the central bank’s 2% target but down from a 3.9% year-over-year increase in October, the Commerce Department reported Wednesday. Compared to October, prices rose 0.1% last month as gasoline prices fell sharply. Excluding the volatile food and energy sectors, so-called core prices rose 0.2% from October"
+   },
+   {
+    "title": "US Stage Review (2026-12-29): After the hike, a clash between three further hikes and rate cuts within the year · Unhidea",
+    "url": "https://unhidea.com/en/articles/topic-brief-t-5433fa6e20-2026-12-29-en",
+    "source": "unhidea.com",
+    "published": "",
+    "excerpt": "A one-month rebound is not enough to conclude directly that the trend has reversed. ... ### Core Constraints: Price Breadth and Rate-Hike Forecasts Remain Hawkish - Core PCE remains above target, and price increases are spreading: Core PCE rose 0.25% month over month in November, taking the year-over-year rate to 3.41%. Morgan Stanley estimates that the share of categories with inflation above 3% rose from 51% in October to 57%. - Services and cost components limit continued cooling: Deutsche Bank notes that the distribution of core PCE prices still does not exhibit the characteristics of 2% inflation, and core services have been firm recently. There is limited room for rents to fall further, while ISM services prices and intermediate-goods PPI also point to stickiness risks."
+   },
+   {
+    "title": "Economic Calendar: US Housing Market Data in Focus (29.12.2026) | XTB",
+    "url": "https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-us-housing-market-data-in-focus-29-12-2026",
+    "source": "xtb.com",
+    "published": "",
+    "excerpt": "- 1:55 PM GMT, US, Redbook Retail Sales Index YoY for November (previous 11.6%). - 2:00 PM GMT, US, S&P Case-Shiller 20-City Home Price Index YoY for October (forecast 2.4%, previous 2.6%). ... - 2:00 PM GMT, US, House Price Index (HPI) MoM for October"
+   },
+   {
+    "title": "GMT EIGHT - Dallas Fed Survey Sounds Inflation Alarm: Bond Market Prices In Two and a Half More Hikes, Goldman Sachs Sees Only One in January: Expects Rate-Cut Inflection Point by End-2027",
+    "url": "https://gmt8press.com/content/detail/468821",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "Data from ... Class A's FedWatch tool show an 82.7% probability of a hike to a target range of 4.25%-4.50% and a 17.3% probability of no change. ... expects core PCE inflation to fall to 2.4% by the end of 2027, below the FOMC's median projection of 2.7%."
+   },
+   {
+    "title": "GMT EIGHT - Latest - Federal Reserve Beige Book: U.S. economy expands modestly but inflationary pressures intensify; AI boosts productivity while dampening hiring demand at some firms",
+    "url": "https://gmteight.com/flash/detail/1557012",
+    "source": "gmteight.com",
+    "published": "",
+    "excerpt": "Zhito Finance APP has learned that the latest Beige Book on economic conditions released by ... economic activity generally continued to grow, but performance varied across regions, consumer spending was broadly weak, and the labor market changed little."
+   },
+   {
+    "title": "GMT EIGHT - Latest - U.S. PPI posts largest increase since 2022, energy shock continues to pass through",
+    "url": "https://www.gmt8press.com/flash/detail/1558476",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "29/12/2026 U.S. producer prices rose in September at the fastest pace in more than four years, as the impact of higher energy costs rippled further through the economy. Data released Thursday by the U.S. Bureau of Labor Statistics showed that the producer price index rose 1.3% month over month in September, the largest increase since March 2022, and was up 6.3% year over year. Excluding food and energy, core PPI rose 0.7% month over month and 5% year over year. Both exceeded the expectations of all economists surveyed by Bloomberg. The report shows that while fuel prices are rising, underlying inflationary pressures remain firm. With the November midterm elections approaching, the cost of living is becoming a central issue for voters. The report may also keep Federal Reserve officials on a path of further interest rate hikes in the coming months, especially after another report on Wednesday showed that a key consumer price gauge rose more than expected in September."
+   }
+  ],
+  "text": "[1] December 29 | Federal Reserve: Texas Selling Price Increases Reach a Three-Year High as Pricing Expectations Hold Firm · Goodman Macro (goodman-macro.com)\nOn December 28, 2026, a survey released by the Dallas Fed showed that selling prices at surveyed Texas businesses had risen by an average of 3.5% over the past 12 months, up from 3.0% in the September survey and the largest increase in three years. Although businesses lowered their expectations for input cost increases, they still expected selling prices to rise by 3.5% over the next 12 months, unchanged from September. For the Federal Reserve, even an easing of cost pressures may not quickly feed through to consumer prices. ... The Dallas Fed received 260 responses to its special questions …\n\n[2] Bianco Says U.S. Trade Shift Could Keep Inflation Near 3% | EconoTimes (econotimes.com)\ninflation could remain near 3% as efforts to protect manufacturing jobs reduce the influence of low-cost imports on consumer prices, Bianco Research President Jim Bianco said. ... 28 interview with David Lin, Bianco argued that the United States has\n\n[3] News Briefing: Fed Rate Expectations, Inflation and Policy Outlook, December 29, 2026 | Mayors & Cities (mayorsandcities.com)\nTraders on prediction market platform Kalshi priced in an 89% probability on Tuesday, ... The odds for a quarter-point increase at the January 26-27 meeting rose from 88% a day earlier, while the probability of rates remaining unchanged stood at 11%.\n\n[4] The November PCE Report Shows Core Inflation at a 3-Year High - Money Under 30 (moneyunder30.com)\nPersonal income rose 0.3% in November, driven mainly by wages, self-employment income, and interest income. Spending rose 0.4%, with services outpacing goods. The personal ... Gasoline and energy prices drove most of November’s modest monthly cooling.\n\n[5] Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target (apnews.com)\nWASHINGTON (AP) — The Federal Reserve’s favorite measure of inflation showed that price pressures remained uncomfortably high last month. Prices were up 3.8% from a year earlier, above the central bank’s 2% target but down from a 3.9% year-over-year increase in October, the Commerce Department reported Wednesday. Compared to October, prices rose 0.1% last month as gasoline prices fell sharply. Excluding the volatile food and energy sectors, so-called core prices rose 0.2% from October\n\n[6] US Stage Review (2026-12-29): After the hike, a clash between three further hikes and rate cuts within the year · Unhidea (unhidea.com)\nA one-month rebound is not enough to conclude directly that the trend has reversed. ... ### Core Constraints: Price Breadth and Rate-Hike Forecasts Remain Hawkish - Core PCE remains above target, and price increases are spreading: Core PCE rose 0.25% month over month in November, taking the year-over-year rate to 3.41%. Morgan Stanley estimates that the share of categories with inflation above 3% rose from 51% in October to 57%. - Services and cost components limit continued cooling: Deutsche Bank notes that the distribution of core PCE prices still does not exhibit the characteristics of 2% …\n\n[7] Economic Calendar: US Housing Market Data in Focus (29.12.2026) | XTB (xtb.com)\n- 1:55 PM GMT, US, Redbook Retail Sales Index YoY for November (previous 11.6%). - 2:00 PM GMT, US, S&P Case-Shiller 20-City Home Price Index YoY for October (forecast 2.4%, previous 2.6%). ... - 2:00 PM GMT, US, House Price Index (HPI) MoM for October\n\n[8] GMT EIGHT - Dallas Fed Survey Sounds Inflation Alarm: Bond Market Prices In Two and a Half More Hikes, Goldman Sachs Sees Only One in January: Expects Rate-Cut Inflection Point by End-2027 (gmt8press.com)\nData from ... Class A's FedWatch tool show an 82.7% probability of a hike to a target range of 4.25%-4.50% and a 17.3% probability of no change. ... expects core PCE inflation to fall to 2.4% by the end of 2027, below the FOMC's median projection of 2.7%.\n\n[9] GMT EIGHT - Latest - Federal Reserve Beige Book: U.S. economy expands modestly but inflationary pressures intensify; AI boosts productivity while dampening hiring demand at some firms (gmteight.com)\nZhito Finance APP has learned that the latest Beige Book on economic conditions released by ... economic activity generally continued to grow, but performance varied across regions, consumer spending was broadly weak, and the labor market changed little.\n\n[10] GMT EIGHT - Latest - U.S. PPI posts largest increase since 2022, energy shock continues to pass through (gmt8press.com)\n29/12/2026 U.S. producer prices rose in September at the fastest pace in more than four years, as the impact of higher energy costs rippled further through the economy. Data released Thursday by the U.S. Bureau of Labor Statistics showed that the producer price index rose 1.3% month over month in September, the largest increase since March 2022, and was up 6.3% year over year. Excluding food and energy, core PPI rose 0.7% month over month and 5% year over year. Both exceeded the expectations of all economists surveyed by Bloomberg. The report shows that while fuel prices are rising, …",
+  "hash": "7153f75355ec744886ff3b9314854186e3ab2c7c38c5d67d94cecb0d06ccd896",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-29T09:05:08+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/29",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Tuesday's politics & policy stories - Andrew Solender 9 hours ago - Politics & Policy ## Inside Democrats' game plan to fight Trump on Cuba ... House Speaker-Designate Hakeem Jeffries (D-N.Y.) told colleagues Monday evening they must \"use every single tool available\" to respond to the Trump administration's strikes on Cuba, according to half a dozen House Democrats. Why it matters: Democrats retake control of both chambers of Congress on Jan. 3. They plan to use their power to try to stymie President Trump's latest foreign intervention. ... ## Why Cuban Americans in Miami are celebrating Trump's strike ... Hundreds of Cuban Americans joined together Monday morning outside Miami's Cafe Versailles, the city's unofficial gathering place for moments of triumph, to celebrate the Trump administration's strikes on Havana, even as experts push back on the administration's reasoning for doing so. Why it matters: What's foreign policy to much of America is family history in Miami, where the prospect of ending Cuba's communist rule can eclipse concerns about the costs of military intervention. - But the celebrations, amplified by Trump during his press conference, masked some of the divisions within the nation's largest Cuban diaspora over how exactly to bring about change. ... ## Trump's Cuba strikes draw Republican cheers and rebukes ... Several Cuban American politicians celebrated the Trump administration's strikes on Havana early Monday morning, with some hailing the operation as a national security success story. - But some Republicans immediately criticized the attack as unnecessary and unauthorized. Why it matters: The strikes were limited in scope, but still prompted fiery, bipartisan reactions — both for and against the action. ... ## Trump, lawmakers clash over Cuba strike notifications ... President Trump and some members of Congress were at odds Monday over whether lawmakers were notified ahead of the administration's plan to strike multiple targets in Cuba overnight. The big picture: Trump said Congress was informed before the strike, despite pushback from some politicians, igniting questions about the limits of Trump's presidential war powers and Congress's role in authorizing U.S. military action abroad. ... Why it matters: Díaz-Canel said the island country would take all legitimate measures to protect itself, but that he wanted"
+   },
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2026/12/29",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Tuesday's top stories ... 9 hours ago - Politics ... ## Inside Democrats' game plan to fight Trump on Cuba ... ## Trump's Cuba strikes draw Republican cheers and rebukes ... ## Analysts cast doubt on White House claims of a Cuban threat to U.S."
+   },
+   {
+    "title": "Trump's grip on Washington weakens after a year of political setbacks | The National",
+    "url": "https://www.thenationalnews.com/news/us/2026/12/29/trumps-grip-on-washington-weakens-after-a-year-of-political-setbacks/",
+    "source": "thenationalnews.com",
+    "published": "",
+    "excerpt": "## US President ends 2026 facing a resurgent Democratic opposition and growing signs that Republicans are beginning to look beyond him Jihan Abdalla Washington December 29, 2026 - Donald Trump's approval ratings have fallen to new lows in 2026, driven by a prolonged war with Iran and rising costs of fuel and everyday goods. - Democrats seized control of both chambers of Congress in November's midterm elections, dealing a decisive blow to Mr Trump's legislative agenda for his final two years. - Congress voted overwhelmingly to override Mr Trump's veto on the release of the Jeffrey Epstein files, underscoring his waning influence over Washington. - Republicans lost key states including Texas, Georgia, Iowa and Ohio, emboldening party members increasingly focused on their own political futures ahead of 2028. - \"What we're seeing is the gradual decomposition of the Trump era in real time,\" said Ross Baker, a distinguished professor of political science at Rutgers University. ... Over the course of 2026, Mr Trump's approval ratings have fallen to new lows as the war in Iran dragged on and drove up the cost of fuel and everyday goods. But, more fundamentally, he has witnessed the erosion of one of the mechanisms that has sustained his political authority: his Republican Party's fear of crossing him. ... The midterm elections in November delivered a decisive rebuke to Mr Trump's leadership, handing Democrats control of both chambers of Congress. His party lost states that had been central to his 2024 presidential victory, including Texas, Georgia, Iowa and Ohio. The results are likely to transform the political landscape for his final two years in office and stall his legislative agenda. But the losses have also emboldened Republicans increasingly focused on their own political futures, raising questions about how much influence the President will have over his party as the 2028 presidential race approaches. Ahead of the New Year, speculation is growing over who might succeed Mr Trump as the movement's political standard-bearer. Secretary of State Marco Rubio is among the names being discussed."
+   },
+   {
+    "title": "Democrat-controlled House will vote Wednesday to impeach Trump, effort expected to pass | Just The News",
+    "url": "https://justthenews.com/video/democrat-controlled-house-will-vote-wednesday-impeach-trump-effort-expected-pass",
+    "source": "justthenews.com",
+    "published": "",
+    "excerpt": "# Democrat-controlled House will vote Wednesday to impeach Trump, effort expected to pass Updated: December 29, 2026 - 2:24am Five House Republicans have said they would support impeachment. One is Wyoming Rep. Liz Cheney, part of GOP House leadership."
+   },
+   {
+    "title": "Political Headlines for 12/29/2026 | The American Bell",
+    "url": "https://theamericanbell.com/news/archive/2026/12/29",
+    "source": "theamericanbell.com",
+    "published": "",
+    "excerpt": "Every headline we showed on ... - With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere ABC News Politics · 12/29/2026 President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere"
+   },
+   {
+    "title": "Tuesday, December 29, 2026 · Both Sides First",
+    "url": "https://bothsidesfirst.com/archive/2026-12-29/",
+    "source": "bothsidesfirst.com",
+    "published": "",
+    "excerpt": "- Georgia Supreme Court temporarily pauses ruling that voided Democrat David Dillie's election win ... - Trump calls Federal Reserve America's 'most dangerous enemy' and ... - Trump signs bipartisan law raising benefits for combat-injured veterans"
+   },
+   {
+    "title": "Congress & the White House | The American Civic Ledger",
+    "url": "https://www.theamericancivicledger.com/section/congress-white-house",
+    "source": "theamericancivicledger.com",
+    "published": "",
+    "excerpt": "## House Democrats Plot All-Tools Fight to Halt Cuba Campaign After Emergency Caucus During an emergency caucus meeting Monday night, incoming Speaker Hakeem Jeffries stressed that House Democrats should use every tool available to them — committee oversight, new legislation and the appropriations process — to halt President Donald Trump's military campaign in Cuba, according to USA TODAY. Lawmakers also discussed pursuing a war powers resolution as early as next week, in the first days of the 120th Congress. December 29, 2026 ### Incoming Intelligence Chairs Say Nothing Justified Cuba Strikes Sen. Mark Warner and Rep. Jim Himes, who take over Congress's intelligence committees on Jan. 3, said in a joint statement Monday evening that nothing they reviewed after an administration briefing suggested Cuba was a threat that justified the U.S. strikes — and warned the attack could push Havana to build up its military instead. December 29, 2026"
+   },
+   {
+    "title": "Big News Stories Overnight - Tuesday, December 29,… | Go Local Prov",
+    "url": "https://www.golocalprov.com/news/big-news-stories-overnight-tuesday-december-29-2026",
+    "source": "golocalprov.com",
+    "published": "",
+    "excerpt": "Stacie Pettyjohn, senior fellow and director of the defense program at the Center for a New American Security, said “it doesn’t really seem like ... Jeffrey Lewis of the Foreign Policy Research Institute was more blunt: “Those drones are kiddie stuff.”"
+   },
+   {
+    "title": "Tuesday, December 29, 2026 — US Politics",
+    "url": "https://morningupdate.org/us-politics/episodes/us-politics-tuesday-december-29-2026-2026-12-29/",
+    "source": "morningupdate.org",
+    "published": "",
+    "excerpt": "The ... - CNN — Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump's military power ... - Associated Press — Trump signs law upping compensation for medically retired veterans with combat-related injuries"
+   },
+   {
+    "title": "GMT EIGHT - Latest - Trump announces appointment of Katie Zacharia as White House press secretary.",
+    "url": "https://www.gmt8press.com/flash/detail/1549688",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "U.S. President Donald Trump announced on social media on the 9th local time that he has appointed conservative commentator Katie Zacharia as White House press secretary, succeeding the departing Caroline Leavitt. Trump introduced that Zacharia is currently"
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\n## Tuesday's politics & policy stories - Andrew Solender 9 hours ago - Politics & Policy ## Inside Democrats' game plan to fight Trump on Cuba ... House Speaker-Designate Hakeem Jeffries (D-N.Y.) told colleagues Monday evening they must \"use every single tool available\" to respond to the Trump administration's strikes on Cuba, according to half a dozen House Democrats. Why it matters: Democrats retake control of both chambers of Congress on Jan. 3. They plan to use their power to try to stymie President Trump's latest foreign intervention. ... ## Why Cuban Americans in Miami are celebrating …\n\n[2] Axios (axios.com)\n## Tuesday's top stories ... 9 hours ago - Politics ... ## Inside Democrats' game plan to fight Trump on Cuba ... ## Trump's Cuba strikes draw Republican cheers and rebukes ... ## Analysts cast doubt on White House claims of a Cuban threat to U.S.\n\n[3] Trump's grip on Washington weakens after a year of political setbacks | The National (thenationalnews.com)\n## US President ends 2026 facing a resurgent Democratic opposition and growing signs that Republicans are beginning to look beyond him Jihan Abdalla Washington December 29, 2026 - Donald Trump's approval ratings have fallen to new lows in 2026, driven by a prolonged war with Iran and rising costs of fuel and everyday goods. - Democrats seized control of both chambers of Congress in November's midterm elections, dealing a decisive blow to Mr Trump's legislative agenda for his final two years. - Congress voted overwhelmingly to override Mr Trump's veto on the release of the Jeffrey Epstein …\n\n[4] Democrat-controlled House will vote Wednesday to impeach Trump, effort expected to pass | Just The News (justthenews.com)\n# Democrat-controlled House will vote Wednesday to impeach Trump, effort expected to pass Updated: December 29, 2026 - 2:24am Five House Republicans have said they would support impeachment. One is Wyoming Rep. Liz Cheney, part of GOP House leadership.\n\n[5] Political Headlines for 12/29/2026 | The American Bell (theamericanbell.com)\nEvery headline we showed on ... - With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere ABC News Politics · 12/29/2026 President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere\n\n[6] Tuesday, December 29, 2026 · Both Sides First (bothsidesfirst.com)\n- Georgia Supreme Court temporarily pauses ruling that voided Democrat David Dillie's election win ... - Trump calls Federal Reserve America's 'most dangerous enemy' and ... - Trump signs bipartisan law raising benefits for combat-injured veterans\n\n[7] Congress & the White House | The American Civic Ledger (theamericancivicledger.com)\n## House Democrats Plot All-Tools Fight to Halt Cuba Campaign After Emergency Caucus During an emergency caucus meeting Monday night, incoming Speaker Hakeem Jeffries stressed that House Democrats should use every tool available to them — committee oversight, new legislation and the appropriations process — to halt President Donald Trump's military campaign in Cuba, according to USA TODAY. Lawmakers also discussed pursuing a war powers resolution as early as next week, in the first days of the 120th Congress. December 29, 2026 ### Incoming Intelligence Chairs Say Nothing Justified Cuba …\n\n[8] Big News Stories Overnight - Tuesday, December 29,… | Go Local Prov (golocalprov.com)\nStacie Pettyjohn, senior fellow and director of the defense program at the Center for a New American Security, said “it doesn’t really seem like ... Jeffrey Lewis of the Foreign Policy Research Institute was more blunt: “Those drones are kiddie stuff.”\n\n[9] Tuesday, December 29, 2026 — US Politics (morningupdate.org)\nThe ... - CNN — Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump's military power ... - Associated Press — Trump signs law upping compensation for medically retired veterans with combat-related injuries\n\n[10] GMT EIGHT - Latest - Trump announces appointment of Katie Zacharia as White House press secretary. (gmt8press.com)\nU.S. President Donald Trump announced on social media on the 9th local time that he has appointed conservative commentator Katie Zacharia as White House press secretary, succeeding the departing Caroline Leavitt. Trump introduced that Zacharia is currently",
+  "hash": "919a1116a1bec91b4e4a5a3ef73f40e4d06fa357490135d6b0385c9f0f254f7c",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-29T09:05:20+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4026459-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "### Key Takeaways Following is a summary of ​current entertainment news ​briefs. At least 21 ‌dead in ​crowd crush at rapper's concert in Cameroon At least 21 people ‌died in a crush at a concert in Cameroon attended by thousands of fans of French-Congolese rap ‌artist Tiakola on Saturday, according to a provisional ‌toll provided by the prime minister's office. The concert had been due to take place on Saturday evening at a ⁠military ​stadium in ⁠the capital Yaounde. 'Harry Potter' TV series brings record audience to ⁠HBO The first episode of HBO's new \"Harry Potter\" TV ​series brought in 46.8 million viewers worldwide over ⁠its first three days, a record for the Skydance-owned network, ⁠according ​to ratings data released on Monday. HBO released the first two episodes of \"Harry Potter and the ⁠Philosopher's Stone\" on Christmas Day via the HBO cable ⁠channel and ⁠the HBO Max streaming service. The second episode attracted 43.1 million viewers around the ‌world, ‌the network said in ​a statement."
+   },
+   {
+    "title": "",
+    "url": "http://feeds.latimes.com/latimes/entertainment/",
+    "source": "feeds.latimes.com",
+    "published": "",
+    "excerpt": "Kit Harington says discussing J.K. Rowling's anti-trans views requires 'compassion' and 'nuance' Tracy Brown Tue, 29 Dec 2026 02:09:22 GMT ... https://www.latimes.com/entertainment-arts/tv/story/2026-12-28/kit-harington-jk-rowling-trans-controversy-harry"
+   },
+   {
+    "title": "December 29, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/29/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "December 29, 2026 | News Headlines | Decider # December 29, 2026 - ### 'New Girl' By Josh Sorokach • Dec. 29, 2026, 12:00 a.m. ET It looks like the perfect NYE binge really does exist. © 2026 NYP Holdings, Inc. All rights reserved"
+   },
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "## Shreya Ghoshal explores nature’s musical legacy on ‘Indian Idol’ ... Mumbai, Dec 29 (IANS) Singer Shreya Ghoshal reflects on the connection between nature and music, tracing the origins of musical notes to the sounds of birds and animals in the"
+   },
+   {
+    "title": "Entertainment News, December 29, 2026",
+    "url": "https://www.aceshowbiz.com/news/detail/2026-12-29.html",
+    "source": "aceshowbiz.com",
+    "published": "",
+    "excerpt": "### Steve Lacy’s Nothing Reaches Top 10 on Spotify US Daily Chart - Tue Dec 29, 2026, 3:46 AM GMT Steve Lacy's \"nothing\" climbs to No. 10 on the Spotify US Daily chart with 605,896 streams, marking 113 cumulative days on the chart. ... ### Don"
+   },
+   {
+    "title": "Entertainment News Today (Dec 29): Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copy",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Tuesday, December 29, 2026 ... Today in Entertainment (Tuesday, December 29, 2026): Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie ... ## Top stories - Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement Variety"
+   },
+   {
+    "title": "Music News | 15 Minute News - Know the Music News",
+    "url": "https://www.15minutenews.com/entertainment/music/",
+    "source": "15minutenews.com",
+    "published": "",
+    "excerpt": "## Doja Cat Declares ... ## Young Guru Mourns Dave Pensado, Calls Late Engineer 'One of the Greatest' Complex - 29 Dec 2026 00:44 Jay-Z's longtime engineer honored the Grammy-winning 'Pensado's Place' co-founder who has passed away at the age of 79."
+   },
+   {
+    "title": "Top 10 Bollywood and Hollywood Stories of 2026: Ramayana, Taylor Swift's Wedding, and Marvel's Doomsday Gamble",
+    "url": "https://gulfnews.com/entertainment/10-biggest-bollywood-and-hollywood-stories-of-2026-ramayana-taylor-swift-wedding-and-doomsday-gamble-1.500799162",
+    "source": "gulfnews.com",
+    "published": "",
+    "excerpt": "Ramayana becomes India’s biggest film of the year ... Reviews were mixed, but it earned between Rs 1,882 crore and Rs 1,953 crore, depending on who is counting. That puts it ahead of *Dhurandhar 2*. It had its critics too. ... Part two is due in 2028."
+   },
+   {
+    "title": "Entertainment News | The Brief",
+    "url": "https://www.thebrief.news/en/standard/category/entertainment",
+    "source": "thebrief.news",
+    "published": "",
+    "excerpt": "## Anna Cathcart Confirms Netflix's XO, Kitty Is Ending After Three Seasons Anna Cathcart said on social media on Sunday that Netflix's XO, Kitty is officially ending after three seasons. She played Kitty Song Covey for nine years, and the show's third"
+   },
+   {
+    "title": "Celebs & TV News Today (Dec 29): ‘Harry Potter’ Premiere Sets Global Ratings Record for HBO Max",
+    "url": "https://todayin.email/e/t-celebs-and-tv",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Tuesday, December 29, 2026 # Celebs & TV news today Today in Celebs & TV (Tuesday, December 29, 2026): ‘Harry Potter’ Premiere Sets Global Ratings Record for HBO Max. Also: Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright"
+   }
+  ],
+  "text": "[1] Reuters Entertainment News Summary | International (devdiscourse.com)\n### Key Takeaways Following is a summary of ​current entertainment news ​briefs. At least 21 ‌dead in ​crowd crush at rapper's concert in Cameroon At least 21 people ‌died in a crush at a concert in Cameroon attended by thousands of fans of French-Congolese rap ‌artist Tiakola on Saturday, according to a provisional ‌toll provided by the prime minister's office. The concert had been due to take place on Saturday evening at a ⁠military ​stadium in ⁠the capital Yaounde. 'Harry Potter' TV series brings record audience to ⁠HBO The first episode of HBO's new \"Harry Potter\" TV ​series brought in …\n\n[2]  (feeds.latimes.com)\nKit Harington says discussing J.K. Rowling's anti-trans views requires 'compassion' and 'nuance' Tracy Brown Tue, 29 Dec 2026 02:09:22 GMT ... https://www.latimes.com/entertainment-arts/tv/story/2026-12-28/kit-harington-jk-rowling-trans-controversy-harry\n\n[3] December 29, 2026 | News Headlines | Decider (decider.com)\nDecember 29, 2026 | News Headlines | Decider # December 29, 2026 - ### 'New Girl' By Josh Sorokach • Dec. 29, 2026, 12:00 a.m. ET It looks like the perfect NYE binge really does exist. © 2026 NYP Holdings, Inc. All rights reserved\n\n[4] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\n## Shreya Ghoshal explores nature’s musical legacy on ‘Indian Idol’ ... Mumbai, Dec 29 (IANS) Singer Shreya Ghoshal reflects on the connection between nature and music, tracing the origins of musical notes to the sounds of birds and animals in the\n\n[5] Entertainment News, December 29, 2026 (aceshowbiz.com)\n### Steve Lacy’s Nothing Reaches Top 10 on Spotify US Daily Chart - Tue Dec 29, 2026, 3:46 AM GMT Steve Lacy's \"nothing\" climbs to No. 10 on the Spotify US Daily chart with 605,896 streams, marking 113 cumulative days on the chart. ... ### Don\n\n[6] Entertainment News Today (Dec 29): Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copy (todayin.email)\nTuesday, December 29, 2026 ... Today in Entertainment (Tuesday, December 29, 2026): Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie ... ## Top stories - Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement Variety\n\n[7] Music News | 15 Minute News - Know the Music News (15minutenews.com)\n## Doja Cat Declares ... ## Young Guru Mourns Dave Pensado, Calls Late Engineer 'One of the Greatest' Complex - 29 Dec 2026 00:44 Jay-Z's longtime engineer honored the Grammy-winning 'Pensado's Place' co-founder who has passed away at the age of 79.\n\n[8] Top 10 Bollywood and Hollywood Stories of 2026: Ramayana, Taylor Swift's Wedding, and Marvel's Doomsday Gamble (gulfnews.com)\nRamayana becomes India’s biggest film of the year ... Reviews were mixed, but it earned between Rs 1,882 crore and Rs 1,953 crore, depending on who is counting. That puts it ahead of *Dhurandhar 2*. It had its critics too. ... Part two is due in 2028.\n\n[9] Entertainment News | The Brief (thebrief.news)\n## Anna Cathcart Confirms Netflix's XO, Kitty Is Ending After Three Seasons Anna Cathcart said on social media on Sunday that Netflix's XO, Kitty is officially ending after three seasons. She played Kitty Song Covey for nine years, and the show's third\n\n[10] Celebs & TV News Today (Dec 29): ‘Harry Potter’ Premiere Sets Global Ratings Record for HBO Max (todayin.email)\nTuesday, December 29, 2026 # Celebs & TV news today Today in Celebs & TV (Tuesday, December 29, 2026): ‘Harry Potter’ Premiere Sets Global Ratings Record for HBO Max. Also: Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright",
+  "hash": "fe9efb755ff8ff622176ea24429bf713aff42035ba179e04ef05436a4e264518",
+  "notes": []
+ }
+}
