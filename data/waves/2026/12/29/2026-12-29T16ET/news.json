@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-29T21:04:45+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-29T21:04:45+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "AP Top Stories December 29",
+    "url": "https://apnews.com/video/ap-top-stories-december-29-624a13a4e1444d1e9e560100145b95f4",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "strikes an “international crime\"; protests ... strikes on Cuba spread across several countries; Taiwan criticizes Trump’s “wrongful remarks” linking the island to China; couples in Gaza find moments of joy through wedding celebrations amid years of war."
+   },
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2026/12/29",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## U.S. allies and foes unite at UN against Trump's Cuba strikes ... ## Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran ... ## Amodei, Altman, Musk and ... ## Democrats' Supreme Court reform push gains midterm momentum"
+   },
+   {
+    "title": "The 7 things to know for Tuesday, Dec. 29 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/29/7-things-know-tuesday-dec-29/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The 7 things ... # Catch up quickly: Cuba poll; California storms; how Trump got his ballroom Today’s seven most important and interesting stories. 1 minute ago By Izin Akhabau ## 1 President Donald Trump warned there could be more strikes on Cuba."
+   },
+   {
+    "title": "Headlines for December 29, 2026 | Democracy Now!",
+    "url": "https://www.democracynow.org/2026/12/29/headlines",
+    "source": "democracynow.org",
+    "published": "",
+    "excerpt": "## Cuba Suspends Diplomatic Relations with U.S. Following Trump’s Strikes on Havana Dec 29, 2026 Cuba has cut off diplomatic relations with the United States, after President Trump ordered unilateral U.S. airstrikes on the Port of Havana early on Monday. Cuban Foreign Minister Bruno Rodríguez said from Havana that U.S. diplomats would be expelled and that Cuba would no longer receive deportation flights from the U.S. On Monday, Cuban President Miguel Díaz-Canel joined thousands of people in a protest march through the streets of Havana just hours after U.S. stealth fighters bombed a naval shipyard, injuring one person. Díaz-Canel pledged to resist any further U.S. attacks. > President Miguel Díaz-Canel: “The false claims that, following the attack or as a result of it, Cuba has resorted to dialogue with the United States are completely untrue. We reiterate what we have said countless times: We do not engage in dialogue under pressure, coercion or intimidation.” ## U.N. Security Council to Hold Emergency Talks on Cuba Amid Growing Condemnation of U.S. Attacks Dec 29, 2026 The U.S. attack on Havana continues to draw international condemnation. British Foreign Secretary Ed Miliband said the U.K. government could not support the U.S. strikes. French President Emmanuel Macron condemned them as a violation of international law. Brazilian President Luiz Inácio Lula da Silva denounced the bombings as “unacceptable,” writing, “After the tragedies in Iraq, Libya, Ukraine, Gaza and Iran, this is yet another example of how the great powers distort reality to make it serve their interests.” At the United Nations, outgoing Secretary-General António Guterres said the U.S. attack violated the U.N. Charter. > Secretary-General António Guterres: “I condemn this attack, which is in violation of international law. The Charter of the United Nations prohibits the threat or use of force against the territorial integrity or political independence of any state. … The last thing our world needs is another military confrontation. The way forward must be deescalation, dialogue and diplomacy.” The U.N. Security Council is convening for an emergency meeting this morning to discuss the U.S. assault on Cuba, at the request of China and Russia, as well as Cuba. ... ## Israeli Forces Kill 10-Year-Old Palestinian Girl as Gaza Death Toll Passes 75,000 Dec 29, 2026 In Gaza, 10-year-old Rawan Al-Marnakh has died of her wounds after she was shot by Israeli forces in Beit Lahia on Monday. According to UNICEF, Israel has killed an average of nearly one child a day in Gaza since Israel agreed, on paper, to a ceasefire over one year ago. Meanwhile, Gaza’s Health Ministry has reported the 75,000th death of a Palestinian from Israeli strikes since October 2023. Anwar Abu Riala was a 43-year-old nurse who was reportedly shot dead while walking to work on Monday. He’s at least the third medical worker killed by Israel in Gaza within a week."
+   },
+   {
+    "title": "Up First briefing: Cuba strikes; U.S. crime; ICE raids and doctors : NPR",
+    "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "President Trump defended his strikes on Havana yesterday, claiming that Cuba had secretly developed weapons capable of threatening the U.S. His administration presented no direct evidence that Cuba posed an imminent threat. Calling the operation a dramatic"
+   },
+   {
+    "title": "Morning Briefing: Dec. 29, 2026",
+    "url": "https://aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Taiwan rejected US President Donald Trump's remarks in which he referred to the island as part of China. In a statement, the Foreign Ministry said Taiwan is not subordinate to Beijing and that China has never exercised jurisdiction over it. The ministry"
+   },
+   {
+    "title": "Top news of the day December 29 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/top-news-of-the-day-december-29-2026/article71868659.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "An Indian seafarer was killed in a drone attack on a vessel carrying at least 17 Indian seafarers, Union Shipping Minister Sarbananda Sonowal said on Tuesday (December 29, 2026). The Antigua and Barbuda-flagged ship MV OCEAN FREEDOM was eventually diverted"
+   },
+   {
+    "title": "News 29 December 2026 - Archive Euronews",
+    "url": "https://www.euronews.com/2026/12/29",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "- Ukraine Russia planning massive attack before New Year truce, Zelenskyy warns The US brokered three festive 48-hour ceasefires between Russia and Ukraine covering Christmas, New Year and Orthodox Christmas in early January. ... - Gaza Death toll"
+   },
+   {
+    "title": "Tuesday, December 29, 2026 | News 9000",
+    "url": "https://news9000.com/archive/2026-12-29",
+    "source": "news9000.com",
+    "published": "",
+    "excerpt": "## Russia and Ukraine to exchange 1,400 prisoners - Trump RTE News 3 sources↳ ... 4h US Politics Congress ## Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety The New York Times 11 sources↳ Congressional AI safety hearing"
+   },
+   {
+    "title": "Top Stories News Summaries | Top Stories News, Analysis and Opinion | Newser",
+    "url": "https://www.newser.com/section/100/top-stories-grid.html",
+    "source": "newser.com",
+    "published": "",
+    "excerpt": "Term Limits? Democrats Tee Up Possible Court Reforms Dec 29, 2026 1:56 PM CST ... China, Russia Denounce Attack on Cuba at UN Dec 29, 2026 12:09 PM CST ... Hit by AI-Driven Cyberattacks, Wyoming Declares Emergency ... One Victim Dies in Sikh"
+   }
+  ],
+  "text": "[1] AP Top Stories December 29 (apnews.com)\nstrikes an “international crime\"; protests ... strikes on Cuba spread across several countries; Taiwan criticizes Trump’s “wrongful remarks” linking the island to China; couples in Gaza find moments of joy through wedding celebrations amid years of war.\n\n[2] Axios (axios.com)\n## U.S. allies and foes unite at UN against Trump's Cuba strikes ... ## Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran ... ## Amodei, Altman, Musk and ... ## Democrats' Supreme Court reform push gains midterm momentum\n\n[3] The 7 things to know for Tuesday, Dec. 29 - The Washington Post (washingtonpost.com)\nThe 7 things ... # Catch up quickly: Cuba poll; California storms; how Trump got his ballroom Today’s seven most important and interesting stories. 1 minute ago By Izin Akhabau ## 1 President Donald Trump warned there could be more strikes on Cuba.\n\n[4] Headlines for December 29, 2026 | Democracy Now! (democracynow.org)\n## Cuba Suspends Diplomatic Relations with U.S. Following Trump’s Strikes on Havana Dec 29, 2026 Cuba has cut off diplomatic relations with the United States, after President Trump ordered unilateral U.S. airstrikes on the Port of Havana early on Monday. Cuban Foreign Minister Bruno Rodríguez said from Havana that U.S. diplomats would be expelled and that Cuba would no longer receive deportation flights from the U.S. On Monday, Cuban President Miguel Díaz-Canel joined thousands of people in a protest march through the streets of Havana just hours after U.S. stealth fighters bombed a naval …\n\n[5] Up First briefing: Cuba strikes; U.S. crime; ICE raids and doctors : NPR (npr.org)\nPresident Trump defended his strikes on Havana yesterday, claiming that Cuba had secretly developed weapons capable of threatening the U.S. His administration presented no direct evidence that Cuba posed an imminent threat. Calling the operation a dramatic\n\n[6] Morning Briefing: Dec. 29, 2026 (aa.com.tr)\nTaiwan rejected US President Donald Trump's remarks in which he referred to the island as part of China. In a statement, the Foreign Ministry said Taiwan is not subordinate to Beijing and that China has never exercised jurisdiction over it. The ministry\n\n[7] Top news of the day December 29 2026 - The Hindu (thehindu.com)\nAn Indian seafarer was killed in a drone attack on a vessel carrying at least 17 Indian seafarers, Union Shipping Minister Sarbananda Sonowal said on Tuesday (December 29, 2026). The Antigua and Barbuda-flagged ship MV OCEAN FREEDOM was eventually diverted\n\n[8] News 29 December 2026 - Archive Euronews (euronews.com)\n- Ukraine Russia planning massive attack before New Year truce, Zelenskyy warns The US brokered three festive 48-hour ceasefires between Russia and Ukraine covering Christmas, New Year and Orthodox Christmas in early January. ... - Gaza Death toll\n\n[9] Tuesday, December 29, 2026 | News 9000 (news9000.com)\n## Russia and Ukraine to exchange 1,400 prisoners - Trump RTE News 3 sources↳ ... 4h US Politics Congress ## Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety The New York Times 11 sources↳ Congressional AI safety hearing\n\n[10] Top Stories News Summaries | Top Stories News, Analysis and Opinion | Newser (newser.com)\nTerm Limits? Democrats Tee Up Possible Court Reforms Dec 29, 2026 1:56 PM CST ... China, Russia Denounce Attack on Cuba at UN Dec 29, 2026 12:09 PM CST ... Hit by AI-Driven Cyberattacks, Wyoming Declares Emergency ... One Victim Dies in Sikh",
+  "hash": "dfe1514bcd4f56424a581726aad9154bbab0fa5645ca63c257dae7b6eb96a2da",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-29T21:04:57+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Treasury yields rise as investors look ahead to Fed minutes",
+    "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Treasury yields rose on Tuesday as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday. The benchmark 10-year Treasury note yield gained more than 2 basis points, advancing to 5.064%. The 30-year Treasury bond yield also added more than 2 basis points to 5.459%, while the 2-year Treasury note yield was less than 1 basis point higher at 4.866%. One basis point is equal to 0.01%. Yields and prices move in opposite directions. Last week's November PCE inflation came in at 3.8%, above the 3.7% forecast, while core PCE accelerated to 3.4% from 3.3%, which will keep the focus on tighter Federal Reserve monetary policy. On Wednesday, markets will watch for the release of minutes from the Fed's December meeting to assess how much rates could increase by in 2027. At its final meeting of the year, the central bank hiked its benchmark fed funds overnight lending rate to 4.0%–4.25% to try to bring inflation closer to its 2% target. The Fed indicated that at least two more hikes will follow in 2027. There is an 83% probability of another quarter-percentage-point hike at the central bank's January meeting, according to the CME's FedWatch tool."
+   },
+   {
+    "title": "US Inflation: Why Lower Energy Prices May Be Masking Persistent Price Pressures | Investing.com",
+    "url": "https://www.investing.com/analysis/us-inflation-why-lower-energy-prices-may-be-masking-persistent-price-pressures-200694367",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "According ... This combination suggests that household demand has not collapsed despite restrictive monetary conditions. ... When demand remains firm, businesses may have greater capacity to maintain higher prices, particularly in service industries."
+   },
+   {
+    "title": "Odds of January Fed rate hike climb to 89% as inflation concerns persist",
+    "url": "https://aa.com.tr/en/economy/odds-of-january-fed-rate-hike-climb-to-89-as-inflation-concerns-persist/4174182",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Traders on Kalshi priced in an 89% probability of a quarter-point rate hike at the Fed's Jan. 26-27 meeting, up from 88% a day earlier, while the likelihood of rates remaining unchanged stood at 11%. Meanwhile, CME FedWatch, which tracks monetary policy"
+   },
+   {
+    "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts | US economy | The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "## Gas prices After the US and Israel attacked Iran at the end of February, a blockade of the strait of Hormuz – through which a fifth of all oil imports once passed – led to large increases in energy prices. Gas prices are now average $3.37 per gallon, according to AAA. At its peak, US gas prices hit an average $4.48 per gallon in May. After going down during the summer, prices in the fall reached $4.41 per gallon before falling again. In comparison, average gas prices in 2025 were just about $3 per gallon. The actual price Americans face at their local gas station largely depends on where they’re filling up. Gas-producing states in the south like Texas and Oklahoma have much lower prices than states, like California or Hawaii, that rely on imported oil. In October, gas prices in California peaked at $6.44 per gallon, the highest on record for the state. In a Guardian/Harris poll published over the summer, Americans said gas was the most unaffordable expense, ahead of"
+   },
+   {
+    "title": "How did the U.S. economy perform in 2026? – Deseret News",
+    "url": "https://www.deseret.com/business/2026/12/29/donald-trump-us-economy-affordability-crisis-housing-inflation-gas-prices-jobs-groceries-iran-war/",
+    "source": "deseret.com",
+    "published": "",
+    "excerpt": "The latest federal inflation report found the prices of consumer goods and services rose at a 3.7% annual rate in November after starting the year at 2.4% and have been running north of the Federal Reserve’s 2% annual target rate for some six years now. ... Recent measures, like the 4.3% growth rate for U.S. gross domestic product in the third quarter of this year, reflect an overall healthy status. But that broad data capture, Spendlove noted, is missing what’s going on at the level of those scraping to make rent or mortgage payments. “The economy is accelerating, but you don’t feel it,” he said. “GDP is accelerating right now and we’re revising it up but the problem is, the average person isn’t feeling it.”"
+   },
+   {
+    "title": "Businesses Betting Americans Will Plow Through Inflation Frustrations And Keep Spending |",
+    "url": "https://dailycallernewsfoundation.org/2026/12/29/businesses-betting-americans-will-plow-through-inflation-frustrations-and-keep-spending/",
+    "source": "dailycallernewsfoundation.org",
+    "published": "",
+    "excerpt": "U.S. corporate finance chiefs expect to raise prices by an average of 4.4% in 2027, up from the 3.6% they projected at the start of 2026, according to a survey released Dec. 16. ... Executives raised their estimate for their own companies’ 2026 price increases from 3.6% in the first quarter to 6% in the fourth, according to an analysis the Federal Reserve Banks of Richmond and Atlanta. Consumer spending rose 0.3% in November after adjusting for inflation, following a 0.1% decline in October, the Bureau of Economic Analysis said on Wednesday."
+   },
+   {
+    "title": "Sticky US inflation clouds interest rate outlook heading into 2027",
+    "url": "https://economy51.com/2026/12/29/sticky-us-inflation-clouds-interest-rate-outlook-heading-into-2027/",
+    "source": "economy51.com",
+    "published": "",
+    "excerpt": "A Dallas Fed analysis found that 56 percent of goods and services cost at least 3 percent more in November than a year earlier, the largest share since mid-2023. Real wages fell 0.7 percent over the same 12 months and have declined year on year for eight"
+   },
+   {
+    "title": "Inflation Remained This Year's Most Persistent Challenge | Bigmarketmoves.com",
+    "url": "https://www.bigmarketmoves.com/latest-news/inflation-remained-this-years-most-persistent-challenge",
+    "source": "bigmarketmoves.com",
+    "published": "",
+    "excerpt": "US inflation trends showed mixed pressures as PCE inflation rose 3.8% last month, cementing January rate hike odds, while cheaper gas took the edge off inflation in November, though price pressures still bedevil the economy with core PCE hitting 3.4% and"
+   },
+   {
+    "title": "U.S. Core PCE Inflation Hits 3.4% Three-Year High in November, Traders Price 85% Chance of January Fed Rate Hike - ByteWire News",
+    "url": "https://bytewire.news/core-pce-inflation-hits-3-4-three-year-high-november/",
+    "source": "bytewire.news",
+    "published": "",
+    "excerpt": "Core inflation, which strips out ... Month over month, core inflation rose 0.2 percent, in line with expectations and down from 0.3 percent, Yahoo Finance said. Monthly headline inflation came in at 0.1 percent versus expectations for no change."
+   },
+   {
+    "title": "Inflation Rate YoY: 3.7% (Nov 2026) — US | Sigmanomics",
+    "url": "https://sigmanomics.com/us/inflation-rate-yoy",
+    "source": "sigmanomics.com",
+    "published": "",
+    "excerpt": "Released Dec 10, 2026, 13:30 UTC · Data from FMP · ... US Inflation Rate YoY was 3.7% in November 2026, released Dec 10, 2026. That matched expectations: the consensus was 3.7%. The previous figure (September 2026) was 3.7%, so the figure is unchanged."
+   }
+  ],
+  "text": "[1] Treasury yields rise as investors look ahead to Fed minutes (cnbc.com)\nTreasury yields rose on Tuesday as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday. The benchmark 10-year Treasury note yield gained more than 2 basis points, advancing to 5.064%. The 30-year Treasury bond yield also added more than 2 basis points to 5.459%, while the 2-year Treasury note yield was less than 1 basis point higher at 4.866%. One basis point is equal to 0.01%. Yields and prices move in opposite directions. Last week's November PCE inflation came in at 3.8%, above the 3.7% forecast, while core PCE accelerated to 3.4% from 3.3%, which …\n\n[2] US Inflation: Why Lower Energy Prices May Be Masking Persistent Price Pressures | Investing.com (investing.com)\nAccording ... This combination suggests that household demand has not collapsed despite restrictive monetary conditions. ... When demand remains firm, businesses may have greater capacity to maintain higher prices, particularly in service industries.\n\n[3] Odds of January Fed rate hike climb to 89% as inflation concerns persist (aa.com.tr)\nTraders on Kalshi priced in an 89% probability of a quarter-point rate hike at the Fed's Jan. 26-27 meeting, up from 88% a day earlier, while the likelihood of rates remaining unchanged stood at 11%. Meanwhile, CME FedWatch, which tracks monetary policy\n\n[4] Record-high gas prices, AI and inflation: the 2026 US economy in six charts | US economy | The Guardian (theguardian.com)\n## Gas prices After the US and Israel attacked Iran at the end of February, a blockade of the strait of Hormuz – through which a fifth of all oil imports once passed – led to large increases in energy prices. Gas prices are now average $3.37 per gallon, according to AAA. At its peak, US gas prices hit an average $4.48 per gallon in May. After going down during the summer, prices in the fall reached $4.41 per gallon before falling again. In comparison, average gas prices in 2025 were just about $3 per gallon. The actual price Americans face at their local gas station largely depends on where …\n\n[5] How did the U.S. economy perform in 2026? – Deseret News (deseret.com)\nThe latest federal inflation report found the prices of consumer goods and services rose at a 3.7% annual rate in November after starting the year at 2.4% and have been running north of the Federal Reserve’s 2% annual target rate for some six years now. ... Recent measures, like the 4.3% growth rate for U.S. gross domestic product in the third quarter of this year, reflect an overall healthy status. But that broad data capture, Spendlove noted, is missing what’s going on at the level of those scraping to make rent or mortgage payments. “The economy is accelerating, but you don’t feel it,” he …\n\n[6] Businesses Betting Americans Will Plow Through Inflation Frustrations And Keep Spending | (dailycallernewsfoundation.org)\nU.S. corporate finance chiefs expect to raise prices by an average of 4.4% in 2027, up from the 3.6% they projected at the start of 2026, according to a survey released Dec. 16. ... Executives raised their estimate for their own companies’ 2026 price increases from 3.6% in the first quarter to 6% in the fourth, according to an analysis the Federal Reserve Banks of Richmond and Atlanta. Consumer spending rose 0.3% in November after adjusting for inflation, following a 0.1% decline in October, the Bureau of Economic Analysis said on Wednesday.\n\n[7] Sticky US inflation clouds interest rate outlook heading into 2027 (economy51.com)\nA Dallas Fed analysis found that 56 percent of goods and services cost at least 3 percent more in November than a year earlier, the largest share since mid-2023. Real wages fell 0.7 percent over the same 12 months and have declined year on year for eight\n\n[8] Inflation Remained This Year's Most Persistent Challenge | Bigmarketmoves.com (bigmarketmoves.com)\nUS inflation trends showed mixed pressures as PCE inflation rose 3.8% last month, cementing January rate hike odds, while cheaper gas took the edge off inflation in November, though price pressures still bedevil the economy with core PCE hitting 3.4% and\n\n[9] U.S. Core PCE Inflation Hits 3.4% Three-Year High in November, Traders Price 85% Chance of January Fed Rate Hike - ByteWire News (bytewire.news)\nCore inflation, which strips out ... Month over month, core inflation rose 0.2 percent, in line with expectations and down from 0.3 percent, Yahoo Finance said. Monthly headline inflation came in at 0.1 percent versus expectations for no change.\n\n[10] Inflation Rate YoY: 3.7% (Nov 2026) — US | Sigmanomics (sigmanomics.com)\nReleased Dec 10, 2026, 13:30 UTC · Data from FMP · ... US Inflation Rate YoY was 3.7% in November 2026, released Dec 10, 2026. That matched expectations: the consensus was 3.7%. The previous figure (September 2026) was 3.7%, so the figure is unchanged.",
+  "hash": "af8ec72bd8d551641010fda0ff236279f0f99c937d16c6955bf3d35b3e35b146",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-29T21:05:10+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Democrat plans to probe Trump's Red Cross deal as head of Senate committee",
+    "url": "https://www.washingtonpost.com/politics/2026/12/29/democrat-plans-probe-trumps-red-cross-deal-head-senate-committee/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The incoming chair of the Senate Committee on Environment and Public Works told the Trump administration on Tuesday of plans to investigate its deal to sell the Red Cross’s D.C. headquarters to President Donald Trump’s library foundation. In a letter addressed to General Services Administrator Edward C. Forst, Sen. Jeff Merkley (D-Oregon), whose committee oversees publicly owned buildings, said he had “serious concerns” about the pending sale and requested that the administration “halt any further action” and “suspend future plans” related to the deal. The GSA is responsible for managing federal real estate. “I urge you to suspend all efforts"
+   },
+   {
+    "title": "Morning Edition for December 29, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6078959/morning-edition-for-december-29-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### China may prioritize relationship despite rhetoric on U.S. ... ### Montana's new Native ... ### 4 million Americans lack a vote in Congress. Their delegates want change by Eric McDaniel ... #### 4 million Americans lack a vote in Congress."
+   },
+   {
+    "title": "The 7 things to know for Tuesday, Dec. 29 - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/29/7-things-know-tuesday-dec-29/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "The 7 things ... # Catch up quickly: Cuba poll; California storms; how Trump got his ballroom Today’s seven most important and interesting stories. 1 minute ago By Izin Akhabau ## 1 President Donald Trump warned there could be more strikes on Cuba."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/29",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## U.S. allies and foes unite at UN against Trump's Cuba strikes ... The U.S. stood alone among the UN Security Council's five permanent members Tuesday as a defiant American ambassador lashed out at critics of President Trump's strikes on Cuba. Why it matters: Trump is threatening a wider war in America's backyard with none of Washington's closest allies on the council willing to defend the legality of its strikes. ... ## Adam Schiff to return to intelligence oversight after GOP ouster ... Sen. Adam Schiff will join the Senate Intelligence Committee in the new Congress, years after Republicans ousted him from his role in the House's counterpart committee. The big picture: Schiff, a vocal critic of President Trump, regains a key spot in overseeing the Trump administration's intelligence operations amid mounting national security threats. ... Now, incoming leadership on the Hill is signaling change —"
+   },
+   {
+    "title": "Trump returns to ‘Donroe Doctrine’ to justify Cuba strikes | AP News",
+    "url": "https://apnews.com/newsletter/morning-wire/december-29-2026",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Taiwan pushed back against Trump, calling his comments ... - While Washington has no formal diplomatic ties with Taiwan, they maintain extensive unofficial relations and the U.S. is required by law to provide Taiwan with the means to defend itself."
+   },
+   {
+    "title": "Up First briefing: Cuba strikes; U.S. crime; ICE raids and doctors : NPR",
+    "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "The strikes have drawn criticism from several U.S. allies, including Britain and Australia, while outgoing U.N. Secretary-General António Guterres called them a violation of international law. In Havana, ... \"Here there will be no surrender,\" he declared."
+   },
+   {
+    "title": "Members of Congress push back against Trump's decision to strike Cuba : NPR",
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6094074/members-of-congress-push-back-against-trumps-decision-to-strike-cuba",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "December 29, 2026 6:48 AM ET Heard on Morning Edition ... Franco Ordoñez #### Members of Congress push back against Trump's decision to strike Cuba President Trump is already getting blowback from Congress over his decision to strike Cuba on Monday."
+   },
+   {
+    "title": "Two words on Cuba - POLITICO",
+    "url": "https://www.politico.com/newsletters/playbook/2026/12/29/two-words-on-cuba-01229057",
+    "source": "politico.com",
+    "published": "",
+    "excerpt": "## DRIVING THE DAY Why now? It’s not just that President Donald Trump flouted congressional approval and frustrated the America First crowd. That two-word question is hovering over Trump’s strikes on Cuba from both Republicans and Democrats — and will surely follow the administration into next week on the Hill. Republican Sen. Todd Young of Indiana, who is up for reelection in 2028, called for congressional hearings “on why these strikes were necessary now and the next steps to prevent further escalation.” And in a joint statement following a “ Gang of 8\" briefing delivered by Secretary of State Marco Rubio, incoming Senate Intelligence Chair Mark Warner (D-Va.) and incoming House Intelligence Chair Jim Himes (D-Conn.) said, “Nothing in the intelligence we have reviewed, nor anything we heard in today’s briefing, suggests that there was an imminent threat to the United States that justified these military strikes.” In his own remarks at Mar-a-Lago yesterday, Trump himself took"
+   },
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2026/12/29",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## U.S. allies and foes unite at UN against Trump's Cuba strikes ... ## Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran ... ## Amodei, Altman, Musk and ... ## Democrats' Supreme Court reform push gains midterm momentum"
+   },
+   {
+    "title": "US morning wrap: Cuba vote sought, storm kills three",
+    "url": "https://crispng.com/us-morning-wrap-december-29-2026/",
+    "source": "crispng.com",
+    "published": "",
+    "excerpt": "The ... The resolution would bring the question of further military action before lawmakers. Neither chamber had approved the proposed restrictions in Monday’s account. ... The stay preserves the position while the justices consider Dillie’s appeal."
+   }
+  ],
+  "text": "[1] Democrat plans to probe Trump's Red Cross deal as head of Senate committee (washingtonpost.com)\nThe incoming chair of the Senate Committee on Environment and Public Works told the Trump administration on Tuesday of plans to investigate its deal to sell the Red Cross’s D.C. headquarters to President Donald Trump’s library foundation. In a letter addressed to General Services Administrator Edward C. Forst, Sen. Jeff Merkley (D-Oregon), whose committee oversees publicly owned buildings, said he had “serious concerns” about the pending sale and requested that the administration “halt any further action” and “suspend future plans” related to the deal. The GSA is responsible for managing …\n\n[2] Morning Edition for December 29, 2026 : NPR (npr.org)\n### China may prioritize relationship despite rhetoric on U.S. ... ### Montana's new Native ... ### 4 million Americans lack a vote in Congress. Their delegates want change by Eric McDaniel ... #### 4 million Americans lack a vote in Congress.\n\n[3] The 7 things to know for Tuesday, Dec. 29 - The Washington Post (washingtonpost.com)\nThe 7 things ... # Catch up quickly: Cuba poll; California storms; how Trump got his ballroom Today’s seven most important and interesting stories. 1 minute ago By Izin Akhabau ## 1 President Donald Trump warned there could be more strikes on Cuba.\n\n[4] Politics & Policy - Axios (axios.com)\n## U.S. allies and foes unite at UN against Trump's Cuba strikes ... The U.S. stood alone among the UN Security Council's five permanent members Tuesday as a defiant American ambassador lashed out at critics of President Trump's strikes on Cuba. Why it matters: Trump is threatening a wider war in America's backyard with none of Washington's closest allies on the council willing to defend the legality of its strikes. ... ## Adam Schiff to return to intelligence oversight after GOP ouster ... Sen. Adam Schiff will join the Senate Intelligence Committee in the new Congress, years after …\n\n[5] Trump returns to ‘Donroe Doctrine’ to justify Cuba strikes | AP News (apnews.com)\nTaiwan pushed back against Trump, calling his comments ... - While Washington has no formal diplomatic ties with Taiwan, they maintain extensive unofficial relations and the U.S. is required by law to provide Taiwan with the means to defend itself.\n\n[6] Up First briefing: Cuba strikes; U.S. crime; ICE raids and doctors : NPR (npr.org)\nThe strikes have drawn criticism from several U.S. allies, including Britain and Australia, while outgoing U.N. Secretary-General António Guterres called them a violation of international law. In Havana, ... \"Here there will be no surrender,\" he declared.\n\n[7] Members of Congress push back against Trump's decision to strike Cuba : NPR (npr.org)\nDecember 29, 2026 6:48 AM ET Heard on Morning Edition ... Franco Ordoñez #### Members of Congress push back against Trump's decision to strike Cuba President Trump is already getting blowback from Congress over his decision to strike Cuba on Monday.\n\n[8] Two words on Cuba - POLITICO (politico.com)\n## DRIVING THE DAY Why now? It’s not just that President Donald Trump flouted congressional approval and frustrated the America First crowd. That two-word question is hovering over Trump’s strikes on Cuba from both Republicans and Democrats — and will surely follow the administration into next week on the Hill. Republican Sen. Todd Young of Indiana, who is up for reelection in 2028, called for congressional hearings “on why these strikes were necessary now and the next steps to prevent further escalation.” And in a joint statement following a “ Gang of 8\" briefing delivered by Secretary of …\n\n[9] Axios (axios.com)\n## U.S. allies and foes unite at UN against Trump's Cuba strikes ... ## Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran ... ## Amodei, Altman, Musk and ... ## Democrats' Supreme Court reform push gains midterm momentum\n\n[10] US morning wrap: Cuba vote sought, storm kills three (crispng.com)\nThe ... The resolution would bring the question of further military action before lawmakers. Neither chamber had approved the proposed restrictions in Monday’s account. ... The stay preserves the position while the justices consider Dillie’s appeal.",
+  "hash": "deffc8b17102a95407073619ae74c94bd3040469f7d263ad65c6b5cb99cca2ab",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 29, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-29T21:05:21+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Music News Dec. 29: Harry Styles surprise drops short film",
+    "url": "https://www.thecurrent.org/feature/2026/12/29/music-news-dec-29-harry-styles-surprise-drops-short-film",
+    "source": "thecurrent.org",
+    "published": "",
+    "excerpt": "### After Surviving Stroke, The Killers Guitarist Dave Keuning Set to Undergo Heart Surgery (Billboard) Killers guitarist Dave Keuning has had an eventful year. Keuning revealed in November that he had suffered a stroke, although he had recovered. It was also reported earlier in the month that his wife, Emilie, had to jump out of a second-story window with their newborn daughter to escape intruders who had broken into their home. Now, it looks like the couple will be closing out 2026 with Dave Keuning undergoing heart surgery to close two holes in his heart. According to a post that Emilie made on Instagram, the surgery will hopefully protect the guitarist from any future strokes. ... ### Bing Crosby Has the No. 1 Album in America (Consequence) The numbers are in, and the No. 1 album in the country belongs to… Bing Crosby! It’s the first time that the crooner has hit the number one spot in about six decades. He took the top spot with the holiday compilation album, Ultimate Christmas — which features the songs“White Christmas,” “Winter Wonderland,” “It’s Beginning To Look A Lot Like Christmas,” and others. It’s the first time Crosby has topped the charts since 1958. ### Harry Styles Quietly Releases Surprise ‘Berlin, Berlin’ Video (Billboard) Harry Styles has surprise-dropped a ten-minute short film that documents the making of his new album, Kiss All the Time. Disco, Occasionally. It’s called Berlin Berlin and was released on his YouTube page last Sunday."
+   },
+   {
+    "title": "",
+    "url": "http://feeds.latimes.com/latimes/entertainment/",
+    "source": "feeds.latimes.com",
+    "published": "",
+    "excerpt": "Christmas crowds set records in theaters Meg James Tue, 29 Dec 2026 19:43:48 GMT https://www.latimes.com/entertainment-arts/business/story/2026-12-29/amc- ... Suki Ewers, founding Mazzy Star member, dies at 66 August Brown Tue, 29 Dec 2026 18:32:14 GMT"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4026705-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "'Harry Potter' TV series brings record audience to ⁠HBO The first episode of HBO's new \"Harry Potter\" TV ​series brought in 46.8 million viewers worldwide over ⁠its first three days, a record for the Skydance-owned network, ⁠according ​to ratings data released on Monday. HBO released the first two episodes of \"Harry Potter and the ⁠Philosopher's Stone\" on Christmas Day via the HBO cable ⁠channel and ⁠the HBO Max streaming service. The second episode attracted 43.1 million viewers around the ‌world, ‌the network said in ​a statement."
+   },
+   {
+    "title": "December 29, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/29/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### Stars we lost in 2026: Dolly Parton, Hayden Panettiere and more December 29, 2026 | 3:25pm The world is mourning the loss of ... ### Mazzy Star founder Suki Ewers, known for hit song ‘Fade Into You’, dead at 66 December 29, 2026 | 11:04am"
+   },
+   {
+    "title": "December 29, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/29/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "### 'Baywatch' reboot isn't Shakespeare — but it is campy, sexy fun: review By Lauren Sarner • Dec. 29, 2026, 12:37 p.m. ET “Baywatch” is goofy, but it’s not ... The original wasn’t exactly Shakespeare. In that sense, this is a worthy successor."
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 6:05 a.m. EST | Ap | timesargus.com",
+    "url": "https://www.timesargus.com/ap/entertainment/ap-entertainment-summarybrief-at-6-05-a-m-est/article_7f75c72e-39c7-570c-a76c-639ec75c7c45.html",
+    "source": "timesargus.com",
+    "published": "",
+    "excerpt": "NBC's 'The Rockford Files' is back with David Boreanaz and a blessing from James Garner's daughter NBC's new take on “The Rockford Files” is a case-of-the-week procedural starring David Boreanaz. The classic detective series originally debuted in 1974 and returns Jan. 2. This time, Rockford is a private eye fresh out of prison, dealing with his father's death. Boreanaz connects deeply with the role, reflecting on his own parents. He worked with acting coach Ivana Chubbuck to bring his personal emotions into the character. Boreanaz chose not to go back and watch old episodes to avoid imitating James Garner. Instead, he spoke with Garner's daughter, Gigi, who gave her blessing and shared personal mementos. The year in flops, from 'Digger' to 'Madden,' and what lessons Hollywood can learn from them ... Iñárritu’s divisive climate change parable “Digger,” the messy but star-laden John Madden biopic “Madden” and Maggie Gyllenhaal's “The Bride!” In some cases, the swings were worthy, according to AP Film Writer Jake Coyle. How Rosalía’s Grammy-nominated ‘Lux’ came together, from the people who made it happen NEW YORK (AP) — Rosalía's “Lux” arrived like a divine gift in the eleventh hour of 2025. The Grammy-nominated album showcases her classical training through grand orchestral movements. Rosalía spent three years crafting this maximalist work, collaborating with various artists and singing in 13 languages. Frequent collaborator Noah Goldstein is nominated for non-classical producer of the year at the 2027 Grammys. He told The Associated Press the project began with a core team in 2022 and expanded to include others like Puerto Rican composer Angélica Negrón. The London Symphony Orchestra performs on every track on the album that blurs genre lines, combining opera, pop and experimental elements. ‘Avengers: Doomsday’ fights off newcomers ‘Jumanji’ and ‘Werwulf’ at the box office \"Avengers: Doomsday\" dominates the Christmas box office, adding $118 million in its second weekend. Despite competition from new releases like \"Jumanji: Open World\" and “The Angry Birds Movie 3,\" the Marvel film remains unbeatable. The industry is having a massive weekend, with about $273 million overall, the biggest take since 2015. \"Doomsday\" has earned $637.2 million domestically and $1.5 billion globally. It's also helping Walt Disney Studios surpass the $6 billion mark at the global box office. \"Jumanji\" takes second place, with $56 million, while \"Dune: Part Three\" follows in third with $39.3 million. Lithuanian soprano rides in to rescue new Met production of Puccini's 'La Fanciulla del West' NEW YORK (AP) — Vida Miknevičiūtė steps into the spotlight at the Metropolitan Opera, taking on the lead role ... She accepted the role after Sondra Radvanovsky withdrew from the production. Miknevičiūtė, already a star in Europe, was an obvious choice, according to the Met's general manager. ... A stampede ahead of French rapper Tiakola's concert in Cameroon kills at least 21 people YAOUNDÉ, Cameroon (AP) — A stampede in Yaoundé, Cameroon, ahead of a concert by French rapper Tiakola has left at least 21 people dead. Authorities say the tragedy took place on Saturday evening as fans headed to the Ngoa-Ekelle Military Stadium. Tiakola's production company expressed condolences and announced the cancellation of the rest of the African tour. Emergency response measures were deployed, and the government is investigating the incident. Last week, Tiakola's concert in Abidjan, Ivory Coast, also faced disruptions. This is not the first deadly stampede in Cameroon; a similar incident occurred in 2022 during the African Cup of Nations."
+   },
+   {
+    "title": "Entertainment News: Latest Bollywood and Hollywood News, Celebrity News, Latest Movie News - ETV Bharat",
+    "url": "https://www.etvbharat.com/en/!entertainment",
+    "source": "etvbharat.com",
+    "published": "",
+    "excerpt": "King Box Office Collection Day 6: Despite Weekday Slowdown, SRK's Film Nears Rs 400 Crore Worldwide December 29, 2026 at 8:57 PM IST ... 'Don't Blame Theatre Owners': Producer Warns Of Screen Shortage As Asareeri, Mysaa And 6 Other Films Eye January 1"
+   },
+   {
+    "title": "Entertainment News, Bollywood News, Top Celebrity Entertainment TV News & Gossip",
+    "url": "https://www.timesnownews.com/entertainment-news",
+    "source": "timesnownews.com",
+    "published": "",
+    "excerpt": "Dec 29, 2026, 23:18 IST - ### Harry Potter And The JK Rowling Controversy: Trans Rights And Why Watching HBO's Series ... King Box Office Collection Day 6: Shah Rukh Khan Film Enters Rs 200 Crore Club In Style Amid Controversies Dec 29, 2026, 23:57 IST"
+   },
+   {
+    "title": "Entertainment | FOX 11 Los Angeles",
+    "url": "https://www.foxla.com/tag/entertainment",
+    "source": "foxla.com",
+    "published": "",
+    "excerpt": "### Marlin 'Boots' Southerland, 'Yellowstone' actor, dies at 80 December 29, 2026 6:34am PST Marlin \"Boots\" Southerland, an actor known for his work in the acclaimed television series \"Yellowstone\" and other works, died at age 80. ### Phil Collins"
+   },
+   {
+    "title": "Entertainment News Today (Dec 29): Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copy",
+    "url": "https://todayin.email/e/t-entertainment",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Tuesday, December 29, 2026 ... Today in Entertainment (Tuesday, December 29, 2026): Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie ... ## Top stories - Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement Variety"
+   }
+  ],
+  "text": "[1] Music News Dec. 29: Harry Styles surprise drops short film (thecurrent.org)\n### After Surviving Stroke, The Killers Guitarist Dave Keuning Set to Undergo Heart Surgery (Billboard) Killers guitarist Dave Keuning has had an eventful year. Keuning revealed in November that he had suffered a stroke, although he had recovered. It was also reported earlier in the month that his wife, Emilie, had to jump out of a second-story window with their newborn daughter to escape intruders who had broken into their home. Now, it looks like the couple will be closing out 2026 with Dave Keuning undergoing heart surgery to close two holes in his heart. According to a post that Emilie …\n\n[2]  (feeds.latimes.com)\nChristmas crowds set records in theaters Meg James Tue, 29 Dec 2026 19:43:48 GMT https://www.latimes.com/entertainment-arts/business/story/2026-12-29/amc- ... Suki Ewers, founding Mazzy Star member, dies at 66 August Brown Tue, 29 Dec 2026 18:32:14 GMT\n\n[3] Reuters Entertainment News Summary | International (devdiscourse.com)\n'Harry Potter' TV series brings record audience to ⁠HBO The first episode of HBO's new \"Harry Potter\" TV ​series brought in 46.8 million viewers worldwide over ⁠its first three days, a record for the Skydance-owned network, ⁠according ​to ratings data released on Monday. HBO released the first two episodes of \"Harry Potter and the ⁠Philosopher's Stone\" on Christmas Day via the HBO cable ⁠channel and ⁠the HBO Max streaming service. The second episode attracted 43.1 million viewers around the ‌world, ‌the network said in ​a statement.\n\n[4] December 29, 2026 | News Headlines | Page Six (pagesix.com)\n### Stars we lost in 2026: Dolly Parton, Hayden Panettiere and more December 29, 2026 | 3:25pm The world is mourning the loss of ... ### Mazzy Star founder Suki Ewers, known for hit song ‘Fade Into You’, dead at 66 December 29, 2026 | 11:04am\n\n[5] December 29, 2026 | News Headlines | Decider (decider.com)\n### 'Baywatch' reboot isn't Shakespeare — but it is campy, sexy fun: review By Lauren Sarner • Dec. 29, 2026, 12:37 p.m. ET “Baywatch” is goofy, but it’s not ... The original wasn’t exactly Shakespeare. In that sense, this is a worthy successor.\n\n[6] AP Entertainment SummaryBrief at 6:05 a.m. EST | Ap | timesargus.com (timesargus.com)\nNBC's 'The Rockford Files' is back with David Boreanaz and a blessing from James Garner's daughter NBC's new take on “The Rockford Files” is a case-of-the-week procedural starring David Boreanaz. The classic detective series originally debuted in 1974 and returns Jan. 2. This time, Rockford is a private eye fresh out of prison, dealing with his father's death. Boreanaz connects deeply with the role, reflecting on his own parents. He worked with acting coach Ivana Chubbuck to bring his personal emotions into the character. Boreanaz chose not to go back and watch old episodes to avoid imitating …\n\n[7] Entertainment News: Latest Bollywood and Hollywood News, Celebrity News, Latest Movie News - ETV Bharat (etvbharat.com)\nKing Box Office Collection Day 6: Despite Weekday Slowdown, SRK's Film Nears Rs 400 Crore Worldwide December 29, 2026 at 8:57 PM IST ... 'Don't Blame Theatre Owners': Producer Warns Of Screen Shortage As Asareeri, Mysaa And 6 Other Films Eye January 1\n\n[8] Entertainment News, Bollywood News, Top Celebrity Entertainment TV News & Gossip (timesnownews.com)\nDec 29, 2026, 23:18 IST - ### Harry Potter And The JK Rowling Controversy: Trans Rights And Why Watching HBO's Series ... King Box Office Collection Day 6: Shah Rukh Khan Film Enters Rs 200 Crore Club In Style Amid Controversies Dec 29, 2026, 23:57 IST\n\n[9] Entertainment | FOX 11 Los Angeles (foxla.com)\n### Marlin 'Boots' Southerland, 'Yellowstone' actor, dies at 80 December 29, 2026 6:34am PST Marlin \"Boots\" Southerland, an actor known for his work in the acclaimed television series \"Yellowstone\" and other works, died at age 80. ### Phil Collins\n\n[10] Entertainment News Today (Dec 29): Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copy (todayin.email)\nTuesday, December 29, 2026 ... Today in Entertainment (Tuesday, December 29, 2026): Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie ... ## Top stories - Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement Variety",
+  "hash": "fb13158af0466a02aba810231224421b31ecb1f63a5fd5a26ea77be8acc5b0fa",
+  "notes": []
+ }
+}
