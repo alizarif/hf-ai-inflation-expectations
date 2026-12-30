@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-30T09:05:00+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-30T09:05:00+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2026/12/30",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "Updated 6 ... ## Claude users erupt over secret Anthropic tracking tool ... ## White House: U.S. ... ## Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran ... ## U.S. allies and foes unite at UN against Trump's Cuba strikes"
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 30",
+    "url": "https://english.kyodonews.net/articles/-/95871",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "N. ... BEIJING - North Korean leader Kim Jong Un has reiterated that dialogue with the United States depends on Washington dropping its hostile policy and denuclearization demands, state media reported Wednesday. ... President Donald Trump, who has"
+   },
+   {
+    "title": "Latest India & World News Today LIVE updates: Kim Jong Un condemns US strikes on Cuba; Musk, Altman and other tech CEOs to face Congress",
+    "url": "https://www.wionews.com/world/live-blog-latest-india-world-news-today-live-updates-december-30-us-strikes-cuba-havana-us-winter-cyclone-iran-israel-f-16-colliion-arizona-india-mea-1798603218661",
+    "source": "wionews.com",
+    "published": "",
+    "excerpt": "A powerful winter storm swept across the eastern United States, killing at least four people and leaving more than 600,000 electricity customers without power. The system intensified into a bomb cyclone, bringing heavy snow, rain and strong winds to"
+   },
+   {
+    "title": "Morning Briefing: Dec. 30, 2026",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-30-2026/4175271",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "- Trump says Iran could have supplied technology for Cuban weapons US President Donald Trump said Iran may have supplied the technology used in weapons allegedly stockpiled by Cuba, suggesting that some of the equipment targeted in recent US military strikes on Havana could have originated in Tehran. Speaking at a meeting in Florida with leaders of the Shield of the Americas alliance, Trump said the US was investigating the origin of what he described as advanced weapons technology found in Cuba’s weapons stockpiles. \"Some were new technology, and we're looking into where that came from. Could have been Iran,\" he said. He claimed that Cuba had been developing and stockpiling attack drones, missiles and explosive submersibles using technology similar to that employed in the Russia-Ukraine war. - Iran’s Revolutionary Guard Navy says 2 tankers caught fire in Strait of Hormuz Iran’s Islamic Revolutionary Guard Corps (IRGC) Navy said Wednesday that two tankers suffered explosions and caught fire in the eastern and western Strait of Hormuz. In a statement, its public relations office accused the vessels of smuggling oil through “unauthorized routes” in the southern part of the strait since dawn. One tanker was near Oman’s Musandam Peninsula in the eastern strait, while the other was in the western part of the waterway, it said. The statement did not identify the vessels, explain the cause of the explosions or provide information about possible casualties."
+   },
+   {
+    "title": "The Hindu Morning Digest: December 30, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/morning-digest-december-30-2026/article71870031.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Lok Sabha passes Bill to upgrade railways amid Opposition’s concerns Parliament approved the Railways (Amendment) Bill, ... After nearly five hours of debate, the Lok Sabha passed the legislation on Tuesday night by a voice vote. ... #### U.S."
+   },
+   {
+    "title": "Daily World Briefing, Dec. 30-Xinhua",
+    "url": "http://english.news.cn/20261230/c991b9b26e7f44a4b9892d0fa7878b7e/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "UN Secretary-General Antonio Guterres, in his remarks, repeated his condemnation of the U.S. move as a violation of international law. He called on all concerned to step back from further military action, exercise maximum restraint, and act with the"
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 30, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-30-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "## Google says attacker stole code of two Gemini AI models ... Alphabet-owned Google said on Dec 29 that a hacker stole copies of code from two of its widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, one of the first disclosed thefts of AI technology from a major Silicon Valley firm. In a blog post, the company said the rogue actor exploited a vulnerability “involving an employee credential” to break into a cloud testing environment hosting its Gemini models over the Christmas holiday and obtain the code. The company did not detail the scope of the theft and it did not"
+   },
+   {
+    "title": "Wednesday, December 30, 2026 | News 9000",
+    "url": "https://news9000.com/archive/2026-12-30",
+    "source": "news9000.com",
+    "published": "",
+    "excerpt": "6h Tech Cybersecurity ## Google says cutting-edge AI code stolen in Christmas hack BBC News 7 sources↳ Google Gemini code theft breach ... ## North Korea's Kim Jong Un Cites ... ## Paid early access to Trump posts likely unconstitutional, judge says"
+   },
+   {
+    "title": "The Daily Edition, Wednesday, 30 December 2026 — urgent.news",
+    "url": "https://urgent.news/daily/2026-12-30",
+    "source": "urgent.news",
+    "published": "",
+    "excerpt": "Two Arizona Air National Guard fighter jets collided on a taxiway at Tucson International Airport, but ... A collision between two speedboats in Rio de Janeiro resulted in the deaths of two women and an infant, and a goalkeeper from Santos is missing."
+   },
+   {
+    "title": "Top Stories In United Kingdom Dec,30 - Google News Trends United Kingdom",
+    "url": "https://trends.billionsideas.com/google-top-stories/united-kingdom",
+    "source": "trends.billionsideas.com",
+    "published": "",
+    "excerpt": "Following are the list of today's top google ... Mozambique: More Than 30 Christians Killed In Attack On Manlia Community - Vatican News Vatican News 1 hour ago 1. Mozambique: More than 30 Christians killed in attack on Manlia community Vatican News"
+   }
+  ],
+  "text": "[1] Axios (axios.com)\nUpdated 6 ... ## Claude users erupt over secret Anthropic tracking tool ... ## White House: U.S. ... ## Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran ... ## U.S. allies and foes unite at UN against Trump's Cuba strikes\n\n[2] Kyodo News Digest: Dec. 30 (english.kyodonews.net)\nN. ... BEIJING - North Korean leader Kim Jong Un has reiterated that dialogue with the United States depends on Washington dropping its hostile policy and denuclearization demands, state media reported Wednesday. ... President Donald Trump, who has\n\n[3] Latest India & World News Today LIVE updates: Kim Jong Un condemns US strikes on Cuba; Musk, Altman and other tech CEOs to face Congress (wionews.com)\nA powerful winter storm swept across the eastern United States, killing at least four people and leaving more than 600,000 electricity customers without power. The system intensified into a bomb cyclone, bringing heavy snow, rain and strong winds to\n\n[4] Morning Briefing: Dec. 30, 2026 (aa.com.tr)\n- Trump says Iran could have supplied technology for Cuban weapons US President Donald Trump said Iran may have supplied the technology used in weapons allegedly stockpiled by Cuba, suggesting that some of the equipment targeted in recent US military strikes on Havana could have originated in Tehran. Speaking at a meeting in Florida with leaders of the Shield of the Americas alliance, Trump said the US was investigating the origin of what he described as advanced weapons technology found in Cuba’s weapons stockpiles. \"Some were new technology, and we're looking into where that came from. …\n\n[5] The Hindu Morning Digest: December 30, 2026 - The Hindu (thehindu.com)\n#### Lok Sabha passes Bill to upgrade railways amid Opposition’s concerns Parliament approved the Railways (Amendment) Bill, ... After nearly five hours of debate, the Lok Sabha passed the legislation on Tuesday night by a voice vote. ... #### U.S.\n\n[6] Daily World Briefing, Dec. 30-Xinhua (english.news.cn)\nUN Secretary-General Antonio Guterres, in his remarks, repeated his condemnation of the U.S. move as a violation of international law. He called on all concerned to step back from further military action, exercise maximum restraint, and act with the\n\n[7] While You Were Sleeping: 5 stories you might have missed, Dec 30, 2026 | The Straits Times (straitstimes.com)\n## Google says attacker stole code of two Gemini AI models ... Alphabet-owned Google said on Dec 29 that a hacker stole copies of code from two of its widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, one of the first disclosed thefts of AI technology from a major Silicon Valley firm. In a blog post, the company said the rogue actor exploited a vulnerability “involving an employee credential” to break into a cloud testing environment hosting its Gemini models over the Christmas holiday and obtain the code. The company did not detail the scope of the theft and it did not\n\n[8] Wednesday, December 30, 2026 | News 9000 (news9000.com)\n6h Tech Cybersecurity ## Google says cutting-edge AI code stolen in Christmas hack BBC News 7 sources↳ Google Gemini code theft breach ... ## North Korea's Kim Jong Un Cites ... ## Paid early access to Trump posts likely unconstitutional, judge says\n\n[9] The Daily Edition, Wednesday, 30 December 2026 — urgent.news (urgent.news)\nTwo Arizona Air National Guard fighter jets collided on a taxiway at Tucson International Airport, but ... A collision between two speedboats in Rio de Janeiro resulted in the deaths of two women and an infant, and a goalkeeper from Santos is missing.\n\n[10] Top Stories In United Kingdom Dec,30 - Google News Trends United Kingdom (trends.billionsideas.com)\nFollowing are the list of today's top google ... Mozambique: More Than 30 Christians Killed In Attack On Manlia Community - Vatican News Vatican News 1 hour ago 1. Mozambique: More than 30 Christians killed in attack on Manlia community Vatican News",
+  "hash": "713de554d80828d3d60196f5c3aae8cf0362cee61f2b9c2037c5d964b9c49068",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-30T09:05:16+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Treasury yields rise ahead of Fed minutes",
+    "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Treasury yields edged higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting for clues on whether policymakers are set to raise rates again in January. The 10-year U.S. Treasury Add To Watchlist note yield — the key benchmark for mortgage borrowing, auto loans and credit card debt — was more than 1 basis point higher at 5.0785%. The 2-year Treasury note Add To Watchlist yield, which is typically more sensitive to short-term Federal Reserve interest rate decisions, was unchanged at 4.8703%. The longer-dated 30-year Treasury note Add To Watchlist yield, which moves in line with broader geopolitical risks, was up by a basis point at 5.4739%. One basis point is equal to 0.01%, and yields and prices move in opposite directions. ... The Federal Reserve will release the minutes of its latest Federal Open Market Committee meeting from Dec. 8-9, when it unanimously decided to raise its main policy rate by 25 basis points to 4%-4.25%, later on Wednesday. Traders will be probing the minutes for insights into the central bank's rate trajectory, amid expectations for further hikes in 2027. Investors see an 85% probability of a 25-basis-point hike at the Fed's Jan. 26-27 interest rate meeting, according to the CME's FedWatch tool."
+   },
+   {
+    "title": "Economic Weekly December 24, 2026",
+    "url": "https://economicweekly.substack.com/p/economic-weekly-december-24-2026",
+    "source": "economicweekly.substack.com",
+    "published": "",
+    "excerpt": "Here is a graph of the ... Shelter was up 3.7% year-over-year in November, up from 3.0% in November 2025. Housing (PCE) was up 3.4% YoY in November, up from 3.3% in November 2025. It appears that the disinflation contribution from shelter has ended."
+   },
+   {
+    "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "url": "https://apnews.com/article/consumer-spending-inflation-tariff-layoffs-0024a851f47057354a90936febbffbc7",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "WASHINGTON (AP) — The Federal Reserve’s favorite measure of inflation showed that price pressures remained uncomfortably high last month. Prices were up 3.8% from a year earlier, above the central bank’s 2% target but down from a 3.9% year-over-year increase in October, the Commerce Department reported Wednesday. Compared to October, prices rose 0.1% last month as gasoline prices fell sharply. Excluding the volatile food and energy sectors, so-called core prices rose 0.2% from October"
+   },
+   {
+    "title": "GMT EIGHT - Latest - Citi closes out December Fed rate-hike bet and locks in gains after CPI data release.",
+    "url": "https://www.gmt8press.com/flash/detail/1602112",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "Citigroup strategists have closed out their trade recommendation for a Fed rate hike next month. Following the ... CPI data, the market has fully priced in a 25 basis point hike, with the probability of a 50 basis point outsized increase seen as low."
+   },
+   {
+    "title": "Economic Watch: Americans feeling the pinch of inflation this Christmas-Xinhua",
+    "url": "https://english.news.cn/20261230/36e499d6326c4b478c88182e5130d8bb/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "Dean Baker, a macroeconomist and co-founder of the Center for Economic and Policy Research, told Xinhua: \"Wages have not kept pace with ... There is some evidence of that in developments like the huge growth in people buying food on credit plans.\""
+   },
+   {
+    "title": "Economic Watch: Americans feeling the pinch of inflation this Christmas-Xinhua",
+    "url": "https://english.news.cn/northamerica/20261230/c7f140de5ab24c39a71352016f9eb5f9/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "29 (Xinhua) -- This Christmas holiday, Americans are shelling out big bucks for gifts, ... That's not because of increased generosity or holiday spirit, but rather due to high price tags. ... growth in people buying food on credit plans.\" ... highs"
+   },
+   {
+    "title": "US Inflation: Why Lower Energy Prices May Be Masking Persistent Price Pressures | Investing.com",
+    "url": "https://www.investing.com/analysis/us-inflation-why-lower-energy-prices-may-be-masking-persistent-price-pressures-200694367",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "When demand remains firm, businesses may have greater capacity to maintain higher prices, particularly in ... That does not mean stronger consumption automatically causes inflation. Supply conditions, wages, productivity and competition also matter."
+   },
+   {
+    "title": "GMT EIGHT - Latest - CICC: Inflation stickiness persists, supporting the Fed to continue raising rates.",
+    "url": "https://gmt8press.com/flash/detail/1602448",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "CICC research report indicates that US October CPI rose 0.4% month-on-month seasonally adjusted (0.6% last month), and core CPI rose ... The US government shutdown in October last year meant no economic data was released, so year-on-year data is missing."
+   },
+   {
+    "title": "GMT EIGHT - Latest - U.S. inflation pressures extend beyond energy! AI boom and service costs raise the risk of Fed rate hikes.",
+    "url": "https://gmteight.com/flash/detail/1605866",
+    "source": "gmteight.com",
+    "published": "",
+    "excerpt": "Zhitong Finance APP has learned that this week, international oil prices fell to their ... Treasury yields climbed sharply. ... October CPI report provides the answer: the sources of U.S. inflationary pressure have already gone beyond the energy sector."
+   },
+   {
+    "title": "GMT EIGHT - Latest - Federal Reserve Beige Book: U.S. economy expands modestly but inflationary pressures intensify; AI boosts productivity while dampening hiring demand at some firms",
+    "url": "https://gmt8press.com/flash/detail/1557012",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "Zhito Finance APP has learned that the latest Beige Book on economic conditions released by the Federal Reserve on Wednesday shows that U.S. economic activity generally continued to grow, but performance varied across regions, consumer spending was broadly weak, and the labor market changed little. At the same time, rising energy prices, tariffs, and climbing insurance costs continued to push up business operating costs, further intensifying inflationary pressure in some regions."
+   }
+  ],
+  "text": "[1] Treasury yields rise ahead of Fed minutes (cnbc.com)\nTreasury yields edged higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting for clues on whether policymakers are set to raise rates again in January. The 10-year U.S. Treasury Add To Watchlist note yield — the key benchmark for mortgage borrowing, auto loans and credit card debt — was more than 1 basis point higher at 5.0785%. The 2-year Treasury note Add To Watchlist yield, which is typically more sensitive to short-term Federal Reserve interest rate decisions, was unchanged at 4.8703%. The longer-dated 30-year Treasury note Add To Watchlist yield, which …\n\n[2] Economic Weekly December 24, 2026 (economicweekly.substack.com)\nHere is a graph of the ... Shelter was up 3.7% year-over-year in November, up from 3.0% in November 2025. Housing (PCE) was up 3.4% YoY in November, up from 3.3% in November 2025. It appears that the disinflation contribution from shelter has ended.\n\n[3] Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target (apnews.com)\nWASHINGTON (AP) — The Federal Reserve’s favorite measure of inflation showed that price pressures remained uncomfortably high last month. Prices were up 3.8% from a year earlier, above the central bank’s 2% target but down from a 3.9% year-over-year increase in October, the Commerce Department reported Wednesday. Compared to October, prices rose 0.1% last month as gasoline prices fell sharply. Excluding the volatile food and energy sectors, so-called core prices rose 0.2% from October\n\n[4] GMT EIGHT - Latest - Citi closes out December Fed rate-hike bet and locks in gains after CPI data release. (gmt8press.com)\nCitigroup strategists have closed out their trade recommendation for a Fed rate hike next month. Following the ... CPI data, the market has fully priced in a 25 basis point hike, with the probability of a 50 basis point outsized increase seen as low.\n\n[5] Economic Watch: Americans feeling the pinch of inflation this Christmas-Xinhua (english.news.cn)\nDean Baker, a macroeconomist and co-founder of the Center for Economic and Policy Research, told Xinhua: \"Wages have not kept pace with ... There is some evidence of that in developments like the huge growth in people buying food on credit plans.\"\n\n[6] Economic Watch: Americans feeling the pinch of inflation this Christmas-Xinhua (english.news.cn)\n29 (Xinhua) -- This Christmas holiday, Americans are shelling out big bucks for gifts, ... That's not because of increased generosity or holiday spirit, but rather due to high price tags. ... growth in people buying food on credit plans.\" ... highs\n\n[7] US Inflation: Why Lower Energy Prices May Be Masking Persistent Price Pressures | Investing.com (investing.com)\nWhen demand remains firm, businesses may have greater capacity to maintain higher prices, particularly in ... That does not mean stronger consumption automatically causes inflation. Supply conditions, wages, productivity and competition also matter.\n\n[8] GMT EIGHT - Latest - CICC: Inflation stickiness persists, supporting the Fed to continue raising rates. (gmt8press.com)\nCICC research report indicates that US October CPI rose 0.4% month-on-month seasonally adjusted (0.6% last month), and core CPI rose ... The US government shutdown in October last year meant no economic data was released, so year-on-year data is missing.\n\n[9] GMT EIGHT - Latest - U.S. inflation pressures extend beyond energy! AI boom and service costs raise the risk of Fed rate hikes. (gmteight.com)\nZhitong Finance APP has learned that this week, international oil prices fell to their ... Treasury yields climbed sharply. ... October CPI report provides the answer: the sources of U.S. inflationary pressure have already gone beyond the energy sector.\n\n[10] GMT EIGHT - Latest - Federal Reserve Beige Book: U.S. economy expands modestly but inflationary pressures intensify; AI boosts productivity while dampening hiring demand at some firms (gmt8press.com)\nZhito Finance APP has learned that the latest Beige Book on economic conditions released by the Federal Reserve on Wednesday shows that U.S. economic activity generally continued to grow, but performance varied across regions, consumer spending was broadly weak, and the labor market changed little. At the same time, rising energy prices, tariffs, and climbing insurance costs continued to push up business operating costs, further intensifying inflationary pressure in some regions.",
+  "hash": "dcd863c056cc4be2aab68965ccd23efb966ab5840ff19ed250bb05c31ab2594c",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-30T09:05:26+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/30",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "10 hours ago - Politics & Policy ## White House: U.S. prepared to \"destroy\" enemy space threats ... A new White House strategy says the United States is prepared to \"destroy\" enemy space threats and is pursuing military missions around the Moon to maintain its edge. Why it matters: The 12-page strategy marks some of the most aggressive space-focused saber rattling from the Trump administration to date. - Unlike a national security space strategy released in 2025, this year's calls directly for offensive operations against other nations if necessary. - \"United States space forces, systems, and capabilities must enable prompt and sustained offensive and defensive space operations,\" the strategy reads. ... Vice President Vance met with Israeli national security adviser Nitzan Alon on Tuesday to discuss the way forward in the Iran war and other regional issues, according to two U.S. sources with direct knowledge of the matter. Why it matters: President Trump is still considering resuming major combat operations in Iran in the next few weeks, the sources say. At the same time, he told Axios last week that Iran is in bad shape and he's in no rush to make his next move. ... 13 hours ago - Politics & Policy ## U.S. allies and foes unite at UN against Trump's Cuba strikes ... 29, 2026. The U.S. stood alone among the UN Security Council's five permanent members Tuesday as a defiant American ambassador lashed out at critics of President Trump's strikes on Cuba. Why it matters: Trump is threatening a wider war in America's backyard with none of Washington's closest allies on the council willing to defend the legality of its strikes. ... ## Adam Schiff to return to intelligence oversight after GOP ouster ... Sen. Adam Schiff will join the Senate Intelligence Committee in the new Congress, years after Republicans ousted him from his role in the House's counterpart committee. The big picture: Schiff, a vocal critic of President Trump, regains a key spot in overseeing the Trump administration's intelligence operations amid mounting national security threats. ... ## Democrats' Supreme Court reform push gains midterm momentum ... Democrats' return to power in Congress is breathing new life into a yearslong campaign to rein in the Supreme Court. The big picture: Public confidence in the court has cratered, yet it's continued to amass power for itself and the White House while Congress has ceded regulatory clout. Now, incoming leadership on the Hill is signaling change — and plans to erect new fences around the justices."
+   },
+   {
+    "title": "AP Top U.S. News at 1:09 a.m. EST - AccessNorthGA",
+    "url": "https://accessnorthga.com/ap_article/ap-top-u-s-news-at-109-a-m-est",
+    "source": "accessnorthga.com",
+    "published": "",
+    "excerpt": "12:00 am on December 30, 2026 AP Top U.S. News at ... ESTThe Associated Press Trump will sign the college sports bill into law at the White House on Monday Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street"
+   },
+   {
+    "title": "US strikes Cuba live: Trump says Rubio in talks with Cuban leaders | Donald Trump News | Al Jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders",
+    "source": "aljazeera.com",
+    "published": "",
+    "excerpt": "Published On 30 Dec 2026 30 Dec 2026 - US President Donald Trump says he has “dispatched” Secretary of State Marco Rubio to deliver terms to Cuba and is speaking with Cuban leaders on a “daily” and “hourly basis”. - Cuba‘s envoy to the UN, Ernesto Soberon Guzman, says there have been no talks with the US since the attacks and rejected Trump’s claims that Havana was developing offensive weapons as “false and slanderous”."
+   },
+   {
+    "title": "Wednesday, December 30, 2026 · Both Sides First",
+    "url": "https://bothsidesfirst.com/archive/2026-12-30/",
+    "source": "bothsidesfirst.com",
+    "published": "",
+    "excerpt": "- Chicago council passes $17.6 billion budget 27-23, hours before shutdown deadline ... - Judge says paid early access to Trump's Truth Social posts is likely unconstitutional but holds off on injunction ... - Trump signs bipartisan health package"
+   },
+   {
+    "title": "Today's Headlines: Trump, his team, push back on Cuba criticism as Democrats float impeachment over strikes",
+    "url": "https://www.washingtontimes.com/newsletters/alternate-morning-edition/",
+    "source": "washingtontimes.com",
+    "published": "",
+    "excerpt": "December 30, ... # Trump, his team, push back on Cuba criticism as Democrats float impeachment over strikes President Trump and members of his administration went on the offensive Tuesday, defending this week's preemptive strike on Cuba as … Read More"
+   },
+   {
+    "title": "Transcript: 12am ET, December 30 | The latest headlines from NPR | NPR News Now | Noise",
+    "url": "https://bringnoise.com/s/npr-news-now/e/npr-news-now-944/transcript",
+    "source": "bringnoise.com",
+    "published": "",
+    "excerpt": "0:15 ... The United States will never seek permission to defend itself and we will never apologize for using force to defend American citizens. And we'll use whatever means necessary to advance our new and strengthened Monroe doctrine and Into a hemisphere that's free from foreign enemies and adversaries. 0:35 Giles Snyder Trump spoke Tuesday evening at Mar-a-Lago after meeting with leaders and ambassadors from Latin American and Caribbean nations that make up the U.S.-led Shield of the Americas, a group created to target drug trafficking. Trump is under pressure to provide evidence at Cuba. posed a threat serious enough to justify the bombing. President Trump faced pushback on the Cuba attack during today's emergency meeting of the UN Security Council, and on Capitol Hill, Democrats say they are preparing a war powers resolution. According to a number of congressional experts interviewed by NPR, Congress has been ceding its constitutional powers to the White House for decades. ... NPR's Eric McDaniel reports on what the next Congress might do to get them back. 1:19 Eric McDaniel Congressional powers experts say lawmakers ceding their powers to the executive branch was a big mistake. Big, huge. Kevin Kosar of the American Enterprise Institute says reclaiming those powers will require more than just contrasting the administration. Congress will have to craft an identity of its own. 1:35 Kevin Kosar There had to be an attitudinal shift amongst legislators. They've gotten trapped playing this game of follow the president, oppose the president. And the last Congress showed that playing that game is pretty much. ... While the judge says he needs more information before deciding what to do next, he stopped short of issuing an order to immediately block any social media posts."
+   },
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2026/12/30",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "13 hours ago - Politics & Policy ## U.S. allies and foes unite at UN against Trump's Cuba strikes ... 22 hours ago - Politics & Policy ## Democrats' Supreme Court reform push gains midterm momentum ... - Marc Caputo 22 hours ago - Politics & Policy"
+   },
+   {
+    "title": "Political Headlines for 12/30/2026 | The American Bell",
+    "url": "https://theamericanbell.com/news/archive/2026/12/30",
+    "source": "theamericanbell.com",
+    "published": "",
+    "excerpt": "Every headline we showed on ... - How Cops, Politicians, and Bureaucrats Dodged Blame in 2026 Reason · 12/30/2026 The top prize goes to former Homeland Security Secretary Kristi Noem, who piled lie upon lie in her eagerness to escape responsibility."
+   },
+   {
+    "title": "Iran and Russia have acquired some American voter registration information, DNI Ratcliffe reveals | Just The News",
+    "url": "https://justthenews.com/video/iran-and-russia-have-acquired-some-american-voter-registration-information-dni-ratcliffe",
+    "source": "justthenews.com",
+    "published": "",
+    "excerpt": "# Iran and Russia have acquired some ... Updated: December 30, 2026 - 2:24am \"First, we have confirmed that some voter registration information has been obtained by Iran and separately by Russia,\" Ratcliffe said during a Wednesday press conference."
+   },
+   {
+    "title": "Politics news on Wednesday, December 30, 2026 · hapsfeed",
+    "url": "https://hapsfeed.com/politics/2026-12-30",
+    "source": "hapsfeed.com",
+    "published": "",
+    "excerpt": "Politics· 3h A federal judge ruled that a paid service giving early access to Truth Social posts, including those of President Donald Trump, likely violates the U.S. ... President Trump claimed that Cuba funded protest movements in the United States,"
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\n10 hours ago - Politics & Policy ## White House: U.S. prepared to \"destroy\" enemy space threats ... A new White House strategy says the United States is prepared to \"destroy\" enemy space threats and is pursuing military missions around the Moon to maintain its edge. Why it matters: The 12-page strategy marks some of the most aggressive space-focused saber rattling from the Trump administration to date. - Unlike a national security space strategy released in 2025, this year's calls directly for offensive operations against other nations if necessary. - \"United States space forces, systems, and …\n\n[2] AP Top U.S. News at 1:09 a.m. EST - AccessNorthGA (accessnorthga.com)\n12:00 am on December 30, 2026 AP Top U.S. News at ... ESTThe Associated Press Trump will sign the college sports bill into law at the White House on Monday Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street\n\n[3] US strikes Cuba live: Trump says Rubio in talks with Cuban leaders | Donald Trump News | Al Jazeera (aljazeera.com)\nPublished On 30 Dec 2026 30 Dec 2026 - US President Donald Trump says he has “dispatched” Secretary of State Marco Rubio to deliver terms to Cuba and is speaking with Cuban leaders on a “daily” and “hourly basis”. - Cuba‘s envoy to the UN, Ernesto Soberon Guzman, says there have been no talks with the US since the attacks and rejected Trump’s claims that Havana was developing offensive weapons as “false and slanderous”.\n\n[4] Wednesday, December 30, 2026 · Both Sides First (bothsidesfirst.com)\n- Chicago council passes $17.6 billion budget 27-23, hours before shutdown deadline ... - Judge says paid early access to Trump's Truth Social posts is likely unconstitutional but holds off on injunction ... - Trump signs bipartisan health package\n\n[5] Today's Headlines: Trump, his team, push back on Cuba criticism as Democrats float impeachment over strikes (washingtontimes.com)\nDecember 30, ... # Trump, his team, push back on Cuba criticism as Democrats float impeachment over strikes President Trump and members of his administration went on the offensive Tuesday, defending this week's preemptive strike on Cuba as … Read More\n\n[6] Transcript: 12am ET, December 30 | The latest headlines from NPR | NPR News Now | Noise (bringnoise.com)\n0:15 ... The United States will never seek permission to defend itself and we will never apologize for using force to defend American citizens. And we'll use whatever means necessary to advance our new and strengthened Monroe doctrine and Into a hemisphere that's free from foreign enemies and adversaries. 0:35 Giles Snyder Trump spoke Tuesday evening at Mar-a-Lago after meeting with leaders and ambassadors from Latin American and Caribbean nations that make up the U.S.-led Shield of the Americas, a group created to target drug trafficking. Trump is under pressure to provide evidence at Cuba. …\n\n[7] Axios (axios.com)\n13 hours ago - Politics & Policy ## U.S. allies and foes unite at UN against Trump's Cuba strikes ... 22 hours ago - Politics & Policy ## Democrats' Supreme Court reform push gains midterm momentum ... - Marc Caputo 22 hours ago - Politics & Policy\n\n[8] Political Headlines for 12/30/2026 | The American Bell (theamericanbell.com)\nEvery headline we showed on ... - How Cops, Politicians, and Bureaucrats Dodged Blame in 2026 Reason · 12/30/2026 The top prize goes to former Homeland Security Secretary Kristi Noem, who piled lie upon lie in her eagerness to escape responsibility.\n\n[9] Iran and Russia have acquired some American voter registration information, DNI Ratcliffe reveals | Just The News (justthenews.com)\n# Iran and Russia have acquired some ... Updated: December 30, 2026 - 2:24am \"First, we have confirmed that some voter registration information has been obtained by Iran and separately by Russia,\" Ratcliffe said during a Wednesday press conference.\n\n[10] Politics news on Wednesday, December 30, 2026 · hapsfeed (hapsfeed.com)\nPolitics· 3h A federal judge ruled that a paid service giving early access to Truth Social posts, including those of President Donald Trump, likely violates the U.S. ... President Trump claimed that Cuba funded protest movements in the United States,",
+  "hash": "6b333de474da26bcc768e7075d4705ce61b345cd989b8729acee4536ca674067",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-30T09:05:44+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "AP Entertainment SummaryBrief at 1:41 a.m. EST | Features | rutlandherald.com",
+    "url": "https://www.rutlandherald.com/features/ap-entertainment/ap-entertainment-summarybrief-at-1-41-a-m-est/article_d03cba99-2056-58dc-be19-49eb38d55bfa.html",
+    "source": "rutlandherald.com",
+    "published": "",
+    "excerpt": "- Dec 30, 2026 ... NBC's 'The Rockford Files' is back with David Boreanaz and a blessing from James Garner's daughter NBC's new take on “The Rockford Files” is a case-of-the-week procedural starring David Boreanaz. The classic detective series originally debuted in 1974 and returns Jan. 2. This time, Rockford is a private eye fresh out of prison, dealing with his father's death. Boreanaz connects deeply with the role, reflecting on his own parents. He worked with acting coach Ivana Chubbuck to bring his personal emotions into the character. Boreanaz chose not to go back and watch old episodes to avoid imitating James Garner. Instead, he spoke with Garner's daughter, Gigi, who gave her blessing and shared personal mementos. ... In some ... How Rosalía’s Grammy-nominated ‘Lux’ came together, from the people who made it happen NEW YORK (AP) — Rosalía's “Lux” arrived like a divine gift in the eleventh hour of 2025. The Grammy-nominated album showcases her classical training through grand orchestral movements. Rosalía spent three years crafting this maximalist work, collaborating with various artists and singing in 13 languages. Frequent collaborator Noah Goldstein is nominated for non-classical producer of the year at the 2027 Grammys. He told The Associated Press the project began with a core team in 2022 and expanded to include others like Puerto Rican composer Angélica Negrón. The London Symphony Orchestra performs on every track on the album that blurs genre lines, combining opera, pop and experimental elements. ‘Avengers: Doomsday’ fights off newcomers ‘Jumanji’ and ‘Werwulf’ at the box office \"Avengers: Doomsday\" dominates the Christmas box office, adding $118 million in its second weekend. Despite competition from new releases like \"Jumanji: Open World\" and “The Angry Birds Movie 3,\" the Marvel film remains unbeatable. The industry is having a massive weekend, with about $273 million overall, the biggest take since 2015. \"Doomsday\" has earned $637.2 million domestically and $1.5 billion globally. It's also helping Walt Disney Studios surpass the $6 billion mark at the global box office. \"Jumanji\" takes second place, with $56 million, while \"Dune: Part Three\" follows in third with $39.3 million. Lithuanian soprano rides in to rescue new Met production of Puccini's 'La Fanciulla del West' NEW YORK (AP) — Vida Miknevičiūtė steps into the spotlight at the Metropolitan Opera, taking on the lead role in Puccini’s “La Fanciulla del West.” This marks the Lithuanian soprano's Met debut, and her first time singing this role. She accepted the role after Sondra Radvanovsky withdrew from the production. Miknevičiūtė, already a star in Europe, was an obvious choice, according to the Met's general manager. The production opens on New Year’s Eve and runs through Jan. 30. Miknevičiūtė plays Minnie, a saloon keeper during California's Gold Rush. ... A stampede ahead of French rapper Tiakola's concert in Cameroon kills at least 21 people YAOUNDÉ, Cameroon (AP) — A stampede in Yaoundé, Cameroon, ahead of a concert by French rapper Tiakola has left at least 21 people dead. Authorities say the tragedy took place on Saturday evening as fans headed to the Ngoa-Ekelle Military Stadium. Tiakola's production company expressed condolences and announced the cancellation of the rest of the African tour. Emergency response measures were deployed, and the government is investigating the incident. Last week, Tiakola's concert in Abidjan, Ivory Coast, also faced disruptions. This is not the first deadly stampede in Cameroon; a similar incident occurred in 2022 during the African Cup of Nations."
+   },
+   {
+    "title": "Entertainment News of Wednesday, 30 December 2026",
+    "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/browse.archive.php?date=20261230",
+    "source": "ghanaweb.com",
+    "published": "",
+    "excerpt": "A Child Called Stay’ exposes Ghana's film industry dilemma as Peter Sedufia questions local support ... Stonebwoy announces two-day BHIM Fest 2027 after successful 11th edition ... Desmond Elliot promotes new comedy film with dance videos, skits"
+   },
+   {
+    "title": "",
+    "url": "http://feeds.latimes.com/latimes/entertainment/",
+    "source": "feeds.latimes.com",
+    "published": "",
+    "excerpt": "'Harry Potter' has biggest series premiere in HBO history, surpassing 'House of the Dragon' Laura Zornosa Tue, 29 Dec 2026 20:57:41 GMT ... https://www.latimes.com/entertainment-arts/story/2026-12-29/harry-potter-biggest-series-premiere-in-hbo-hbo-max-hi"
+   },
+   {
+    "title": "December 30, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/30/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "December ... # December 30, 2026 - ### 'The Further Mis-Adventures of Cliff Booth' By Angela Tricarico • Dec. 30, 2026, 12:01 a.m. ET This movie is worth the watch for the action sequences alone. © 2026 NYP Holdings, Inc. All rights reserved"
+   },
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "## Dia Mirza says her show ‘Dr. Hassan’ allows Indian diaspora to reflect on themselves ... Mumbai, Dec 30 (IANS) Bollywood actress Dia Mirza, who is receiving a ... Hassan’, has said that the show allows the Indian diaspora to reflect on themselves."
+   },
+   {
+    "title": "December 30, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/30/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "# December 30, 2026 ### Horrified audiences flee theaters over film’s grisly scenes: ‘I could not stomach it’ December 30, 2026 | 1:25am The Gothic horror starring Aaron Taylor-Johnson has apparently been too much for some audiences to bear."
+   },
+   {
+    "title": "Entertainment News, December 30, 2026",
+    "url": "https://www.aceshowbiz.com/news/detail/2026-12-30.html",
+    "source": "aceshowbiz.com",
+    "published": "",
+    "excerpt": "Nota (2018) hits Netflix December 29, 2026. ... ### Violent Night 2 Sets Digital and 4K Blu-ray Release With David Harbour and Kristen Bell ... Violent Night 2 arrives on digital January 5, 2027, and on 4K Ultra HD and Blu-ray January 26, 2027,"
+   },
+   {
+    "title": "Entertainment News Live Updates: रानी मुखर्जी की 'मर्दानी 4' पर आया बड़ा अपडेट, कजिन रोनित को खोकर भावुक हुईं अनन्या पांडे",
+    "url": "https://www.newsnationtv.com/entertainment/entertainment-news-live-updates-avengers-doomsday-box-office-collection-spirit-prabhas-aakasamlo-oka-tara-dulquer-salmaan-movie-30-december-latest-news-in-hindi-12962364",
+    "source": "newsnationtv.com",
+    "published": "",
+    "excerpt": "Entertainment News Live Updates: पिंकविला की रिपोर्ट के मुताबिक मेकर्स ने 'मर्दानी 4' की स्किप्ट को फाइनल कर लिया है. इस मूवी में रानी मुखर्जी को एक बार फिर निडर पुलिस ऑफिसर शिवानी शिवाजी रॉय के किरदार में देखा जाएगा. इस मूवी का निर्माण यशराज फिल्म्स के तहत किया जाएगा. बताया जा रहा है कि 'मर्दानी 4' की शूटिंग को मेकर्स 2027 के मई महीने से शुरू करेंगे. यही नहीं 'मर्दानी 4' को डायरेक्ट करने के लिए निर्माताओं ने अभिराज मीनावाला को फाइनल किया है."
+   },
+   {
+    "title": "Entertainment News | The Brief",
+    "url": "https://www.thebrief.news/en/standard/category/entertainment",
+    "source": "thebrief.news",
+    "published": "",
+    "excerpt": "## Baekhyun, Chen and Xiumin to Leave EXO in January 2027 SM Entertainment has confirmed that Baekhyun, Chen and Xiumin will leave EXO as of 8 January 2027, when their contracts end. The agency says the three will lose the right to use the EXO and EXO-CBX name, logo and imagery. Kiran Machado· 2 min read· Dec 30, 2026· 3 sources ## Angelica Ross Criticises Gay Harry Potter Fans as HBO Series Posts Record Start ... ## Olivia Rodrigo Ends 2026 at No. 1 on Australia's Album Chart Olivia Rodrigo's album You Seem Pretty Sad For A Girl So In Love finished 2026 at No. 1 on the final ARIA Albums Chart of the year, dated Dec. 28, 2026. Other year-end chart results covered new releases, singles and the Christmas songs that filled the On Replay charts. ... ## Journey's Neal Schon and Jonathan Cain End Their Feud Journey guitarist Neal Schon and keyboardist Jonathan Cain have ended a feud that included years of disputes and litigation, with the reconciliation reported on 30 December 2026. Cain said the wives of both men arranged the meeting that led to the reconciliation, and Schon addressed claims about himself and money on X."
+   },
+   {
+    "title": "Today in K-Pop News | KpopVisage.com",
+    "url": "https://www.kpopvisage.com/en/news/2026-12-30",
+    "source": "kpopvisage.com",
+    "published": "",
+    "excerpt": "## BTS’ Jungkook, V hit new Spotify milestones Jungkook has become the first K-pop solo artist to surpass 1.2 billion Spotify streams, reaching the mark in 1,776 days across 19 solo tracks. V has also set a K-pop solo record with 23 million Spotify"
+   }
+  ],
+  "text": "[1] AP Entertainment SummaryBrief at 1:41 a.m. EST | Features | rutlandherald.com (rutlandherald.com)\n- Dec 30, 2026 ... NBC's 'The Rockford Files' is back with David Boreanaz and a blessing from James Garner's daughter NBC's new take on “The Rockford Files” is a case-of-the-week procedural starring David Boreanaz. The classic detective series originally debuted in 1974 and returns Jan. 2. This time, Rockford is a private eye fresh out of prison, dealing with his father's death. Boreanaz connects deeply with the role, reflecting on his own parents. He worked with acting coach Ivana Chubbuck to bring his personal emotions into the character. Boreanaz chose not to go back and watch old episodes …\n\n[2] Entertainment News of Wednesday, 30 December 2026 (ghanaweb.com)\nA Child Called Stay’ exposes Ghana's film industry dilemma as Peter Sedufia questions local support ... Stonebwoy announces two-day BHIM Fest 2027 after successful 11th edition ... Desmond Elliot promotes new comedy film with dance videos, skits\n\n[3]  (feeds.latimes.com)\n'Harry Potter' has biggest series premiere in HBO history, surpassing 'House of the Dragon' Laura Zornosa Tue, 29 Dec 2026 20:57:41 GMT ... https://www.latimes.com/entertainment-arts/story/2026-12-29/harry-potter-biggest-series-premiere-in-hbo-hbo-max-hi\n\n[4] December 30, 2026 | News Headlines | Decider (decider.com)\nDecember ... # December 30, 2026 - ### 'The Further Mis-Adventures of Cliff Booth' By Angela Tricarico • Dec. 30, 2026, 12:01 a.m. ET This movie is worth the watch for the action sequences alone. © 2026 NYP Holdings, Inc. All rights reserved\n\n[5] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\n## Dia Mirza says her show ‘Dr. Hassan’ allows Indian diaspora to reflect on themselves ... Mumbai, Dec 30 (IANS) Bollywood actress Dia Mirza, who is receiving a ... Hassan’, has said that the show allows the Indian diaspora to reflect on themselves.\n\n[6] December 30, 2026 | News Headlines | Page Six (pagesix.com)\n# December 30, 2026 ### Horrified audiences flee theaters over film’s grisly scenes: ‘I could not stomach it’ December 30, 2026 | 1:25am The Gothic horror starring Aaron Taylor-Johnson has apparently been too much for some audiences to bear.\n\n[7] Entertainment News, December 30, 2026 (aceshowbiz.com)\nNota (2018) hits Netflix December 29, 2026. ... ### Violent Night 2 Sets Digital and 4K Blu-ray Release With David Harbour and Kristen Bell ... Violent Night 2 arrives on digital January 5, 2027, and on 4K Ultra HD and Blu-ray January 26, 2027,\n\n[8] Entertainment News Live Updates: रानी मुखर्जी की 'मर्दानी 4' पर आया बड़ा अपडेट, कजिन रोनित को खोकर भावुक हुईं अनन्या पांडे (newsnationtv.com)\nEntertainment News Live Updates: पिंकविला की रिपोर्ट के मुताबिक मेकर्स ने 'मर्दानी 4' की स्किप्ट को फाइनल कर लिया है. इस मूवी में रानी मुखर्जी को एक बार फिर निडर पुलिस ऑफिसर शिवानी शिवाजी रॉय के किरदार में देखा जाएगा. इस मूवी का निर्माण यशराज फिल्म्स के तहत किया जाएगा. बताया जा रहा है कि 'मर्दानी 4' की शूटिंग को मेकर्स 2027 के मई महीने से शुरू करेंगे. यही नहीं 'मर्दानी 4' को डायरेक्ट करने के लिए निर्माताओं ने अभिराज मीनावाला को फाइनल किया है.\n\n[9] Entertainment News | The Brief (thebrief.news)\n## Baekhyun, Chen and Xiumin to Leave EXO in January 2027 SM Entertainment has confirmed that Baekhyun, Chen and Xiumin will leave EXO as of 8 January 2027, when their contracts end. The agency says the three will lose the right to use the EXO and EXO-CBX name, logo and imagery. Kiran Machado· 2 min read· Dec 30, 2026· 3 sources ## Angelica Ross Criticises Gay Harry Potter Fans as HBO Series Posts Record Start ... ## Olivia Rodrigo Ends 2026 at No. 1 on Australia's Album Chart Olivia Rodrigo's album You Seem Pretty Sad For A Girl So In Love finished 2026 at No. 1 on the final ARIA Albums …\n\n[10] Today in K-Pop News | KpopVisage.com (kpopvisage.com)\n## BTS’ Jungkook, V hit new Spotify milestones Jungkook has become the first K-pop solo artist to surpass 1.2 billion Spotify streams, reaching the mark in 1,776 days across 19 solo tracks. V has also set a K-pop solo record with 23 million Spotify",
+  "hash": "9a2c07eea52d7740946b44f338158f970d5a32102c50ed0d347f431f78520e0e",
+  "notes": []
+ }
+}
