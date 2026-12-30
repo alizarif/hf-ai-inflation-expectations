@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-30T05:05:01+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-30T05:05:01+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2026/12/30",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Claude users erupt over secret Anthropic tracking tool ... ## White House: U.S. prepared to \"destroy\" enemy space threats ... ## Scoop: Vance meets Israeli security chief as ... ## U.S. allies and foes unite at UN against Trump's Cuba strikes"
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 30",
+    "url": "https://english.kyodonews.net/articles/-/95871",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "BEIJING - North Korean leader Kim Jong Un has reiterated that dialogue with the United States depends on Washington dropping its ... President Donald Trump, who has expressed an interest in meeting him, according to the Korean Central News Agency."
+   },
+   {
+    "title": "Yonhap News Summary | Yonhap News Agency",
+    "url": "https://en.yna.co.kr/view/AEN20261230004400320",
+    "source": "en.yna.co.kr",
+    "published": "",
+    "excerpt": "SEOUL -- North Korean leader Kim Jong-un said he still has \"good feelings\" toward U.S. President Donald Trump, while warning of corresponding measures against hostile policy toward Pyongyang, the North's state media reported Wednesday. Kim also denounced"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 30-Xinhua",
+    "url": "http://english.news.cn/20261230/c991b9b26e7f44a4b9892d0fa7878b7e/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "UN Secretary-General Antonio Guterres, in his remarks, repeated his condemnation of the U.S. move as a violation of international law. He called on all concerned to step back from further military action, exercise maximum restraint, and act with the"
+   },
+   {
+    "title": "The Hindu Morning Digest: December 30, 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/morning-digest-december-30-2026/article71870031.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### U.S. and Cuban diplomats spar at United Nations over airstrikes A top Cuban diplomat forcefully ... homeland, drawing a rebuke at an emergency United Nations meeting from a senior Trump administration official who said: “I will not be lectured.”"
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 30, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-30-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "Alphabet-owned Google said on Dec 29 that a hacker stole copies of code from two of its widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, one of the first disclosed thefts of AI technology from a major Silicon Valley firm. In a blog post,"
+   },
+   {
+    "title": "Top 10 World News Today: US Strikes Cuba, Ukraine Prisoner Swap",
+    "url": "https://webfitnews.com/top-10-world-news-30-december-2026",
+    "source": "webfitnews.com",
+    "published": "",
+    "excerpt": "## 1. US strikes Havana and Cuba cuts diplomatic ties US warplanes bombed a naval shipyard and military facility at the Port of Havana early on Monday, local time. President Donald Trump says the targets were Cuban drones, missiles and other weapons that posed a \"direct threat\" to the United States, and called the operation \"phase one\". Cuba denies any plan to attack the US, says one person was injured, and has severed its remaining diplomatic relations with Washington. UN Secretary-General António Guterres said the attack breached international law, while France condemned it and Britain said it had seen no evidence that justified it. Weapons experts quoted by several US outlets have questioned whether the drones shown by the White House could have threatened the US mainland. The Security Council met in emergency session at Cuba's request, and Democrats in Congress are pushing for a vote to limit the president's war powers. New Zealand's caretaker Foreign Minister, Winston Peters, said New Zealand was concerned about the risk of escalation and urged restraint and respect for international law. New Zealanders are being advised not to travel to Cuba. ## 2. Russia and Ukraine set for 700-for-700 prisoner swap Russia and Ukraine are due to exchange 700 prisoners of war each in Belarus on 30 and 31 December, according to Ukrainian negotiator Davyd Arakhamia, Russian negotiator Vladimir Medinsky and President Trump. It follows the war's largest exchange, of more than 2,000 people, in mid-December. The fighting has not stopped. Russian strikes killed civilians in Zaporizhzhia and in Shostka in the north-east this week, and President Volodymyr Zelenskyy warned that Russia had readied about 70 missiles for a large attack before the US-brokered New Year ceasefire. ## 3. Putin blames \"malfunction\" for missile shot down over Finland Russian President Vladimir Putin has acknowledged that a Russian cruise missile entered Finnish airspace last week, telling Finnish President Alexander Stubb in a phone call that it was caused by a technical malfunction. Finland shot the missile down on 23 December and identified it as a Kh-101, the first reported downing of a Russian cruise missile over a NATO member's territory since the invasion of Ukraine. Stubb said Russia bore responsibility for a dangerous incident and that Finland would soon decide on further steps, nationally and with allies. ## 4. Tanker attacks in the Strait of Hormuz keep oil near US$90 Two tankers were struck near Oman while passing through the Strait of Hormuz on Monday, according to the UK Maritime Trade Operations centre, and the US military said it destroyed an Iranian sea drone suspected of trying to lay mines. Iran says it will not negotiate with the US unless sanctions are lifted and the American naval blockade ends. Brent crude traded around US$90 a barrel on Tuesday, up close to 50 percent this year. About a fifth of the world's seaborne oil passes through the strait, so any disruption feeds through to fuel prices in import-dependent countries such as New Zealand and India. ## 5. US chip export curbs on China to become law without Trump's signature President Trump says he will neither sign nor veto the Export Controls Modernization Act, which tightens limits on sales of advanced AI chips and chipmaking equipment to China. The bill passed the House 331-0 and the Senate unanimously, and becomes law on 1 January. Trump called it misguided and harmful to relations with Beijing, reversing his statement days earlier that he would sign it. China has threatened countermeasures, and Reuters reports that restricting rare earth exports is among the options being weighed. Chip shares fell and rare earth miners rose. Beijing's response will matter for Asian technology supply chains. ## 6. ... ## 7. Deadly snowfall cuts off Kashmir Kashmir's heaviest December snowfall in about a decade has triggered avalanches, landslides and rockfalls across Jammu and Kashmir and Ladakh since Saturday. Officials confirmed at least nine deaths in the first days, including four tourists from Odisha killed when a boulder struck their vehicle near Banihal on the Jammu-Srinagar highway, and later Indian media tallies are higher. Road links to the valley have been cut and flights disrupted at the peak of the holiday season. Forecasters expect more heavy snow around 3 and 4 January. ## 8. Australia's south-east through another day of catastrophic fire danger Parts of Victoria and South Australia faced catastrophic fire danger on Tuesday, the highest rating, with heat, strong winds and dry fuel. Victoria had more than 50 fires burning at one point and thousands of homes lost power, but authorities said damage was limited. Officials warn the fire season is far from over. New Zealanders travelling to Australia over New Year are advised to check local fire warnings. ## 9. Guterres steps down with no successor chosen António Guterres's second term as UN Secretary-General ends on Thursday, and for the first time no successor is ready to take over. After 11 rounds of voting, the Security Council could not agree on a new leader. Catherine Pollard of Guyana, a senior"
+   },
+   {
+    "title": "The World in 24 Hours: 30 December 2026 | ManyPress",
+    "url": "https://manypress.com/24h/2026-12-30",
+    "source": "manypress.com",
+    "published": "",
+    "excerpt": "## Dutch Banks Restrict Online Services Three Dutch banks shuttered online systems on Tuesday following cybersecurity concerns. The move has prevented some local councils from distributing benefit payments. ... ## Australia Faces Catastrophic Fire"
+   },
+   {
+    "title": "News from Wednesday, 30 December 2026 | Headlinne",
+    "url": "https://www.headlinne.com/articles/date/2026-12-30",
+    "source": "headlinne.com",
+    "published": "",
+    "excerpt": "### AUS vs NZ third Test: Australia all out for 346, sets New Zealand 201 to win series ... ### China holds naval, air ... ### 5 missing as avalanches hit Himachal & U'khand; video shows snow sliding into village Times of India · 3 min · Center"
+   },
+   {
+    "title": "World leaders denounce U.S. airstrikes on Cuba despite Trump claims of \"new and deadly threat\"",
+    "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+    "source": "cbsnews.com",
+    "published": "",
+    "excerpt": "## What we know about the U.S. ... - President Trump said Monday that a \"new and deadly threat\" from Cuba led the U.S. ... Although he accused the Cuban regime of building weapons, he said intelligence did not indicate an imminent attack, but \"something"
+   }
+  ],
+  "text": "[1] Axios (axios.com)\n## Claude users erupt over secret Anthropic tracking tool ... ## White House: U.S. prepared to \"destroy\" enemy space threats ... ## Scoop: Vance meets Israeli security chief as ... ## U.S. allies and foes unite at UN against Trump's Cuba strikes\n\n[2] Kyodo News Digest: Dec. 30 (english.kyodonews.net)\nBEIJING - North Korean leader Kim Jong Un has reiterated that dialogue with the United States depends on Washington dropping its ... President Donald Trump, who has expressed an interest in meeting him, according to the Korean Central News Agency.\n\n[3] Yonhap News Summary | Yonhap News Agency (en.yna.co.kr)\nSEOUL -- North Korean leader Kim Jong-un said he still has \"good feelings\" toward U.S. President Donald Trump, while warning of corresponding measures against hostile policy toward Pyongyang, the North's state media reported Wednesday. Kim also denounced\n\n[4] Daily World Briefing, Dec. 30-Xinhua (english.news.cn)\nUN Secretary-General Antonio Guterres, in his remarks, repeated his condemnation of the U.S. move as a violation of international law. He called on all concerned to step back from further military action, exercise maximum restraint, and act with the\n\n[5] The Hindu Morning Digest: December 30, 2026 - The Hindu (thehindu.com)\n#### U.S. and Cuban diplomats spar at United Nations over airstrikes A top Cuban diplomat forcefully ... homeland, drawing a rebuke at an emergency United Nations meeting from a senior Trump administration official who said: “I will not be lectured.”\n\n[6] While You Were Sleeping: 5 stories you might have missed, Dec 30, 2026 | The Straits Times (straitstimes.com)\nAlphabet-owned Google said on Dec 29 that a hacker stole copies of code from two of its widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, one of the first disclosed thefts of AI technology from a major Silicon Valley firm. In a blog post,\n\n[7] Top 10 World News Today: US Strikes Cuba, Ukraine Prisoner Swap (webfitnews.com)\n## 1. US strikes Havana and Cuba cuts diplomatic ties US warplanes bombed a naval shipyard and military facility at the Port of Havana early on Monday, local time. President Donald Trump says the targets were Cuban drones, missiles and other weapons that posed a \"direct threat\" to the United States, and called the operation \"phase one\". Cuba denies any plan to attack the US, says one person was injured, and has severed its remaining diplomatic relations with Washington. UN Secretary-General António Guterres said the attack breached international law, while France condemned it and Britain said …\n\n[8] The World in 24 Hours: 30 December 2026 | ManyPress (manypress.com)\n## Dutch Banks Restrict Online Services Three Dutch banks shuttered online systems on Tuesday following cybersecurity concerns. The move has prevented some local councils from distributing benefit payments. ... ## Australia Faces Catastrophic Fire\n\n[9] News from Wednesday, 30 December 2026 | Headlinne (headlinne.com)\n### AUS vs NZ third Test: Australia all out for 346, sets New Zealand 201 to win series ... ### China holds naval, air ... ### 5 missing as avalanches hit Himachal & U'khand; video shows snow sliding into village Times of India · 3 min · Center\n\n[10] World leaders denounce U.S. airstrikes on Cuba despite Trump claims of \"new and deadly threat\" (cbsnews.com)\n## What we know about the U.S. ... - President Trump said Monday that a \"new and deadly threat\" from Cuba led the U.S. ... Although he accused the Cuban regime of building weapons, he said intelligence did not indicate an imminent attack, but \"something",
+  "hash": "be804d4ec700c2c27f52c2d6eec43312640bb0b511b52996957053a76d4f500f",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-30T05:05:15+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts | US economy | The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Higher energy costs played a key role in the elevated price increases. In May, gas prices were up 40% compared with the same time last ... An ongoing question heading into 2027 is how much elevated energy costs have seeped into categories beyond energy. Gas and diesel, which fuel trucks, buses and trains, are key prices in the supply chain. Core inflation, the rate that doesn’t include price increases in the volatile food and energy industries, stayed under 3% this year, with rates lower than what was seen in 2025."
+   },
+   {
+    "title": "Economic Weekly December 24, 2026",
+    "url": "https://economicweekly.substack.com/p/economic-weekly-december-24-2026",
+    "source": "economicweekly.substack.com",
+    "published": "",
+    "excerpt": ". ... Excluding food and energy, the PCE price index increased 0.2 ... > From the same month one year ago, the PCE price index for November increased 3.8 percent. Excluding food and energy, the PCE price index increased 3.4 percent from one year ago."
+   },
+   {
+    "title": "US Inflation: Why Lower Energy Prices May Be Masking Persistent Price Pressures | Investing.com",
+    "url": "https://www.investing.com/analysis/us-inflation-why-lower-energy-prices-may-be-masking-persistent-price-pressures-200694367",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "When demand remains firm, businesses may have greater capacity to maintain higher prices, particularly in service industries. That does not mean stronger consumption automatically causes inflation. Supply conditions, wages, productivity and competition"
+   },
+   {
+    "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "url": "https://apnews.com/article/consumer-spending-inflation-tariff-layoffs-0024a851f47057354a90936febbffbc7",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "WASHINGTON (AP) — The Federal Reserve’s favorite measure of inflation showed that price pressures remained uncomfortably high last month. Prices were up 3.8% from a year earlier, above the central bank’s 2% target but down from a 3.9% year-over-year increase in October, the Commerce Department reported Wednesday. Compared to October, prices rose 0.1% last month as gasoline prices fell sharply. Excluding the volatile food and energy sectors, so-called core prices rose 0.2% from October"
+   },
+   {
+    "title": "Americans see inflation relief, care of falling energy prices",
+    "url": "https://www.axios.com/2026/12/10/inflation-consumer-price-index-november-2026",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "- Inflation in the services sector excluding housing and energy ran at a 3.9% annualized pace over the last three months, down from 4.7% in October but still elevated. - Price pressures persist in corners of the economy that have little to do with global"
+   },
+   {
+    "title": "GMT EIGHT - Latest - US Treasuries fluctuate in a narrow range; PCE inflation data reinforces expectations of further Fed rate hikes",
+    "url": "https://gmt8press.com/flash/detail/1675029",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "30/12/2026 U.S. Treasuries fluctuated in a narrow range after the inflation gauge favored by the Federal Reserve came in slightly above economists' expectations, further reinforcing the bond market's expectation that the Fed will continue raising interest rates next year. Yields on Treasuries of all maturities changed little, with the benchmark 10-year yield hovering around 5.02%. Previously released data showed that the personal consumption expenditures price index, excluding food and energy, rose 3.4% year-on-year, the largest increase since the end of 2023 and above the 3.3% average estimate in a Bloomberg survey. The dollar and major stock indexes also moved within a relatively limited range. As the last major U.S. economic data release of the year, the data further confirmed the inflationary pressures that worry Fed officials. Traders maintained bets that the Fed will raise rates again next month and expect at least one more hike by mid-2027. \"This data is basically in line with expectations, perhaps slightly above expectations,\" said Brij Khurana, a portfolio manager at Wellington Management. \"The Fed will still view the year-on-year increase in the core PCE price index as too high.\" Although falling gasoline prices helped curb overall inflation, policymakers remain concerned about the lingering effects of the surge in energy costs triggered by war earlier this year. At the December meeting, almost all Fed officials projected two to three rate hikes in 2027, and the minutes of that meeting will be released on December 30. Expectations of further rate hikes put upward pressure on short-term U.S. Treasury yields, pushing the yield curve flatter. On Wednesday, the spread between 2-year and 10-year U.S. Treasury yields was about 17 basis points."
+   },
+   {
+    "title": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
+    "url": "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Higher prices for apartment rents, new cars, furniture and car insurance lifted the core index. ... A key question for Fed officials is how much inflation is driven by one-time increases like rising gas prices and tariffs, and how much it reflects strong consumer and business spending, which can steadily push up costs. Some Fed policymakers have expressed concern in recent weeks that inflation is becoming a more widespread phenomenon because of solid demand. Persistent inflation driven by strong demand could require more rate hikes. Inflation from supply shocks can ease as those shocks fade."
+   },
+   {
+    "title": "US Fed Minutes Reveal Deep Divide, Caution Over More Rate Cuts In 2026 - FastBull",
+    "url": "https://www.fastbull.com/news-detail/us-fed-minutes-reveal-deep-divide-caution-over-4362687_0",
+    "source": "fastbull.com",
+    "published": "",
+    "excerpt": "participants noted that a move toward a more neutral policy stance would help forestall the possibility of a major deterioration in labor market conditions,\" the minutes noted. At the same time, it continued, \"several participants pointed to the risk of"
+   },
+   {
+    "title": "GMT EIGHT - Latest - Federal Reserve's Hammack: A succession of supply shocks could trigger inflation psychology.",
+    "url": "https://gmteight.com/flash/detail/1558861",
+    "source": "gmteight.com",
+    "published": "",
+    "excerpt": "30/12/2026 Cleveland Fed President Beth Hammack said she worries that a succession of supply shocks could cause businesses to develop an inflationary mindset, making it harder for policymakers to contain price pressures. \"Businesses are feeling a lot of input cost pressure. They're seeing prices continue to rise more quickly than they've been used to,\" Hammack said at an event hosted by Goldman Sachs in New York. \"One of the things I worry about is that because we've had these successive supply shocks, at some point businesses will start to develop an expectation that there will be more of these shocks coming and that prices will just keep going up,\" Hammack said. \"If expectations develop that these price pressures are going to become more persistent, it will be much harder for monetary policy to do the work we need to do. We may need to take more significant action than would be the case without an inflationary mindset forming,\" Hammack said."
+   },
+   {
+    "title": "美上月最终需求PPI按月意外跌0.1%爽报 12月30日最新消息_YesDaily.com!",
+    "url": "https://www.yesdaily.com/xinwen_22177.html",
+    "source": "yesdaily.com",
+    "published": "",
+    "excerpt": "# ... 发布时间：2026-12-30 爽报 YesDaily.COM 210 美国劳工部公布，美国去年12月最终需求生产物价指数(PPI)按月下降0.1%，为2016年8月以来首次下跌，预期为上升0.2%，11月为升0.4%；按年则升2.6%，预期为涨3%。 期内，扣除食品、能源和贸易的最终需求PPI按月上升0.1%；按年则涨2.3%。 扣除食品和能源的最终需求PPI按月下降0.1%，预期为涨0.2%，11月为上升0.3%；按年则上升2.3%，预期为上升2.5%。"
+   }
+  ],
+  "text": "[1] Record-high gas prices, AI and inflation: the 2026 US economy in six charts | US economy | The Guardian (theguardian.com)\nHigher energy costs played a key role in the elevated price increases. In May, gas prices were up 40% compared with the same time last ... An ongoing question heading into 2027 is how much elevated energy costs have seeped into categories beyond energy. Gas and diesel, which fuel trucks, buses and trains, are key prices in the supply chain. Core inflation, the rate that doesn’t include price increases in the volatile food and energy industries, stayed under 3% this year, with rates lower than what was seen in 2025.\n\n[2] Economic Weekly December 24, 2026 (economicweekly.substack.com)\n. ... Excluding food and energy, the PCE price index increased 0.2 ... > From the same month one year ago, the PCE price index for November increased 3.8 percent. Excluding food and energy, the PCE price index increased 3.4 percent from one year ago.\n\n[3] US Inflation: Why Lower Energy Prices May Be Masking Persistent Price Pressures | Investing.com (investing.com)\nWhen demand remains firm, businesses may have greater capacity to maintain higher prices, particularly in service industries. That does not mean stronger consumption automatically causes inflation. Supply conditions, wages, productivity and competition\n\n[4] Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target (apnews.com)\nWASHINGTON (AP) — The Federal Reserve’s favorite measure of inflation showed that price pressures remained uncomfortably high last month. Prices were up 3.8% from a year earlier, above the central bank’s 2% target but down from a 3.9% year-over-year increase in October, the Commerce Department reported Wednesday. Compared to October, prices rose 0.1% last month as gasoline prices fell sharply. Excluding the volatile food and energy sectors, so-called core prices rose 0.2% from October\n\n[5] Americans see inflation relief, care of falling energy prices (axios.com)\n- Inflation in the services sector excluding housing and energy ran at a 3.9% annualized pace over the last three months, down from 4.7% in October but still elevated. - Price pressures persist in corners of the economy that have little to do with global\n\n[6] GMT EIGHT - Latest - US Treasuries fluctuate in a narrow range; PCE inflation data reinforces expectations of further Fed rate hikes (gmt8press.com)\n30/12/2026 U.S. Treasuries fluctuated in a narrow range after the inflation gauge favored by the Federal Reserve came in slightly above economists' expectations, further reinforcing the bond market's expectation that the Fed will continue raising interest rates next year. Yields on Treasuries of all maturities changed little, with the benchmark 10-year yield hovering around 5.02%. Previously released data showed that the personal consumption expenditures price index, excluding food and energy, rose 3.4% year-on-year, the largest increase since the end of 2023 and above the 3.3% average …\n\n[7] Inflation lingers at uncomfortable levels, challenging consumers and the Fed (apnews.com)\nHigher prices for apartment rents, new cars, furniture and car insurance lifted the core index. ... A key question for Fed officials is how much inflation is driven by one-time increases like rising gas prices and tariffs, and how much it reflects strong consumer and business spending, which can steadily push up costs. Some Fed policymakers have expressed concern in recent weeks that inflation is becoming a more widespread phenomenon because of solid demand. Persistent inflation driven by strong demand could require more rate hikes. Inflation from supply shocks can ease as those shocks fade.\n\n[8] US Fed Minutes Reveal Deep Divide, Caution Over More Rate Cuts In 2026 - FastBull (fastbull.com)\nparticipants noted that a move toward a more neutral policy stance would help forestall the possibility of a major deterioration in labor market conditions,\" the minutes noted. At the same time, it continued, \"several participants pointed to the risk of\n\n[9] GMT EIGHT - Latest - Federal Reserve's Hammack: A succession of supply shocks could trigger inflation psychology. (gmteight.com)\n30/12/2026 Cleveland Fed President Beth Hammack said she worries that a succession of supply shocks could cause businesses to develop an inflationary mindset, making it harder for policymakers to contain price pressures. \"Businesses are feeling a lot of input cost pressure. They're seeing prices continue to rise more quickly than they've been used to,\" Hammack said at an event hosted by Goldman Sachs in New York. \"One of the things I worry about is that because we've had these successive supply shocks, at some point businesses will start to develop an expectation that there will be more of …\n\n[10] 美上月最终需求PPI按月意外跌0.1%爽报 12月30日最新消息_YesDaily.com! (yesdaily.com)\n# ... 发布时间：2026-12-30 爽报 YesDaily.COM 210 美国劳工部公布，美国去年12月最终需求生产物价指数(PPI)按月下降0.1%，为2016年8月以来首次下跌，预期为上升0.2%，11月为升0.4%；按年则升2.6%，预期为涨3%。 期内，扣除食品、能源和贸易的最终需求PPI按月上升0.1%；按年则涨2.3%。 扣除食品和能源的最终需求PPI按月下降0.1%，预期为涨0.2%，11月为上升0.3%；按年则上升2.3%，预期为上升2.5%。",
+  "hash": "5b7391ce070b990cdbb7ce8ff8e17f0a3d0eb10f651915eaa312937bd8684219",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-30T05:05:28+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/30",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## White House: U.S. prepared to \"destroy\" enemy space threats ... A new White House strategy says the United States is prepared to \"destroy\" enemy space threats and is pursuing military missions around the Moon to maintain its edge. Why it matters: The 12-page strategy marks some of the most aggressive space-focused saber rattling from the Trump administration to date. - Unlike a national security space strategy released in 2025, this year's calls directly for offensive operations against other nations if necessary. - \"United States space forces, systems, and capabilities must enable prompt and sustained offensive and defensive space operations,\" the strategy reads. ... ## Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran ... Vice President Vance met with Israeli national security adviser Nitzan Alon on Tuesday to discuss the way forward in the Iran war and other regional issues, according to two U.S. sources with direct knowledge of the matter. Why it matters: President Trump is still considering resuming major combat operations in Iran in the next few weeks, the sources say. At the same time, he told Axios last week that Iran is in bad shape and he's in no rush to make his next move. ... ## U.S. allies and foes unite at UN against Trump's Cuba strikes ... The U.S. stood alone among the UN Security Council's five permanent members Tuesday as a defiant American ambassador lashed out at critics of President Trump's strikes on Cuba. Why it matters: Trump is threatening a wider war in America's backyard with none of Washington's closest allies on the council willing to defend the legality of its strikes."
+   },
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2026/12/30",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "9 hours ago - Politics & Policy ## U.S. allies and foes unite at UN against Trump's Cuba strikes ... 18 hours ago - Politics & Policy ## Democrats' Supreme Court reform push gains midterm momentum ... - Marc Caputo 18 hours ago - Politics & Policy"
+   },
+   {
+    "title": "Politics Desk: War Powers resolutions pile up as Congress faces post-strike authorization crisis | Apprised.news",
+    "url": "https://apprised.news/desk/pressure/2026-12-30",
+    "source": "apprised.news",
+    "published": "",
+    "excerpt": "from Apprised's automated desks, ... The House now has eight pending Iran War Powers resolutions and one Cuba force-removal resolution following reported U.S. strikes on Cuba, with H.Con.Res.75 granted special consideration rules but not yet called up."
+   },
+   {
+    "title": "A weakened Trump tests limits of Republican loyalty in launching Cuban conflict – DNYUZ",
+    "url": "https://dnyuz.com/2026/12/30/a-weakened-trump-tests-limits-of-republican-loyalty-in-launching-cuban-conflict/",
+    "source": "dnyuz.com",
+    "published": "",
+    "excerpt": "WASHINGTON — President Trump decided to order military strikes on Cuba at a time of political weakness in Washington, testing the limits of support from a beleaguered coalition already sundered by stunning midterm election losses. In just days, he also will be confronting an emboldened and assertive Democratic-controlled Congress whose leaders immediately questioned the legality of his actions. Trump’s “limited strike” against Cuba on Monday, which he said could escalate, is precisely what some prominent Republicans warned him to not do in recent days. Kansas Republican Sen. Jerry Moran insisted last week there was “no indication that Cuba poses an imminent threat to the U.S.” Republican Gov. Ron DeSantis of Florida warned over the weekend that a change of governments in Cuba could be “very messy.” Trump ultimately ignored such cautions, along with mounting public opposition to foreign military conflict, and also shrugged off the potential political consequences for his party. “I think I’m more popular now,” he told reporters during a news conference from his Florida estate. Only about 3 in 10 U.S. adults approved of Trump’s job performance in a December AP-NORC poll. ## Will a lame-duck president face a bipartisan rebuke? The attack on Cuba comes at the weakest point of Trump’s second term. Voters overwhelmingly rejected his party in last month’s midterm elections, in which Trump-backed Republicans suffered staggering losses that extended even into deep-red states including Texas, South Carolina and Mississippi. Overall, Republicans lost 45 House seats and nine Senate seats in November, the first time since 1958 that a president’s party has suffered losses of that magnitude across both chambers in the same election. Republicans are already positioning themselves to succeed the 80-year-old president, who is prohibited by law from seeking a third term. Democrats will take control of both chambers of Congress on Jan. 3. Party leaders immediately vowed to hold the Republican administration accountable on Cuba once they take power. One 2028 presidential prospect, Rep. Ro Khanna (D-Fremont), called for Trump’s impeachment. Republicans, who for two years have supported even the president’s most audacious actions, are starting to show signs of separation as they seek to avoid another election cycle dominated by an unpopular foreign entanglement and Trump’s failure to control rising costs at home. Sen. John Curtis (R-Utah) called on the Trump administration to explain to Congress whether the Cuban threat was truly imminent, as required to bypass congressional authorization. “Congress must earnestly reassert its constitutional role in matters of war, and the White House would be wise to welcome it,” he said. Rep. Brian Fitzpatrick, a five-term Republican who lost his reelection bid in suburban Pennsylvania last month, went further in challenging the legality of Trump’s attack. “With this morning’s strikes on Cuba, the War Powers Act of 1973 has been violated at the outset. The required briefings and the required notifications have not occurred here and, therefore, no 60-day authorization window exists under the law,” Fitzpatrick wrote on social media. “There must be both funding and legal consequences for those who have been found to have violated these provisions of the law,” he continued. ... Meanwhile, the Trump administration is likely to face difficult questions from elected officials in both parties when the new Congress ... Sen. Chuck Schumer, the incoming Senate majority leader, charged that members of Congress were not briefed before the military strike. Secretary of State Marco Rubio did brief a bipartisan group of congressional leaders Monday afternoon. Republican South Carolina Sen."
+   },
+   {
+    "title": "Politics news on Wednesday, December 30, 2026 · hapsfeed",
+    "url": "https://hapsfeed.com/politics/2026-12-30",
+    "source": "hapsfeed.com",
+    "published": "",
+    "excerpt": "# Politics · Wednesday, December 30, 2026 ## Don't miss 1. Politics· 3h A federal judge ruled that a paid service giving early access to Truth Social posts, including those of President Donald Trump, likely violates the U.S. Constitution. ... He gave"
+   },
+   {
+    "title": "GMT EIGHT - Latest -",
+    "url": "https://www.gmt8press.com/flash/detail/1530497",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "Senate voted 50 to 49 to reject a resolution limiting ... troops involved in hostilities against Iran. The vote was largely along party lines, with most Republicans opposed, while four Republican senators joined Democrats in supporting the measure."
+   },
+   {
+    "title": "GMT EIGHT - Latest - Trump touts manufacturing growth in Georgia as Republicans target Ossoff",
+    "url": "https://gmteight.com/flash/detail/1560982",
+    "source": "gmteight.com",
+    "published": "",
+    "excerpt": "Republicans are trying to defeat incumbent Democratic Senator Jon Ossoff, but polls show the Republican nominee, U.S. Representative Mike Collins, is struggling in the race. The RealClearPolitics polling average shows Ossoff leading by about 8 percentage"
+   },
+   {
+    "title": "",
+    "url": "https://links.morningconsult.com/s/vb/tmhpLiPoj6XfvMwFPBs_RELxEZCp2ExKN3fWVUx61VRyh50AvsRaUxGmHDlu1jBpeAP2XcZLR97x698cFa56G6OpjrCyk7KMcmNPQ6IY6KdrUc2VS5q2m-7XRnMx_8grKfT0Kaar-vkJdU4yQ8cXyS1E0KajT1RlfZDHvA/9yfXj_ii3P_ryZp6jzVUGaCOX7f57eV4/25",
+    "source": "links.morningconsult.com",
+    "published": "",
+    "excerpt": "Our latest survey shows half of voters disapprove of Trump’s executive order that moves to eliminate the Department of Education. Among more than two dozen actions tested since ... 6 Capitol attacks drew a larger percentage of disapproval among voters."
+   },
+   {
+    "title": "Senate Republicans Seek Defense Spending Deal as Interest Costs Complicate Reconciliation Plans - WashingTone",
+    "url": "https://washingtone.com/vbbbvp-senate-republicans-seek-defense-spending-deal-as-interest-costs-complicate-reconciliation-plans",
+    "source": "washingtone.com",
+    "published": "",
+    "excerpt": "Senate Majority Leader John Thune is working to unite Republicans behind a major defense package after passage of seventy billion dollars in immigration funding, but lawmakers face growing difficulty finding offsets as annual federal interest payments"
+   },
+   {
+    "title": "",
+    "url": "https://links.morningconsult.com/s/vb/LWF6MSzADoEV4RwkOYZvUar8F37TNJ8ai_Th3NpuptgNsn8mRAMGj6XE1Bny-_RYm4ugx5ofE-WZC25CvuxknhQQ8o9wXD_xYwX1O4Z-2HrDyB89KoTLdLw7uvYaMMCYGeYIy7f9irt-m0jh6KlYsUADtbLXH4FJ7icAww/15mIXvoAQW4mHFTLG7PCgT9vnoJVaaWP/28",
+    "source": "links.morningconsult.com",
+    "published": "",
+    "excerpt": "21 funding extension may need to change as ... Some conservatives are said to be pushing for a continuing resolution that would run until March or even next October, though the idea irks Senate Appropriations Committee Chair Susan Collins (R-Maine)."
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\n## White House: U.S. prepared to \"destroy\" enemy space threats ... A new White House strategy says the United States is prepared to \"destroy\" enemy space threats and is pursuing military missions around the Moon to maintain its edge. Why it matters: The 12-page strategy marks some of the most aggressive space-focused saber rattling from the Trump administration to date. - Unlike a national security space strategy released in 2025, this year's calls directly for offensive operations against other nations if necessary. - \"United States space forces, systems, and capabilities must enable prompt …\n\n[2] Axios (axios.com)\n9 hours ago - Politics & Policy ## U.S. allies and foes unite at UN against Trump's Cuba strikes ... 18 hours ago - Politics & Policy ## Democrats' Supreme Court reform push gains midterm momentum ... - Marc Caputo 18 hours ago - Politics & Policy\n\n[3] Politics Desk: War Powers resolutions pile up as Congress faces post-strike authorization crisis | Apprised.news (apprised.news)\nfrom Apprised's automated desks, ... The House now has eight pending Iran War Powers resolutions and one Cuba force-removal resolution following reported U.S. strikes on Cuba, with H.Con.Res.75 granted special consideration rules but not yet called up.\n\n[4] A weakened Trump tests limits of Republican loyalty in launching Cuban conflict – DNYUZ (dnyuz.com)\nWASHINGTON — President Trump decided to order military strikes on Cuba at a time of political weakness in Washington, testing the limits of support from a beleaguered coalition already sundered by stunning midterm election losses. In just days, he also will be confronting an emboldened and assertive Democratic-controlled Congress whose leaders immediately questioned the legality of his actions. Trump’s “limited strike” against Cuba on Monday, which he said could escalate, is precisely what some prominent Republicans warned him to not do in recent days. Kansas Republican Sen. Jerry Moran …\n\n[5] Politics news on Wednesday, December 30, 2026 · hapsfeed (hapsfeed.com)\n# Politics · Wednesday, December 30, 2026 ## Don't miss 1. Politics· 3h A federal judge ruled that a paid service giving early access to Truth Social posts, including those of President Donald Trump, likely violates the U.S. Constitution. ... He gave\n\n[6] GMT EIGHT - Latest - (gmt8press.com)\nSenate voted 50 to 49 to reject a resolution limiting ... troops involved in hostilities against Iran. The vote was largely along party lines, with most Republicans opposed, while four Republican senators joined Democrats in supporting the measure.\n\n[7] GMT EIGHT - Latest - Trump touts manufacturing growth in Georgia as Republicans target Ossoff (gmteight.com)\nRepublicans are trying to defeat incumbent Democratic Senator Jon Ossoff, but polls show the Republican nominee, U.S. Representative Mike Collins, is struggling in the race. The RealClearPolitics polling average shows Ossoff leading by about 8 percentage\n\n[8]  (links.morningconsult.com)\nOur latest survey shows half of voters disapprove of Trump’s executive order that moves to eliminate the Department of Education. Among more than two dozen actions tested since ... 6 Capitol attacks drew a larger percentage of disapproval among voters.\n\n[9] Senate Republicans Seek Defense Spending Deal as Interest Costs Complicate Reconciliation Plans - WashingTone (washingtone.com)\nSenate Majority Leader John Thune is working to unite Republicans behind a major defense package after passage of seventy billion dollars in immigration funding, but lawmakers face growing difficulty finding offsets as annual federal interest payments\n\n[10]  (links.morningconsult.com)\n21 funding extension may need to change as ... Some conservatives are said to be pushing for a continuing resolution that would run until March or even next October, though the idea irks Senate Appropriations Committee Chair Susan Collins (R-Maine).",
+  "hash": "e5328948e965ccf9466c6da1f1264e38184f3ff10f86ed5192519625a3f533be",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 30, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-30T05:05:36+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "King makers drop new Wo Ladki promo after Durga Puja controversy. What's changed? - India Today",
+    "url": "https://www.indiatoday.in/movies/bollywood/story/king-makers-drop-new-wo-ladki-promo-after-durga-puja-controversy-whats-changed-3071331-2026-12-30",
+    "source": "indiatoday.in",
+    "published": "",
+    "excerpt": "## Bollywood superstar Shah Rukh Khan shared a revised Wo Ladki promo after removing the disputed Durga Puja sequence. The change follows protests, legal notices and objections to the original fight visuals. ... By: India Today Entertainment Desk New Delhi, Dec 30, 2026 07:17 IST Last Updated Dec 30, 2026 07:17 IST Bollywood superstar Shah Rukh Khan's King has received a promotional makeover following protests and legal complaints over the Wo Ladki sequence. The makers have released a revised promo that removes visuals of the disputed Durga Puja fight and instead features Shah Rukh, Deepika Padukone, Kareena Kapoor and Suhana Khan. The change comes after Shah Rukh confirmed that the sequence had been removed from the film. The original scene showed women dressed in sarees fighting his character during Durga Puja, triggering protests and legal complaints. Shah Rukh shared the new promo on social media on Tuesday. \" Woh ladki jo sabse alag hai and the KING who is a little different around them. # KING NewPromo out now! #KING in cinemas worldwide in Hindi, Tamil and Telugu,\" he wrote. ... The revised video brings together several moments from King. Kolkata and the Howrah Bridge remain in the promo, but the disputed fight sequence is absent. ... The original sequence showed Vijay fighting women dressed in sarees during Durga Puja. A remix of Wo Ladki from Shah Rukh's 1999 film Baadshah played in the background. The visuals drew objections from viewers who felt that the sequence depicted women dressed as Goddess Durga in a fight scene. The controversy later escalated, with the film facing protests and legal notices. Following the backlash, Shah Rukh addressed the controversy on social media and confirmed that the makers had removed the sequence. He also said that a trimmed version of the film was playing in theatres. \"We made KING with a lot of love and with only one intention to entertain you. So if any part of it has hurt anyone, that matters to us more than anything else. We have removed the sequence that caused concern. Please go have fun at the movies this year-end and otherwise too. A Happy New Year and Lots of love to all of you,\" he wrote. The changes have also extended to the film's promotional material. On Tuesday, social media users noticed that the King trailer had been removed from various platforms. The trailer had included a glimpse of the disputed sequence."
+   },
+   {
+    "title": "",
+    "url": "http://feeds.latimes.com/latimes/entertainment/",
+    "source": "feeds.latimes.com",
+    "published": "",
+    "excerpt": "In 'Baywatch,' Stephen Amell trades in his superhero cape for red board shorts Whitney Friedlander Wed, 30 Dec ... 'Harry Potter' has biggest series premiere in HBO history, surpassing 'House of the Dragon' Laura Zornosa Tue, 29 Dec 2026 20:57:41 GMT"
+   },
+   {
+    "title": "YEARENDER: Milestones, controversies and deaths dominated entertainment in 2026 | ABS-CBN Entertainment",
+    "url": "https://www.abs-cbn.com/entertainment/showbiz/celebrities/2026/12/30/yearender-milestones-controversies-and-deaths-dominated-entertainment-in-2026-0900",
+    "source": "abs-cbn.com",
+    "published": "",
+    "excerpt": "In front of thousands, Martin expressed his love and faithfulness towards Montes who has been his partner for several years already. It was on the same night that the two revealed their three children –– Matilde, Popoy and Flora –– who were also present at"
+   },
+   {
+    "title": "Who had the best — and the worst — 2026 in Hollywood? | RNZ",
+    "url": "https://www.rnz.co.nz/life/people/celebrity/who-had-the-best-and-the-worst-2026-in-hollywood",
+    "source": "rnz.co.nz",
+    "published": "",
+    "excerpt": "CNN 30 December 2026 ... ## 'The Odyssey' cast ... In addition to starring in the biggest movie of 2026, several members of The Odyssey cast enjoyed a year that was, well, epic. While earning Oscar buzz for her portrayal of Penelope in Christopher Nolan's blockbuster, Anne Hathaway was in an astonishing four other movies this year, including the long-awaited sequel to The Devil Wears Prada. (She also welcomed a new baby!) Zendaya and Tom Holland didn't just get married, they dominated the box office. Spider-Man: Brand New Day, in which they both starred, earned US$2.5 billion worldwide, while Zendaya's final turn in Dune: Part Three is also a heavy-hitter. ... Zendaya also scored Emmy and Golden Globe nominations for the final installment of Euphoria and ... ## Next generation of women in music ... Whether they had one name - like Rosalía, the Spanish singer who's been building her empires for years, or Tinashe, whose eighth studio album helped earn her the title of Pitchfork's Artist of the Year - or several, 2026 was the year women ruled the charts. That includes Katseye, the international girl group whose third EP Wild hit No 1. on the US charts and Ella Langley, whose meteoric rise to fame with ‘Choosin' Texas’ prompted hilarious speculation she was an industry plant."
+   },
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "## Guru Randhawa apologises over Guru Nanak Dev Ji picture, says 'Nothing is ... Mumbai, Dec 30 (IANS) Punjabi singer Guru Randhawa issued an apology after facing criticism over a picture of Guru Nanak Dev Ji that he shared on social media earlier."
+   },
+   {
+    "title": "Deco looks back on the biggest moments of the entertainment world in 2026 - WSVN 7News | Miami News, Weather, Sports | Fort Lauderdale",
+    "url": "https://wsvn.com/entertainment/deco-drive/hollywood-2026-year-review/",
+    "source": "wsvn.com",
+    "published": "",
+    "excerpt": "And Bad Bunny made Grammy history. ... Country music had a huge year, too. Ella Langley’s “Choosin’ Texas” stayed at number one on the Billboard Hot 100 chart for nearly seven months. Then she made Country Music Awards history with six wins in one night."
+   },
+   {
+    "title": "Is There An Official Avengers: Doomsday Director’s Cut? | PEDESTRIAN.TV",
+    "url": "https://www.pedestrian.tv/entertainment/avengers-doomsday-directors-cut-real-or-fake",
+    "source": "pedestrian.tv",
+    "published": "",
+    "excerpt": "## Is there a director's cut of Avengers: Doomsday? Unfortunately, for those of us who FEEL like something is missing, Joe Russo told Comic Book Resources that the film we have is the “director's cut”. “This is our director’s cut. This is the director’s cut. Every cut we’ve ever released of any Marvel film we have made is our director’s cut,” he said."
+   },
+   {
+    "title": "Entertainment News Live Updates: रानी मुखर्जी की 'मर्दानी 4' पर आया बड़ा अपडेट, कजिन रोनित को खोकर भावुक हुईं अनन्या पांडे",
+    "url": "https://www.newsnationtv.com/entertainment/entertainment-news-live-updates-avengers-doomsday-box-office-collection-spirit-prabhas-aakasamlo-oka-tara-dulquer-salmaan-movie-30-december-latest-news-in-hindi-12962364",
+    "source": "newsnationtv.com",
+    "published": "",
+    "excerpt": "# Entertainment News Live Updates: रानी मुखर्जी की 'मर्दानी 4' पर आया बड़ा अपडेट, कजिन रोनित को खोकर भावुक हुईं अनन्या पांडे Entertainment News Live Updates: न्यूज नेशन के इस लाइव ब्लॉग में हम आपको मनोरंजन ... Sezal Chand Thakur 30 Dec 2026 08:32 IST"
+   },
+   {
+    "title": "Entertainment News of Wednesday, 30 December 2026",
+    "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/browse.archive.php?date=20261230",
+    "source": "ghanaweb.com",
+    "published": "",
+    "excerpt": "New Harry Potter series draws 46.8m viewers in three days ... Stonebwoy announces two-day BHIM Fest 2027 after successful 11th edition ... Desmond Elliot promotes new comedy film with dance videos, skits ... Mzbel sends coded message to graphic"
+   },
+   {
+    "title": "Today in K-Pop News | KpopVisage.com",
+    "url": "https://www.kpopvisage.com/en/news/2026-12-30",
+    "source": "kpopvisage.com",
+    "published": "",
+    "excerpt": "## SM says Chen, Baekhyun and Xiumin will no longer be EXO members in 2027 SM Entertainment has confirmed that Chen, Baekhyun and Xiumin’s EXO and EXO-CBX contracts expire on Jan. 7, 2027, barring the trio from using the group and subunit names from Jan. 8 ... ## BESTie hit by unauthorized distribution amid resurgence of 'Love Options' BESTie is taking legal action after discovering that songs including “Love Options” were listed on overseas streaming platforms without authorization. The group has asked Kakao Entertainment to block the unauthorized listings while it investigates possible wrongful royalty collection ... ## Yena turns 2026 into breakout year with hits, global tour and awards Choi Ye-na’s “Catch Catch” has become her biggest streaming hit with 130 million Spotify plays, anchoring a 2026 run that also includes new EPs, Asian tour stops and major solo-artist awards ... Korea Herald Dec 30, 2026 · 10:21 AM ## BTS’ Jungkook, V hit new Spotify milestones Jungkook has become the first K-pop solo artist to surpass 1.2 billion Spotify streams, reaching the mark in 1,776 days across 19 solo tracks. V has also set a K-pop solo record with 23 million Spotify followers ... ## Seventeen’s Joshua drops birthday single Joshua marked his birthday with the release of “24hours,” a spare acoustic pop ballad from Seventeen paired with a NetEase Cloud Music video. The Jeonghan X Joshua subunit will continue its “Journey into Dreaming” tour with January stops in Taiwan, Japan, and Busan before Hong Kong in February ... ## TXT leaps back onto Billboard 200 Tomorrow X Together’s “Perfect Storm” climbs 55 spots to No. 124 on the Billboard 200 in its fifth consecutive week, after debuting at No. 3. The EP also lands at No. 19 on Oricon’s 2026 Year-End Ranking"
+   }
+  ],
+  "text": "[1] King makers drop new Wo Ladki promo after Durga Puja controversy. What's changed? - India Today (indiatoday.in)\n## Bollywood superstar Shah Rukh Khan shared a revised Wo Ladki promo after removing the disputed Durga Puja sequence. The change follows protests, legal notices and objections to the original fight visuals. ... By: India Today Entertainment Desk New Delhi, Dec 30, 2026 07:17 IST Last Updated Dec 30, 2026 07:17 IST Bollywood superstar Shah Rukh Khan's King has received a promotional makeover following protests and legal complaints over the Wo Ladki sequence. The makers have released a revised promo that removes visuals of the disputed Durga Puja fight and instead features Shah Rukh, Deepika …\n\n[2]  (feeds.latimes.com)\nIn 'Baywatch,' Stephen Amell trades in his superhero cape for red board shorts Whitney Friedlander Wed, 30 Dec ... 'Harry Potter' has biggest series premiere in HBO history, surpassing 'House of the Dragon' Laura Zornosa Tue, 29 Dec 2026 20:57:41 GMT\n\n[3] YEARENDER: Milestones, controversies and deaths dominated entertainment in 2026 | ABS-CBN Entertainment (abs-cbn.com)\nIn front of thousands, Martin expressed his love and faithfulness towards Montes who has been his partner for several years already. It was on the same night that the two revealed their three children –– Matilde, Popoy and Flora –– who were also present at\n\n[4] Who had the best — and the worst — 2026 in Hollywood? | RNZ (rnz.co.nz)\nCNN 30 December 2026 ... ## 'The Odyssey' cast ... In addition to starring in the biggest movie of 2026, several members of The Odyssey cast enjoyed a year that was, well, epic. While earning Oscar buzz for her portrayal of Penelope in Christopher Nolan's blockbuster, Anne Hathaway was in an astonishing four other movies this year, including the long-awaited sequel to The Devil Wears Prada. (She also welcomed a new baby!) Zendaya and Tom Holland didn't just get married, they dominated the box office. Spider-Man: Brand New Day, in which they both starred, earned US$2.5 billion worldwide, while …\n\n[5] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\n## Guru Randhawa apologises over Guru Nanak Dev Ji picture, says 'Nothing is ... Mumbai, Dec 30 (IANS) Punjabi singer Guru Randhawa issued an apology after facing criticism over a picture of Guru Nanak Dev Ji that he shared on social media earlier.\n\n[6] Deco looks back on the biggest moments of the entertainment world in 2026 - WSVN 7News | Miami News, Weather, Sports | Fort Lauderdale (wsvn.com)\nAnd Bad Bunny made Grammy history. ... Country music had a huge year, too. Ella Langley’s “Choosin’ Texas” stayed at number one on the Billboard Hot 100 chart for nearly seven months. Then she made Country Music Awards history with six wins in one night.\n\n[7] Is There An Official Avengers: Doomsday Director’s Cut? | PEDESTRIAN.TV (pedestrian.tv)\n## Is there a director's cut of Avengers: Doomsday? Unfortunately, for those of us who FEEL like something is missing, Joe Russo told Comic Book Resources that the film we have is the “director's cut”. “This is our director’s cut. This is the director’s cut. Every cut we’ve ever released of any Marvel film we have made is our director’s cut,” he said.\n\n[8] Entertainment News Live Updates: रानी मुखर्जी की 'मर्दानी 4' पर आया बड़ा अपडेट, कजिन रोनित को खोकर भावुक हुईं अनन्या पांडे (newsnationtv.com)\n# Entertainment News Live Updates: रानी मुखर्जी की 'मर्दानी 4' पर आया बड़ा अपडेट, कजिन रोनित को खोकर भावुक हुईं अनन्या पांडे Entertainment News Live Updates: न्यूज नेशन के इस लाइव ब्लॉग में हम आपको मनोरंजन ... Sezal Chand Thakur 30 Dec 2026 08:32 IST\n\n[9] Entertainment News of Wednesday, 30 December 2026 (ghanaweb.com)\nNew Harry Potter series draws 46.8m viewers in three days ... Stonebwoy announces two-day BHIM Fest 2027 after successful 11th edition ... Desmond Elliot promotes new comedy film with dance videos, skits ... Mzbel sends coded message to graphic\n\n[10] Today in K-Pop News | KpopVisage.com (kpopvisage.com)\n## SM says Chen, Baekhyun and Xiumin will no longer be EXO members in 2027 SM Entertainment has confirmed that Chen, Baekhyun and Xiumin’s EXO and EXO-CBX contracts expire on Jan. 7, 2027, barring the trio from using the group and subunit names from Jan. 8 ... ## BESTie hit by unauthorized distribution amid resurgence of 'Love Options' BESTie is taking legal action after discovering that songs including “Love Options” were listed on overseas streaming platforms without authorization. The group has asked Kakao Entertainment to block the unauthorized listings while it investigates possible …",
+  "hash": "035624cc9200aaac4d3f9ea82fe8d5d32f676e4cd69a68b81719770801c87f9f",
+  "notes": []
+ }
+}
