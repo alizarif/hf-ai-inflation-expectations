@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2026-12-31T05:05:03+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 31, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-31T05:05:03+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2026/12/31",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Trump meets with national security team to weigh fresh strikes on Iran ... ## Trump signs ... ## Trump and Putin discuss final steps of fragile holiday truce ... ## Snap joins Meta in striking historic social media settlement over child safety"
+   },
+   {
+    "title": "Daily World Briefing, Dec. 31-Xinhua",
+    "url": "http://english.news.cn/20261231/f013e0fb08bd40afb65eda9aef9b6a11/c.html",
+    "source": "english.news.cn",
+    "published": "",
+    "excerpt": "The Russian Defense Ministry announced early ... \"A ceasefire has been introduced in the zone of the special military operation in Ukraine from 00:01 Moscow time on December 31 to 00:01 Moscow time on January 2, 2027,\" the ministry said in a statement."
+   },
+   {
+    "title": "Kyodo News Digest: Dec. 31",
+    "url": "https://english.kyodonews.net/articles/-/95922",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "TOKYO - Traces of a North Korea-linked ... have been found, an analysis by Kyodo News together with cyber security experts showed Wednesday. A suspicious account on X linked to the recent cyberattack was used to distribute malware to engineers overseas."
+   },
+   {
+    "title": "India News Today's Live Updates, 31 December 2026: Latest Breaking News From India, Delhi, Mumbai & Around the World | India News - The Indian Express",
+    "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-31-december-2026-iaf-avalanche-rescue-kashmir-ladakh-delimitation-panel-cuba-us-strikes-jnu-murder-arrest-karnataka-bypoll-11027752/",
+    "source": "indianexpress.com",
+    "published": "",
+    "excerpt": "Indian Air Force helicopters have evacuated 195 civilians and airlifted 580 kg of essential rations across avalanche-hit Jammu & Kashmir and Ladakh as multi-agency rescue operations continue. Officials reported 23 rain- and snowfall-related deaths in J&K"
+   },
+   {
+    "title": "Daily Briefing · Thursday 31 December 2026 · Briflio",
+    "url": "https://www.briflio.com/briefing/archive/2026-12-31",
+    "source": "briflio.com",
+    "published": "",
+    "excerpt": "01 World New Year ceasefire between Russia and Ukraine takes effect A planned New Year ceasefire between Russia and Ukraine has come into effect - after the two countries exchanged prisoners of war this week. World News - Breaking international news and"
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Dec 31, 2026 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-31-2026",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "In Southern ... Evacuation orders were issued for parts of Santa Cruz County and Monterey County along the Central Coast as nearly 15cm of rain flooded rivers, creeks and roads. Flooding also occurred in San Jose, Monterey and other cities on Dec 30."
+   },
+   {
+    "title": "NYE preparations underway, Russia and Ukraine exchange prisoners of war, Pope urges US and Cuba to talk | ABC News Top Stories - ABC listen",
+    "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/latest-news-top-stories-russia-ukraine-exchange-prisoners/107546694",
+    "source": "abc.net.au",
+    "published": "",
+    "excerpt": "Russia and Ukraine have exchanged 350 prisoners of war from each side during an operation in Belarus, just hours after Moscow and Kyiv launched long-range bombardments and ahead of another holiday ceasefire. The United States and the United Arab Emirates"
+   },
+   {
+    "title": "News of Thursday, 31 December 2026 · IM NEWS",
+    "url": "https://imagent.dev/en/news/archive/2026-12-31",
+    "source": "imagent.dev",
+    "published": "",
+    "excerpt": "### US airstrikes on Havana draw condemnation from world leaders Confirmed by 17 outlets ... ### Russia and Ukraine begin second 48-⁠hour New Year ceasefire amid prisoner swaps Confirmed by 13 outlets ... ### Al Jazeera cameraman killed in drone"
+   },
+   {
+    "title": "Morning Briefing: 5 Things to Know Today — Thursday, December 31, 2026",
+    "url": "https://amk.news/article/morning-briefing-2026-12-31",
+    "source": "amk.news",
+    "published": "",
+    "excerpt": "Both nations exchanged ... Snap Inc. Settles Teen Safety Allegations for $500 Million Snapchat owner Snap Inc. has reached a $500 million settlement to resolve allegations that the platform endangered teenagers and utilized addictive design features."
+   },
+   {
+    "title": "World headlines, December 31, 2026 | A River of News",
+    "url": "https://ariverofnews.com/world/2026/12/31/",
+    "source": "ariverofnews.com",
+    "published": "",
+    "excerpt": "## 00:00 UTC 25 1. 00:57 world Judge rejects Google, Meta and TikTok bid to block California youth social media law The Guardian by Dara Kerr story ... 00:48 ... Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan Al Jazeera story"
+   }
+  ],
+  "text": "[1] Axios (axios.com)\n## Trump meets with national security team to weigh fresh strikes on Iran ... ## Trump signs ... ## Trump and Putin discuss final steps of fragile holiday truce ... ## Snap joins Meta in striking historic social media settlement over child safety\n\n[2] Daily World Briefing, Dec. 31-Xinhua (english.news.cn)\nThe Russian Defense Ministry announced early ... \"A ceasefire has been introduced in the zone of the special military operation in Ukraine from 00:01 Moscow time on December 31 to 00:01 Moscow time on January 2, 2027,\" the ministry said in a statement.\n\n[3] Kyodo News Digest: Dec. 31 (english.kyodonews.net)\nTOKYO - Traces of a North Korea-linked ... have been found, an analysis by Kyodo News together with cyber security experts showed Wednesday. A suspicious account on X linked to the recent cyberattack was used to distribute malware to engineers overseas.\n\n[4] India News Today's Live Updates, 31 December 2026: Latest Breaking News From India, Delhi, Mumbai & Around the World | India News - The Indian Express (indianexpress.com)\nIndian Air Force helicopters have evacuated 195 civilians and airlifted 580 kg of essential rations across avalanche-hit Jammu & Kashmir and Ladakh as multi-agency rescue operations continue. Officials reported 23 rain- and snowfall-related deaths in J&K\n\n[5] Daily Briefing · Thursday 31 December 2026 · Briflio (briflio.com)\n01 World New Year ceasefire between Russia and Ukraine takes effect A planned New Year ceasefire between Russia and Ukraine has come into effect - after the two countries exchanged prisoners of war this week. World News - Breaking international news and\n\n[6] While You Were Sleeping: 5 stories you might have missed, Dec 31, 2026 | The Straits Times (straitstimes.com)\nIn Southern ... Evacuation orders were issued for parts of Santa Cruz County and Monterey County along the Central Coast as nearly 15cm of rain flooded rivers, creeks and roads. Flooding also occurred in San Jose, Monterey and other cities on Dec 30.\n\n[7] NYE preparations underway, Russia and Ukraine exchange prisoners of war, Pope urges US and Cuba to talk | ABC News Top Stories - ABC listen (abc.net.au)\nRussia and Ukraine have exchanged 350 prisoners of war from each side during an operation in Belarus, just hours after Moscow and Kyiv launched long-range bombardments and ahead of another holiday ceasefire. The United States and the United Arab Emirates\n\n[8] News of Thursday, 31 December 2026 · IM NEWS (imagent.dev)\n### US airstrikes on Havana draw condemnation from world leaders Confirmed by 17 outlets ... ### Russia and Ukraine begin second 48-⁠hour New Year ceasefire amid prisoner swaps Confirmed by 13 outlets ... ### Al Jazeera cameraman killed in drone\n\n[9] Morning Briefing: 5 Things to Know Today — Thursday, December 31, 2026 (amk.news)\nBoth nations exchanged ... Snap Inc. Settles Teen Safety Allegations for $500 Million Snapchat owner Snap Inc. has reached a $500 million settlement to resolve allegations that the platform endangered teenagers and utilized addictive design features.\n\n[10] World headlines, December 31, 2026 | A River of News (ariverofnews.com)\n## 00:00 UTC 25 1. 00:57 world Judge rejects Google, Meta and TikTok bid to block California youth social media law The Guardian by Dara Kerr story ... 00:48 ... Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan Al Jazeera story",
+  "hash": "e0fb9ef923dfbc4f882ab894a70c0dd7f22a52186dead926f54f6dc62403c491",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 31, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-31T05:05:20+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "US Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - CNBC TV18",
+    "url": "https://www.cnbctv18.com/business/us-fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern-20063138.htm",
+    "source": "cnbctv18.com",
+    "published": "",
+    "excerpt": "## The Fed unanimously approved a quarter-point policy rate increase to a 4.00 4.25% range at its last meeting of the year, with new economic projections showing officials split between the likely need for two or three more similar rate increases in the coming months. Nearly all US Federal Reserve officials at the central bank's December 8-9 meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes of the two-day session. The Fed unanimously approved a quarter-point policy rate increase to a 4.00 4.25% range at its last meeting of the year, with new economic projections showing officials split between the likely need for two or three more similar rate increases in the coming months. \"Almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks,\" the minutes said, reflecting a developing consensus among US policymakers that inflation was increasingly due to the strength of the economy, particularly the massive business investment in artificial intelligence technology, and less the result of passing oil or tariff shocks. \"A couple\" participants at the meeting, the minutes said, were ready to move in more than quarterpoint increments \"if inflation failed to show convincing progress toward 2%.\" The minutes reinforced the relatively hawkish interpretation of the December meeting given by investors who expect the Fed to raise interest rates again at the upcoming January 26-27 meeting, and again in March or April. ... The yield on the 10-year Treasury note was down slightly, at 5.06%. The most recent employment data has shown weak jobs growth—firms actually shed 6,000 jobs in November—but the unemployment rate has remained low due to limited growth in the number of people looking for work. The situation has complicated the Fed's analysis of the labour market, but with the jobless rate remaining around 4%, officials have focused on inflation as the greater risk. Prices have been increasing at a rate well above the Fed's 2% target, with the Personal Consumption Expenditures price index, excluding volatile food and energy prices, rising at a 3.4% annual rate as of November. \"Most participants assessed that progress on lowering inflation toward the Committee's 2% goal had stalled,\" the minutes said. While Fed rate hikes this year were tightening financial conditions, monetary balance was at this point \"not restraining aggregate demand.\" \"Price pressures had remained persistent, and several participants also noted that recent price pressures had become more widespread across sectors.\" The meeting also included broader discussions about the underlying economy, with \"several\" participants seeing it likely that the economy is shifting to a faster pace of growth that may on average require higher interest rates to keep inflation under control."
+   },
+   {
+    "title": "Fed officials said progress on taming inflation had ‘stalled’",
+    "url": "https://www.bostonglobe.com/2026/12/30/business/federal-reserve-inflation-talking-points/",
+    "source": "bostonglobe.com",
+    "published": "",
+    "excerpt": "“Many participants noted that price pressures had remained persistent, and several participants also noted that recent price pressures had become more widespread across sectors.” A couple of members “saw merit in” a larger half-point increase to interest"
+   },
+   {
+    "title": "Fed minutes show inflation progress has stalled, policymakers warn of persistent price pressures in 2027",
+    "url": "https://www.moneycontrol.com/news/business/fed-minutes-show-inflation-progress-has-stalled-policymakers-warn-of-persistent-price-pressures-in-2027-14114144.html",
+    "source": "moneycontrol.com",
+    "published": "",
+    "excerpt": "\"With global energy markets still not normalized, AI investment demand still strong, and new tariffs announced over the intermeeting period, participants generally assessed that the inflationary pressures would likely continue in the near term,\" the"
+   },
+   {
+    "title": "US companies plan 4% price rises in 2027. Why the Fed fears it’s becoming a habit",
+    "url": "https://investinglive.com/central-banks/us-companies-plan-4-price-rises-in-2027-why-the-fed-fears-it-s-becoming-a-habit/",
+    "source": "investinglive.com",
+    "published": "",
+    "excerpt": "US companies plan to raise prices by about 4% in 2027, matching this year's increase. That helps to explain a growing worry at the Federal Reserve: after years of rising costs, putting prices up may be turning into a habit. The 4% figure is the median from a survey of 488 finance chiefs by Duke University and the Federal Reserve Banks of Richmond and Atlanta. The Fed's inflation target is 2%. What has changed at the Fed? Minutes of the December meeting, released on Wednesday, said many officials feared that high inflation may be becoming entrenched, meaning hard to get rid of. They pointed to a shift in the way companies set prices. The wording matters. In October, only some officials raised the concern, and they described it as a risk. By December it was many, and it sounded less like a possibility and more like something already under way. How does it become a habit? It starts with a genuine shock, such as higher fuel costs or tariffs. Companies raise prices to protect their profits. If customers keep buying, managers learn that they can do it again, and rivals follow. The original shock can then fade while prices carry on rising. Officials noted that companies have become more confident that shoppers will accept increases. What could break the pattern? Customers could. A few officials said shoppers' sensitivity to prices was still an important limit, especially for businesses serving lower and middle-income households. The other brake is higher interest rates, which make borrowing dearer and slow spending. The Fed has raised rates twice this year, to a range of 4% to 4.25%. There is also some reassurance. Officials generally thought longer-term inflation expectations still fitted with the 2% goal. If people believe inflation will come down, it is easier to bring it down."
+   },
+   {
+    "title": "Fed warns of persistent US inflation as further rate hikes loom in 2027 | Malay Mail",
+    "url": "https://www.malaymail.com/news/money/2026/12/31/fed-warns-of-persistent-us-inflation-as-further-rate-hikes-loom-in-2027/249037",
+    "source": "malaymail.com",
+    "published": "",
+    "excerpt": "“With global energy markets still not normalized, AI investment demand still strong, and new tariffs announced over the intermeeting period, participants generally assessed that the inflationary pressures would likely continue in the near term,” the"
+   },
+   {
+    "title": "Weekly Inflation Roundup, December 30, 2026: Fed Minutes and PCE",
+    "url": "https://inflationmoney.com/news/weekly-inflation-roundup-december-30-2026/",
+    "source": "inflationmoney.com",
+    "published": "",
+    "excerpt": "The latest CPI release, published December 10, covered November. Headline CPI fell 0.1% monthly after seasonal adjustment and rose 3.7% over the year. Core CPI rose 0.2% ... CPI and PCE differ in coverage and weights, so their annual readings can diverge."
+   },
+   {
+    "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "url": "https://apnews.com/article/consumer-spending-inflation-tariff-layoffs-0024a851f47057354a90936febbffbc7",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Separately, the Commerce Department reported that the U.S. economy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending advanced at a vigorous 3.9% pace. Private investment"
+   },
+   {
+    "title": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
+    "url": "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "The consumer price index increased 3.7% in November from a year ago, the Labor Department said Thursday. That was down from about 4% in October. An 8.6% drop in gasoline prices helped pull the overall consumer price index down 0.1% from October to November. Prices for used cars and clothing also fell. Yet consumer prices continue to rise faster than average weekly pay, leaving many households struggling to pay bills. Inflation-adjusted weekly earnings dropped 0.4% last month from a year ago. Recent consumer confidence surveys show that Americans have developed a gloomy outlook on the economy, even as U.S. economic"
+   },
+   {
+    "title": "GMT EIGHT - Latest - Federal Reserve Beige Book: U.S. economy expands modestly but inflationary pressures intensify; AI boosts productivity while dampening hiring demand at some firms",
+    "url": "https://www.gmt8press.com/flash/detail/1557012",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "Zhito Finance APP has learned that the latest Beige Book on economic conditions released by ... economic activity generally continued to grow, but performance varied across regions, consumer spending was broadly weak, and the labor market changed little."
+   },
+   {
+    "title": "Up to Four Price Hikes, and Customers Still Pay: U.S. Inflation Risks Sticking Near 3% | JK Daily",
+    "url": "https://jkdaily.com/en/article/9000341",
+    "source": "jkdaily.com",
+    "published": "",
+    "excerpt": "U.S. companies have raised prices on the same products two, three and as many as four times this year, and many customers have accepted it, The Wall Street Journal reported Friday, Dec. 25. If companies keep raising prices this way, inflation could settle"
+   }
+  ],
+  "text": "[1] US Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - CNBC TV18 (cnbctv18.com)\n## The Fed unanimously approved a quarter-point policy rate increase to a 4.00 4.25% range at its last meeting of the year, with new economic projections showing officials split between the likely need for two or three more similar rate increases in the coming months. Nearly all US Federal Reserve officials at the central bank's December 8-9 meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes of the two-day session. The Fed unanimously …\n\n[2] Fed officials said progress on taming inflation had ‘stalled’ (bostonglobe.com)\n“Many participants noted that price pressures had remained persistent, and several participants also noted that recent price pressures had become more widespread across sectors.” A couple of members “saw merit in” a larger half-point increase to interest\n\n[3] Fed minutes show inflation progress has stalled, policymakers warn of persistent price pressures in 2027 (moneycontrol.com)\n\"With global energy markets still not normalized, AI investment demand still strong, and new tariffs announced over the intermeeting period, participants generally assessed that the inflationary pressures would likely continue in the near term,\" the\n\n[4] US companies plan 4% price rises in 2027. Why the Fed fears it’s becoming a habit (investinglive.com)\nUS companies plan to raise prices by about 4% in 2027, matching this year's increase. That helps to explain a growing worry at the Federal Reserve: after years of rising costs, putting prices up may be turning into a habit. The 4% figure is the median from a survey of 488 finance chiefs by Duke University and the Federal Reserve Banks of Richmond and Atlanta. The Fed's inflation target is 2%. What has changed at the Fed? Minutes of the December meeting, released on Wednesday, said many officials feared that high inflation may be becoming entrenched, meaning hard to get rid of. They pointed to …\n\n[5] Fed warns of persistent US inflation as further rate hikes loom in 2027 | Malay Mail (malaymail.com)\n“With global energy markets still not normalized, AI investment demand still strong, and new tariffs announced over the intermeeting period, participants generally assessed that the inflationary pressures would likely continue in the near term,” the\n\n[6] Weekly Inflation Roundup, December 30, 2026: Fed Minutes and PCE (inflationmoney.com)\nThe latest CPI release, published December 10, covered November. Headline CPI fell 0.1% monthly after seasonal adjustment and rose 3.7% over the year. Core CPI rose 0.2% ... CPI and PCE differ in coverage and weights, so their annual readings can diverge.\n\n[7] Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target (apnews.com)\nSeparately, the Commerce Department reported that the U.S. economy grew at a strong 4.3% pace from July through September, unchanged from its previous estimate of third-quarter growth. Consumer spending advanced at a vigorous 3.9% pace. Private investment\n\n[8] Inflation lingers at uncomfortable levels, challenging consumers and the Fed (apnews.com)\nThe consumer price index increased 3.7% in November from a year ago, the Labor Department said Thursday. That was down from about 4% in October. An 8.6% drop in gasoline prices helped pull the overall consumer price index down 0.1% from October to November. Prices for used cars and clothing also fell. Yet consumer prices continue to rise faster than average weekly pay, leaving many households struggling to pay bills. Inflation-adjusted weekly earnings dropped 0.4% last month from a year ago. Recent consumer confidence surveys show that Americans have developed a gloomy outlook on the economy, …\n\n[9] GMT EIGHT - Latest - Federal Reserve Beige Book: U.S. economy expands modestly but inflationary pressures intensify; AI boosts productivity while dampening hiring demand at some firms (gmt8press.com)\nZhito Finance APP has learned that the latest Beige Book on economic conditions released by ... economic activity generally continued to grow, but performance varied across regions, consumer spending was broadly weak, and the labor market changed little.\n\n[10] Up to Four Price Hikes, and Customers Still Pay: U.S. Inflation Risks Sticking Near 3% | JK Daily (jkdaily.com)\nU.S. companies have raised prices on the same products two, three and as many as four times this year, and many customers have accepted it, The Wall Street Journal reported Friday, Dec. 25. If companies keep raising prices this way, inflation could settle",
+  "hash": "21f0b9f2daacc2b18f2f88c8a46874a5c7bd258825b1c195a8ff916104344179",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 31, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-31T05:05:36+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/31",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Most Americans oppose more Cuba strikes, doubt Trump's justification ... A majority of Americans oppose additional strikes on Cuba and believe the Trump administration hasn't provided accurate information about why the U.S. attacked the island, per a new poll conducted after Monday's attack. Why it matters: The Trump administration has threatened additional strikes on Havana if the regime doesn't meet American demands, even as international allies urge de-escalation and warn of the conflict broadening into a larger war that could destabilize the region."
+   },
+   {
+    "title": "New US Congress sets Trump on collision course with Democrats | AFP.com",
+    "url": "https://www.afp.com/en/new-us-congress-sets-trump-collision-course-democrats",
+    "source": "afp.com",
+    "published": "",
+    "excerpt": "US President Donald Trump faces the first sustained check on his power since returning to office when Democrats take control of Congress on Sunday, promising two years of bruising showdowns over his foreign conflicts, domestic agenda and alleged corruption. The opening of the 120th Congress will also mark a historic milestone, with Hakeem Jeffries, a 56-year-old New Yorker, poised to be elected the first Black speaker of the House of Representatives -- second in line to the presidency. His party's sweeping midterm victory delivered a 260-175 majority in the House and a 56-44 advantage in the Senate, leaving Trump facing hostile majorities in both chambers for the remainder of his presidency. The courts have occasionally checked Trump's policies, but his Republican allies in Congress have rarely done so. A notable exception came this month, when they joined Democrats in overriding his veto of a bill to force the release of more files on sex offender Jeffrey Epstein. ... The first confrontation is already taking shape over Monday's US airstrikes on Cuba, which Democrats condemned as unauthorized and a potential prelude to another war alongside Washington's prolonged conflict with Iran."
+   },
+   {
+    "title": "Special meeting to speed up Trump's construction projects can proceed, judge rules",
+    "url": "https://www.washingtonpost.com/politics/2026/12/30/trump-officials-dc-clash-over-plan-speed-presidents-construction-projects/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "A federal judge on Wednesday ruled that the Trump administration can hold a special meeting intended to advance several of President Donald Trump’s priority construction projects before Democrats take control of Congress. U.S. District Judge Ana C. Reyes’s ruling will allow the planned Thursday meeting of the National Capital Planning Commission, a panel that oversees federal construction projects — but she left the door open to potentially blocking those projects in the near future. “The Court’s holding is narrow,” Reyes wrote Wednesday, highlighting the political motivations behind the special meeting and declining to rule on whether the meeting itself was legal."
+   },
+   {
+    "title": "Democratic takeover of US Congress: What happens next | AFP.com",
+    "url": "https://www.afp.com/en/democratic-takeover-us-congress-what-happens-next",
+    "source": "afp.com",
+    "published": "",
+    "excerpt": "Most bills require 60 votes in the 100-member Senate to overcome procedural obstruction, while overriding a ... A major confrontation looms on March 19, when funding expires for most federal agencies, raising the prospect of another government shutdown."
+   },
+   {
+    "title": "Live - Trump convenes Iran meeting, Israel on high alert over possible US strikes | Iran International",
+    "url": "https://www.iranintl.com/en/liveblog/202612267802",
+    "source": "iranintl.com",
+    "published": "",
+    "excerpt": "Senior US administration officials are divided over how to respond to Iran’s attacks on shipping, with some ... Trump has not made a final decision, with officials cautioning that he could still change his mind before any strikes are carried out."
+   },
+   {
+    "title": "Politics News Summaries | Politics News, Analysis and Opinion | Newser",
+    "url": "https://www.newser.com/section/4/politics-news-headlines.html",
+    "source": "newser.com",
+    "published": "",
+    "excerpt": "Trump, Aides Weigh New Strikes Against Iran Dec 30, 2026 7:39 PM CST Trump Vetoes Water Project, Tribal Safeguards, Land Bill Dec 30, 2026 6:19 ... Medicaid Work Rules Are About to Take Effect ... New Mexico Panel Releases Report on Epstein's Ranch"
+   },
+   {
+    "title": "Politics headlines, December 31, 2026 | A River of News",
+    "url": "https://ariverofnews.com/politics/2026/12/31/",
+    "source": "ariverofnews.com",
+    "published": "",
+    "excerpt": "# ... 2 items. ... ## 00:00 UTC 2 1. 00:05 politics Musk says SpaceX-Anthropic dispute resolved after cut-off The Hill by Ford McCracken story 2. 00:00 politics NSA urges some companies to upgrade encryption due to AI attacks CBS News story"
+   },
+   {
+    "title": "",
+    "url": "https://www.washingtonexaminer.com/feed-csg-news/",
+    "source": "washingtonexaminer.com",
+    "published": "",
+    "excerpt": "President Donald Trump signed a bipartisan bill into law this week to ban prediction markets from placing wagers related to war, terrorism, assassinations, U.S. ... The Discouraging ... The legislation cleared both chambers of Congress unanimously."
+   },
+   {
+    "title": "Democrats tee up Jan. 5 House war powers vote on Cuba strikes - Denver Gazette",
+    "url": "https://www.denvergazette.com/2026/12/29/democrats-tee-up-jan-5-house-war-powers-vote-on-cuba-strikes/",
+    "source": "denvergazette.com",
+    "published": "",
+    "excerpt": "The ... While war powers measures are all but certain to pass both chambers with sizable Democratic majorities, the resolutions will be subject to presidential vetoes and would require the help of Republicans to override them with two-thirds margins."
+   },
+   {
+    "title": "",
+    "url": "https://links.morningconsult.com/s/vb/-A3aTZ1JLLix8KhbRv0RghmLpRc5IHS1L1Tx0dyqxeGIq1REfzCFQgZc-ArzjVpuv1nNAc3awXM5UiMGPTNh0B9FZdkuhv0z_Qe1G80KlZwwSGcbNKjo5ls7iABI1hJywntYUVkndz7oxHfUgrQBDPmOvsXebt_ekIhTrw/YcHZaQeJYEQ1SIVA_mYlJaxOf0-KJBjb/12",
+    "source": "links.morningconsult.com",
+    "published": "",
+    "excerpt": "Voters are still more likely to approve than disapprove of Trump’s job performance (49% to 47%), but since last week, his approval rating fell 3 percentage points alongside an identical increase in the share who disapprove. At the same time, his"
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\n## Most Americans oppose more Cuba strikes, doubt Trump's justification ... A majority of Americans oppose additional strikes on Cuba and believe the Trump administration hasn't provided accurate information about why the U.S. attacked the island, per a new poll conducted after Monday's attack. Why it matters: The Trump administration has threatened additional strikes on Havana if the regime doesn't meet American demands, even as international allies urge de-escalation and warn of the conflict broadening into a larger war that could destabilize the region.\n\n[2] New US Congress sets Trump on collision course with Democrats | AFP.com (afp.com)\nUS President Donald Trump faces the first sustained check on his power since returning to office when Democrats take control of Congress on Sunday, promising two years of bruising showdowns over his foreign conflicts, domestic agenda and alleged corruption. The opening of the 120th Congress will also mark a historic milestone, with Hakeem Jeffries, a 56-year-old New Yorker, poised to be elected the first Black speaker of the House of Representatives -- second in line to the presidency. His party's sweeping midterm victory delivered a 260-175 majority in the House and a 56-44 advantage in the …\n\n[3] Special meeting to speed up Trump's construction projects can proceed, judge rules (washingtonpost.com)\nA federal judge on Wednesday ruled that the Trump administration can hold a special meeting intended to advance several of President Donald Trump’s priority construction projects before Democrats take control of Congress. U.S. District Judge Ana C. Reyes’s ruling will allow the planned Thursday meeting of the National Capital Planning Commission, a panel that oversees federal construction projects — but she left the door open to potentially blocking those projects in the near future. “The Court’s holding is narrow,” Reyes wrote Wednesday, highlighting the political motivations behind the …\n\n[4] Democratic takeover of US Congress: What happens next | AFP.com (afp.com)\nMost bills require 60 votes in the 100-member Senate to overcome procedural obstruction, while overriding a ... A major confrontation looms on March 19, when funding expires for most federal agencies, raising the prospect of another government shutdown.\n\n[5] Live - Trump convenes Iran meeting, Israel on high alert over possible US strikes | Iran International (iranintl.com)\nSenior US administration officials are divided over how to respond to Iran’s attacks on shipping, with some ... Trump has not made a final decision, with officials cautioning that he could still change his mind before any strikes are carried out.\n\n[6] Politics News Summaries | Politics News, Analysis and Opinion | Newser (newser.com)\nTrump, Aides Weigh New Strikes Against Iran Dec 30, 2026 7:39 PM CST Trump Vetoes Water Project, Tribal Safeguards, Land Bill Dec 30, 2026 6:19 ... Medicaid Work Rules Are About to Take Effect ... New Mexico Panel Releases Report on Epstein's Ranch\n\n[7] Politics headlines, December 31, 2026 | A River of News (ariverofnews.com)\n# ... 2 items. ... ## 00:00 UTC 2 1. 00:05 politics Musk says SpaceX-Anthropic dispute resolved after cut-off The Hill by Ford McCracken story 2. 00:00 politics NSA urges some companies to upgrade encryption due to AI attacks CBS News story\n\n[8]  (washingtonexaminer.com)\nPresident Donald Trump signed a bipartisan bill into law this week to ban prediction markets from placing wagers related to war, terrorism, assassinations, U.S. ... The Discouraging ... The legislation cleared both chambers of Congress unanimously.\n\n[9] Democrats tee up Jan. 5 House war powers vote on Cuba strikes - Denver Gazette (denvergazette.com)\nThe ... While war powers measures are all but certain to pass both chambers with sizable Democratic majorities, the resolutions will be subject to presidential vetoes and would require the help of Republicans to override them with two-thirds margins.\n\n[10]  (links.morningconsult.com)\nVoters are still more likely to approve than disapprove of Trump’s job performance (49% to 47%), but since last week, his approval rating fell 3 percentage points alongside an identical increase in the share who disapprove. At the same time, his",
+  "hash": "2f512126a919b96960137e6daede6dce3f4180c8c7b6a1cc5d47fa3cc951732a",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 31, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2026-12-31T05:05:52+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Entertainment News, December 31, 2026: Movie Roles Casting In 2027: Bond Girls, Gambit, 'Call Of Duty' &",
+    "url": "https://todayin.email/e/t-entertainment/2026-12-31",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "# ... In Entertainment on Thursday, December 31, 2026: Movie Roles Casting In 2027: Bond Girls, Gambit, 'Call Of Duty' &. Also: Best Movies of 2026 Now Streaming: 'Obsession,' 'The Drama' and More; Harry Potter series boycott effort falls flat."
+   },
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "## Kangana Ranaut calls Karan Johar a ‘clown, sore loser’, accuses him of spinning a ‘fake story’ ... Mumbai, Dec 31 (IANS) Actress-parliamentarian Kangana Ranaut has launched a fresh attack on filmmaker and host Karan Johar, accusing him of making a"
+   },
+   {
+    "title": "Entertainment News, December 31, 2026",
+    "url": "https://www.aceshowbiz.com/news/detail/2026-12-31.html",
+    "source": "aceshowbiz.com",
+    "published": "",
+    "excerpt": "### Justice’s Flower In A Hurricane Hits Top 10 on Spotify US Daily Chart - Thu Dec 31, 2026, 3:16 AM GMT Justice’s “Flower In A Hurricane” hits No. 10 on Spotify’s US Daily chart with 639,384 streams, boosted by Tame Impala, SZA, and GTA VI buzz. Re"
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 10:39 p.m. EST | Entertainment | santamariatimes.com",
+    "url": "https://santamariatimes.com/ap/entertainment/ap-entertainment-summarybrief-at-10-39-p-m-est/article_d456e506-0592-5c64-a870-edf576402a7b.html",
+    "source": "santamariatimes.com",
+    "published": "",
+    "excerpt": "Hollywood is diving into nostalgia in 2027 with sequels and big releases like “Spaceballs,” “The Simpsons,” and “Spider-Verse.” Th ... March brings Michael B. Jordan’s “The Thomas Crown Affair.” April offers a “Spaceballs” sequel and “The Legend of Zelda.”"
+   },
+   {
+    "title": "Music headlines, December 31, 2026 | A River of News",
+    "url": "https://ariverofnews.com/music/2026/12/31/",
+    "source": "ariverofnews.com",
+    "published": "",
+    "excerpt": "1. 01:25 music Atlanta Rapper Lil Tony Arrested on Murder Charge in Connection With Fatal 2025 Shooting Billboard by Frank Rojas ... Adéla Pens Candid 2026 Recap on the Good, the Bad, and the Fame Rolling Stone (limited free articles) by Charisma"
+   },
+   {
+    "title": "2026 WTF Media Moments: ‘GTA 6', Elon Musk, 'Bachelorette’ & More",
+    "url": "https://deadline.com/lists/2026-wtf-moments-gta-vi-elon-musk-bachelorette/",
+    "source": "deadline.com",
+    "published": "",
+    "excerpt": "That makes ... Even before the much-delayed GTA VI launch day, the reportedly $1 billion-budgeted video game soared in pre-orders to a record-breaking $1.65 billion. ... Hours. ... Hours. And it is still growing, with gross revenue close to $6 billion."
+   },
+   {
+    "title": "Celebs & TV News Today (Dec 30): ‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers",
+    "url": "https://todayin.email/e/t-celebs-and-tv",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "## Top stories - Top TV shows found for your holiday watching marathon CW33.com - ‘Harry Potter’ Conjures Up Best-Ever Series Debut Ratings for Canada’s Crave Streamer IMDb ... - Best Movies of 2026 Now Streaming: 'Obsession,' 'The Drama' and More"
+   },
+   {
+    "title": "Our most-read stories of 2026, and what to watch on New Year's Eve - Los Angeles Times",
+    "url": "https://www.latimes.com/entertainment-arts/tv/newsletter/2026-12-30/most-read-tv-film-stories-2026",
+    "source": "latimes.com",
+    "published": "",
+    "excerpt": "PT. ... You can expect performances from Lainey Wilson, Hilary Duff, the Smashing Pumpkins, ... Some of the artists slated to appear include Avery Anna, Blake Shelton, Brad Paisley, Brothers Osborne, Darius Rucker, Kristin Chenoweth and Miranda Lambert."
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 10:11 p.m. EST | Lifestyles | tuscolatoday.com",
+    "url": "https://www.tuscolatoday.com/lifestyles/ap-entertainment-summarybrief-at-10-11-p-m-est/article_61601ce6-73c4-5885-84d7-d923b2ef6db5.html",
+    "source": "tuscolatoday.com",
+    "published": "",
+    "excerpt": "Hollywood is diving into nostalgia in 2027 with sequels and big releases like “Spaceballs,” “The Simpsons,” and “Spider-Verse.” ... . ... Jordan’s “The Thomas Crown Affair.” April offers a “Spaceballs” sequel and “The Legend of Zelda.” The year is also"
+   },
+   {
+    "title": "Reuters Entertainment News Summary | International",
+    "url": "https://www.devdiscourse.com/article/international/4027244-reuters-entertainment-news-summary",
+    "source": "devdiscourse.com",
+    "published": "",
+    "excerpt": "'Harry Potter' TV series brings ‌record audience to HBO The first episode of HBO's new \"Harry ‌Potter\" TV series brought in ‌46.8 million viewers worldwide over its first three days, a record ⁠for ​the ⁠Skydance-owned network, according to ratings data released ⁠on Monday. HBO released ​the first two episodes of \"Harry Potter ⁠and the Philosopher's Stone\" on Christmas ⁠Day ​via the HBO cable channel and the ⁠HBO Max streaming service. The second ⁠episode ⁠attracted 43.1 million viewers around the world, the ‌network ‌said in a ​statement."
+   }
+  ],
+  "text": "[1] Entertainment News, December 31, 2026: Movie Roles Casting In 2027: Bond Girls, Gambit, 'Call Of Duty' & (todayin.email)\n# ... In Entertainment on Thursday, December 31, 2026: Movie Roles Casting In 2027: Bond Girls, Gambit, 'Call Of Duty' &. Also: Best Movies of 2026 Now Streaming: 'Obsession,' 'The Drama' and More; Harry Potter series boycott effort falls flat.\n\n[2] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\n## Kangana Ranaut calls Karan Johar a ‘clown, sore loser’, accuses him of spinning a ‘fake story’ ... Mumbai, Dec 31 (IANS) Actress-parliamentarian Kangana Ranaut has launched a fresh attack on filmmaker and host Karan Johar, accusing him of making a\n\n[3] Entertainment News, December 31, 2026 (aceshowbiz.com)\n### Justice’s Flower In A Hurricane Hits Top 10 on Spotify US Daily Chart - Thu Dec 31, 2026, 3:16 AM GMT Justice’s “Flower In A Hurricane” hits No. 10 on Spotify’s US Daily chart with 639,384 streams, boosted by Tame Impala, SZA, and GTA VI buzz. Re\n\n[4] AP Entertainment SummaryBrief at 10:39 p.m. EST | Entertainment | santamariatimes.com (santamariatimes.com)\nHollywood is diving into nostalgia in 2027 with sequels and big releases like “Spaceballs,” “The Simpsons,” and “Spider-Verse.” Th ... March brings Michael B. Jordan’s “The Thomas Crown Affair.” April offers a “Spaceballs” sequel and “The Legend of Zelda.”\n\n[5] Music headlines, December 31, 2026 | A River of News (ariverofnews.com)\n1. 01:25 music Atlanta Rapper Lil Tony Arrested on Murder Charge in Connection With Fatal 2025 Shooting Billboard by Frank Rojas ... Adéla Pens Candid 2026 Recap on the Good, the Bad, and the Fame Rolling Stone (limited free articles) by Charisma\n\n[6] 2026 WTF Media Moments: ‘GTA 6', Elon Musk, 'Bachelorette’ & More (deadline.com)\nThat makes ... Even before the much-delayed GTA VI launch day, the reportedly $1 billion-budgeted video game soared in pre-orders to a record-breaking $1.65 billion. ... Hours. ... Hours. And it is still growing, with gross revenue close to $6 billion.\n\n[7] Celebs & TV News Today (Dec 30): ‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers (todayin.email)\n## Top stories - Top TV shows found for your holiday watching marathon CW33.com - ‘Harry Potter’ Conjures Up Best-Ever Series Debut Ratings for Canada’s Crave Streamer IMDb ... - Best Movies of 2026 Now Streaming: 'Obsession,' 'The Drama' and More\n\n[8] Our most-read stories of 2026, and what to watch on New Year's Eve - Los Angeles Times (latimes.com)\nPT. ... You can expect performances from Lainey Wilson, Hilary Duff, the Smashing Pumpkins, ... Some of the artists slated to appear include Avery Anna, Blake Shelton, Brad Paisley, Brothers Osborne, Darius Rucker, Kristin Chenoweth and Miranda Lambert.\n\n[9] AP Entertainment SummaryBrief at 10:11 p.m. EST | Lifestyles | tuscolatoday.com (tuscolatoday.com)\nHollywood is diving into nostalgia in 2027 with sequels and big releases like “Spaceballs,” “The Simpsons,” and “Spider-Verse.” ... . ... Jordan’s “The Thomas Crown Affair.” April offers a “Spaceballs” sequel and “The Legend of Zelda.” The year is also\n\n[10] Reuters Entertainment News Summary | International (devdiscourse.com)\n'Harry Potter' TV series brings ‌record audience to HBO The first episode of HBO's new \"Harry ‌Potter\" TV series brought in ‌46.8 million viewers worldwide over its first three days, a record ⁠for ​the ⁠Skydance-owned network, according to ratings data released ⁠on Monday. HBO released ​the first two episodes of \"Harry Potter ⁠and the Philosopher's Stone\" on Christmas ⁠Day ​via the HBO cable channel and the ⁠HBO Max streaming service. The second ⁠episode ⁠attracted 43.1 million viewers around the world, the ‌network ‌said in a ​statement.",
+  "hash": "28ed2831295987615478c857be61371bcc7c41aa88887fef7359c9021ed0424f",
+  "notes": []
+ }
+}
