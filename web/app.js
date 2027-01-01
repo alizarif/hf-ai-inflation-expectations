@@ -250,6 +250,167 @@ function renderOverview() {
   select("ov-arm", [[-1, "All arms"], ...I.arms.map((a, i) => [i, ARM_SHORT[a]])], S.ov.arm, (v) => { S.ov.arm = +v; drawOverviewCharts(); });
   drawWaveTable();
   drawOverviewCharts();
+  drawBenchControls();
+  drawBench();
+}
+
+/* ------------------------------------------------------------------ external benchmarks (entered by hand) */
+const BENCH_SRC = {
+  sce: { label: "NY Fed SCE", short: "SCE", color: "var(--c2)", note: "median" },
+  spf: { label: "Philadelphia Fed SPF", short: "SPF", color: "var(--c3)", note: "mean" },
+  sofie: { label: "SoFiE", short: "SoFiE", color: "var(--c7)", note: "mean" },
+  cpi: { label: "Realized CPI", short: "CPI", color: "var(--ink)", note: "" },
+};
+const BENCH_MONTHS = { "2026-10": "Oct 2026", "2026-11": "Nov 2026" };
+/* One row per measure. ai = the AI panel question it lines up with. */
+const BENCH = [
+  { id: "past", title: "Past 12 months", sub: "Perceived or realized inflation", ai: "q1", items: [
+    { src: "sofie", month: "2026-10", v: 2.4, sd: 0.7, what: "Past-year inflation, mean" },
+    { src: "cpi", month: "2026-11", v: 3.7, what: "CPI inflation, 12 months to Nov 2026" },
+  ] },
+  { id: "y1p", title: "Next 12 months", sub: "Point forecast", ai: "q4", items: [
+    { src: "sofie", month: "2026-10", v: 3.5, sd: 0.8, what: "1-year expectation, mean" },
+    { src: "sce", month: "2026-10", v: 4.10, what: "1-year point prediction, median" },
+    { src: "sce", month: "2026-11", v: 4.07, what: "1-year point prediction, median" },
+    { src: "spf", month: "2026-11", v: 2.4, what: "CPI forecast for 2027, annual and Q4" },
+  ] },
+  { id: "y1d", title: "Next 12 months", sub: "From the probability distribution", ai: "q2_mean", items: [
+    { src: "sce", month: "2026-10", v: 3.91, what: "1-year ahead, median" },
+    { src: "sce", month: "2026-11", v: 3.49, what: "1-year ahead, median" },
+    { src: "spf", month: "2026-11", v: 2.64, what: "1-year probability forecast, mean" },
+  ] },
+  { id: "y5p", title: "Five years ahead", sub: "Point forecast", ai: "q5", items: [
+    { src: "sce", month: "2026-10", v: 3.04, what: "5-year point prediction, median" },
+    { src: "sce", month: "2026-11", v: 3.16, what: "5-year point prediction, median" },
+    { src: "spf", month: "2026-11", survey: "Nov 2025 survey", v: 2.64, sd: 0.28, what: "Average CPI inflation 2026–2030, mean" },
+  ] },
+  { id: "y5d", title: "Five years ahead", sub: "From the probability distribution", ai: "q3_mean", items: [
+    { src: "sce", month: "2026-10", v: 3.00, what: "5-year ahead, median" },
+    { src: "sce", month: "2026-11", v: 3.00, what: "5-year ahead, median" },
+  ] },
+];
+const BS = { month: "2026-11", model: -1, persona: -1, arm: 0 };
+
+/* AI panel for a month, question and model/persona/arm choice (-1 = all). */
+function aiMonth(month, q, m, p, a) {
+  const P = periods("month").find((x) => x.id.slice(0, 7) === month);
+  if (!P) return null;
+  return meanOf(P.idx.map((w) => val(w, m, p, a, q)));
+}
+function aiLabel() {
+  const I = S.index, parts = [];
+  parts.push(BS.model < 0 ? "all models" : I.models[BS.model]);
+  parts.push(BS.persona < 0 ? "all personas" : PERSONA_LABEL[I.personas[BS.persona]].toLowerCase());
+  parts.push(BS.arm < 0 ? "all news arms" : ARM_LABEL[I.arms[BS.arm]].toLowerCase());
+  return parts.join(" · ");
+}
+
+function drawBenchControls() {
+  const I = S.index;
+  seg("ov-bench-month", BENCH_MONTHS, () => BS.month, (k) => { BS.month = k; drawBench(); });
+  select("ov-bench-model", [[-1, "All models"], ...I.models.map((m, i) => [i, m])], BS.model, (v) => { BS.model = +v; drawBench(); });
+  select("ov-bench-persona", [[-1, "All personas"], ...I.personas.map((p, i) => [i, PERSONA_LABEL[p]])], BS.persona, (v) => { BS.persona = +v; drawBench(); });
+  select("ov-bench-arm", [[-1, "All news arms"], ...I.arms.map((a, i) => [i, ARM_LABEL[a]])], BS.arm, (v) => { BS.arm = +v; drawBench(); });
+}
+
+function drawBench() {
+  const I = S.index, month = BS.month;
+  const rows = BENCH.map((b) => {
+    const ai = aiMonth(month, b.ai, BS.model, BS.persona, BS.arm);
+    const models = I.models.map((m, mi) => ({ m, mi, v: aiMonth(month, b.ai, mi, BS.persona, BS.arm) })).filter((d) => d.v != null);
+    return { ...b, aiV: ai, models, marks: b.items.filter((it) => it.month === month) };
+  });
+  $("ov-bench-who").textContent = `AI panel: ${aiLabel()}, ${BENCH_MONTHS[month]} average`;
+
+  const box = $("ov-bench");
+  box.replaceChildren();
+  const W = box.clientWidth || 700, narrow = W < 640;
+  const svg = d3.select(box).append("svg").attr("width", "100%");
+  const left = narrow ? 0 : 190, right = 10, rowH = 92, top = 22;
+  const H = top + rows.length * rowH + (narrow ? rows.length * 22 : 0) + 8;
+  svg.attr("viewBox", `0 0 ${W} ${H}`).attr("height", H);
+  const all = rows.flatMap((r) => [r.aiV, ...r.models.map((d) => d.v), ...r.marks.flatMap((k) => [k.v - (k.sd || 0), k.v + (k.sd || 0)])]).filter((v) => v != null);
+  const [lo, hi] = d3.extent(all.concat([3.7]));
+  const x = d3.scaleLinear([Math.floor((lo - 0.2) * 2) / 2, Math.ceil((hi + 0.2) * 2) / 2], [left + 6, W - right - 6]);
+  const ticks = x.ticks(Math.max(4, Math.min(12, Math.floor((W - left) / 56))));
+  const g = svg.append("g");
+  g.selectAll(null).data(ticks).join("text").attr("x", x).attr("y", 12).attr("text-anchor", "middle").attr("font-size", 11).attr("fill", "var(--ink-3)").text((t) => `${d3.format("~g")(t)}%`);
+
+  let y = top;
+  rows.forEach((r, ri) => {
+    const lab = narrow ? 22 : 0, y0 = y, mid = y0 + lab + rowH / 2;
+    if (ri % 2 === 0) g.append("rect").attr("x", 0).attr("y", y0).attr("width", W).attr("height", rowH + lab).attr("rx", 8).attr("fill", "var(--ink)").attr("opacity", 0.03);
+    const tx = g.append("text").attr("x", narrow ? 8 : 10).attr("y", narrow ? y0 + 16 : mid - 6).attr("font-size", 13).attr("font-weight", 600).attr("fill", "var(--ink)").text(r.title);
+    if (narrow) tx.append("tspan").attr("font-weight", 400).attr("fill", "var(--ink-3)").attr("font-size", 12).text(` · ${r.sub.replace("From the probability distribution", "Distribution")}`);
+    else {
+      g.append("text").attr("x", 10).attr("y", mid + 10).attr("font-size", 12).attr("fill", "var(--ink-3)").text(r.sub);
+      g.append("text").attr("x", 10).attr("y", mid + 25).attr("font-size", 11).attr("fill", "var(--ink-3)").text(`AI question ${Q[r.ai].short}`);
+    }
+    // track
+    g.append("line").attr("x1", x.range()[0]).attr("x2", x.range()[1]).attr("y1", mid).attr("y2", mid).attr("stroke", "var(--line-2)");
+    g.selectAll(null).data(ticks).join("line").attr("x1", x).attr("x2", x).attr("y1", mid - 3).attr("y2", mid + 3).attr("stroke", "var(--line-2)");
+    // realized CPI reference on every row
+    g.append("line").attr("x1", x(3.7)).attr("x2", x(3.7)).attr("y1", y0 + lab + 8).attr("y2", y0 + lab + rowH - 8)
+      .attr("stroke", "var(--ink)").attr("stroke-dasharray", "4 3").attr("opacity", 0.45);
+    // spread across models
+    if (r.models.length > 1) {
+      const [a, b] = d3.extent(r.models, (d) => d.v);
+      g.append("rect").attr("x", x(a)).attr("y", mid - 7).attr("width", Math.max(2, x(b) - x(a))).attr("height", 14).attr("rx", 7)
+        .attr("fill", "var(--c1)").attr("opacity", 0.12);
+      g.selectAll(null).data(r.models).join("line").attr("x1", (d) => x(d.v)).attr("x2", (d) => x(d.v)).attr("y1", mid - 7).attr("y2", mid + 7)
+        .attr("stroke", "var(--c1)").attr("stroke-width", (d) => (d.mi === BS.model ? 2.5 : 1.2)).attr("opacity", (d) => (BS.model < 0 || d.mi === BS.model ? 0.75 : 0.35))
+        .on("mousemove", (ev, d) => showTip(ev, d.m, [[null, Q[r.ai].label, `${f2(d.v)}%`]])).on("mouseleave", hideTip);
+    }
+    // markers + labels (AI above the track, benchmarks below; staggered on collision)
+    const marks = [];
+    if (r.aiV != null) marks.push({ src: "ai", v: r.aiV, color: "var(--c1)", text: `AI ${f2(r.aiV)}`, up: true });
+    r.marks.forEach((k) => marks.push({ ...k, color: BENCH_SRC[k.src].color, text: `${BENCH_SRC[k.src].short}${k.survey ? " (Nov ’25)" : ""} ${f2(k.v)}`, up: false }));
+    for (const side of [true, false]) {
+      const ms = marks.filter((m) => m.up === side).sort((a, b) => a.v - b.v);
+      let lastEnd = [-1e9, -1e9];
+      ms.forEach((m) => {
+        const w = measure(svg, [m.text], 12) + 6, cx = x(m.v);
+        let lvl = cx - w / 2 > lastEnd[0] ? 0 : cx - w / 2 > lastEnd[1] ? 1 : 0;
+        if (lvl === 0 && cx - w / 2 <= lastEnd[0]) lvl = 1;
+        lastEnd[lvl] = cx + w / 2;
+        m.ly = side ? mid - 16 - lvl * 15 : mid + 24 + lvl * 15;
+      });
+    }
+    for (const m of marks) {
+      const cx = x(m.v);
+      if (m.sd) {
+        g.append("line").attr("x1", x(m.v - m.sd)).attr("x2", x(m.v + m.sd)).attr("y1", mid).attr("y2", mid).attr("stroke", m.color).attr("stroke-width", 3).attr("opacity", 0.35);
+        for (const e of [m.v - m.sd, m.v + m.sd]) g.append("line").attr("x1", x(e)).attr("x2", x(e)).attr("y1", mid - 5).attr("y2", mid + 5).attr("stroke", m.color).attr("stroke-width", 1.5).attr("opacity", 0.6);
+      }
+      const shape = m.src === "ai" ? d3.symbolCircle : m.src === "cpi" ? d3.symbolDiamond : m.src === "spf" ? d3.symbolSquare : m.src === "sofie" ? d3.symbolTriangle : d3.symbolCircle;
+      g.append("path").attr("d", d3.symbol(shape, m.src === "ai" ? 130 : 95)()).attr("transform", `translate(${cx},${mid})`)
+        .attr("fill", m.color).attr("stroke", "var(--surface)").attr("stroke-width", 1.5);
+      g.append("text").attr("x", cx).attr("y", m.ly).attr("text-anchor", "middle").attr("font-size", 12).attr("font-weight", m.src === "ai" ? 600 : 500)
+        .attr("fill", m.color).text(m.text);
+      g.append("circle").attr("cx", cx).attr("cy", mid).attr("r", 11).attr("fill", "transparent")
+        .on("mousemove", (ev) => showTip(ev, m.src === "ai" ? `AI panel · ${BENCH_MONTHS[month]}` : `${BENCH_SRC[m.src].label} · ${m.survey || BENCH_MONTHS[month]}`,
+          m.src === "ai" ? [[m.color, Q[r.ai].label, `${f2(m.v)}%`], [null, "Respondents", aiLabel()]]
+            : [[m.color, m.what, `${f2(m.v)}%`], ...(m.sd ? [[null, "SD across respondents", `${f2(m.sd)} pp`]] : []),
+              ...(r.aiV != null ? [[null, "AI panel minus this", `${s2(r.aiV - m.v)} pp`]] : [])]))
+        .on("mouseleave", hideTip);
+    }
+    if (!r.marks.length) g.append("text").attr("x", x.range()[1]).attr("y", mid + 24).attr("text-anchor", "end").attr("font-size", 11.5).attr("fill", "var(--ink-3)").text(`No benchmark for ${BENCH_MONTHS[month]}`);
+    y += rowH + lab;
+  });
+
+  // gap matrix: AI value, then each benchmark with AI minus benchmark
+  const srcs = ["sce", "spf", "sofie", "cpi"];
+  const gap = (d) => el("span", { class: `gap ${Math.abs(d) < 0.25 ? "near" : d > 0 ? "hi" : "lo"}`, text: `${s2(d)}` });
+  const head = el("thead", {}, el("tr", {}, el("th", { text: "Measure" }), el("th", { text: "AI panel" }), ...srcs.map((s) => el("th", { text: BENCH_SRC[s].label }))));
+  const body = el("tbody", {}, ...rows.map((r) => el("tr", {},
+    el("td", {}, el("b", { text: r.title }), el("span", { class: "sub", text: ` · ${r.sub}` })),
+    el("td", { class: "ai", text: r.aiV == null ? "—" : f2(r.aiV) }),
+    ...srcs.map((s) => {
+      const k = r.marks.find((m) => m.src === s);
+      if (!k) return el("td", { class: "na", text: "—" });
+      return el("td", { title: `${k.what}${k.survey ? ` (${k.survey})` : ""}` }, el("span", { class: "bv", text: f2(k.v) }), r.aiV != null ? gap(r.aiV - k.v) : null);
+    }))));
+  $("ov-bench-tbl").replaceChildren(head, body);
 }
 
 function drawWaveTable() {
@@ -304,17 +465,6 @@ function drawOverviewCharts() {
   const toggle = (k) => { o.hidden.has(k) ? o.hidden.delete(k) : o.hidden.add(k); drawOverviewCharts(); };
   legend("ov-legend", items, o.hidden, toggle);
   lineChart($("ov-trend"), { series: items.filter((s) => !o.hidden.has(s.key)), waves: P, unit: Q[q].unit, monthly });
-
-  // effect over time (always by arm), honoring model + persona filters
-  const eff = I.arms.slice(1).map((a) => {
-    const ai = I.arms.indexOf(a);
-    return { key: a, label: ARM_SHORT[a], color: ARM_COLOR[a], points: P.map((p) => {
-      const v = pv(p, o.model, o.persona, ai, q), b = pv(p, o.model, o.persona, 0, q);
-      return { v: v == null || b == null ? null : v - b };
-    }) };
-  });
-  legend("ov-eff-legend", eff.map((s) => ({ ...s, dot: false })), null, null);
-  lineChart($("ov-effect"), { series: eff, waves: P, unit: "pp", zeroLine: true, monthly });
 
   // model x arm heat, averaged over waves
   const rowsL = I.models.map((m, i) => [i, m]).concat([[-1, "All models"]]);

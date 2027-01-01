@@ -58,13 +58,28 @@
       <div class="chart" id="ov-trend"></div>
     </article>
 
-      <article class="card">
+      <article class="card" id="ov-bench-card">
         <div class="card-head">
-          <h2>News effect over time</h2>
-          <p class="note">Each news arm minus the no-news arm, same question and filters as above.</p>
+          <h2>AI panel against survey benchmarks</h2>
+          <p class="note">Each row is one measure on a shared inflation scale. The blue band covers the seven models' answers; the dashed line is realized CPI inflation, Nov 2026 (3.7%). Whiskers show ±1 SD across respondents where the survey reports it.</p>
         </div>
-        <div class="legend" id="ov-eff-legend"></div>
-        <div class="chart" id="ov-effect"></div>
+        <div class="controls">
+          <div class="seg" id="ov-bench-month" role="group" aria-label="Month"></div>
+        </div>
+        <div class="controls">
+          <label class="pick">Model <select id="ov-bench-model"></select></label>
+          <label class="pick">Persona <select id="ov-bench-persona"></select></label>
+          <label class="pick">News arm <select id="ov-bench-arm"></select></label>
+        </div>
+        <div class="bench-legend">
+          <span><i class="mk ai"></i>AI panel</span><span><i class="mk band"></i>Range across models</span>
+          <span><i class="mk sce"></i>NY Fed SCE (median)</span><span><i class="mk spf"></i>Philadelphia Fed SPF (mean)</span>
+          <span><i class="mk sofie"></i>SoFiE (mean)</span><span><i class="mk cpi"></i>Realized CPI</span>
+        </div>
+        <p class="bench-who" id="ov-bench-who"></p>
+        <div class="chart bench" id="ov-bench"></div>
+        <h3 class="bench-h">AI panel minus each benchmark, percentage points</h3>
+        <div class="scroll"><table class="tbl bench-tbl" id="ov-bench-tbl"></table></div>
       </article>
       <article class="card">
         <div class="card-head">
