@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2027-01-01T01:04:46+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories December 31, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2027-01-01T01:04:46+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "AP Top Stories December 31 | AP News",
+    "url": "https://apnews.com/video/ap-top-stories-december-31-71f696b5886345cf851449afb962540a",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "31st: Trump formally notified Congress of Cuba strikes; Powerful storm forced unprecedented postponement of California’s Rose Parade; Russia and Ukraine entered 2-day New Year ceasefire and aimed to swap more prisoners; New Zealand celebrated New Year"
+   },
+   {
+    "title": "Bulletin PM briefing on Thursday 31 December | The Independent",
+    "url": "https://www.independent.co.uk/bulletin/news/bulletin-pm-briefing-thursday-31-december-b3110766.html",
+    "source": "independent.co.uk",
+    "published": "",
+    "excerpt": "1. Trump says US is ‘postured’ to defend Guantanamo Bay if Cuba attacks. ... 3. Iran declares ‘we are ready for war’ in response to Trump’s new threat. 4. What we know as Trump bans ... Dozens feared to have been killed as huge avalanche hits Kashmir."
+   },
+   {
+    "title": "Morning Edition for December 31, 2026 : NPR",
+    "url": "https://www.npr.org/programs/morning-edition/nx-s1-6059101/morning-edition-for-december-31-2026",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "### Cuba cracks down on dissidents after U.S. strikes by Carrie Kahn, A Martínez ... ### A Trump-friendly planning panel is voting on his D.C. projects. It could take days by Rachel Treisman ... ### Institutional failure allowed for Epstein abuse at"
+   },
+   {
+    "title": "Up First briefing: California storm; Epstein ranch; Google AI hack : NPR",
+    "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+    "source": "npr.org",
+    "published": "",
+    "excerpt": "A powerful winter storm is pounding California and disrupting New Year's celebrations across the state. Roughly a month's worth of rain fell on parts of the Bay Area Tuesday, flooding local streets, homes and businesses. ... 🎧 Diners were still eating when floodwaters rushed into restaurants in San Anselmo, north of San Francisco. \"It was like you close your eyes and you blink, and the water was down the street,\" store owner Frank Gomez told KQED's Kelly O'Mara. Now, forecasters warn of potentially life-threatening flash flooding across Southern California, with the greatest concern tonight through Friday. Authorities repeatedly failed to act on reports of sexual abuse and trafficking at Jeffrey Epstein's New Mexico ranch, according to a landmark report released Wednesday by state lawmakers. The 328-page report lays bare years of institutional failures and recommends sweeping legal reforms. The state's attorney general is separately investigating alleged crimes at the ranch. A hacker stole secret software from Google's newly released Gemini 4 AI models, Hydrogen and Carbon, the company said on Tuesday. The attacker used an \"employee credential\" to breach a private AI testing platform over Christmas. The company declined to give details and is working with law enforcement to identify the attacker. Russia and Ukraine traded deadly attacks ahead of a 48-hour ceasefire that took effect today. Russia says a Ukrainian strike killed 18 people in its Kursk region Wednesday, while Russian missile and drone attacks killed one person in Ukraine and caused power outages in Kyiv and elsewhere. The two countries also carried out their largest prisoner swap since the war began, releasing 1,400 prisoners of war this week in an exchange brokered by the Trump administration."
+   },
+   {
+    "title": "News | The Guardian",
+    "url": "https://www.theguardian.com/tone/news/2026/dec/31/all",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "- ### Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ... - ### Ukrainians to enter new year with power"
+   },
+   {
+    "title": "Top news of the day December 31 2026 - The Hindu",
+    "url": "https://www.thehindu.com/news/top-news-of-the-day-december-31-2026/article71876594.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "A police spokesman confirmed the death of 31 people in the avalanche, and an advance team of J&K Police participated in rescue operations at Ground Zero in Gigi ... “31 dead bodies have been retrieved so far. 25 persons are still missing,” said the police."
+   },
+   {
+    "title": "What happened on 31 December 2026 | take.news",
+    "url": "https://take.news/archive/2026/12/31/",
+    "source": "take.news",
+    "published": "",
+    "excerpt": "## Top stories by sources that day · UTC 1. 1 Trump signs legislation to ban Chinese cars through at least 2042 Politics first report 03:12 71 sources 2. 2 Around 60 feared dead by avalanche in Indian Kashmir, Chief Minister says World first report 05:38 63 sources 3. 3 Trump convenes Iran meeting as he considers fresh strikes Politics first report 00:13 33 sources 4. 4 Trump signs proclamation imposing 15% import duty on refined copper from January 1 Business first report 02:52 29 sources 5. 5 Iran says 'ready for war' as Trump mulls renewed strikes World first report 08:52 25 sources 6. 6 23 killed in eastern Turkey after bus overturns due to ice on highway World first report 05:41 25 sources 7. 7 Pre-New Year prisoner swap with Russia to take place in two stages Europe first report 02:25 24 sources 8. 8 Bus Crash Kills 23, Injures 25 in Eastern Türkiye World first report 06:03 24 sources 9. 9 Trump to slap 35% tariff on Canadian cars and auto parts Business first report 21:46 23 sources 10. 10 World to welcome 2027 with fireworks and hopes for peace World first report 11:09 23 sources"
+   },
+   {
+    "title": "News 31 December 2026 - Archive Euronews",
+    "url": "https://www.euronews.com/2026/12/31",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "- India Avalanche in Indian Kashmir kills at least 65, deputy chief minister says Heavy snow and rain have paralysed much of the region, stranding tens of thousands of tourists and residents, cutting electricity supplies and blocking major highways. 09:37"
+   },
+   {
+    "title": "The news on Thursday, 31 December 2026 — Principia",
+    "url": "https://principia.news/e/2026-12-31",
+    "source": "principia.news",
+    "published": "",
+    "excerpt": "- Storm forces California's Rose Parade to postpone for first time An El Niño-fuelled storm bringing heavy rain, flooding and avalanche risk has forced the first-ever postponement of the Rose Parade. - Tour bus crashes in Turkey, killing at least 23"
+   },
+   {
+    "title": "Top 10 National News Stories - December 31, 2026",
+    "url": "https://www.stcroixtimes.com/post/top-10-national-news-stories-december-21-2026",
+    "source": "stcroixtimes.com",
+    "published": "",
+    "excerpt": "Nor’easter and Coastal Storms Prove Deadly, Rose Parade Cancelled: A powerful nor’easter has left 500,000 without power in the Mid-Atlantic and Northwest with heavy rain, inland snow, flooding, and travel disruptions. So far it has caused multiple deaths"
+   }
+  ],
+  "text": "[1] AP Top Stories December 31 | AP News (apnews.com)\n31st: Trump formally notified Congress of Cuba strikes; Powerful storm forced unprecedented postponement of California’s Rose Parade; Russia and Ukraine entered 2-day New Year ceasefire and aimed to swap more prisoners; New Zealand celebrated New Year\n\n[2] Bulletin PM briefing on Thursday 31 December | The Independent (independent.co.uk)\n1. Trump says US is ‘postured’ to defend Guantanamo Bay if Cuba attacks. ... 3. Iran declares ‘we are ready for war’ in response to Trump’s new threat. 4. What we know as Trump bans ... Dozens feared to have been killed as huge avalanche hits Kashmir.\n\n[3] Morning Edition for December 31, 2026 : NPR (npr.org)\n### Cuba cracks down on dissidents after U.S. strikes by Carrie Kahn, A Martínez ... ### A Trump-friendly planning panel is voting on his D.C. projects. It could take days by Rachel Treisman ... ### Institutional failure allowed for Epstein abuse at\n\n[4] Up First briefing: California storm; Epstein ranch; Google AI hack : NPR (npr.org)\nA powerful winter storm is pounding California and disrupting New Year's celebrations across the state. Roughly a month's worth of rain fell on parts of the Bay Area Tuesday, flooding local streets, homes and businesses. ... 🎧 Diners were still eating when floodwaters rushed into restaurants in San Anselmo, north of San Francisco. \"It was like you close your eyes and you blink, and the water was down the street,\" store owner Frank Gomez told KQED's Kelly O'Mara. Now, forecasters warn of potentially life-threatening flash flooding across Southern California, with the greatest concern tonight …\n\n[5] News | The Guardian (theguardian.com)\n- ### Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ... - ### Ukrainians to enter new year with power\n\n[6] Top news of the day December 31 2026 - The Hindu (thehindu.com)\nA police spokesman confirmed the death of 31 people in the avalanche, and an advance team of J&K Police participated in rescue operations at Ground Zero in Gigi ... “31 dead bodies have been retrieved so far. 25 persons are still missing,” said the police.\n\n[7] What happened on 31 December 2026 | take.news (take.news)\n## Top stories by sources that day · UTC 1. 1 Trump signs legislation to ban Chinese cars through at least 2042 Politics first report 03:12 71 sources 2. 2 Around 60 feared dead by avalanche in Indian Kashmir, Chief Minister says World first report 05:38 63 sources 3. 3 Trump convenes Iran meeting as he considers fresh strikes Politics first report 00:13 33 sources 4. 4 Trump signs proclamation imposing 15% import duty on refined copper from January 1 Business first report 02:52 29 sources 5. 5 Iran says 'ready for war' as Trump mulls renewed strikes World first report 08:52 25 sources 6. 6 …\n\n[8] News 31 December 2026 - Archive Euronews (euronews.com)\n- India Avalanche in Indian Kashmir kills at least 65, deputy chief minister says Heavy snow and rain have paralysed much of the region, stranding tens of thousands of tourists and residents, cutting electricity supplies and blocking major highways. 09:37\n\n[9] The news on Thursday, 31 December 2026 — Principia (principia.news)\n- Storm forces California's Rose Parade to postpone for first time An El Niño-fuelled storm bringing heavy rain, flooding and avalanche risk has forced the first-ever postponement of the Rose Parade. - Tour bus crashes in Turkey, killing at least 23\n\n[10] Top 10 National News Stories - December 31, 2026 (stcroixtimes.com)\nNor’easter and Coastal Storms Prove Deadly, Rose Parade Cancelled: A powerful nor’easter has left 500,000 without power in the Mid-Atlantic and Northwest with heavy rain, inland snow, flooding, and travel disruptions. So far it has caused multiple deaths",
+  "hash": "557dcb8b91cd61a66a928591ee3590f8c78e285ab3382f066cd359401b3ae8c2",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news December 31, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2027-01-01T01:04:58+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Inflation trended higher in 2026 as a price shock hit consumers at the pump | Fox Business",
+    "url": "https://www.foxbusiness.com/economy/inflation-climbed-2026-iran-war-energy-shock-pushed-gas-prices-higher",
+    "source": "foxbusiness.com",
+    "published": "",
+    "excerpt": "Food prices were up 3.4% year over year as of November. That category featured a gap between the food at home index, which was 3.1%, and the food away from home index, which was up 3.9% from a year ago. Housing costs also rose 3.7% on an annual basis"
+   },
+   {
+    "title": "Traders expect three Fed rate hikes by June as inflation risks rise By Reuters",
+    "url": "https://www.investing.com/news/economy-news/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise-5109006",
+    "source": "investing.com",
+    "published": "",
+    "excerpt": "Dec 31 (Reuters) - Federal Reserve policymakers are poised to accelerate their fight against inflation, traders bet on Thursday, with three quarter-point interest-rate hikes likely in the first half of the new year. A 7% oil price surge on the final day of 2026, following talks among US President Donald Trump’s top security advisers to consider next steps on Iran, sent Fed rate futures lower. Traders now expect rate hikes in January and March, with a third in June increasingly likely. Financial market bets on Fed policy are far from certain. A year ago, rate futures signaled a strong probability of interest-rate cuts in 2026. But US and Israeli military strikes on Iran in late February upended that expectation by pushing up energy prices and reaccelerating inflation. As the year wore on, investment in AI-related infrastructure surged, buoying the economy and stoking price pressures further. The Personal Consumption Expenditures price index, excluding volatile food and energy prices, rose 3.4% in the 12 months through November. Meanwhile, unemployment ticked down to 4% in December and jobless insurance claims hit their lowest in more than 50 years, suggesting a stable labor market that left Fed policymakers free to focus on their price stability mandate. Fed policymakers delivered a second and final interest-rate hike for 2026 earlier this month, raising the target range for short-term interest rates to 4.00%-4.25%. Almost all of them felt it would take at least two more rate hikes in 2027 to get inflation back on track to their 2% goal, projections published at the time showed."
+   },
+   {
+    "title": "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices | Seeking Alpha",
+    "url": "https://seekingalpha.com/news/4687862-2026s-economic-takeaways-sticky-inflation-fed-hikes-declining-egg-prices",
+    "source": "seekingalpha.com",
+    "published": "",
+    "excerpt": "Dec 31, 2026, 1:19 PM ET By: Liz ... Here are takeaways from 2026's economy: - Inflation rates stayed high, leading the Federal Reserve to hike rates twice. - The price of gasoline rose from a year ago, reflecting the disruption from the war in Iran."
+   },
+   {
+    "title": "At-home alcohol prices dropped 0.7% in 2026, grocery prices continue to climb | Fox News",
+    "url": "https://www.foxnews.com/politics/most-iconic-new-years-staple-actually-got-cheaper-year-other-prices-continue-surge",
+    "source": "foxnews.com",
+    "published": "",
+    "excerpt": "Grocery prices rose 3.1% over the year through November, including a 0.6% increase that month. Overall food prices climbed 3.4%, while the broader Consumer Price Index rose 3.7%. ... And while these figures measure average price changes, shoppers may see"
+   },
+   {
+    "title": "Markets slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+    "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "Oil prices rose sharply on a report by The New York Times that Trump administration ... Brent crude, the international standard, climbed 7.1% to settle at $90.33 a barrel. That is far from the $60 per barrel that was the norm last year at this time."
+   },
+   {
+    "title": "Wall Street's last test of 2026",
+    "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
+    "source": "cnbc.com",
+    "published": "",
+    "excerpt": "Oil prices jumped following a report that President ... Front-month Brent crude oil futures, the global benchmark, added 5.7% to trade at $89.14 per barrel by 5:20 a.m. ET. U.S. West Texas Intermediate futures gained 5.7% to trade at $80.74 a barrel."
+   },
+   {
+    "title": "US companies plan 4% price rises in 2027. Why the Fed fears it’s becoming a habit",
+    "url": "https://investinglive.com/central-banks/us-companies-plan-4-price-rises-in-2027-why-the-fed-fears-it-s-becoming-a-habit/",
+    "source": "investinglive.com",
+    "published": "",
+    "excerpt": "US companies plan to raise prices by about 4% in 2027, matching this year's increase. That helps to explain a growing worry at the Federal Reserve: after years of rising costs, putting prices up may be turning into a habit. The 4% figure is the median from a survey of 488 finance chiefs by Duke University and the Federal Reserve Banks of Richmond and Atlanta. The Fed's inflation target is 2%. ... Minutes of the December meeting, released on Wednesday, said many officials feared that high inflation may be becoming entrenched, meaning hard to get rid of. They pointed to a shift in the way companies set prices. The wording matters. In October, only some officials raised the concern, and they described it as a risk. By December it was many, and it sounded less like a possibility and more like something already under way. ... The original shock can then fade while prices carry on rising. Officials noted that companies have become more confident that shoppers will accept increases. ... A few officials said shoppers' sensitivity to prices was still an important limit, especially for businesses serving lower and middle-income"
+   },
+   {
+    "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+    "url": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-detail-debate-over-110136021.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "WASHINGTON, Dec 30 (Reuters) - Nearly all US Federal Reserve officials at the central bank's December 8-9 meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough ‌to weigh on demand, according to minutes of the two-day session. The Fed unanimously approved a quarter-point policy rate increase to a 4.00-4.25% range at its ‌last meeting of the year, with new economic projections showing officials split between the likely need for two or three more similar rate increases in coming months. \"Almost all participants judged that further increases in ​the target range for the federal funds rate would likely be appropriate under their baseline outlooks,\" the minutes said, reflecting a developing consensus among US policymakers that inflation was increasingly due to the strength of the economy, particularly the massive business investment in artificial intelligence technology, and less the result of passing oil or tariff shocks. \"A couple\" participants at the meeting, the minutes said, were ready to move in more than quarter-point increments \"if inflation failed to show convincing progress toward 2%.\" ... The most recent employment data has shown weak jobs growth - firms actually shed 6,000 jobs in November - but the unemployment rate has remained low due to limited growth in the number of people looking for work. The situation has complicated the Fed's analysis of the labor market, but with ​the ​jobless rate remaining around 4% officials have focused on inflation as the greater risk. Prices have been ​increasing at a rate well above the Fed's 2% target, with ‌the Personal Consumption Expenditures price index, excluding volatile food and energy prices, rising at a 3.4% annual rate as of November. \"Most participants assessed that progress on lowering inflation toward the Committee's 2% goal had stalled,\" the minutes said. While Fed rate hikes this year were tightening financial conditions, monetary balance was at this point \"not restraining aggregate demand.\" \"Price pressures had remained persistent, and several participants also noted that recent price pressures had become more widespread across sectors.\""
+   },
+   {
+    "title": "U.S. Inflation Accelerated Through November as Energy Costs Rose | EconoTimes",
+    "url": "https://econotimes.com/U-S-Inflation-Accelerated-Through-November-as-Energy-Costs-Rose-1791141",
+    "source": "econotimes.com",
+    "published": "",
+    "excerpt": "U.S. inflation accelerated between January and November 2026, leaving households facing higher food and fuel costs as disruptions to oil shipments during the Iran war contributed to pressure on energy prices. The consumer price index rose 3.7% in the 12 months through November, up from the 2.4% annual rate recorded in January, the Bureau of Labor Statistics (BLS) reported. Energy prices increased 13.9% over the year through November, including a 22.2% rise for gasoline. The monthly figures showed some relief at the pump. After seasonal adjustment, gasoline prices dropped 8.6% from October to November, while the overall index fell 0.1%. Food cost 3.4% more than a year earlier, and airline fares climbed 29.7%. Prices for used cars and trucks declined 4.9% over the same period. Excluding food and energy, the index rose 2.9% over 12 months and 0.2% from October, with the monthly figure seasonally adjusted."
+   },
+   {
+    "title": "U.S. Economy Enters 2027 Amidst AI Investment Growth and Geopolitical Inflation Risks",
+    "url": "https://thefinance.co.kr/en/economy/story/2026/12/n-6951",
+    "source": "thefinance.co.kr",
+    "published": "",
+    "excerpt": "Consumer activity showed significant strength during the late-2026 holiday season, marking the ... Data from payment providers Mastercard (MA) and Visa (V) indicated that holiday spending increased by an average of 5.4% between November 1 and December 20."
+   }
+  ],
+  "text": "[1] Inflation trended higher in 2026 as a price shock hit consumers at the pump | Fox Business (foxbusiness.com)\nFood prices were up 3.4% year over year as of November. That category featured a gap between the food at home index, which was 3.1%, and the food away from home index, which was up 3.9% from a year ago. Housing costs also rose 3.7% on an annual basis\n\n[2] Traders expect three Fed rate hikes by June as inflation risks rise By Reuters (investing.com)\nDec 31 (Reuters) - Federal Reserve policymakers are poised to accelerate their fight against inflation, traders bet on Thursday, with three quarter-point interest-rate hikes likely in the first half of the new year. A 7% oil price surge on the final day of 2026, following talks among US President Donald Trump’s top security advisers to consider next steps on Iran, sent Fed rate futures lower. Traders now expect rate hikes in January and March, with a third in June increasingly likely. Financial market bets on Fed policy are far from certain. A year ago, rate futures signaled a strong …\n\n[3] 2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices | Seeking Alpha (seekingalpha.com)\nDec 31, 2026, 1:19 PM ET By: Liz ... Here are takeaways from 2026's economy: - Inflation rates stayed high, leading the Federal Reserve to hike rates twice. - The price of gasoline rose from a year ago, reflecting the disruption from the war in Iran.\n\n[4] At-home alcohol prices dropped 0.7% in 2026, grocery prices continue to climb | Fox News (foxnews.com)\nGrocery prices rose 3.1% over the year through November, including a 0.6% increase that month. Overall food prices climbed 3.4%, while the broader Consumer Price Index rose 3.7%. ... And while these figures measure average price changes, shoppers may see\n\n[5] Markets slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 (apnews.com)\nOil prices rose sharply on a report by The New York Times that Trump administration ... Brent crude, the international standard, climbed 7.1% to settle at $90.33 a barrel. That is far from the $60 per barrel that was the norm last year at this time.\n\n[6] Wall Street's last test of 2026 (cnbc.com)\nOil prices jumped following a report that President ... Front-month Brent crude oil futures, the global benchmark, added 5.7% to trade at $89.14 per barrel by 5:20 a.m. ET. U.S. West Texas Intermediate futures gained 5.7% to trade at $80.74 a barrel.\n\n[7] US companies plan 4% price rises in 2027. Why the Fed fears it’s becoming a habit (investinglive.com)\nUS companies plan to raise prices by about 4% in 2027, matching this year's increase. That helps to explain a growing worry at the Federal Reserve: after years of rising costs, putting prices up may be turning into a habit. The 4% figure is the median from a survey of 488 finance chiefs by Duke University and the Federal Reserve Banks of Richmond and Atlanta. The Fed's inflation target is 2%. ... Minutes of the December meeting, released on Wednesday, said many officials feared that high inflation may be becoming entrenched, meaning hard to get rid of. They pointed to a shift in the way …\n\n[8] Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern (finance.yahoo.com)\nWASHINGTON, Dec 30 (Reuters) - Nearly all US Federal Reserve officials at the central bank's December 8-9 meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough ‌to weigh on demand, according to minutes of the two-day session. The Fed unanimously approved a quarter-point policy rate increase to a 4.00-4.25% range at its ‌last meeting of the year, with new economic projections showing officials split between the likely need for two or three more similar rate increases in coming …\n\n[9] U.S. Inflation Accelerated Through November as Energy Costs Rose | EconoTimes (econotimes.com)\nU.S. inflation accelerated between January and November 2026, leaving households facing higher food and fuel costs as disruptions to oil shipments during the Iran war contributed to pressure on energy prices. The consumer price index rose 3.7% in the 12 months through November, up from the 2.4% annual rate recorded in January, the Bureau of Labor Statistics (BLS) reported. Energy prices increased 13.9% over the year through November, including a 22.2% rise for gasoline. The monthly figures showed some relief at the pump. After seasonal adjustment, gasoline prices dropped 8.6% from October to …\n\n[10] U.S. Economy Enters 2027 Amidst AI Investment Growth and Geopolitical Inflation Risks (thefinance.co.kr)\nConsumer activity showed significant strength during the late-2026 holiday season, marking the ... Data from payment providers Mastercard (MA) and Visa (V) indicated that holiday spending increased by an average of 5.4% between November 1 and December 20.",
+  "hash": "492fd55d998adc2440513edbe1087c2614957abd579d4b6adebadb65cf8621d2",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news December 31, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2027-01-01T01:05:16+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2026/12/31",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "President Trump on Thursday directed the Justice Department to revive enforcement of a largely dormant Red Scare-era law against people and organizations with alleged ties to Cuba's communist government. Why it matters: Trump is using the response to his"
+   },
+   {
+    "title": "White House lawyer seeks to rewrite panel rules to keep Trump’s projects moving - The Washington Post",
+    "url": "https://www.washingtonpost.com/politics/2026/12/31/white-house-lawyer-seeks-rewrite-panel-rules-keep-trumps-projects-moving/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Waltz’s and Bruce’s departures still leave three Senate-confirmed ambassador-level officials left at the mission. The administration had been leaning toward appointing one of them to serve in an interim role rather than dispatching someone from Washington."
+   },
+   {
+    "title": "Trump signed 175 bills into law this week. Here are 7 that matter",
+    "url": "https://thehill.com/homenews/administration/6310291-trump-signs-laws-end-congress/",
+    "source": "thehill.com",
+    "published": "",
+    "excerpt": "President Trump capped off a productive end to the 119th Congress by signing 175 bills into law, many of them bipartisan, in the final days of 2026. The new laws include an extension of U.S. spy powers, bans on certain types of prediction market bets, an acceleration of arms ... ## Extending foreign surveillance powers Lawmakers in both parties wanted to extend the government’s powers to pursue warrantless surveillance on foreigners abroad under Section 702 of the Foreign Intelligence Surveillance Act (FISA) but were unable to reach a deal for most of the year. But the bipartisan compromise reached earlier this month only extends FISA 702 until June, as Democrats hope they can reform the law by requiring warrants. Democrats extracted a key concession from Republicans during the FISA negotiating process, as the GOP needed minority support given opposition from far-right members of the caucus. The new law will now require the administration to disclose information about its Judgment Fund, an account used to pay out settlements, which Democrats have criticized for making payments to Trump’s allies."
+   },
+   {
+    "title": "Trump's allies hold New Year's Eve session to rush president's projects",
+    "url": "https://www.washingtonpost.com/politics/2026/12/31/trumps-allies-holding-new-years-eve-session-rush-presidents-projects/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "President Donald Trump’s deputies on Thursday convened an extraordinary hearing intended to expedite some of his most controversial construction projects as they race to put Trump’s stamp on the nation’s capital before the arrival of a Democratic-controlled Congress can derail their plans. The National Capital Planning Commission, which reviews federal construction projects in the District,** **gathered for a special New Year’s Eve meeting. The panel is set to vote on four of the administration’s projects in a marathon** **meeting that could stretch through the weekend. The commission approved the first of those projects, Trump’s plans to overhaul East Potomac Park’s"
+   },
+   {
+    "title": "New US Congress sets Trump on collision course with Democrats | AFP.com",
+    "url": "https://www.afp.com/en/new-us-congress-sets-trump-collision-course-democrats",
+    "source": "afp.com",
+    "published": "",
+    "excerpt": "US President Donald Trump faces the first sustained check on his power since returning to office when Democrats take control of Congress on Sunday, promising two years of bruising showdowns over his foreign conflicts, domestic agenda and alleged corruption. The opening of the 120th Congress will also mark a historic milestone, with Hakeem Jeffries, a 56-year-old New Yorker, poised to be elected the first Black speaker of the House of Representatives -- second in line to the presidency. His party's sweeping midterm victory delivered a 260-175 majority in the House and a 56-44 advantage in the Senate, leaving Trump facing hostile majorities in both chambers for the remainder of his presidency. The courts have occasionally checked Trump's policies, but his Republican allies in Congress have rarely done so. A notable exception came this month, when they joined Democrats in overriding his veto of a bill to force the release of more files on sex offender Jeffrey Epstein. - War powers vote - The first confrontation is already taking shape over Monday's US airstrikes on Cuba, which Democrats condemned as unauthorized and a potential prelude to another war alongside Washington's prolonged conflict with Iran. Jeffries has promised a vote next week to restrict further military action, with US media reporting it could come as early as Tuesday. \"The House can and will take action to stop the reckless and costly military adventurism,\" he said. But any binding legislation curbing Trump's military powers could face a presidential veto, requiring substantial Republican support to override. - 'Lawyer up' - The most immediate change may come in congressional oversight, after two years in which Republicans largely avoided investigating the administration's most controversial decisions. Democrats will take over powerful committees that can summon officials, demand documents and launch inquiries. Likely targets include potential conflicts of interest in the Trump family's business and cryptocurrency dealings, immigration enforcement, the handling of the Epstein files and the conflicts in Iran and Cuba. Incoming House Oversight Committee chairman Robert Garcia offered a terse warning after the election: \"LAWYER UP.\" Jeffries has promised to \"hold the crooks accountable,\" insisting the investigations would be pursued \"not for partisan reasons, but for patriotic ones.\" He has neither committed to nor ruled out what would be a third impeachment of Trump, although the Cuba strikes have revived calls for one from within his party. Control of the Senate will also allow Democrats to block Trump's nominees for senior administration posts and judgeships, including any Supreme Court vacancy. ... But Democrats face pressure to prove they can do more than investigate. Jeffries and incoming Senate majority leader Chuck Schumer have promised a rapid push to lower household costs, including by reversing health care cuts and challenging Trump's tariffs. They also want to ban stock trading by lawmakers. \"We'll open the Congress with simple, impactful bills that can pass both chambers quickly,\" Schumer said. Turning those bills into law will be harder. Most legislation needs 60 votes to advance in the 100-member Senate, leaving Democrats four short even if they stay united, and Trump can veto whatever gets through. Their first real leverage may come on March 19, when temporary funding for much of the government expires, giving Democrats an opening to demand concessions from the White House."
+   },
+   {
+    "title": "Trump signs landmark aviation safety bill into law - The Washington Post",
+    "url": "https://www.washingtonpost.com/nation/2026/12/31/trump-signs-landmark-aviation-safety-bill-into-law/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "December 31, 2026 ... President Donald Trump signed a new aviation safety bill into law, Transportation Secretary Sean P. Duffy said Thursday, nearly two years after the deadly 2025 collision near Reagan National Airport that prompted the legislation."
+   },
+   {
+    "title": "Morning News Brief - The Center Voter",
+    "url": "https://centervoter.com/p/morning-news-brief-285",
+    "source": "centervoter.com",
+    "published": "",
+    "excerpt": "The Justice Department on Wednesday sued California, Gov. Gavin Newsom and Attorney General Rob Bonta to block six new state laws ... The complaint argues the laws violate the Supremacy Clause of the Constitution by directly regulating federal officers."
+   },
+   {
+    "title": "United States News, 31 December 2026: Daily Briefing | Mundi Fact",
+    "url": "https://mundifact.com/briefing/united-states/2026-12-31",
+    "source": "mundifact.com",
+    "published": "",
+    "excerpt": "- A CIA assessment reported by CNN concluded that Cuban-made drones could not ... Written by AI from the reports linked here and checked automatically against them. No person has reviewed it, so it can contain mistakes: the reports are the reference."
+   },
+   {
+    "title": "What to know to start your day - The Washington Post",
+    "url": "https://www.washingtonpost.com/the-seven/2026/12/31/what-know-start-your-day/",
+    "source": "washingtonpost.com",
+    "published": "",
+    "excerpt": "Today at 6:31 a.m. ... By Jamie Ross Good morning. It’s Thursday, Dec. 31, and I wish the very best of luck to anyone attending this 69-hour New Year’s Eve party in Brooklyn. Please stay hydrated and perhaps consider a tactical nap. We’re looking"
+   },
+   {
+    "title": "Just the News Headlines: AR Gov. Signs Near-Total Abortion Ban, HUD Sec Chosen, Voter Rules | Just The News",
+    "url": "https://justthenews.com/video/just-news-headlines-ar-gov-signs-near-total-abortion-ban-hud-sec-chosen-voter-rules",
+    "source": "justthenews.com",
+    "published": "",
+    "excerpt": "Signs Near-Total Abortion Ban, ... Updated: December 31, 2026 - 7:10pm Senate Confirms Rep. Marcia Fudge to Serve as HUD Secretary, Arkansas Governor Signs Into Law Near-Total Abortion Ban, New Hud Secretary selected, Election Security Rules Relaxed"
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\nPresident Trump on Thursday directed the Justice Department to revive enforcement of a largely dormant Red Scare-era law against people and organizations with alleged ties to Cuba's communist government. Why it matters: Trump is using the response to his\n\n[2] White House lawyer seeks to rewrite panel rules to keep Trump’s projects moving - The Washington Post (washingtonpost.com)\nWaltz’s and Bruce’s departures still leave three Senate-confirmed ambassador-level officials left at the mission. The administration had been leaning toward appointing one of them to serve in an interim role rather than dispatching someone from Washington.\n\n[3] Trump signed 175 bills into law this week. Here are 7 that matter (thehill.com)\nPresident Trump capped off a productive end to the 119th Congress by signing 175 bills into law, many of them bipartisan, in the final days of 2026. The new laws include an extension of U.S. spy powers, bans on certain types of prediction market bets, an acceleration of arms ... ## Extending foreign surveillance powers Lawmakers in both parties wanted to extend the government’s powers to pursue warrantless surveillance on foreigners abroad under Section 702 of the Foreign Intelligence Surveillance Act (FISA) but were unable to reach a deal for most of the year. But the bipartisan compromise …\n\n[4] Trump's allies hold New Year's Eve session to rush president's projects (washingtonpost.com)\nPresident Donald Trump’s deputies on Thursday convened an extraordinary hearing intended to expedite some of his most controversial construction projects as they race to put Trump’s stamp on the nation’s capital before the arrival of a Democratic-controlled Congress can derail their plans. The National Capital Planning Commission, which reviews federal construction projects in the District,** **gathered for a special New Year’s Eve meeting. The panel is set to vote on four of the administration’s projects in a marathon** **meeting that could stretch through the weekend. The commission …\n\n[5] New US Congress sets Trump on collision course with Democrats | AFP.com (afp.com)\nUS President Donald Trump faces the first sustained check on his power since returning to office when Democrats take control of Congress on Sunday, promising two years of bruising showdowns over his foreign conflicts, domestic agenda and alleged corruption. The opening of the 120th Congress will also mark a historic milestone, with Hakeem Jeffries, a 56-year-old New Yorker, poised to be elected the first Black speaker of the House of Representatives -- second in line to the presidency. His party's sweeping midterm victory delivered a 260-175 majority in the House and a 56-44 advantage in the …\n\n[6] Trump signs landmark aviation safety bill into law - The Washington Post (washingtonpost.com)\nDecember 31, 2026 ... President Donald Trump signed a new aviation safety bill into law, Transportation Secretary Sean P. Duffy said Thursday, nearly two years after the deadly 2025 collision near Reagan National Airport that prompted the legislation.\n\n[7] Morning News Brief - The Center Voter (centervoter.com)\nThe Justice Department on Wednesday sued California, Gov. Gavin Newsom and Attorney General Rob Bonta to block six new state laws ... The complaint argues the laws violate the Supremacy Clause of the Constitution by directly regulating federal officers.\n\n[8] United States News, 31 December 2026: Daily Briefing | Mundi Fact (mundifact.com)\n- A CIA assessment reported by CNN concluded that Cuban-made drones could not ... Written by AI from the reports linked here and checked automatically against them. No person has reviewed it, so it can contain mistakes: the reports are the reference.\n\n[9] What to know to start your day - The Washington Post (washingtonpost.com)\nToday at 6:31 a.m. ... By Jamie Ross Good morning. It’s Thursday, Dec. 31, and I wish the very best of luck to anyone attending this 69-hour New Year’s Eve party in Brooklyn. Please stay hydrated and perhaps consider a tactical nap. We’re looking\n\n[10] Just the News Headlines: AR Gov. Signs Near-Total Abortion Ban, HUD Sec Chosen, Voter Rules | Just The News (justthenews.com)\nSigns Near-Total Abortion Ban, ... Updated: December 31, 2026 - 7:10pm Senate Confirms Rep. Marcia Fudge to Serve as HUD Secretary, Arkansas Governor Signs Into Law Near-Total Abortion Ban, New Hud Secretary selected, Election Security Rules Relaxed",
+  "hash": "5ee580f426b85f2f752936a8221c04ae4924a89e673c06f3f3ee86b1116b8d58",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities December 31, 2026",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2027-01-01T01:05:30+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "12-31-2026 Daily Edition",
+    "url": "https://www.hollywoodreporter.com/dailyedition/31-12-2026/1236787734/",
+    "source": "hollywoodreporter.com",
+    "published": "",
+    "excerpt": "## ‘Dune: Part Three’ Hits $400M Globally at Faster Pace Than Second Movie Timothée Chalamet, Zendaya and Jason Momoa lead the Warner Bros. release that has earned $180 million domestically in its first 13 days. ... Denis Villeneuve‘s final installment in his Dune trilogy has crossed $400 million at the global box office in the 13 days following its domestic release on Dec. 18. Warner Bros. and Legendary‘s Dune: Part Three has collected $180 million domestically and $405 million worldwide as of Tuesday. The film reached the $400 million threshold two days faster than 2024’s Dune: Part Two, which had grossed $389.5 million globally at this point in its run. That first sequel went on to tally $714 million worldwide in its initial run, and won two Oscars. Villeneuve’s film trilogy kicked off with 2021’s Dune, which notched a global cume of $422 million despite being released on HBO Max on the same day that it launched theatrically. Dune: Part Three has grossed $130.5 million from Imax screens worldwide and became the fastest in the franchise to cross $100 million from the format. The movie has already registered $27 million in Imax presales for January and will continue to play on most Imax screens worldwide until the release of Paramount’s Children of Blood and Bone on Jan. 15. Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh and Robert Pattinson lead the star-studded Dune: Part Three cast."
+   },
+   {
+    "title": "AP Entertainment SummaryBrief at 5:23 p.m. EST | Features | rutlandherald.com",
+    "url": "https://www.rutlandherald.com/features/ap-entertainment/ap-entertainment-summarybrief-at-5-23-p-m-est/article_b2d62d34-7999-59ba-9f14-4a87d752b8a6.html",
+    "source": "rutlandherald.com",
+    "published": "",
+    "excerpt": "- AP - Dec 31, 2026 - Dec 31, 2026 Updated 1 hr ago Rapsody chose to control her own destiny, and was rewarded with a Grammy nomination NEW YORK (AP) — Rapsody embraced creative freedom, leading to a Grammy best rap album nomination for “God Gotta Afro & Gold Hoops.” Encouraged by her producer Denaun Porter, she experimented with her first solo singing song and broadened her sound. With features from the legendary George Clinton and Malice from Clipse, the album's roots lie in a trip to Ghana. She then recorded the first four tracks in Johannesburg. No song from the album reached the Billboard Hot 100, indicating her nomination is a result of her admiration within the industry. She says a win with the title “God Gotta Afro” would be “beautiful and powerful.” Lana Del Rey announces two new albums, 'Stove' and 'You've Got a Friend' NEW YORK (AP) — Lana Del Rey has announced two new albums, “Stove” and “You've Got a Friend.” Both are set to release on April 16, with pre-orders starting January 14. “Stove” includes 16 tracks, featuring songs like “Henry, Come On” and “Bluebird.” The track “White Feather Hawk Tail Deer Hunter” is a witchy love ballad with old Hollywood-style orchestral production. Del Rey has been teasing new material in the years since her last album, 2023's “Did You Know That There’s a Tunnel Under Ocean Blvd.” She initially planned a country album titled “Lasso,” but it evolved into “Stove.” Now fans can finally look forward to the new releases. 'Dune: Part Three' premieres in China after advance screenings canceled over Dalai Lama inspiration BEIJING (AP) — Moviegoers in China are flocking to see \"Dune: Part Three,\" which premiered Thursday as scheduled despite earlier concerns over its release. The film's advance screenings in China were canceled after the costume designer mentioned that an outfit worn by Timothée Chalamet was inspired by the Dalai Lama. This sparked controversy, as the Dalai Lama is a sensitive figure in China whom the government deems a separatist. Films in China must pass through the China Film Administration, which can deny releases or request changes. Fans expressed relief that the film was shown as planned. Ex-girlfriend of rapper Future files lawsuit accusing him of rape and assault LOS ANGELES (AP) — An ex-girlfriend of rapper Future has filed a lawsuit accusing him of raping and assaulting her over several years, including when she was pregnant with his child. The lawsuit was filed last week in Los Angeles County Superior Court. Future's legal name is Nayvadius DeMun Wilburn. The lawsuit says he raped her at two Los Angeles hotels in 2018 and 2021 and at his home in 2016. No attorney was listed for Future and attempts to reach his agent and music manager were not immediately successful. The pair had been dating on and off between 2011 and 2024. Powerful storm forces unprecedented postponement of California’s Rose Parade ... Nigeria police launch manhunt for Afrobeats star after 3 die in concert unrest LAGOS, Nigeria (AP) — Nigerian police have opened an investigation into the deaths of three people during unrest at a concert after Afrobeats star Seyi Vibez failed to appear. A manhunt is underway for the artist, who was set to headline a concert in Lagos on Tuesday. Violent unrest broke out among fans after the artist did not show. Police said three people died and five others were seriously injured. The concert organizer has been arrested. Concertgoers say performers are often late, leaving fans waiting for hours. Lagos has"
+   },
+   {
+    "title": "Entertainment News, Music & TV News, Movies, Celebrity Gossip – RTTNews",
+    "url": "https://www.rttnews.com/content/entertainment.aspx",
+    "source": "rttnews.com",
+    "published": "",
+    "excerpt": "Mariah ... December 31, 2026 18:04 ET Olivia Rodrigo has made history on Billboard's Hot Rock & Alternative Songs and Hot Alternative Songs charts, as her holiday track \"Take Me Home (4 Christmas)\" becomes the first Christmas song to top both rankings."
+   },
+   {
+    "title": "December 31, 2026 | News Headlines | Page Six",
+    "url": "https://pagesix.com/2026/12/31/",
+    "source": "pagesix.com",
+    "published": "",
+    "excerpt": "### Kim Kardashian’s Skims sued over claims push-up bra caused agonizing burns December 31, 2026 | ... ### Kiefer Sutherland hit with battery, assault charges over Uber driver clash — and faces time in jail if found guilty December 31, 2026 | 6:14pm"
+   },
+   {
+    "title": "Best of 2026: the year in film, TV, music and pop culture | The Close Up | Culture | The Guardian",
+    "url": "https://www.theguardian.com/culture/audio/2026/dec/31/best-of-2026-the-year-in-film-tv-music-and-pop-culture-the-close-up",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Guardian critics and editors share their favourite moments, from Bad Bunny at the Super Bowl and Paul Thomas Anderson’s big night at the Oscars to The Pitt and the return of Rivals. Plus: Madonna’s comeback, Taylor Swift v Vanity Fair, and Robert Pattinson"
+   },
+   {
+    "title": "Entertainment news · 31 December 2026 · Persook",
+    "url": "https://persook.com/news/entertainment/2026-12-31",
+    "source": "persook.com",
+    "published": "",
+    "excerpt": "- ## HBO's Harry Potter series debuts to record 46.8 million viewers Skydance says the premiere of HBO's Harry Potter and the Philosopher's Stone drew 46.8 million global viewers in its first three days. The company says that is an HBO premiere record."
+   },
+   {
+    "title": "Entertainment News, December 31, 2026",
+    "url": "https://www.aceshowbiz.com/news/detail/2026-12-31.html",
+    "source": "aceshowbiz.com",
+    "published": "",
+    "excerpt": "### Marvel Unveils 4DX Doom Mode to Spotlight Doctor Doom’s Power in Theaters - Thu Dec 31, 2026, 3:46 PM GMT Doctor Doom gets a 4DX Doom Mode in Avengers: Doomsday, with seat motion, wind, fog, heat, and scent designed to make his power felt. ... ##"
+   },
+   {
+    "title": "December 31, 2026 | News Headlines | Decider",
+    "url": "https://decider.com/2026/12/31/",
+    "source": "decider.com",
+    "published": "",
+    "excerpt": "### What's ... ### HBO recasts Ginny Weasley for ‘Harry Potter’ Season 2 in shocking move: Why is Gracie Cochrane leaving? By Alex Vena • Dec. 31, 2026, 10:53 a.m. ET Bonnie Hill is stepping into the role of Ginny Weasley in Harry Potter Season 2."
+   },
+   {
+    "title": "",
+    "url": "http://feeds.latimes.com/latimes/entertainment/",
+    "source": "feeds.latimes.com",
+    "published": "",
+    "excerpt": "'The Rockford Files' and 'Baywatch' are back. One revival makes a stronger case for itself Robert Lloyd Thu, 31 Dec 2026 11:00:00 GMT ... Gnarly 'Werwulf' scenes cause some moviegoers to walk out Andrea Flores Thu, 31 Dec 2026 01:26:46 GMT ... https://"
+   },
+   {
+    "title": "ENT Live Updates (Dec 31): King Crosses 400Cr Worldwide; Deepak Tijori Announces Second Marriage To Mandeep - Filmibeat",
+    "url": "https://www.filmibeat.com/bollywood/news/2026/ent-live-updates-dec-31-king-crosses-400cr-worldwide-deepak-tijori-announces-second-marriage-to-542787.html",
+    "source": "filmibeat.com",
+    "published": "",
+    "excerpt": "To begin with, King, starring Shah Rukh Khan, Suhana Khan and Deepika Padukone in the lead, has crossed Rs 400cr worldwide in its week 1 of release On the other hand, Deepak Tijori has announced his second marriage to yoga instructor Mandeep Kaur Sandhu"
+   }
+  ],
+  "text": "[1] 12-31-2026 Daily Edition (hollywoodreporter.com)\n## ‘Dune: Part Three’ Hits $400M Globally at Faster Pace Than Second Movie Timothée Chalamet, Zendaya and Jason Momoa lead the Warner Bros. release that has earned $180 million domestically in its first 13 days. ... Denis Villeneuve‘s final installment in his Dune trilogy has crossed $400 million at the global box office in the 13 days following its domestic release on Dec. 18. Warner Bros. and Legendary‘s Dune: Part Three has collected $180 million domestically and $405 million worldwide as of Tuesday. The film reached the $400 million threshold two days faster than 2024’s Dune: Part Two, …\n\n[2] AP Entertainment SummaryBrief at 5:23 p.m. EST | Features | rutlandherald.com (rutlandherald.com)\n- AP - Dec 31, 2026 - Dec 31, 2026 Updated 1 hr ago Rapsody chose to control her own destiny, and was rewarded with a Grammy nomination NEW YORK (AP) — Rapsody embraced creative freedom, leading to a Grammy best rap album nomination for “God Gotta Afro & Gold Hoops.” Encouraged by her producer Denaun Porter, she experimented with her first solo singing song and broadened her sound. With features from the legendary George Clinton and Malice from Clipse, the album's roots lie in a trip to Ghana. She then recorded the first four tracks in Johannesburg. No song from the album reached the …\n\n[3] Entertainment News, Music & TV News, Movies, Celebrity Gossip – RTTNews (rttnews.com)\nMariah ... December 31, 2026 18:04 ET Olivia Rodrigo has made history on Billboard's Hot Rock & Alternative Songs and Hot Alternative Songs charts, as her holiday track \"Take Me Home (4 Christmas)\" becomes the first Christmas song to top both rankings.\n\n[4] December 31, 2026 | News Headlines | Page Six (pagesix.com)\n### Kim Kardashian’s Skims sued over claims push-up bra caused agonizing burns December 31, 2026 | ... ### Kiefer Sutherland hit with battery, assault charges over Uber driver clash — and faces time in jail if found guilty December 31, 2026 | 6:14pm\n\n[5] Best of 2026: the year in film, TV, music and pop culture | The Close Up | Culture | The Guardian (theguardian.com)\nGuardian critics and editors share their favourite moments, from Bad Bunny at the Super Bowl and Paul Thomas Anderson’s big night at the Oscars to The Pitt and the return of Rivals. Plus: Madonna’s comeback, Taylor Swift v Vanity Fair, and Robert Pattinson\n\n[6] Entertainment news · 31 December 2026 · Persook (persook.com)\n- ## HBO's Harry Potter series debuts to record 46.8 million viewers Skydance says the premiere of HBO's Harry Potter and the Philosopher's Stone drew 46.8 million global viewers in its first three days. The company says that is an HBO premiere record.\n\n[7] Entertainment News, December 31, 2026 (aceshowbiz.com)\n### Marvel Unveils 4DX Doom Mode to Spotlight Doctor Doom’s Power in Theaters - Thu Dec 31, 2026, 3:46 PM GMT Doctor Doom gets a 4DX Doom Mode in Avengers: Doomsday, with seat motion, wind, fog, heat, and scent designed to make his power felt. ... ##\n\n[8] December 31, 2026 | News Headlines | Decider (decider.com)\n### What's ... ### HBO recasts Ginny Weasley for ‘Harry Potter’ Season 2 in shocking move: Why is Gracie Cochrane leaving? By Alex Vena • Dec. 31, 2026, 10:53 a.m. ET Bonnie Hill is stepping into the role of Ginny Weasley in Harry Potter Season 2.\n\n[9]  (feeds.latimes.com)\n'The Rockford Files' and 'Baywatch' are back. One revival makes a stronger case for itself Robert Lloyd Thu, 31 Dec 2026 11:00:00 GMT ... Gnarly 'Werwulf' scenes cause some moviegoers to walk out Andrea Flores Thu, 31 Dec 2026 01:26:46 GMT ... https://\n\n[10] ENT Live Updates (Dec 31): King Crosses 400Cr Worldwide; Deepak Tijori Announces Second Marriage To Mandeep - Filmibeat (filmibeat.com)\nTo begin with, King, starring Shah Rukh Khan, Suhana Khan and Deepika Padukone in the lead, has crossed Rs 400cr worldwide in its week 1 of release On the other hand, Deepak Tijori has announced his second marriage to yoga instructor Mandeep Kaur Sandhu",
+  "hash": "9a52f2850a2d7350631561ecf345ada0bb17d140067bcb54e7b24a3a04ef0691",
+  "notes": []
+ }
+}
