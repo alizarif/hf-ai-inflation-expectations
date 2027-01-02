@@ -1,0 +1,332 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2027-01-02T09:04:55+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories January 2, 2027",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2027-01-02T09:04:55+00:00",
+  "n_items": 9,
+  "items": [
+   {
+    "title": "Morning Briefing: Jan. 2, 2027",
+    "url": "https://aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070",
+    "source": "aa.com.tr",
+    "published": "",
+    "excerpt": "Anadolu’s recap of top stories from around the globe Ahmet Salih Alacaci 02 January 2027• Update: 02 January 2027 ISTANBUL Here’s a rundown of the major developments to start your Saturday, including the US and Israel launching fresh strikes on Iran, Tehran retaliating with waves of missile attacks, and the expiration of a New Year's ceasefire between Russia and Ukraine. ## TOP STORIES - US, Israel resume large-scale strikes on Iran as Tehran retaliates The US and Israel launched a fresh wave of military strikes across Iran early Saturday, prompting Tehran to retaliate with successive missile attacks against Israel and threatening to further escalate tensions across the Middle East. US President Donald Trump confirmed the operation, accusing Iran of pursuing nuclear weapons and plotting to assassinate senior US officials. Iran closed its airspace and placed hospitals nationwide on alert, while Israel suspended nonessential work, closed schools and banned public gatherings. Trump announced that he would hold a news conference Saturday at his Mar-a-Lago estate in Florida alongside senior military and intelligence officials. - US reportedly prepares for possible further strikes on Cuba The US is positioning military equipment for potential follow-up strikes on Cuba should President Donald Trump authorize further military action, The Wall Street Journal reported, citing US officials. The report came as Washington's efforts to initiate formal negotiations with Havana have reportedly stalled following Monday's US military strikes on the Cuban capital. Cuba condemned the attacks as a violation of international law and subsequently severed diplomatic relations with Washington. - New Year's ceasefire between Russia, Ukraine expires A 48-hour New Year's ceasefire between Russia and Ukraine expired late Friday, with both sides accusing each other of thousands of violations. The truce was the second of three holiday ceasefires announced following US diplomatic efforts. Both Moscow and Kyiv reported an absence of major long-range strikes deep inside their respective territories during the truce. ... - The New Year's Day death toll from Israeli attacks across the Gaza Strip rose to 20, including seven members of a single family, despite a ceasefire in effect since Oct. 10, 2025. - US Democrats vowed to advance binding legislation to end the war against Iran, days before assuming control of both chambers of Congress. ... - The death toll from avalanches in Indian-administered Kashmir rose to 72, with 10 people still missing."
+   },
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2027/01/02",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Saturday's top stories ... ## The road back to war: Inside Trump's decision to strike Iran again ... Updated 2 hours ago - World ## U.S. and Israel launch major strikes against Iran ... ## House Dems plot their first 25 votes back in power"
+   },
+   {
+    "title": "The Hindu Morning Digest: January 2, 2027 - The Hindu",
+    "url": "https://www.thehindu.com/news/morning-digest-january-2-2027/article71881291.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "#### Gurez avalanche toll touches 72; rescue operations stepped up A day after 31 bodies were recovered from an avalanche-hit village in the Gurez Valley of Jammu & Kashmir’s Bandipora district, 41 people were found dead at multiple locations across the region on Friday (January 1, 2027), taking the death toll to 72; 10 people remain untraced. Two bodies, one from Ladakh’s Drass and another from Kashmir’s Ganderbal district, were recovered from snow debris."
+   },
+   {
+    "title": "News 2 January 2027 - Archive Euronews",
+    "url": "https://www.euronews.com/2027/01/02",
+    "source": "euronews.com",
+    "published": "",
+    "excerpt": "- Colombia 31 killed in Colombian military strike on drug-trafficking group Colombian President Abelardo De La Espriella has pledged to crack down on drug traffickers since taking office in August and has received the backing of US President Donald Trump."
+   },
+   {
+    "title": "The news on Saturday, 2 January 2027 — Principia",
+    "url": "https://principia.news/e/2027-01-02",
+    "source": "principia.news",
+    "published": "",
+    "excerpt": "## Global - US and Israel launch new strikes on Iran; Tehran fires missiles in response The US and Israel struck Iran again, reportedly using the 'mother of all bombs' and targeting the supreme leader, as Iran fired missiles at Israel and Gulf states. - Cuba says bombed sites made defensive drones as Trump renews threats Havana acknowledged making 'defensive' drones at sites struck by the US, while Trump keeps all options on the table and Cuba warns of another attack. - Avalanches kill at least 72 in Indian Kashmir At least 72 people died in the deadliest avalanches in two decades. - Ukraine and Russia accuse each other of breaking New Year truce Moscow and Kyiv traded accusations of thousands of violations of a fragile New Year ceasefire, with six civilians reported killed. - Israeli strikes kill at least 18 in Gaza on New Year's Day Israeli attacks across Gaza killed between 14 and 20 Palestinians, including children, at the start of 2027, medics and witnesses said. - At least 25 migrants die off Tunisia after boat hits abandoned platform A migrant boat tragedy off the Tunisian coast left at least 25 dead. - DR Congo and rebels agree month-long truce to let aid reach civilians Kinshasa and the rebel coalition agreed a one-month truce. - Greece bans social media for under-15s Greece formally prohibited under-15s from using social media. - Pope Leo XIV calls for peace, warning against 'worship of power' Pope Leo called for dialogue over conflict, remembered forgotten wars and expressed grief for Christians killed in Mozambique."
+   },
+   {
+    "title": "The Day's Top 10 Stories · January 2nd · Storyflo",
+    "url": "https://www.storyflo.com/story/daily-brief-2027-01-02",
+    "source": "storyflo.com",
+    "published": "",
+    "excerpt": "## China’s Draft AI Law Would Let Beijing Order Dangerous Models Destroyed So, China just ... The big mechanical shift here is that Beijing is explicitly claiming the power to order the destruction or shutdown of a model if it poses an \"extreme risk.\""
+   },
+   {
+    "title": "World headlines, January 2, 2027 | A River of News",
+    "url": "https://ariverofnews.com/world/2027/01/02/",
+    "source": "ariverofnews.com",
+    "published": "",
+    "excerpt": "# World headlines, Saturday, January 2, 2027 211 items. Times are UTC. ... 33 dead in Colombia as military air strike hits traffickers, rebels bomb base South China Morning Post (limited free articles) story ... J&K avalanche: Army steps up rescue"
+   },
+   {
+    "title": "The Daily Edition, Saturday, 2 January 2027 — urgent.news",
+    "url": "https://urgent.news/daily/2027-01-02",
+    "source": "urgent.news",
+    "published": "",
+    "excerpt": "12 ... President Donald Trump cited potential threats of chemical weapons and aerosolized fentanyl as justification for the renewed military operations. The US military confirmed dropping the \"Mother of All Bombs\" on an Iranian island used by the military."
+   },
+   {
+    "title": "Nigerian Newspaper Headlines Today, January 2, 2027",
+    "url": "https://thetrumpet.ng/nigerian-newspaper-headlines-today/",
+    "source": "thetrumpet.ng",
+    "published": "",
+    "excerpt": "## Top headlines today: ... Security Amnesty International Raises Alarm Over New Year Attack on Zamfara Community 2 Jan, 6:55am Amnesty Zamfara attack concerns: gunmen reportedly killed several residents of Tungar Mai Rakumma village on New Year's Day."
+   }
+  ],
+  "text": "[1] Morning Briefing: Jan. 2, 2027 (aa.com.tr)\nAnadolu’s recap of top stories from around the globe Ahmet Salih Alacaci 02 January 2027• Update: 02 January 2027 ISTANBUL Here’s a rundown of the major developments to start your Saturday, including the US and Israel launching fresh strikes on Iran, Tehran retaliating with waves of missile attacks, and the expiration of a New Year's ceasefire between Russia and Ukraine. ## TOP STORIES - US, Israel resume large-scale strikes on Iran as Tehran retaliates The US and Israel launched a fresh wave of military strikes across Iran early Saturday, prompting Tehran to retaliate with successive missile …\n\n[2] Axios (axios.com)\n## Saturday's top stories ... ## The road back to war: Inside Trump's decision to strike Iran again ... Updated 2 hours ago - World ## U.S. and Israel launch major strikes against Iran ... ## House Dems plot their first 25 votes back in power\n\n[3] The Hindu Morning Digest: January 2, 2027 - The Hindu (thehindu.com)\n#### Gurez avalanche toll touches 72; rescue operations stepped up A day after 31 bodies were recovered from an avalanche-hit village in the Gurez Valley of Jammu & Kashmir’s Bandipora district, 41 people were found dead at multiple locations across the region on Friday (January 1, 2027), taking the death toll to 72; 10 people remain untraced. Two bodies, one from Ladakh’s Drass and another from Kashmir’s Ganderbal district, were recovered from snow debris.\n\n[4] News 2 January 2027 - Archive Euronews (euronews.com)\n- Colombia 31 killed in Colombian military strike on drug-trafficking group Colombian President Abelardo De La Espriella has pledged to crack down on drug traffickers since taking office in August and has received the backing of US President Donald Trump.\n\n[5] The news on Saturday, 2 January 2027 — Principia (principia.news)\n## Global - US and Israel launch new strikes on Iran; Tehran fires missiles in response The US and Israel struck Iran again, reportedly using the 'mother of all bombs' and targeting the supreme leader, as Iran fired missiles at Israel and Gulf states. - Cuba says bombed sites made defensive drones as Trump renews threats Havana acknowledged making 'defensive' drones at sites struck by the US, while Trump keeps all options on the table and Cuba warns of another attack. - Avalanches kill at least 72 in Indian Kashmir At least 72 people died in the deadliest avalanches in two decades. - Ukraine …\n\n[6] The Day's Top 10 Stories · January 2nd · Storyflo (storyflo.com)\n## China’s Draft AI Law Would Let Beijing Order Dangerous Models Destroyed So, China just ... The big mechanical shift here is that Beijing is explicitly claiming the power to order the destruction or shutdown of a model if it poses an \"extreme risk.\"\n\n[7] World headlines, January 2, 2027 | A River of News (ariverofnews.com)\n# World headlines, Saturday, January 2, 2027 211 items. Times are UTC. ... 33 dead in Colombia as military air strike hits traffickers, rebels bomb base South China Morning Post (limited free articles) story ... J&K avalanche: Army steps up rescue\n\n[8] The Daily Edition, Saturday, 2 January 2027 — urgent.news (urgent.news)\n12 ... President Donald Trump cited potential threats of chemical weapons and aerosolized fentanyl as justification for the renewed military operations. The US military confirmed dropping the \"Mother of All Bombs\" on an Iranian island used by the military.\n\n[9] Nigerian Newspaper Headlines Today, January 2, 2027 (thetrumpet.ng)\n## Top headlines today: ... Security Amnesty International Raises Alarm Over New Year Attack on Zamfara Community 2 Jan, 6:55am Amnesty Zamfara attack concerns: gunmen reportedly killed several residents of Tungar Mai Rakumma village on New Year's Day.",
+  "hash": "f1cb7b3236c12e94f3f2cf0c3a32931523f9dc46e95c42e14786ace06041fb80",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news January 2, 2027",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2027-01-02T09:05:06+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Oil's rebound exposes inflation pressures, stoking new-year tightening fears | NewDaily",
+    "url": "https://global.newdaily.co.kr/en/article/2027/01/02/2027010250042.html",
+    "source": "global.newdaily.co.kr",
+    "published": "",
+    "excerpt": "NewDaily Jan 2, 2027 15:47 KST English version Jan 2, 2027 ... Renewed U.S. and Israeli airstrikes on Iran are threatening progress in stabilizing inflation in major economies that have relied on falling energy prices. With core inflation in both South Korea and the United States above their central banks' targets, a surge in global oil prices is raising concerns that monetary tightening begun last year could persist, further increasing the burden of high interest rates on households and businesses. According to Reuters on Jan. 2, Brent crude closed the final trading day of 2026 at $90.33 a barrel, up 7.13% from the previous session. West Texas Intermediate crude also rose 5.91% to $80.87. After the airstrikes began, WTI prices climbed nearly another 8% in over-the-counter trading over the weekend. Brent and WTI prices rose 48% and 41%, respectively, in 2026. Although crude supplies from the Middle East have approached prewar levels, global oil inventories have yet to recover. Depending on the scale of Iran's retaliation, the consequences could extend beyond shipping disruptions to higher energy procurement costs across the board, including ocean freight rates and insurance premiums. A bigger concern is that energy prices may lose some of their ability to cushion inflationary pressures. U.S. gasoline prices have fallen about 26%, from $4.47 a gallon at the end of September 2026 to around $3.30 recently. U.S. consumer inflation stood at 3.7% in November 2026. Core consumer inflation, which excludes food and energy, was 2.9%, indicating that underlying price pressures persist. If oil prices rise again, falling energy prices can no longer be counted on to help slow inflation. The outlook has also become more complicated for the Federal Reserve, which raised its benchmark interest rate to a range of 4.00% to 4.25% in December 2026. If high oil prices prove to be a temporary shock, there may be little need for further tightening. But if they feed through to transportation costs and prices for goods and services, uncertainty over the size and timing of rate increases will inevitably grow."
+   },
+   {
+    "title": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns - The Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hikes-likely-in-early-2027-as-oil-surge-fuels-inflation-concerns/articleshow/137217031.cms",
+    "source": "economictimes.indiatimes.com",
+    "published": "",
+    "excerpt": "Subsequently, a surge ... The core Personal Consumption Expenditures (PCE) price index, which excludes volatile food and energy components, increased 3.4% in the 12 months through November, remaining well above the Federal Reserve's 2% inflation target."
+   },
+   {
+    "title": "Range - Inflation came back, and the Fed reversed course",
+    "url": "https://www.range.com/blog/inflation-came-back-and-the-fed-reversed-course",
+    "source": "range.com",
+    "published": "",
+    "excerpt": "Updated January 2, 2027 One of the biggest themes of 2026 was the remarkable resilience of the U.S. economy. Despite a war that sent oil above $130 a barrel, a jump in inflation and two unexpected Fed rate increases, GDP accelerated. Economic strength came at a price: inflation picked up again, and moved even further from the Fed’s 2% target. ## Growth accelerated The economy grew at a 4.3% annual rate in the third quarter, the fastest pace in three years, after nearly stalling at 0.2% at the end of 2025. Manufacturing, which had been shrinking for most of the prior three years, returned to growth in January and has expanded every month since. Unemployment fell to 4.0% in November from 4.5% a year earlier. Three things drove this resilience. Businesses invested heavily, led by spending on AI. Consumers kept spending because the job market stayed firm. And government spending continued to add to growth. ## Inflation changed direction On the flip side, the Fed lost ground in its fight against inflation. Inflation started the year at 2.7% and looked to be on its way to the Fed’s 2% target. It jumped in March when oil prices spiked, peaked at 4.2% in May and was 3.7% in November, the latest reading. Most of that is energy. But strong growth and the spillover of higher energy costs into other prices have also pushed up core inflation, which leaves out food and energy, from 2.6% to 2.9%. ## The Fed went from friend to foe With inflation picking up again and the economy holding firm, the Fed reversed course, flipping from cutting interest rates to increasing them. At the start of the year the Fed had just cut rates three times and projected one more cut in 2026 and another in 2027. Instead, the Fed held rates through the summer, then raised them in September and December. Its latest projections point to two more increases in 2027. Long-term rates are set by the market, not the Fed. They reflect where investors expect inflation to go, future growth expectations and the extra return investors demand for lending money for many years. These also moved higher. The 10-year Treasury yield rose from 4.2% to 5.2%. The 30-year yield rose from 4.9% to 5.6%."
+   },
+   {
+    "title": "Inflation fears push up Treasury yields - Taipei Times",
+    "url": "https://www.taipeitimes.com/News/biz/archives/2027/01/02/2003870473",
+    "source": "taipeitimes.com",
+    "published": "",
+    "excerpt": "US Treasury yields jumped on the final trading day of the year as investors faced off against inflationary concerns, with the 10-year rate ending at its highest level in almost ... All major US government yields rose at least 10 basis points on Thursday amid higher oil prices and fresh copper tariffs from the administration of US President Donald Trump. The rate on 10-year government securities climbed to 5.2 percent, the highest closing level for the final trading day of any year since 1999, according to data compiled by Bloomberg."
+   },
+   {
+    "title": "Brace for sticker shock: US companies plan to jack up prices 4.4% in 2027 — higher than expected. Is your wallet ready?",
+    "url": "https://finance.yahoo.com/economy/policy/articles/brace-sticker-shock-us-companies-131000442.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "About 85% of respondents (1) in The CFO Survey — conducted by Duke University's Fuqua School of Business and the Federal Reserve Banks of Richmond and Atlanta in November — said they experienced energy and fuel-driven cost increases in 2026. And 46.1% of"
+   },
+   {
+    "title": "Fed inflation forecast counts on easing price pressures from the data-center boom - Gems Economy",
+    "url": "https://gemseconomy.com/2027/01/02/fed-inflation-forecast-counts-on-easing-price-pressures-from-the-data-center-boom/",
+    "source": "gemseconomy.com",
+    "published": "",
+    "excerpt": "Officials also raised their median projection for core inflation in 2027 to 2.7%, from 2.5% in September, and their median projection for the policy rate at the end of 2027 to 4.6%, from 4.1%. Those projections were not commitments to further increases."
+   },
+   {
+    "title": "What to expect as the economy enters 2027 – Whatfinger News Quick Hits",
+    "url": "https://raisingnews.whatfinger.com/what-to-expect-as-the-economy-enters-2027/",
+    "source": "raisingnews.whatfinger.com",
+    "published": "",
+    "excerpt": "The latest inflation report brought some encouraging news. The personal consumption expenditures price index, the Fed’s preferred measure, rose just 0.06% in November, bringing annual inflation down to 3.8%. Although annual inflation excluding food and energy increased to 3.4%, its monthly pace slowed for a second consecutive month. Lower gasoline prices helped support spending elsewhere. Inflation-adjusted consumer spending rose 0.3% in November. Over the past year, however, it increased 2.5%, while inflation-adjusted after-tax income grew just 1.7%. Housing continues to struggle. New-home sales fell nearly 26% from a year earlier in November. ... Retailers may face a harder choice in 2027. In November, domestic producer prices for consumer goods excluding food and energy were 3.8% higher than a year earlier, while corresponding consumer prices rose just 0.7%. If demand softens while costs keep rising, retailers will have to raise prices or accept lower margins."
+   },
+   {
+    "title": "GMT EIGHT - Latest - Core PCE annual growth hits a near three-year high; traders maintain bets on a January rate hike",
+    "url": "https://gmt8press.com/flash/detail/1675433",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "personal consumption ... Among them, services prices rose 3.7% year on year in November, up from 3.6% in the previous two months and the highest level since January 2025; goods prices rose 3.8% year on year that month, down from 4.5% in October."
+   },
+   {
+    "title": "GMT EIGHT - Latest - US September PCE year-on-year increase rises to 3.6%; Fed December rate hike expectations remain high",
+    "url": "https://gmteight.com/flash/detail/1582439",
+    "source": "gmteight.com",
+    "published": "",
+    "excerpt": "PCE price index rose 3.6% year-over-year in September, in line with expectations, with the previous value at 3.4%; the month-over-month increase was 0.5%, in line with expectations, with the previous value at 0.3%. Excluding food and energy, the September"
+   },
+   {
+    "title": "US companies plan 4% price rises in 2027. Why the Fed fears it’s becoming a habit",
+    "url": "https://investinglive.com/central-banks/us-companies-plan-4-price-rises-in-2027-why-the-fed-fears-it-s-becoming-a-habit/",
+    "source": "investinglive.com",
+    "published": "",
+    "excerpt": "The 4% figure is the median from a survey of 488 finance chiefs by Duke University and the Federal Reserve Banks of Richmond and Atlanta. ... Minutes of the December meeting, released on ... They pointed to a shift in the way companies set prices."
+   }
+  ],
+  "text": "[1] Oil's rebound exposes inflation pressures, stoking new-year tightening fears | NewDaily (global.newdaily.co.kr)\nNewDaily Jan 2, 2027 15:47 KST English version Jan 2, 2027 ... Renewed U.S. and Israeli airstrikes on Iran are threatening progress in stabilizing inflation in major economies that have relied on falling energy prices. With core inflation in both South Korea and the United States above their central banks' targets, a surge in global oil prices is raising concerns that monetary tightening begun last year could persist, further increasing the burden of high interest rates on households and businesses. According to Reuters on Jan. 2, Brent crude closed the final trading day of 2026 at $90.33 a …\n\n[2] Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns - The Economic Times (economictimes.indiatimes.com)\nSubsequently, a surge ... The core Personal Consumption Expenditures (PCE) price index, which excludes volatile food and energy components, increased 3.4% in the 12 months through November, remaining well above the Federal Reserve's 2% inflation target.\n\n[3] Range - Inflation came back, and the Fed reversed course (range.com)\nUpdated January 2, 2027 One of the biggest themes of 2026 was the remarkable resilience of the U.S. economy. Despite a war that sent oil above $130 a barrel, a jump in inflation and two unexpected Fed rate increases, GDP accelerated. Economic strength came at a price: inflation picked up again, and moved even further from the Fed’s 2% target. ## Growth accelerated The economy grew at a 4.3% annual rate in the third quarter, the fastest pace in three years, after nearly stalling at 0.2% at the end of 2025. Manufacturing, which had been shrinking for most of the prior three years, returned to …\n\n[4] Inflation fears push up Treasury yields - Taipei Times (taipeitimes.com)\nUS Treasury yields jumped on the final trading day of the year as investors faced off against inflationary concerns, with the 10-year rate ending at its highest level in almost ... All major US government yields rose at least 10 basis points on Thursday amid higher oil prices and fresh copper tariffs from the administration of US President Donald Trump. The rate on 10-year government securities climbed to 5.2 percent, the highest closing level for the final trading day of any year since 1999, according to data compiled by Bloomberg.\n\n[5] Brace for sticker shock: US companies plan to jack up prices 4.4% in 2027 — higher than expected. Is your wallet ready? (finance.yahoo.com)\nAbout 85% of respondents (1) in The CFO Survey — conducted by Duke University's Fuqua School of Business and the Federal Reserve Banks of Richmond and Atlanta in November — said they experienced energy and fuel-driven cost increases in 2026. And 46.1% of\n\n[6] Fed inflation forecast counts on easing price pressures from the data-center boom - Gems Economy (gemseconomy.com)\nOfficials also raised their median projection for core inflation in 2027 to 2.7%, from 2.5% in September, and their median projection for the policy rate at the end of 2027 to 4.6%, from 4.1%. Those projections were not commitments to further increases.\n\n[7] What to expect as the economy enters 2027 – Whatfinger News Quick Hits (raisingnews.whatfinger.com)\nThe latest inflation report brought some encouraging news. The personal consumption expenditures price index, the Fed’s preferred measure, rose just 0.06% in November, bringing annual inflation down to 3.8%. Although annual inflation excluding food and energy increased to 3.4%, its monthly pace slowed for a second consecutive month. Lower gasoline prices helped support spending elsewhere. Inflation-adjusted consumer spending rose 0.3% in November. Over the past year, however, it increased 2.5%, while inflation-adjusted after-tax income grew just 1.7%. Housing continues to struggle. New-home …\n\n[8] GMT EIGHT - Latest - Core PCE annual growth hits a near three-year high; traders maintain bets on a January rate hike (gmt8press.com)\npersonal consumption ... Among them, services prices rose 3.7% year on year in November, up from 3.6% in the previous two months and the highest level since January 2025; goods prices rose 3.8% year on year that month, down from 4.5% in October.\n\n[9] GMT EIGHT - Latest - US September PCE year-on-year increase rises to 3.6%; Fed December rate hike expectations remain high (gmteight.com)\nPCE price index rose 3.6% year-over-year in September, in line with expectations, with the previous value at 3.4%; the month-over-month increase was 0.5%, in line with expectations, with the previous value at 0.3%. Excluding food and energy, the September\n\n[10] US companies plan 4% price rises in 2027. Why the Fed fears it’s becoming a habit (investinglive.com)\nThe 4% figure is the median from a survey of 488 finance chiefs by Duke University and the Federal Reserve Banks of Richmond and Atlanta. ... Minutes of the December meeting, released on ... They pointed to a shift in the way companies set prices.",
+  "hash": "b9b77f0e0badf5611afdb7419b95c48efc872245b7b2391eef8e075575255920",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news January 2, 2027",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2027-01-02T09:05:20+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2027/01/02",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "and ... ## House Dems plot their first 25 votes back in power ... House Democrats on Friday unveiled a list of 25 bills and resolutions that will get priority status when the 120th Congress convenes Sunday. Why it matters: While some of the bills are bipartisan, others set up early showdowns between the new Democratic majority and the Trump administration on key issues including health care and foreign policy. ... ## House Dems make it much harder to oust Jeffries as speaker ... House Democrats plan to return their chamber to pre-2023 rules that would make it significantly more difficult to oust Rep. Hakeem Jeffries (D-N.Y.) as speaker. Why it matters: The rule change would prevent a repeat of former Speaker Kevin McCarthy's ouster by a small group of his most hardline members in 2023."
+   },
+   {
+    "title": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
+    "url": "https://apnews.com/article/democrats-congress-trump-iran-strikes-ee915efaebf05114470a206e7ac2956d",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "WASHINGTON (AP) — President Donald Trump's decision Friday to renew U.S. military strikes on Iran — days before Democrats are set to take control of Congress — drew swift condemnation as lawmakers prepare to confront the White House. Democrats had already been preparing war powers resolutions to halt Trump’s actions in Iran — and Cuba — as one of their early priorities after the new Congress convenes Sunday. The House is expected to vote in the first 100 hours on a war powers resolution that would “direct the removal of United States Armed Forces from all hostilities against the Islamic Republic of Iran that have"
+   },
+   {
+    "title": "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3",
+    "url": "https://www.nbcnews.com/politics/congress/ro-khanna-trump-articles-impeachment-iran-cuba-rcna617428",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "Democratic lawmakers plan to file articles of impeachment against President Donald Trump on Sunday, the first day of the Congress, according to Rep. Ro Khanna. The Democratic lawmaker from California, who is gearing up for a potential presidential run, said Friday that he is working with Rep.-elect Angela Gonzales-Torres, D-Calif., on the impeachment effort after Trump launched attacks on Cuba on Monday and Iran on Friday without consulting Congress in advance. ... Khanna has become one of the most vocal proponents of pushing a Trump impeachment effort, but it’s not clear how much support it has within the larger Democratic caucus. In remarks to CNN on Friday, Khanna said that Democrats would not immediately start the effort to impeach Trump; he and Gonzales-Torres were working with the caucus to see what sort of support there is. ... “She and I are working with leadership, with the caucus, and then it is up to leaders working with her on when to call up the articles,” he said. “We won’t call up the articles until there is consensus among the caucus.”"
+   },
+   {
+    "title": "US politics | US news | The Guardian",
+    "url": "https://www.theguardian.com/us-news/us-politics/2027/jan/02/all",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "- ### Trump lashes out with madness and fire in Iran as his ... - ### Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’ Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’"
+   },
+   {
+    "title": "Trump's renewed Iran attack sets up clash with Democratic Congress | AFP.com",
+    "url": "https://www.afp.com/en/trumps-renewed-iran-attack-sets-clash-democratic-congress",
+    "source": "afp.com",
+    "published": "",
+    "excerpt": "Democratic lawmakers take the reins of both chambers of ... The US and Israeli strikes reignited a highly unpopular war, following months of economic pressure on Tehran that failed to bring an end to the conflict launched by Trump last February."
+   },
+   {
+    "title": "Politics headlines, January 2, 2027 | A River of News",
+    "url": "https://ariverofnews.com/politics/2027/01/02/",
+    "source": "ariverofnews.com",
+    "published": "",
+    "excerpt": "# Politics headlines, Saturday, January 2, 2027 ... 1. ... Read: White House declassifies intelligence documents on Iran The Hill ... Vance wishes troops goodwill, stops short of backing renewed Iran strikes The Hill by Mallory Wilson story ... Gre"
+   },
+   {
+    "title": "Today's Headlines: Trump says he is open to bipartisan bills, but he's also ready for veto bonanza",
+    "url": "https://www.washingtontimes.com/newsletters/alternate-morning-edition/",
+    "source": "washingtontimes.com",
+    "published": "",
+    "excerpt": "America's Newspaper January 2, 2027 # Trump says he is open to bipartisan bills, but he's also ready for veto bonanza President Trump is facing a Democratic majority in Congress as he tries to complete his to-do list at home and … Read More #"
+   },
+   {
+    "title": "United States News, 2 January 2027: Daily Briefing | Mundi Fact",
+    "url": "https://mundifact.com/briefing/united-states/2027-01-02",
+    "source": "mundifact.com",
+    "published": "",
+    "excerpt": "- US intelligence agencies told Congress that Cuba has been developing drones since at least 2023 and with more urgency over the past year to protect against potential US military action, but provided no evidence that Cuba was planning an imminent drone"
+   },
+   {
+    "title": "Just the News Headlines: AR Gov. Signs Near-Total Abortion Ban, HUD Sec Chosen, Voter Rules | Just The News",
+    "url": "https://justthenews.com/video/just-news-headlines-ar-gov-signs-near-total-abortion-ban-hud-sec-chosen-voter-rules-0",
+    "source": "justthenews.com",
+    "published": "",
+    "excerpt": "Signs Near-Total Abortion Ban, HUD ... Updated: January 2, 2027 - 3:35am Senate Confirms Rep. Marcia Fudge to Serve as HUD Secretary, Arkansas Governor Signs Into Law Near-Total Abortion Ban, New Hud Secretary selected, Election Security Rules Relaxed"
+   },
+   {
+    "title": "US morning wrap: Iran funding fight and LA rescues",
+    "url": "https://crispng.com/us-morning-wrap-january-2-2027/",
+    "source": "crispng.com",
+    "published": "",
+    "excerpt": "Wisconsin Governor Tony Evers has commuted Brendan Dassey’s life sentence, bringing his earliest possible parole date forward by 12 years. Friday’s clemency decision means Dassey could qualify for parole in 2036 instead of 2048. ... The decision leaves"
+   }
+  ],
+  "text": "[1] Politics & Policy - Axios (axios.com)\nand ... ## House Dems plot their first 25 votes back in power ... House Democrats on Friday unveiled a list of 25 bills and resolutions that will get priority status when the 120th Congress convenes Sunday. Why it matters: While some of the bills are bipartisan, others set up early showdowns between the new Democratic majority and the Trump administration on key issues including health care and foreign policy. ... ## House Dems make it much harder to oust Jeffries as speaker ... House Democrats plan to return their chamber to pre-2023 rules that would make it significantly more difficult to …\n\n[2] Democrats preparing war powers resolutions to halt Trump in Iran, Cuba (apnews.com)\nWASHINGTON (AP) — President Donald Trump's decision Friday to renew U.S. military strikes on Iran — days before Democrats are set to take control of Congress — drew swift condemnation as lawmakers prepare to confront the White House. Democrats had already been preparing war powers resolutions to halt Trump’s actions in Iran — and Cuba — as one of their early priorities after the new Congress convenes Sunday. The House is expected to vote in the first 100 hours on a war powers resolution that would “direct the removal of United States Armed Forces from all hostilities against the Islamic …\n\n[3] Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3 (nbcnews.com)\nDemocratic lawmakers plan to file articles of impeachment against President Donald Trump on Sunday, the first day of the Congress, according to Rep. Ro Khanna. The Democratic lawmaker from California, who is gearing up for a potential presidential run, said Friday that he is working with Rep.-elect Angela Gonzales-Torres, D-Calif., on the impeachment effort after Trump launched attacks on Cuba on Monday and Iran on Friday without consulting Congress in advance. ... Khanna has become one of the most vocal proponents of pushing a Trump impeachment effort, but it’s not clear how much support it …\n\n[4] US politics | US news | The Guardian (theguardian.com)\n- ### Trump lashes out with madness and fire in Iran as his ... - ### Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’ Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’\n\n[5] Trump's renewed Iran attack sets up clash with Democratic Congress | AFP.com (afp.com)\nDemocratic lawmakers take the reins of both chambers of ... The US and Israeli strikes reignited a highly unpopular war, following months of economic pressure on Tehran that failed to bring an end to the conflict launched by Trump last February.\n\n[6] Politics headlines, January 2, 2027 | A River of News (ariverofnews.com)\n# Politics headlines, Saturday, January 2, 2027 ... 1. ... Read: White House declassifies intelligence documents on Iran The Hill ... Vance wishes troops goodwill, stops short of backing renewed Iran strikes The Hill by Mallory Wilson story ... Gre\n\n[7] Today's Headlines: Trump says he is open to bipartisan bills, but he's also ready for veto bonanza (washingtontimes.com)\nAmerica's Newspaper January 2, 2027 # Trump says he is open to bipartisan bills, but he's also ready for veto bonanza President Trump is facing a Democratic majority in Congress as he tries to complete his to-do list at home and … Read More #\n\n[8] United States News, 2 January 2027: Daily Briefing | Mundi Fact (mundifact.com)\n- US intelligence agencies told Congress that Cuba has been developing drones since at least 2023 and with more urgency over the past year to protect against potential US military action, but provided no evidence that Cuba was planning an imminent drone\n\n[9] Just the News Headlines: AR Gov. Signs Near-Total Abortion Ban, HUD Sec Chosen, Voter Rules | Just The News (justthenews.com)\nSigns Near-Total Abortion Ban, HUD ... Updated: January 2, 2027 - 3:35am Senate Confirms Rep. Marcia Fudge to Serve as HUD Secretary, Arkansas Governor Signs Into Law Near-Total Abortion Ban, New Hud Secretary selected, Election Security Rules Relaxed\n\n[10] US morning wrap: Iran funding fight and LA rescues (crispng.com)\nWisconsin Governor Tony Evers has commuted Brendan Dassey’s life sentence, bringing his earliest possible parole date forward by 12 years. Friday’s clemency decision means Dassey could qualify for parole in 2036 instead of 2048. ... The decision leaves",
+  "hash": "51720a1245009ef9321e09e3bbe05c74cc2e6b0fdd566bd751f8b9e2e11a2aee",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities January 2, 2027",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2027-01-02T09:05:33+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Music News Digest - Jan 2, 2027 | UpcomingSounds Blog",
+    "url": "https://upcomingsounds.com/blog/en-us/music-news-digest-2027-01-02",
+    "source": "upcomingsounds.com",
+    "published": "",
+    "excerpt": "## Music News To Watch 1. Ninajirachi Cancels U.S. Tour Due to Visa Issues(Pitchfork, Jan 2) “This has been completely out of my control and I have literally tried everything within my power,” she wrote online ... 5. Tainy Releasing New Album Bestia Next Week(Pitchfork, Jan 1) Penélope Cruz narrates a trailer for the Data follow-up"
+   },
+   {
+    "title": "Page 5555 - Entertainment News, Latest Bollywood & Hollywood News and Celebrity Gossip Today | Hindustan Times",
+    "url": "https://www.hindustantimes.com/entertainment/page-5555",
+    "source": "hindustantimes.com",
+    "published": "",
+    "excerpt": "## Aakasamlo Oka Tara director calls it ‘propaganda’ that his film is plagiarised from Dear Astronaut Published on Jan 2, 2027 07:50 IST ## Alia Bhatt channels vintage cabaret glamour in Sanjay Leela Bhansali's new Love & War song Published on Jan 2, 2027 07:36 IST ## Grammy-nominated Nigerian singer Rema is ‘elated and humbled’ after PM Modi's invitation to India Published on Jan 2, 2027 06:31 IST ## Government Doctor: First look and title of Suriya's next after a stellar 2026 released Published on Jan 2, 2027 06:11 IST ## Prakash Belawadi calls Ranveer Singh 'not such a good actor' in Dhurandhar 2 bathroom scene Published on Jan 2, 2027 06:10 IST ## Park Bo Young is dating Gong Myung, BH Entertainment confirms K-drama stars' relationship Published on Jan 2, 2027 05:31 IST ... ## Bigg Boss 20's ScoutOP confirms breakup with fiancée Kaashvi, takes responsibility for it ... ## Shah Rukh Khan advocates for love over anything else in New Year's post, Anthony Hopkins says cheers Published on Jan 2, 2027 02:25 IST ## Suzy, Kim Seon Ho, Kim Hae Ae, and Jung Kyung Ho headline exciting lineup of new K-dramas in Jan '27 Published on Jan 2, 2027 01:37 IST ... ## Rashmika Mandanna’s Mysaa surpasses The Girlfriend, gets a decent start with ₹ 3 crore"
+   },
+   {
+    "title": "Entertainment News of Saturday, 2 January 2027",
+    "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/browse.archive.php",
+    "source": "ghanaweb.com",
+    "published": "",
+    "excerpt": "Watch Lil Win's ‘A Journey To Africa’ movie trailer ... India's Prime Minister invites Rema, seeks stronger Nigeria ties through music - ‘No Seyi no Vibez’ - Burna Boy defends colleague, honours concert victims ... How Masoyinbo turned Davido’s"
+   },
+   {
+    "title": "Entertainment News, Music & TV News, Movies, Celebrity Gossip – RTTNews",
+    "url": "https://www.rttnews.com/content/entertainment.aspx",
+    "source": "rttnews.com",
+    "published": "",
+    "excerpt": "## Mariah Carey's 'All I Want For Christmas Is You' Leads ... December 31, 2026 09:04 ET Mariah Carey's \"All I Want for Christmas Is You\" has earned the top spot on the Billboard Hot 100 dated January 2, 2027, scoring its 26th total week at No. 1."
+   },
+   {
+    "title": "From Werwulf to The Pitt: your complete entertainment guide to the week ahead | Culture | The Guardian",
+    "url": "https://www.theguardian.com/culture/2027/jan/02/going-out-staying-in-werwulf-beethoven-complete-entertainment-guide-week-ahead",
+    "source": "theguardian.com",
+    "published": "",
+    "excerpt": "Sat 2 Jan 2027 01.00 EST ... ## Going out: Cinema Werwulf Out now From vampires to werewolves: Robert Eggers’ Nosferatu was such a smash that he’s having another crack at the supernatural. This time he’s putting his unique spin on the legend of the lycanthrope, with the beastie terrorising a town in 14th-century England. Aaron Taylor-Johnson (above), Willem Dafoe and Lily-Rose Depp star. Coward Out now Got a new year’s resolution to watch more international cinema? Start here. Lukas Dhont’s latest is a gay romance set in the trenches in the first world war, as a couple of soldiers (Emmanuel Macchia and Valentin Campagne) stage a theatrical revue aimed at lifting the spirits of their comrades. La Gradiva Out now A French high school class travels to Pompeii in this mesmerising coming-of-age movie. Grindr, ghosting, the French far right: all the challenges of modern youth blend as the drama builds to tragic conclusions. The feature debut of Marine Atlan, it won the Grand prize in"
+   },
+   {
+    "title": "Entertainment news · 2 January 2027 · Persook",
+    "url": "https://persook.com/news/entertainment/2027-01-02",
+    "source": "persook.com",
+    "published": "",
+    "excerpt": "# Entertainment news · 2 January 2027 - ## HBO's 'Harry Potter' series debuts to record 46.8 million global viewers HBO says its Christmas Day \"Harry Potter\" premiere reached 46.8 million cross-platform global viewers in three days, a record for HBO and HBO Max. The company also reported a record for subscriber signups within 24 hours. - ## Rose Parade and Rose Bowl Game postponed to Jan. 2 because of weather Weather delayed the 138th Rose Parade and the 113th Rose Bowl Game from New Year's Day to Saturday, Jan. 2, 2027. The parade airs on NBC and the game on ABC, according to The Hollywood Reporter. - ## Kiefer Sutherland charged with three misdemeanors over alleged incident with ride-share driver The Los Angeles City Attorney has charged actor Kiefer Sutherland with three misdemeanor counts over an alleged assault on a ride-share driver in Hollywood. He has denied the allegations and is due to be arraigned on Jan. 27. - ## Critic removes negative Harry Potter review from Rotten Tomatoes YouTuber and critic Jessie Earl removed her \"Rotten\" review of HBO's new Harry Potter series from Rotten Tomatoes after users objected that she had not watched the show. She said she still stands by her point but took it down out of respect for the site. - ## A24 buys historic Los Feliz Theatre in Los Angeles, plans renovation closure in fall 2027 A24 has bought the Los Feliz Theatre in Los Angeles and says the cinema will close for renovations in fall 2027. The American Cinematheque will keep programming the main screen until then."
+   },
+   {
+    "title": "Celebs & TV News Today (Jan 2): Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dic",
+    "url": "https://todayin.email/e/t-celebs-and-tv",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "Today in Celebs & TV (Saturday, January 2, 2027): Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dic. ... ## Top stories - TV Premiere Dates 2027: The Complete Guide The Hollywood Reporter - Prime Video: The 35 Absolute Best Shows to"
+   },
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "## Vishal, Tamannaah-starrer 'Purushan' cleared for release with a U/A certificate? IANS | January 2, 2027 1:16 PM Chennai, Jan 2 (IANS) If sources in the industry are to be believed, director Sundar C's upcoming Tamil film 'Purushan', featuring actors Vishal and Tamannaah Bhatia in the lead, has now been cleared by the Censor Board for release with a U/A certificate. ## Shruti Haasan says MMA training helps balance mind, energy as she gears up for 2027 with ‘full steam ahead’ attitude IANS | January 2, 2027 1:09 PM ... ## Divya Pillai's character in Jayasurya-starrer Operation Tral revealed IANS | January 2, 2027 12:51 PM Chennai, Jan 2 (IANS) The makers of director Ratheesh Vega's eagerly awaited pan Indian action thriller 'Operation Tral', featuring Malayalam actor Jayasurya in the lead, have now revealed the character actress Divya Pillai plays in the film. ... ## Suriya's film with director T J Gnanavel titled 'Government Doctor' ... Chennai, Jan 2 (IANS) The makers of director T J Gnanavel's"
+   },
+   {
+    "title": "Entertainment News | ArcaMax Publishing",
+    "url": "https://www.arcamax.com/entertainment/entertainmenttoday/",
+    "source": "arcamax.com",
+    "published": "",
+    "excerpt": "## Lost's Evangeline Lilly confirms divorce and surprising career change in emotional post Entertainment / Entertainment News / Jan 02, 2027 Evangeline Lilly has confirmed her divorce from her partner of 16 years. ... ## Lizzo: 'I became no contact"
+   },
+   {
+    "title": "Hallmark Channel Star Tori Anderson is Pregnant, Expecting First Child with Husband Mitch Myers! | Just Jared - Celebrity News, Entertainment News & Photos",
+    "url": "https://www.justjared.com/2027/01/01/hallmark-channel-star-tori-anderson-is-pregnant-expecting-first-child-with-husband-mitch-myers/",
+    "source": "justjared.com",
+    "published": "",
+    "excerpt": "Tori Anderson is going to be a mom! On Friday (January 1), the 38-year-old Hallmark Channel actress announced that she is pregnant. This will be the first child for Tori and her husband, Mitch Myers. “Grateful for what’s to come,” Tori wrote on"
+   }
+  ],
+  "text": "[1] Music News Digest - Jan 2, 2027 | UpcomingSounds Blog (upcomingsounds.com)\n## Music News To Watch 1. Ninajirachi Cancels U.S. Tour Due to Visa Issues(Pitchfork, Jan 2) “This has been completely out of my control and I have literally tried everything within my power,” she wrote online ... 5. Tainy Releasing New Album Bestia Next Week(Pitchfork, Jan 1) Penélope Cruz narrates a trailer for the Data follow-up\n\n[2] Page 5555 - Entertainment News, Latest Bollywood & Hollywood News and Celebrity Gossip Today | Hindustan Times (hindustantimes.com)\n## Aakasamlo Oka Tara director calls it ‘propaganda’ that his film is plagiarised from Dear Astronaut Published on Jan 2, 2027 07:50 IST ## Alia Bhatt channels vintage cabaret glamour in Sanjay Leela Bhansali's new Love & War song Published on Jan 2, 2027 07:36 IST ## Grammy-nominated Nigerian singer Rema is ‘elated and humbled’ after PM Modi's invitation to India Published on Jan 2, 2027 06:31 IST ## Government Doctor: First look and title of Suriya's next after a stellar 2026 released Published on Jan 2, 2027 06:11 IST ## Prakash Belawadi calls Ranveer Singh 'not such a good actor' in …\n\n[3] Entertainment News of Saturday, 2 January 2027 (ghanaweb.com)\nWatch Lil Win's ‘A Journey To Africa’ movie trailer ... India's Prime Minister invites Rema, seeks stronger Nigeria ties through music - ‘No Seyi no Vibez’ - Burna Boy defends colleague, honours concert victims ... How Masoyinbo turned Davido’s\n\n[4] Entertainment News, Music & TV News, Movies, Celebrity Gossip – RTTNews (rttnews.com)\n## Mariah Carey's 'All I Want For Christmas Is You' Leads ... December 31, 2026 09:04 ET Mariah Carey's \"All I Want for Christmas Is You\" has earned the top spot on the Billboard Hot 100 dated January 2, 2027, scoring its 26th total week at No. 1.\n\n[5] From Werwulf to The Pitt: your complete entertainment guide to the week ahead | Culture | The Guardian (theguardian.com)\nSat 2 Jan 2027 01.00 EST ... ## Going out: Cinema Werwulf Out now From vampires to werewolves: Robert Eggers’ Nosferatu was such a smash that he’s having another crack at the supernatural. This time he’s putting his unique spin on the legend of the lycanthrope, with the beastie terrorising a town in 14th-century England. Aaron Taylor-Johnson (above), Willem Dafoe and Lily-Rose Depp star. Coward Out now Got a new year’s resolution to watch more international cinema? Start here. Lukas Dhont’s latest is a gay romance set in the trenches in the first world war, as a couple of soldiers (Emmanuel …\n\n[6] Entertainment news · 2 January 2027 · Persook (persook.com)\n# Entertainment news · 2 January 2027 - ## HBO's 'Harry Potter' series debuts to record 46.8 million global viewers HBO says its Christmas Day \"Harry Potter\" premiere reached 46.8 million cross-platform global viewers in three days, a record for HBO and HBO Max. The company also reported a record for subscriber signups within 24 hours. - ## Rose Parade and Rose Bowl Game postponed to Jan. 2 because of weather Weather delayed the 138th Rose Parade and the 113th Rose Bowl Game from New Year's Day to Saturday, Jan. 2, 2027. The parade airs on NBC and the game on ABC, according to The Hollywood …\n\n[7] Celebs & TV News Today (Jan 2): Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dic (todayin.email)\nToday in Celebs & TV (Saturday, January 2, 2027): Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dic. ... ## Top stories - TV Premiere Dates 2027: The Complete Guide The Hollywood Reporter - Prime Video: The 35 Absolute Best Shows to\n\n[8] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\n## Vishal, Tamannaah-starrer 'Purushan' cleared for release with a U/A certificate? IANS | January 2, 2027 1:16 PM Chennai, Jan 2 (IANS) If sources in the industry are to be believed, director Sundar C's upcoming Tamil film 'Purushan', featuring actors Vishal and Tamannaah Bhatia in the lead, has now been cleared by the Censor Board for release with a U/A certificate. ## Shruti Haasan says MMA training helps balance mind, energy as she gears up for 2027 with ‘full steam ahead’ attitude IANS | January 2, 2027 1:09 PM ... ## Divya Pillai's character in Jayasurya-starrer Operation Tral revealed …\n\n[9] Entertainment News | ArcaMax Publishing (arcamax.com)\n## Lost's Evangeline Lilly confirms divorce and surprising career change in emotional post Entertainment / Entertainment News / Jan 02, 2027 Evangeline Lilly has confirmed her divorce from her partner of 16 years. ... ## Lizzo: 'I became no contact\n\n[10] Hallmark Channel Star Tori Anderson is Pregnant, Expecting First Child with Husband Mitch Myers! | Just Jared - Celebrity News, Entertainment News & Photos (justjared.com)\nTori Anderson is going to be a mom! On Friday (January 1), the 38-year-old Hallmark Channel actress announced that she is pregnant. This will be the first child for Tori and her husband, Mitch Myers. “Grateful for what’s to come,” Tori wrote on",
+  "hash": "93fba969bb5e8c2637ed9fc6b8e657d7e65975e0e53acca4713fd2f5f5c739ca",
+  "notes": []
+ }
+}
