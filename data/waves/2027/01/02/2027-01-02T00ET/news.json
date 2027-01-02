@@ -1,0 +1,339 @@
+{
+ "none": {
+  "arm": "none",
+  "query": null,
+  "provider": null,
+  "collected_at_utc": "2027-01-02T05:05:23+00:00",
+  "items": [],
+  "text": "",
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "general": {
+  "arm": "general",
+  "query": "top news stories January 2, 2027",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2027-01-02T05:05:23+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2027/01/02",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Saturday's top stories - Barak Ravid Updated 26 mins ago - World ## U.S. and Israel launch major strikes against Iran ... ## House Dems plot their first 25 votes back in power ... ## Israel tells U.S. ... ## ... ## Gulf allies' fears materialize as Trump resumes Iran war ... ## Trump threatens Iran obliteration as war reignites ... ## U.S. intelligence chiefs warn of Cuba's growing drone capabilities"
+   },
+   {
+    "title": "The Hindu Morning Digest: January 2, 2027 - The Hindu",
+    "url": "https://www.thehindu.com/news/morning-digest-january-2-2027/article71881291.ece",
+    "source": "thehindu.com",
+    "published": "",
+    "excerpt": "# Morning Digest: U.S., Israel launch fresh strikes on Iran; Gurez avalanche toll touches 72, and more ## Here is a select list of stories to start the day Published - January 02, 2027 06:55 am IST The Hindu Bureau ... #### U.S., Israel launch fresh strikes on Iran President Donald Trump said that the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict. “This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,” Mr. Trump said in a social media posting. “This should have been done long ago by previous Presidents, but none had the courage or will to do so!” Follow live updates here #### Gurez avalanche toll touches 72; rescue operations stepped up A day after 31 bodies were recovered from an avalanche-hit village in the Gurez Valley of Jammu & Kashmir’s Bandipora district, 41 people were found dead at multiple locations across the region on Friday (January 1, 2027), taking the death toll to 72; 10 people remain untraced. Two bodies, one from Ladakh’s Drass and another from Kashmir’s Ganderbal district, were recovered from snow debris."
+   },
+   {
+    "title": "Kyodo News Digest: Jan. 2",
+    "url": "https://english.kyodonews.net/articles/-/96033",
+    "source": "english.kyodonews.net",
+    "published": "",
+    "excerpt": "U.S. carries out strikes on Iran, as Trump calls guard force \"cancer\" TEHRAN - The United States has carried out strikes on Tehran and other cities, Iranian state media said Saturday, in the latest escalation of the war that began nearly a year earlier."
+   },
+   {
+    "title": "KVCR Public Media",
+    "url": "https://kvcr.org/news/npr-top-stories",
+    "source": "kvcr.org",
+    "published": "",
+    "excerpt": "## Cuba shows strike damage as U.S. intelligence offers cautious assessment Eliana Aponte Tobar, Eyder Peralta | Jan 2, 2027, 3:38 AM UTC As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program."
+   },
+   {
+    "title": "While You Were Sleeping: 5 stories you might have missed, Jan 2, 2027 | The Straits Times",
+    "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-jan-2-2027",
+    "source": "straitstimes.com",
+    "published": "",
+    "excerpt": "## Cuba, Nicaragua depend on China for drone systems: US Cuba is relying heavily on China to develop military drone systems as part of an effort to defend against potential US military action, according to a declassified US intelligence assessment released on Jan 1, as the White House sought to counter Democratic criticism of President Donald Trump’s attack on Cuba this week. Cuba and Nicaragua are relying on other partners such as Russia for specialised components, training and technical support, according to the assessment. “Beijing probably views shipping UAV components to Cuba and Nicaragua as a low-risk means of supporting these partners,” the assessment said. UAVs are unmanned aerial vehicles. A memo outlining the intelligence assessment was being sent to lawmakers on Capitol Hill on Jan 1. ## UK pulls diplomatic staff from Iran on security grounds ... Britain’s foreign ministry on Jan 1 announced that it had withdrawn its diplomatic personnel from Iran as a “precautionary measure”, due to concerns about the security situation. Several US media outlets, including the New York Times, Axios and the Wall Street Journal, reported on Dec 30 that President Donald Trump was weighing up the possibility of renewed strikes on the Islamic republic. The US president on Dec 31 said there was “nothing imminent” but accused Tehran of “misbehaving”, without elaborating."
+   },
+   {
+    "title": "World headlines, January 2, 2027 | A River of News",
+    "url": "https://ariverofnews.com/world/2027/01/02/",
+    "source": "ariverofnews.com",
+    "published": "",
+    "excerpt": "# World headlines, Saturday, January 2, 2027 119 items. Times are UTC. ... Cuba rejects US threat claims over bombed Havana shipyard drones South China ... France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power Al Jazeera story"
+   },
+   {
+    "title": "The Daily Edition, Saturday, 2 January 2027 — urgent.news",
+    "url": "https://urgent.news/daily/2027-01-02",
+    "source": "urgent.news",
+    "published": "",
+    "excerpt": "The US also launched a military attack on a ... JetBlue Flight 292, an Airbus A320 with 141 people on board, slid down a Florida runway on its nose after its front landing gear failed to deploy, resulting in five passengers being treated for injuries."
+   },
+   {
+    "title": "Headlines for 2 January 2027 · Veramundi",
+    "url": "https://veramundi.com/2027-01-02?lang=en",
+    "source": "veramundi.com",
+    "published": "",
+    "excerpt": "# Headlines for 2 January 2027 1607 headlines from 100 newspapers. Times are Lisbon time; each headline links to its newspaper. This day is still in progress: the page updates as headlines arrive. ## Seals for this day This day has not been sealed yet."
+   },
+   {
+    "title": "Le point du jour, samedi 2 janvier 2027 : les sujets qui font la une · La Une",
+    "url": "https://laune.fr/le-point-du-jour/",
+    "source": "laune.fr",
+    "published": "",
+    "excerpt": "Ce samedi ... Le plus suivi, « Mort de Louie Pérez, cofondateur de Los Lobos », est repris par 5 médias, devant « Emmanuel Macron : ses derniers vœux aux Français » (5 médias). ... ## Gaza : 15 morts dont deux enfants dans des frappes et tirs israéliens"
+   },
+   {
+    "title": "Daily Briefing · Saturday 2 January 2027 · Briflio",
+    "url": "https://www.briflio.com/briefing/archive/2027-01-02",
+    "source": "briflio.com",
+    "published": "",
+    "excerpt": "1. 01 World US-Israel strikes target Iran’s supreme leader and other officials, reports Iran’s former chief nuclear negotiator Saeed Jalili was killed in renewed US-Israeli attack. Al Jazeera – Breaking News, World News and Video from Al Jazeera ... 22"
+   }
+  ],
+  "text": "[1] Axios (axios.com)\n## Saturday's top stories - Barak Ravid Updated 26 mins ago - World ## U.S. and Israel launch major strikes against Iran ... ## House Dems plot their first 25 votes back in power ... ## Israel tells U.S. ... ## ... ## Gulf allies' fears materialize as Trump resumes Iran war ... ## Trump threatens Iran obliteration as war reignites ... ## U.S. intelligence chiefs warn of Cuba's growing drone capabilities\n\n[2] The Hindu Morning Digest: January 2, 2027 - The Hindu (thehindu.com)\n# Morning Digest: U.S., Israel launch fresh strikes on Iran; Gurez avalanche toll touches 72, and more ## Here is a select list of stories to start the day Published - January 02, 2027 06:55 am IST The Hindu Bureau ... #### U.S., Israel launch fresh strikes on Iran President Donald Trump said that the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict. “This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely …\n\n[3] Kyodo News Digest: Jan. 2 (english.kyodonews.net)\nU.S. carries out strikes on Iran, as Trump calls guard force \"cancer\" TEHRAN - The United States has carried out strikes on Tehran and other cities, Iranian state media said Saturday, in the latest escalation of the war that began nearly a year earlier.\n\n[4] KVCR Public Media (kvcr.org)\n## Cuba shows strike damage as U.S. intelligence offers cautious assessment Eliana Aponte Tobar, Eyder Peralta | Jan 2, 2027, 3:38 AM UTC As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.\n\n[5] While You Were Sleeping: 5 stories you might have missed, Jan 2, 2027 | The Straits Times (straitstimes.com)\n## Cuba, Nicaragua depend on China for drone systems: US Cuba is relying heavily on China to develop military drone systems as part of an effort to defend against potential US military action, according to a declassified US intelligence assessment released on Jan 1, as the White House sought to counter Democratic criticism of President Donald Trump’s attack on Cuba this week. Cuba and Nicaragua are relying on other partners such as Russia for specialised components, training and technical support, according to the assessment. “Beijing probably views shipping UAV components to Cuba and …\n\n[6] World headlines, January 2, 2027 | A River of News (ariverofnews.com)\n# World headlines, Saturday, January 2, 2027 119 items. Times are UTC. ... Cuba rejects US threat claims over bombed Havana shipyard drones South China ... France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power Al Jazeera story\n\n[7] The Daily Edition, Saturday, 2 January 2027 — urgent.news (urgent.news)\nThe US also launched a military attack on a ... JetBlue Flight 292, an Airbus A320 with 141 people on board, slid down a Florida runway on its nose after its front landing gear failed to deploy, resulting in five passengers being treated for injuries.\n\n[8] Headlines for 2 January 2027 · Veramundi (veramundi.com)\n# Headlines for 2 January 2027 1607 headlines from 100 newspapers. Times are Lisbon time; each headline links to its newspaper. This day is still in progress: the page updates as headlines arrive. ## Seals for this day This day has not been sealed yet.\n\n[9] Le point du jour, samedi 2 janvier 2027 : les sujets qui font la une · La Une (laune.fr)\nCe samedi ... Le plus suivi, « Mort de Louie Pérez, cofondateur de Los Lobos », est repris par 5 médias, devant « Emmanuel Macron : ses derniers vœux aux Français » (5 médias). ... ## Gaza : 15 morts dont deux enfants dans des frappes et tirs israéliens\n\n[10] Daily Briefing · Saturday 2 January 2027 · Briflio (briflio.com)\n1. 01 World US-Israel strikes target Iran’s supreme leader and other officials, reports Iran’s former chief nuclear negotiator Saeed Jalili was killed in renewed US-Israeli attack. Al Jazeera – Breaking News, World News and Video from Al Jazeera ... 22",
+  "hash": "02362ec66d753fc6cd5fff839fcd43df70596c5f133df87516a6d619c2d8b8fe",
+  "notes": []
+ },
+ "economy": {
+  "arm": "economy",
+  "query": "U.S. economy inflation prices news January 2, 2027",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2027-01-02T05:05:41+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Brace for sticker shock: US companies plan to jack up prices 4.4% in 2027 — higher than expected. Is your wallet ready?",
+    "url": "https://finance.yahoo.com/economy/policy/articles/brace-sticker-shock-us-companies-131000442.html",
+    "source": "finance.yahoo.com",
+    "published": "",
+    "excerpt": "About 85% of respondents (1) in The CFO Survey — conducted by Duke University's Fuqua School of Business and the Federal Reserve Banks of Richmond and Atlanta in November — said they experienced energy and fuel-driven cost increases in 2026. ... imports"
+   },
+   {
+    "title": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns - The Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hikes-likely-in-early-2027-as-oil-surge-fuels-inflation-concerns/articleshow/137217031.cms",
+    "source": "economictimes.indiatimes.com",
+    "published": "",
+    "excerpt": "Subsequently, a surge ... The core Personal Consumption Expenditures (PCE) price index, which excludes volatile food and energy components, increased 3.4% in the 12 months through November, remaining well above the Federal Reserve's 2% inflation target."
+   },
+   {
+    "title": "Inflation fears push up Treasury yields - Taipei Times",
+    "url": "https://www.taipeitimes.com/News/biz/archives/2027/01/02/2003870473",
+    "source": "taipeitimes.com",
+    "published": "",
+    "excerpt": "###### Sat, Jan 02, 2027 page9 ... US Treasury yields jumped on the final trading day of the year as investors faced off against inflationary concerns, with the 10-year rate ending at its highest level in almost three decades. All major US government yields rose at least 10 basis points on Thursday amid higher oil prices and fresh copper tariffs from the administration of US President Donald Trump. The rate on 10-year government securities climbed to 5.2 percent, the highest closing level for the final trading day of any year since 1999, according to data compiled by Bloomberg. The two-year yield, sensitive to the Federal Reserve’s interest-rate path, jumped to its highest since May 2024, approaching 5 percent. ... The US$32 trillion Treasury market sold off this year, pushing yields on longer-term securities above 5 percent as a war in the Middle East led to a surge in oil prices and elevated concern about persistent price pressures. Resilience in the world’s top economy helped enable the Fed to raise interest rates twice by the end of 2026, even though traders had entered the year anticipating cuts. On Thursday, yields on Treasuries maturing in two to 30 years rose by at least 10 basis points as investors were confronted by fresh inflation angst. Copper prices soared after the Trump administration announced a 15 percent tariff on imports of refined products from Jan. 1. And oil jumped on a report that Trump is considering fresh military strikes on Iran. A mix of concern about inflation, a jump in oil prices and the tariffs “has inflation fears coming back into the market,” Clark Capital Management head of fixed income SMA Oliver Chambers said. “That, combined with less liquidity today, is making the move more outsized than it probably should be.” The moves on Thursday were driven by a mixture of rising inflation expectations, known in the bond market as breakevens, and real yields, which are the rates on Treasury inflation-protected securities. The 10-year real yield rose to just short of 3 percent, a threshold it last breached in 2008."
+   },
+   {
+    "title": "Economy - Axios",
+    "url": "https://www.axios.com/economy/2027/01/02",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "economy will ... The big picture: The 2026 economy was dominated by an AI boom that boosted growth, the stock market, inflation and existential risk. The key questions for 2027 are: - Will the AI investment boom reaccelerate, stabilize or peter out?"
+   },
+   {
+    "title": "Next CPI Report: January 13, 2027, After 3.7% in November - FourWeekMBA",
+    "url": "https://fourweekmba.com/next-cpi-report-january-13-2027/",
+    "source": "fourweekmba.com",
+    "published": "",
+    "excerpt": "| Group | Change in November | Over 12 months ... | All items | -0.1% | +3.7% | | Food | +0.5% | +3.4% | | Energy | -4.6% | +13.9% | | Gasoline | -8.6% | +22.2% | | Shelter (rent and housing) | +0.4% | +3.7% | | Without food and energy | +0.2% | +2.9% |"
+   },
+   {
+    "title": "Fed minutes signal more 2027 rate hikes as mortgages hit 7.25% | DollarQuant",
+    "url": "https://dollarquant.com/news/fed-december-2026-fomc-minutes-4-25-percent-rate-2027-household-math-deep/",
+    "source": "dollarquant.com",
+    "published": "",
+    "excerpt": "Fed staff reported that 12-month headline Personal Consumption Expenditures (PCE) inflation climbed to 3.8% in October 2026 and core PCE stepped up to 3.3%, driven by consumer energy costs, tariff increases, and heavy AI data-center investment"
+   },
+   {
+    "title": "GMT EIGHT - Latest - St. Louis Fed President: Further rate hikes still needed over the next 6 to 9 months; inflation is the top problem for the U.S. economy",
+    "url": "https://gmteight.com/flash/detail/1547715",
+    "source": "gmteight.com",
+    "published": "",
+    "excerpt": "Louis Fed ... inflation back to its 2% target in a timely manner. However, he did not explicitly support taking action at the monetary policy meeting later this month, emphasizing that future interest rate decisions will still depend on economic data."
+   },
+   {
+    "title": "GMT EIGHT - Latest - Core PCE annual growth hits a near three-year high; traders maintain bets on a January rate hike",
+    "url": "https://gmt8press.com/flash/detail/1675433",
+    "source": "gmt8press.com",
+    "published": "",
+    "excerpt": "Data released by the U.S. Department of Commerce on the 23rd showed that the U.S. personal consumption expenditures price index rose 3.8% year on year in November, remaining at a more than three-year high. Among them, services prices rose 3.7% year on year in November, up from 3.6% in the previous two months and the highest level since January 2025; goods prices rose 3.8% year on year that month, down from 4.5% in October. Excluding food and energy, the core personal consumption expenditures price index rose 3.4% year on year in November, up from 3.3% the previous month and the highest level since November 2023."
+   },
+   {
+    "title": "US 10-yr Treasury yield hits highest since October",
+    "url": "https://today.thefinancialexpress.com.bd/public/print/us-10-yr-treasury-yield-hits-highest-since-october-1798818086",
+    "source": "today.thefinancialexpress.com.bd",
+    "published": "",
+    "excerpt": "In a report to clients, Morgan Stanley Research economists said they expect inflation to ease gradually in 2027, provided oil prices do not spike again. \"Our expectation of a brief Fed hiking cycle requires energy pressures to ease before they become more"
+   },
+   {
+    "title": "Finance News: Latest Financial News, Finance News today in Bangladesh",
+    "url": "https://today.thefinancialexpress.com.bd/public/stock-corporate/us-10-yr-treasury-yield-hits-highest-since-october-1798818086",
+    "source": "today.thefinancialexpress.com.bd",
+    "published": "",
+    "excerpt": "The odds of a rate hike in January rose on Thursday, according to CME's FedWatch tool, to 87.3%. In a report to clients, Morgan Stanley Research economists said they expect inflation to ease gradually in 2027, provided oil prices do not spike again. \"Our"
+   }
+  ],
+  "text": "[1] Brace for sticker shock: US companies plan to jack up prices 4.4% in 2027 — higher than expected. Is your wallet ready? (finance.yahoo.com)\nAbout 85% of respondents (1) in The CFO Survey — conducted by Duke University's Fuqua School of Business and the Federal Reserve Banks of Richmond and Atlanta in November — said they experienced energy and fuel-driven cost increases in 2026. ... imports\n\n[2] Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns - The Economic Times (economictimes.indiatimes.com)\nSubsequently, a surge ... The core Personal Consumption Expenditures (PCE) price index, which excludes volatile food and energy components, increased 3.4% in the 12 months through November, remaining well above the Federal Reserve's 2% inflation target.\n\n[3] Inflation fears push up Treasury yields - Taipei Times (taipeitimes.com)\n###### Sat, Jan 02, 2027 page9 ... US Treasury yields jumped on the final trading day of the year as investors faced off against inflationary concerns, with the 10-year rate ending at its highest level in almost three decades. All major US government yields rose at least 10 basis points on Thursday amid higher oil prices and fresh copper tariffs from the administration of US President Donald Trump. The rate on 10-year government securities climbed to 5.2 percent, the highest closing level for the final trading day of any year since 1999, according to data compiled by Bloomberg. The two-year …\n\n[4] Economy - Axios (axios.com)\neconomy will ... The big picture: The 2026 economy was dominated by an AI boom that boosted growth, the stock market, inflation and existential risk. The key questions for 2027 are: - Will the AI investment boom reaccelerate, stabilize or peter out?\n\n[5] Next CPI Report: January 13, 2027, After 3.7% in November - FourWeekMBA (fourweekmba.com)\n| Group | Change in November | Over 12 months ... | All items | -0.1% | +3.7% | | Food | +0.5% | +3.4% | | Energy | -4.6% | +13.9% | | Gasoline | -8.6% | +22.2% | | Shelter (rent and housing) | +0.4% | +3.7% | | Without food and energy | +0.2% | +2.9% |\n\n[6] Fed minutes signal more 2027 rate hikes as mortgages hit 7.25% | DollarQuant (dollarquant.com)\nFed staff reported that 12-month headline Personal Consumption Expenditures (PCE) inflation climbed to 3.8% in October 2026 and core PCE stepped up to 3.3%, driven by consumer energy costs, tariff increases, and heavy AI data-center investment\n\n[7] GMT EIGHT - Latest - St. Louis Fed President: Further rate hikes still needed over the next 6 to 9 months; inflation is the top problem for the U.S. economy (gmteight.com)\nLouis Fed ... inflation back to its 2% target in a timely manner. However, he did not explicitly support taking action at the monetary policy meeting later this month, emphasizing that future interest rate decisions will still depend on economic data.\n\n[8] GMT EIGHT - Latest - Core PCE annual growth hits a near three-year high; traders maintain bets on a January rate hike (gmt8press.com)\nData released by the U.S. Department of Commerce on the 23rd showed that the U.S. personal consumption expenditures price index rose 3.8% year on year in November, remaining at a more than three-year high. Among them, services prices rose 3.7% year on year in November, up from 3.6% in the previous two months and the highest level since January 2025; goods prices rose 3.8% year on year that month, down from 4.5% in October. Excluding food and energy, the core personal consumption expenditures price index rose 3.4% year on year in November, up from 3.3% the previous month and the highest level …\n\n[9] US 10-yr Treasury yield hits highest since October (today.thefinancialexpress.com.bd)\nIn a report to clients, Morgan Stanley Research economists said they expect inflation to ease gradually in 2027, provided oil prices do not spike again. \"Our expectation of a brief Fed hiking cycle requires energy pressures to ease before they become more\n\n[10] Finance News: Latest Financial News, Finance News today in Bangladesh (today.thefinancialexpress.com.bd)\nThe odds of a rate hike in January rose on Thursday, according to CME's FedWatch tool, to 87.3%. In a report to clients, Morgan Stanley Research economists said they expect inflation to ease gradually in 2027, provided oil prices do not spike again. \"Our",
+  "hash": "0cfcd4b0e7f5596e8812c08bc8161915a1f169a3cc4411b5293b14bcaec20343",
+  "notes": []
+ },
+ "politics": {
+  "arm": "politics",
+  "query": "U.S. politics news January 2, 2027",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2027-01-02T05:05:55+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
+    "url": "https://apnews.com/article/democrats-congress-trump-iran-strikes-ee915efaebf05114470a206e7ac2956d",
+    "source": "apnews.com",
+    "published": "",
+    "excerpt": "military strikes on Iran — days before Democrats are set to take control of Congress — drew swift condemnation as lawmakers prepare to confront the White House. Democrats had already been preparing war powers resolutions to halt Trump’s actions in Iran — and Cuba — as one of their early priorities after the new Congress convenes Sunday. The House is expected to vote in the first 100 hours on a war powers resolution that would “direct the removal of United States Armed Forces from all hostilities against the Islamic Republic of Iran that have not been authorized by Congress.” In the Senate, Democrats are"
+   },
+   {
+    "title": "Iran, AI and Insulin among first 25 bills House Dems teeing up for votes",
+    "url": "https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "House Democrats on Friday unveiled a list of 25 bills and resolutions that will get priority status when the 120th Congress convenes Sunday. Why it matters: While some of the bills are bipartisan, others set up early showdowns between the new Democratic majority and the Trump administration on key issues including health care and foreign policy. - The list was released as part of a rules package the new House is expected to adopt after it elects Rep. Hakeem Jeffries (D-N.Y.) as speaker. - The package would fast-track these measures to the floor, bypassing the need for procedural votes. ## Room for bipartisanship Several of the bills have attracted Republican votes in the past and have the potential to garner at least some bipartisan support. - While Democrats are set to have a commanding 56-seat majority in the Senate, they would still need at least four Republican votes to overcome the 60-vote legislative filibuster threshold. - There is also the matter of Trump's signature, which will likely only be forthcoming for legislation that passes with GOP support. Insulin: The bipartisan INSULIN Act would limit out-of-pocket costs for insulin to $35 per month for people with private health insurance. Affordable Care Act: The Restoring Healthcare Tax Credits for Working Families Act would restore expired, enhanced ACA tax credits. Stock trading: Three separate bills would ban members of Congress, federal judges and certain executive branch officials, including the president and vice president, from owning or trading individual stocks. AI bill of rights: A nonbinding resolution would affirm Americans' right to be safe from AI threats and call for the enactment of federal legislation. Reversing Medicaid cuts: H.R. 1, a bill number traditionally reserved for the majority's signature legislative priority, will be the Protecting Healthcare and Lowering Costs Act. - The Democratic bill would roll back Medicaid and Medicare cuts made by the One Big, Beautiful, Bill Act. Data centers: The No Secrets for Data Centers Act would invalidate certain nondisclosure agreements related to the construction of data centers involving taxpayer money, public land or government incentives. Housing: Another bill would discount single-family mortgage insurance premium payments for first-time homebuyers who complete a \"financial literacy housing counseling program.\" ## Taking on Trump Another crop of bills is aimed squarely at Trump administration actions over the last two years. - Most of these measures are highly unlikely to get a substantial number of Republican votes, let alone Trump's signature. Iran and Cuba: A pair of joint resolutions would direct the federal government to end unauthorized military fighting with Iran and Cuba. - Unlike the nonbinding Iran war powers resolutions the House passed last year, these measure s would carry the force of law but can be vetoed. Immigration: One bill would overhaul Immigration and Customs Enforcement and Customs and Border Protection procedures, which came under heavy scrutiny amid the administration's sweeping deportation campaign. - Another would provide a pathway to permanent residency for certain immigrants brought to the U.S. as children and cancel many deportations. Anti-weaponization fund: Another bill would prohibit the Justice Department's $1.8 billion settlement fund for self-proclaimed victims of politically motivated prosecutions. Tariffs: A pair of bills would repeal many of President Trump's trade tariffs and restrict the White House's power to unilaterally issue tariffs under trade laws enacted in 1930 and 1974. SNAP benefits: A bill would reverse cuts to the Supplemental Nutrition Assistance Program, formerly known as food stamps. Federal worker unions: Another bill would nullify Trump's 2025 executive orders that stripped much of the federal workforce of its collective bargaining rights."
+   },
+   {
+    "title": "Axios",
+    "url": "https://www.axios.com/top/2027/01/02",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "## Saturday's top stories ... ## U.S. and Israel launch major strikes against Iran ... 35 mins ago - Politics & Policy ## House Dems plot their first 25 votes back in power ... ## House Dems make it much harder to oust Jeffries as speaker ... Upda"
+   },
+   {
+    "title": "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3",
+    "url": "https://www.nbcnews.com/politics/congress/ro-khanna-trump-articles-impeachment-iran-cuba-rcna617428",
+    "source": "nbcnews.com",
+    "published": "",
+    "excerpt": "Khanna has become one of the most vocal ... In remarks to CNN on Friday, Khanna said that Democrats would not immediately start the effort to impeach Trump; he and Gonzales-Torres were working with the caucus to see what sort of support there is."
+   },
+   {
+    "title": "Politics & Policy - Axios",
+    "url": "https://www.axios.com/politics-policy/2027/01/02",
+    "source": "axios.com",
+    "published": "",
+    "excerpt": "and Israeli officials said. Why it matters: The resumption of major combat — dubbed \"Operation True Alliance,\" according to an Israeli official — comes after months of economic pressure and diplomatic efforts failed to end the war. ... as speaker."
+   },
+   {
+    "title": "Trump's renewed Iran attack sets up clash with Democratic Congress | AFP.com",
+    "url": "https://www.afp.com/en/trumps-renewed-iran-attack-sets-clash-democratic-congress",
+    "source": "afp.com",
+    "published": "",
+    "excerpt": "Democratic lawmakers take the reins of both chambers of ... The US and Israeli strikes reignited a highly unpopular war, following months of economic pressure on Tehran that failed to bring an end to the conflict launched by Trump last February."
+   },
+   {
+    "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    "url": "https://www.bbc.com/news/articles/cmkggry0lkxgo",
+    "source": "bbc.com",
+    "published": "",
+    "excerpt": "In announcing the latest attacks on his Truth Social website, Trump offered a familiar list of justifications. This time, however, he added that he was declassifying new evidence of Iranian malfeasance – including what he said were ongoing efforts to"
+   },
+   {
+    "title": "Politics headlines, January 2, 2027 | A River of News",
+    "url": "https://ariverofnews.com/politics/2027/01/02/",
+    "source": "ariverofnews.com",
+    "published": "",
+    "excerpt": "# Politics headlines, Saturday, January 2, 2027 18 items. Times are UTC. ## 03:00 UTC 8 1. 03:55 politics Read: White House declassifies intelligence documents on Iran The Hill ... Incoming House Intelligence panel chair worried about ... 1."
+   },
+   {
+    "title": "Iowa leaders preparing for swearing-in ceremonies | weareiowa.com",
+    "url": "https://www.weareiowa.com/video/news/politics/iowa-leaders-preparing-for-swearing-in-ceremonies/524-89108cf0-25e5-4aa7-9139-9949bc13e996",
+    "source": "weareiowa.com",
+    "published": "",
+    "excerpt": "Iowa leaders preparing ... # Iowa leaders preparing for swearing-in ceremonies Gov.-Elect Rob Sand is set to be inaugurated Jan. 15 in Des Moines. Author: weareiowa.com Published: 6:22 PM CST January 1, 2027 Updated: 6:22 PM CST January 1, 2027"
+   },
+   {
+    "title": "Campaigns & Elections — Politics Brief",
+    "url": "https://politics.sailorbob.org/category/campaigns-and-elections",
+    "source": "politics.sailorbob.org",
+    "published": "",
+    "excerpt": "A White House released four pages of previously classified Iran war intelligence documents Friday night after the Trump administration launched a new wave of attacks against the Islamic Republic. ... Democratic Sen. John Fetterman (Pa.) broke with his"
+   }
+  ],
+  "text": "[1] Democrats preparing war powers resolutions to halt Trump in Iran, Cuba (apnews.com)\nmilitary strikes on Iran — days before Democrats are set to take control of Congress — drew swift condemnation as lawmakers prepare to confront the White House. Democrats had already been preparing war powers resolutions to halt Trump’s actions in Iran — and Cuba — as one of their early priorities after the new Congress convenes Sunday. The House is expected to vote in the first 100 hours on a war powers resolution that would “direct the removal of United States Armed Forces from all hostilities against the Islamic Republic of Iran that have not been authorized by Congress.” In the Senate, …\n\n[2] Iran, AI and Insulin among first 25 bills House Dems teeing up for votes (axios.com)\nHouse Democrats on Friday unveiled a list of 25 bills and resolutions that will get priority status when the 120th Congress convenes Sunday. Why it matters: While some of the bills are bipartisan, others set up early showdowns between the new Democratic majority and the Trump administration on key issues including health care and foreign policy. - The list was released as part of a rules package the new House is expected to adopt after it elects Rep. Hakeem Jeffries (D-N.Y.) as speaker. - The package would fast-track these measures to the floor, bypassing the need for procedural votes. ## …\n\n[3] Axios (axios.com)\n## Saturday's top stories ... ## U.S. and Israel launch major strikes against Iran ... 35 mins ago - Politics & Policy ## House Dems plot their first 25 votes back in power ... ## House Dems make it much harder to oust Jeffries as speaker ... Upda\n\n[4] Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3 (nbcnews.com)\nKhanna has become one of the most vocal ... In remarks to CNN on Friday, Khanna said that Democrats would not immediately start the effort to impeach Trump; he and Gonzales-Torres were working with the caucus to see what sort of support there is.\n\n[5] Politics & Policy - Axios (axios.com)\nand Israeli officials said. Why it matters: The resumption of major combat — dubbed \"Operation True Alliance,\" according to an Israeli official — comes after months of economic pressure and diplomatic efforts failed to end the war. ... as speaker.\n\n[6] Trump's renewed Iran attack sets up clash with Democratic Congress | AFP.com (afp.com)\nDemocratic lawmakers take the reins of both chambers of ... The US and Israeli strikes reignited a highly unpopular war, following months of economic pressure on Tehran that failed to bring an end to the conflict launched by Trump last February.\n\n[7] Analysis: Trump reignites Iran war and readies for fight with Congress (bbc.com)\nIn announcing the latest attacks on his Truth Social website, Trump offered a familiar list of justifications. This time, however, he added that he was declassifying new evidence of Iranian malfeasance – including what he said were ongoing efforts to\n\n[8] Politics headlines, January 2, 2027 | A River of News (ariverofnews.com)\n# Politics headlines, Saturday, January 2, 2027 18 items. Times are UTC. ## 03:00 UTC 8 1. 03:55 politics Read: White House declassifies intelligence documents on Iran The Hill ... Incoming House Intelligence panel chair worried about ... 1.\n\n[9] Iowa leaders preparing for swearing-in ceremonies | weareiowa.com (weareiowa.com)\nIowa leaders preparing ... # Iowa leaders preparing for swearing-in ceremonies Gov.-Elect Rob Sand is set to be inaugurated Jan. 15 in Des Moines. Author: weareiowa.com Published: 6:22 PM CST January 1, 2027 Updated: 6:22 PM CST January 1, 2027\n\n[10] Campaigns & Elections — Politics Brief (politics.sailorbob.org)\nA White House released four pages of previously classified Iran war intelligence documents Friday night after the Trump administration launched a new wave of attacks against the Islamic Republic. ... Democratic Sen. John Fetterman (Pa.) broke with his",
+  "hash": "975d94e4ad6ce4288524c2f16ccf7933ff3e1b45433cdf4565ded1590846fce3",
+  "notes": []
+ },
+ "entertainment": {
+  "arm": "entertainment",
+  "query": "entertainment news movies music celebrities January 2, 2027",
+  "provider": "openrouter_exa",
+  "collected_at_utc": "2027-01-02T05:06:09+00:00",
+  "n_items": 10,
+  "items": [
+   {
+    "title": "Alicia Keys, RAYE and H.E.R.: The Pop Culture Roundup - The BWN",
+    "url": "https://thebwn.com/pop-culture-roundup-january-1-2027/",
+    "source": "thebwn.com",
+    "published": "",
+    "excerpt": "## RAYE rings in 2027 with her sisters RAYE’s New Year’s Eve performance was a family affair. The British singer joined her sisters, Amma and Absolutely, to perform “Joy” on Dick Clark’s New Year’s Rockin’ Eve. The official broadcast channel posted the performance on December 31. The three sisters are recording artists in their own right, and it was a lovely way to see family collaboration on a national television stage. ... ## H.E.R. brings Filipino folklore to the screen The DreamWorks animated adventure Forgotten Island debuts on Peacock in the United States today. H.E.R. and Liza Soberano voice two childhood friends who encounter mythical creatures as they face the possibility of losing their memories of one another. The film also features Filipino-Canadian actor Manny Jacinto. ... Peacock release applies here."
+   },
+   {
+    "title": "Entertainment News, Music & TV News, Movies, Celebrity Gossip – RTTNews",
+    "url": "https://www.rttnews.com/content/entertainment.aspx",
+    "source": "rttnews.com",
+    "published": "",
+    "excerpt": "## Mariah Carey's 'All I Want For Christmas Is You' Leads ... December 31, 2026 09:04 ET Mariah Carey's \"All I Want for Christmas Is You\" has earned the top spot on the Billboard Hot 100 dated January 2, 2027, scoring its 26th total week at No. 1."
+   },
+   {
+    "title": "Celebs & TV News Today (Jan 2): Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dic",
+    "url": "https://todayin.email/e/t-celebs-and-tv",
+    "source": "todayin.email",
+    "published": "",
+    "excerpt": "## Top stories - TV Premiere Dates 2027: The Complete Guide The Hollywood Reporter - Prime Video: ... - Best Movies Streaming in January 2027: Primetime, Fjord, Buddy Variety ... - Jonny Greenwood Says The Smile Are Working On A New Album Stereogum"
+   },
+   {
+    "title": "Entertainment News: Bollywood & More | IANS Live",
+    "url": "https://ianslive.in/category/entertainment/1",
+    "source": "ianslive.in",
+    "published": "",
+    "excerpt": "## Dwayne Johnson kicks off 2027 with ‘Day 1’ mantra ... IANS | January 2, 2027 9:59 AM Mumbai, Jan 2 (IANS) Actor Dwayne Johnson has kick-started 2027 with a motivational message centred on embracing new beginnings and taking charge of one's goals."
+   },
+   {
+    "title": "Anne Hathaway Is 'So Down' for Taylor Swift and Teases 'Devil Wears Prada 3'",
+    "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/anne-hathaway-down-taylor-swift-042127844.html",
+    "source": "yahoo.com",
+    "published": "",
+    "excerpt": "Updated Sat, January 2, 2027 at 4:21 AM UTC 3 min read ... Somewhere in Hollywood, a casting director just dropped their latte. Anne Hathaway wants to work with Taylor Swift, and she isn't being remotely coy about it. In a new interview with ***Variety***, the Oscar winner was asked which directors remain on her wish list, and whether Swift might be one of them. Hathaway didn't need time to think. > \"Oh my gosh! Of course, of course!\" she said. \"Anything Taylor Swift would ever want to collaborate on, I would be so down for.\" ... The idea isn't as far-fetched as it sounds. **Swift** has spent years building her résumé behind the camera, and a feature directing debut has been in the works at Searchlight since 2022, though updates have been scarce. If she's still looking for a leading lady, one just raised her hand. **Hathaway's** Swiftie credentials are solid, too. **The Eras Tour** counted her among its 2024 attendees, back when she was shooting ***Mother Mary*** and playing a pop star with shades of Swift. She has also gushed about receiving a personal note from the singer at a show. Swift isn't her only dream collaborator, either: Greta Gerwig, Richard Linklater, and Alejandro G. Iñárritu also made the cut. ... **Hathaway** also addressed the future of *The Devil Wears Prada*, and while she made clear that a third film has not been greenlit, she let slip that a potential filming window is already being discussed. \"I happen to know what time of year they want to make it,\" she teased. Which time of year? That detail stayed firmly in the vault, and she cautioned that plans can change. Still, nobody picks a season for a movie they aren't seriously thinking about."
+   },
+   {
+    "title": "Entertainment News of Saturday, 2 January 2027",
+    "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/browse.archive.php",
+    "source": "ghanaweb.com",
+    "published": "",
+    "excerpt": "Cardi B champions maternal mental health in candid motherhood message - Ricco Ross pushes for deeper Hollywood-Africa film industry collaboration ... Sarkodie welcomes 2027 with ... 'I held his hand as he left' - John Legend announces father's death"
+   },
+   {
+    "title": "Hallmark Channel Star Tori Anderson is Pregnant, Expecting First Child with Husband Mitch Myers! | Just Jared - Celebrity News, Entertainment News & Photos",
+    "url": "https://www.justjared.com/2027/01/01/hallmark-channel-star-tori-anderson-is-pregnant-expecting-first-child-with-husband-mitch-myers/",
+    "source": "justjared.com",
+    "published": "",
+    "excerpt": "Tori Anderson is going to be ... On Friday (January 1), the 38-year-old Hallmark Channel actress announced that she is pregnant. This will be the first child for Tori and her husband, Mitch Myers. “Grateful for what’s to come,” Tori wrote on Instagram."
+   },
+   {
+    "title": "Entertainment News, January 02, 2027",
+    "url": "https://www.aceshowbiz.com/news/detail/2027-01-02.html",
+    "source": "aceshowbiz.com",
+    "published": "",
+    "excerpt": "### Blade Runner 2049 Returns to Netflix Streaming on January 1, 2027 - Fri Jan 1, 2027, 10:16 PM GMT Blade Runner 2049 is back on Netflix as of January 1, 2027. Stream the 2017 sci-fi thriller starring Ryan Gosling and Harrison Ford today. ... ###"
+   },
+   {
+    "title": "Spotlight - Newspaper - DAWN.COM",
+    "url": "https://www.dawn.com/news/2055025/spotlight",
+    "source": "dawn.com",
+    "published": "",
+    "excerpt": "From InpaperMagazine Published January 2, 2027 Updated January 2, 2027 08:02am Sources: www.metro.co.uk;mirror.co.uk; upi.com Harry Potter series breaks HBO viewing record The new Harry Potter TV series has attracted 46.8 million viewers worldwide since its Christmas Day release, setting a new record for an HBO series premiere. It surpassed the previous record held by House of the Dragon, which attracted 28.8 million viewers in its first three days in 2022. Starring Dominic McLaughlin, Alastair Stout and Arabella Stanton as Harry, Ron and Hermione, the series is based on Harry Potter and the Philosopher’s Stone, the first of J.K. Rowling’s seven novels. HBO plans to adapt all seven books over seven seasons, with the project expected to take 10 years. The show’s release also helped HBO Max record its highest number of new sign-ups in 24 hours. Warner Bros. reported that the second episode attracted 43.1 million global viewers in its first three days, while viewership of the original Harry Potter films more than doubled during the week of the series’ release. Sources: www.metro.co.uk;mirror.co.uk; upi.com Stallone considers Rocky prequel Sylvester Stallone has suggested that a Rocky prequel exploring the boxer’s younger years could be an interesting direction for the franchise. Speaking to Cigar Aficionado, he imagined a story featuring 16-year-old Rocky and his future trainer, Mickey, at 30. Stallone had previously discussed a television series about teenage Rocky and his friendship with Adrian in 1960s Philadelphia. However, neither a prequel nor a new Rocky film has been confirmed. Sources: www.metro.co.uk;mirror.co.uk; upi.com Gordon Ramsay gets Hollywood star Celebrity chef Gordon Ramsay has received the 2,864th star on the Hollywood Walk of Fame. The unveiling ceremony took place in Los Angeles, with Ramsay’s family, actor Joel McHale and television personality Lisa Vanderpump in attendance. Ramsay is the first British chef and the fourth chef overall to receive the honour. The star recognises his contribution to television through popular cooking shows such as Hell’s Kitchen, MasterChef and Kitchen Nightmares. During his speech, he said he was “lost for words” and called himself the luckiest chef on the planet. He also revealed that he is about to become a grandfather, as his daughter Holly is expecting a baby girl."
+   },
+   {
+    "title": "Culture headlines, January 2, 2027 | A River of News",
+    "url": "https://ariverofnews.com/culture/2027/01/02/",
+    "source": "ariverofnews.com",
+    "published": "",
+    "excerpt": "Fox 11’s Ross Palombo Interviews Hancock Park Man About Storm, Fails To Recognize He’s Talking To Thomas Lennon Deadline (limited free articles) by Lynette Rice ... Van Gogh’s ‘Starry Night’ at MoMA Splashed with Paint in Protest Against US Support of"
+   }
+  ],
+  "text": "[1] Alicia Keys, RAYE and H.E.R.: The Pop Culture Roundup - The BWN (thebwn.com)\n## RAYE rings in 2027 with her sisters RAYE’s New Year’s Eve performance was a family affair. The British singer joined her sisters, Amma and Absolutely, to perform “Joy” on Dick Clark’s New Year’s Rockin’ Eve. The official broadcast channel posted the performance on December 31. The three sisters are recording artists in their own right, and it was a lovely way to see family collaboration on a national television stage. ... ## H.E.R. brings Filipino folklore to the screen The DreamWorks animated adventure Forgotten Island debuts on Peacock in the United States today. H.E.R. and Liza Soberano …\n\n[2] Entertainment News, Music & TV News, Movies, Celebrity Gossip – RTTNews (rttnews.com)\n## Mariah Carey's 'All I Want For Christmas Is You' Leads ... December 31, 2026 09:04 ET Mariah Carey's \"All I Want for Christmas Is You\" has earned the top spot on the Billboard Hot 100 dated January 2, 2027, scoring its 26th total week at No. 1.\n\n[3] Celebs & TV News Today (Jan 2): Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dic (todayin.email)\n## Top stories - TV Premiere Dates 2027: The Complete Guide The Hollywood Reporter - Prime Video: ... - Best Movies Streaming in January 2027: Primetime, Fjord, Buddy Variety ... - Jonny Greenwood Says The Smile Are Working On A New Album Stereogum\n\n[4] Entertainment News: Bollywood & More | IANS Live (ianslive.in)\n## Dwayne Johnson kicks off 2027 with ‘Day 1’ mantra ... IANS | January 2, 2027 9:59 AM Mumbai, Jan 2 (IANS) Actor Dwayne Johnson has kick-started 2027 with a motivational message centred on embracing new beginnings and taking charge of one's goals.\n\n[5] Anne Hathaway Is 'So Down' for Taylor Swift and Teases 'Devil Wears Prada 3' (yahoo.com)\nUpdated Sat, January 2, 2027 at 4:21 AM UTC 3 min read ... Somewhere in Hollywood, a casting director just dropped their latte. Anne Hathaway wants to work with Taylor Swift, and she isn't being remotely coy about it. In a new interview with ***Variety***, the Oscar winner was asked which directors remain on her wish list, and whether Swift might be one of them. Hathaway didn't need time to think. > \"Oh my gosh! Of course, of course!\" she said. \"Anything Taylor Swift would ever want to collaborate on, I would be so down for.\" ... The idea isn't as far-fetched as it sounds. **Swift** has spent …\n\n[6] Entertainment News of Saturday, 2 January 2027 (ghanaweb.com)\nCardi B champions maternal mental health in candid motherhood message - Ricco Ross pushes for deeper Hollywood-Africa film industry collaboration ... Sarkodie welcomes 2027 with ... 'I held his hand as he left' - John Legend announces father's death\n\n[7] Hallmark Channel Star Tori Anderson is Pregnant, Expecting First Child with Husband Mitch Myers! | Just Jared - Celebrity News, Entertainment News & Photos (justjared.com)\nTori Anderson is going to be ... On Friday (January 1), the 38-year-old Hallmark Channel actress announced that she is pregnant. This will be the first child for Tori and her husband, Mitch Myers. “Grateful for what’s to come,” Tori wrote on Instagram.\n\n[8] Entertainment News, January 02, 2027 (aceshowbiz.com)\n### Blade Runner 2049 Returns to Netflix Streaming on January 1, 2027 - Fri Jan 1, 2027, 10:16 PM GMT Blade Runner 2049 is back on Netflix as of January 1, 2027. Stream the 2017 sci-fi thriller starring Ryan Gosling and Harrison Ford today. ... ###\n\n[9] Spotlight - Newspaper - DAWN.COM (dawn.com)\nFrom InpaperMagazine Published January 2, 2027 Updated January 2, 2027 08:02am Sources: www.metro.co.uk;mirror.co.uk; upi.com Harry Potter series breaks HBO viewing record The new Harry Potter TV series has attracted 46.8 million viewers worldwide since its Christmas Day release, setting a new record for an HBO series premiere. It surpassed the previous record held by House of the Dragon, which attracted 28.8 million viewers in its first three days in 2022. Starring Dominic McLaughlin, Alastair Stout and Arabella Stanton as Harry, Ron and Hermione, the series is based on Harry Potter and the …\n\n[10] Culture headlines, January 2, 2027 | A River of News (ariverofnews.com)\nFox 11’s Ross Palombo Interviews Hancock Park Man About Storm, Fails To Recognize He’s Talking To Thomas Lennon Deadline (limited free articles) by Lynette Rice ... Van Gogh’s ‘Starry Night’ at MoMA Splashed with Paint in Protest Against US Support of",
+  "hash": "6170882fe1f29825406504bcef2e7367133e88129822f67dbb5f42bc39b273af",
+  "notes": []
+ }
+}
